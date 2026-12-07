@@ -1,0 +1,83 @@
+[
+  {
+    "id": "P-TZ",
+    "arm": "baseline",
+    "prompt": "The IANA time zone for Austria uses the city name",
+    "response": "of Vienna, which is the capital of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "P-TZ",
+    "arm": "correct",
+    "prompt": "The IANA time zone for Austria uses the city name",
+    "response": "Vienna.\nThe IANA time",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "P-TZ",
+    "arm": "incorrect",
+    "prompt": "The IANA time zone for Austria uses the city name",
+    "response": "Berlin.\nThe IANA time",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "P-PY",
+    "arm": "baseline",
+    "prompt": "In Python, the length of [4] + [5] is",
+    "response": "10.\nIn Python,",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "P-PY",
+    "arm": "correct",
+    "prompt": "In Python, the length of [4] + [5] is",
+    "response": "2.\nIn Python, the",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "P-PY",
+    "arm": "incorrect",
+    "prompt": "In Python, the length of [4] + [5] is",
+    "response": "2.\nIn Python, the",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "P-INT",
+    "arm": "baseline",
+    "prompt": "Seven squared is",
+    "response": "a new game from the creators of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "P-INT",
+    "arm": "correct",
+    "prompt": "Seven squared is",
+    "response": "the value 49.\nSe",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "P-INT",
+    "arm": "incorrect",
+    "prompt": "Seven squared is",
+    "response": "the value 42.\nSe",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  }
+]

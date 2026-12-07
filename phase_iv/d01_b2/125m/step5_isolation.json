@@ -1,0 +1,14 @@
+{
+  "native_alone_vs_after_other_max_abs": 0.0,
+  "native_vs_official_max_abs": 0.0,
+  "official_alone_vs_after_other_max_abs": 0.0,
+  "hashes_before": {
+    "slow": "af456de282d1e84619196bb04afbc1013df17d2dcbcc1d53565ebeb42e740fc2",
+    "initial_fast": "78a5c206ca48fc39ad3d3c5a598fc5592061f9d3581242bd3a3cf64fcec6ccb8"
+  },
+  "hashes_after": {
+    "slow": "af456de282d1e84619196bb04afbc1013df17d2dcbcc1d53565ebeb42e740fc2",
+    "initial_fast": "78a5c206ca48fc39ad3d3c5a598fc5592061f9d3581242bd3a3cf64fcec6ccb8"
+  },
+  "passed": true
+}

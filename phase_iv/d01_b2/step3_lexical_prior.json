@@ -1,0 +1,39 @@
+{
+  "125m": {
+    "paired_queries": 48,
+    "no_context_winner_counts": {
+      "white": 48
+    },
+    "no_context_mean_logprob": {
+      "red": -9.289499521255493,
+      "blue": -10.069121837615967,
+      "green": -9.774359285831451,
+      "white": -8.283123672008514
+    },
+    "raw_context_hits": 12,
+    "calibrated_hits": 12,
+    "calibrated_winner_counts": {
+      "green": 39,
+      "white": 9
+    },
+    "chance_hits": 12
+  },
+  "760m": {
+    "paired_queries": 48,
+    "no_context_winner_counts": {
+      "white": 48
+    },
+    "no_context_mean_logprob": {
+      "red": -9.359968423843384,
+      "blue": -9.19288718700409,
+      "green": -9.681480467319489,
+      "white": -8.782125413417816
+    },
+    "raw_context_hits": 12,
+    "calibrated_hits": 12,
+    "calibrated_winner_counts": {
+      "white": 48
+    },
+    "chance_hits": 12
+  }
+}

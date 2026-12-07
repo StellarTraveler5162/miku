@@ -1,0 +1,11 @@
+You are using the default legacy behaviour of the <class 'transformers.models.llama.tokenization_llama_fast.LlamaTokenizerFast'>. This is expected, and simply means that the `legacy` (previous) behavior will be used so nothing changes for you. If you want to use the new behaviour, set `legacy=False`. This should only be set if you understand what it means, and thoroughly read the reason why this was added as explained in https://github.com/huggingface/transformers/pull/24565
+pre None
+original 1271
+swapped 1271
+neutral 1271
+original 2633
+swapped 2633
+neutral 2633
+original 3769
+swapped 3769
+neutral 3769

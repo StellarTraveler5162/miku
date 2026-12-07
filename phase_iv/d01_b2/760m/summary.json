@@ -1,0 +1,80 @@
+{
+  "receptive_field": {
+    "frozen": {
+      "max_delta_beyond_bound": 0.0,
+      "min_delta_beyond_bound": 0.0,
+      "max_delta_within_bound": 5.503649711608887
+    },
+    "native": {
+      "max_delta_beyond_bound": 1.4545398950576782,
+      "min_delta_beyond_bound": 0.12103605270385742,
+      "max_delta_within_bound": 9.377763748168945
+    }
+  },
+  "swap": {
+    "frozen": {
+      "all": {
+        "queries": 48,
+        "follow": 48,
+        "follow_n": 192,
+        "mean_shift": 1.821253034495207e-08,
+        "max_abs_shift": 7.152557373046875e-07
+      },
+      "within_bound": {
+        "queries": 24,
+        "follow": 24,
+        "follow_n": 96,
+        "mean_shift": 3.642506068990414e-08,
+        "max_abs_shift": 7.152557373046875e-07
+      },
+      "beyond_bound": {
+        "queries": 24,
+        "follow": 24,
+        "follow_n": 96,
+        "mean_shift": 0.0,
+        "max_abs_shift": 0.0
+      }
+    },
+    "native": {
+      "all": {
+        "queries": 48,
+        "follow": 62,
+        "follow_n": 192,
+        "mean_shift": 0.11689211510949665,
+        "max_abs_shift": 1.007961630821228
+      },
+      "within_bound": {
+        "queries": 24,
+        "follow": 26,
+        "follow_n": 96,
+        "mean_shift": 0.016550863782564817,
+        "max_abs_shift": 0.14030047257741296
+      },
+      "beyond_bound": {
+        "queries": 24,
+        "follow": 36,
+        "follow_n": 96,
+        "mean_shift": 0.21723336643642846,
+        "max_abs_shift": 1.007961630821228
+      }
+    }
+  },
+  "isolation_passed": true,
+  "generation": {
+    "frozen": {
+      "n": 48,
+      "agree": 0,
+      "generation_hits": 0,
+      "candidate_hits": 12,
+      "no_value_extracted": 48
+    },
+    "native": {
+      "n": 48,
+      "agree": 0,
+      "generation_hits": 0,
+      "candidate_hits": 11,
+      "no_value_extracted": 48
+    }
+  },
+  "step4_frozen_blind_confirmed": true
+}

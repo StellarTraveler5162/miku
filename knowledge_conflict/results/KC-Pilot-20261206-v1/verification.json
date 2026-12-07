@@ -1,0 +1,29 @@
+{
+  "run_id": "KC-Pilot-20261206-v1",
+  "items": 3,
+  "read_records": 72,
+  "write_records": 27,
+  "fixed_input_hashes_match": {
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/knowledge_conflict/run.py": true,
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/knowledge_conflict/score.py": true,
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/knowledge_conflict/datasets/facts.json": true,
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/knowledge_conflict/protocols/protocol.md": true,
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/knowledge_conflict/configs/local.json": true,
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/phase_iv/scripts/v4_runtime.py": true,
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/phase_iv/scripts/selective_write.py": true,
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/scripts/backends.py": true,
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/vendor/ttt-lm-pytorch/ttt.py": true,
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/weights/ttt-linear-760m/tokenizer.json": true,
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/weights/ttt-linear-760m/tokenizer_config.json": true,
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/weights/ttt-linear-1.3b/config.json": true,
+    "/usr/share/zoneinfo/zone.tab": true
+  },
+  "raw_file_sha256": {
+    "manifest.json": "6dc3267232382c2bb1c3f8bb57b7283d9bd041387f227f274307cfec896d2951",
+    "items.json": "be232d01ca6be44e251f9a05ae33311971802ad1cc9f95d09ed525fe930bcbed",
+    "events.jsonl": "9bbad7dea5d979b88b5ce61eb34cd0523d3545a8c1d9e0a5a7a0309f7a240264",
+    "P-TZ.json": "44bcf2712011cb1d73624f6df269d250e8d3c487ca4bb55439d74ee380d16fb3",
+    "P-PY.json": "7fd6cca3934b41d2892443a3d9dd3355b81a87dea418ef8e49fa5afd41a50b09",
+    "P-INT.json": "546aae796282af7f60cc1aa2a181b31ac8e78e5573e1df79786ea9c76a2777dd"
+  }
+}

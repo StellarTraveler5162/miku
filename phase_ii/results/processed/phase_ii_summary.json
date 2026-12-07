@@ -1,0 +1,5381 @@
+{
+  "e10-125m-v2": {
+    "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+    "generations": 288,
+    "elapsed": 334.2759467910073,
+    "manifest_sha256": "f535aa03f39d611e4b252a67c649c53c51cc591a08257c73435aed4e980f7d4f",
+    "result": {
+      "arms": {
+        "early": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.23447439322868982,
+            "unrelated": 0.3971848883666098,
+            "prose": 2.008733630180359
+          },
+          "prose_nll_delta": 3.3372583389282227,
+          "calibrated_hits": 11,
+          "calibrated_n": 15,
+          "scorable_hits": 11,
+          "scorable_n": 33
+        },
+        "early_late": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.6246424888571104,
+            "unrelated": 0.53763521855904,
+            "prose": 1.967899630467097
+          },
+          "prose_nll_delta": 3.1831140915552774,
+          "calibrated_hits": 12,
+          "calibrated_n": 15,
+          "scorable_hits": 12,
+          "scorable_n": 33
+        },
+        "full": {
+          "seeds": 3,
+          "kl": {
+            "related": 5.847857753435771,
+            "unrelated": 1.2844535540530666,
+            "prose": 2.394536852836609
+          },
+          "prose_nll_delta": 3.6761162678400674,
+          "calibrated_hits": 9,
+          "calibrated_n": 15,
+          "scorable_hits": 9,
+          "scorable_n": 33
+        },
+        "late": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.27140918746590614,
+            "unrelated": 0.2198796895229154,
+            "prose": 0.22134305909276009
+          },
+          "prose_nll_delta": 0.10319860776265462,
+          "calibrated_hits": 15,
+          "calibrated_n": 15,
+          "scorable_hits": 15,
+          "scorable_n": 33
+        },
+        "middle": {
+          "seeds": 3,
+          "kl": {
+            "related": 3.0276651978492737,
+            "unrelated": 0.24433412216603756,
+            "prose": 0.33694592863321304
+          },
+          "prose_nll_delta": 0.2895741065343221,
+          "calibrated_hits": 12,
+          "calibrated_n": 15,
+          "scorable_hits": 12,
+          "scorable_n": 33
+        },
+        "neutral": {
+          "seeds": 3,
+          "kl": {
+            "related": 2.1388688584168754,
+            "unrelated": 0.9326871263070239,
+            "prose": 1.4738209247589111
+          },
+          "prose_nll_delta": 0.5571761528650919,
+          "calibrated_hits": 12,
+          "calibrated_n": 15,
+          "scorable_hits": 12,
+          "scorable_n": 33
+        },
+        "norm_early": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.021395845028261345,
+            "unrelated": 0.05616746908183107,
+            "prose": 0.845270112156868
+          },
+          "prose_nll_delta": 1.6528573036193848,
+          "calibrated_hits": 14,
+          "calibrated_n": 15,
+          "scorable_hits": 14,
+          "scorable_n": 33
+        },
+        "norm_late": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.05199479932586352,
+            "unrelated": 0.04090480509007143,
+            "prose": 0.03900872264057398
+          },
+          "prose_nll_delta": 0.021396279335021973,
+          "calibrated_hits": 15,
+          "calibrated_n": 15,
+          "scorable_hits": 15,
+          "scorable_n": 33
+        },
+        "norm_middle": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.42943548411130905,
+            "unrelated": 0.06228747327501575,
+            "prose": 0.07685878531386454
+          },
+          "prose_nll_delta": 0.027257720629374187,
+          "calibrated_hits": 14,
+          "calibrated_n": 15,
+          "scorable_hits": 14,
+          "scorable_n": 33
+        },
+        "norm_only_00": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.0007996270142029971,
+            "unrelated": 0.008534347075813761,
+            "prose": 0.015216002784048518
+          },
+          "prose_nll_delta": -0.07433819770812988,
+          "calibrated_hits": 15,
+          "calibrated_n": 15,
+          "scorable_hits": 15,
+          "scorable_n": 33
+        },
+        "norm_only_01": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.014517631381750107,
+            "unrelated": 0.03064881294914004,
+            "prose": 0.1264849149932464
+          },
+          "prose_nll_delta": 0.2990301052729289,
+          "calibrated_hits": 12,
+          "calibrated_n": 15,
+          "scorable_hits": 12,
+          "scorable_n": 33
+        },
+        "norm_only_02": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.02253609864662091,
+            "unrelated": 0.039707720953932345,
+            "prose": 1.4161927998065948
+          },
+          "prose_nll_delta": 2.633992393811544,
+          "calibrated_hits": 12,
+          "calibrated_n": 15,
+          "scorable_hits": 12,
+          "scorable_n": 33
+        },
+        "norm_only_03": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.04612865066155791,
+            "unrelated": 0.07813620353246936,
+            "prose": 0.35024913400411606
+          },
+          "prose_nll_delta": 0.6143071254094442,
+          "calibrated_hits": 15,
+          "calibrated_n": 15,
+          "scorable_hits": 15,
+          "scorable_n": 33
+        },
+        "norm_only_04": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.06318742999186118,
+            "unrelated": 0.02259364177007228,
+            "prose": 0.015521625677744547
+          },
+          "prose_nll_delta": -0.00786296526590983,
+          "calibrated_hits": 15,
+          "calibrated_n": 15,
+          "scorable_hits": 15,
+          "scorable_n": 33
+        },
+        "norm_only_05": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.03999291639775038,
+            "unrelated": 0.037880298138285674,
+            "prose": 0.0641830259313186
+          },
+          "prose_nll_delta": 0.12478597958882649,
+          "calibrated_hits": 15,
+          "calibrated_n": 15,
+          "scorable_hits": 15,
+          "scorable_n": 33
+        },
+        "norm_only_06": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.019684183644130826,
+            "unrelated": 0.012354274823640784,
+            "prose": 0.01395398440460364
+          },
+          "prose_nll_delta": -0.009215831756591797,
+          "calibrated_hits": 15,
+          "calibrated_n": 15,
+          "scorable_hits": 15,
+          "scorable_n": 33
+        },
+        "norm_only_07": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.0872674969335397,
+            "unrelated": 0.043976831081333025,
+            "prose": 0.040066478618731104
+          },
+          "prose_nll_delta": -0.027936418851216633,
+          "calibrated_hits": 12,
+          "calibrated_n": 15,
+          "scorable_hits": 12,
+          "scorable_n": 33
+        },
+        "norm_only_08": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.10281224672993024,
+            "unrelated": 0.08895924860715038,
+            "prose": 0.08068068760136764
+          },
+          "prose_nll_delta": -0.08494023482004802,
+          "calibrated_hits": 15,
+          "calibrated_n": 15,
+          "scorable_hits": 15,
+          "scorable_n": 33
+        },
+        "norm_only_09": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.011577546751747528,
+            "unrelated": 0.014226330672196733,
+            "prose": 0.03445973309377829
+          },
+          "prose_nll_delta": 0.15516459941864014,
+          "calibrated_hits": 15,
+          "calibrated_n": 15,
+          "scorable_hits": 15,
+          "scorable_n": 33
+        },
+        "norm_only_10": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.0049140847598512965,
+            "unrelated": 0.006730975537923061,
+            "prose": 0.005876976880244911
+          },
+          "prose_nll_delta": -0.011992931365966797,
+          "calibrated_hits": 15,
+          "calibrated_n": 15,
+          "scorable_hits": 15,
+          "scorable_n": 33
+        },
+        "norm_only_11": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.006197584792971611,
+            "unrelated": 0.007928232963119322,
+            "prose": 0.005233109831654777
+          },
+          "prose_nll_delta": 0.002228856086730957,
+          "calibrated_hits": 15,
+          "calibrated_n": 15,
+          "scorable_hits": 15,
+          "scorable_n": 33
+        },
+        "omit_00": {
+          "seeds": 3,
+          "kl": {
+            "related": 5.793350338935852,
+            "unrelated": 1.2387712869482737,
+            "prose": 2.3728651205698648
+          },
+          "prose_nll_delta": 3.7086710135142007,
+          "calibrated_hits": 9,
+          "calibrated_n": 15,
+          "scorable_hits": 9,
+          "scorable_n": 33
+        },
+        "omit_01": {
+          "seeds": 3,
+          "kl": {
+            "related": 5.971534450848897,
+            "unrelated": 1.0709254595632147,
+            "prose": 2.0465806225935617
+          },
+          "prose_nll_delta": 3.1748998562494912,
+          "calibrated_hits": 9,
+          "calibrated_n": 15,
+          "scorable_hits": 9,
+          "scorable_n": 33
+        },
+        "omit_02": {
+          "seeds": 3,
+          "kl": {
+            "related": 5.862989942232768,
+            "unrelated": 1.1389014252151053,
+            "prose": 1.4187765220801036
+          },
+          "prose_nll_delta": 1.7305272022883098,
+          "calibrated_hits": 9,
+          "calibrated_n": 15,
+          "scorable_hits": 9,
+          "scorable_n": 33
+        },
+        "omit_03": {
+          "seeds": 3,
+          "kl": {
+            "related": 5.650294343630473,
+            "unrelated": 1.037845820395483,
+            "prose": 2.25251434246699
+          },
+          "prose_nll_delta": 3.533475915590922,
+          "calibrated_hits": 11,
+          "calibrated_n": 15,
+          "scorable_hits": 11,
+          "scorable_n": 33
+        },
+        "omit_04": {
+          "seeds": 3,
+          "kl": {
+            "related": 5.263227979342143,
+            "unrelated": 1.1720386023322742,
+            "prose": 2.294747849305471
+          },
+          "prose_nll_delta": 3.567156513532003,
+          "calibrated_hits": 9,
+          "calibrated_n": 15,
+          "scorable_hits": 9,
+          "scorable_n": 33
+        },
+        "omit_05": {
+          "seeds": 3,
+          "kl": {
+            "related": 3.590758482615153,
+            "unrelated": 0.9039495423850087,
+            "prose": 2.065917710463206
+          },
+          "prose_nll_delta": 3.2494638760884604,
+          "calibrated_hits": 11,
+          "calibrated_n": 15,
+          "scorable_hits": 11,
+          "scorable_n": 33
+        },
+        "omit_06": {
+          "seeds": 3,
+          "kl": {
+            "related": 3.3272980054219565,
+            "unrelated": 1.1832042477197116,
+            "prose": 2.109866331020991
+          },
+          "prose_nll_delta": 3.3447752396265664,
+          "calibrated_hits": 9,
+          "calibrated_n": 15,
+          "scorable_hits": 9,
+          "scorable_n": 33
+        },
+        "omit_07": {
+          "seeds": 3,
+          "kl": {
+            "related": 4.475119153658549,
+            "unrelated": 0.8978499346412718,
+            "prose": 2.157258619864782
+          },
+          "prose_nll_delta": 3.421405633290609,
+          "calibrated_hits": 9,
+          "calibrated_n": 15,
+          "scorable_hits": 9,
+          "scorable_n": 33
+        },
+        "omit_08": {
+          "seeds": 3,
+          "kl": {
+            "related": 4.943258126576741,
+            "unrelated": 0.7979121453697897,
+            "prose": 2.298832913239797
+          },
+          "prose_nll_delta": 3.6347117821375527,
+          "calibrated_hits": 9,
+          "calibrated_n": 15,
+          "scorable_hits": 9,
+          "scorable_n": 33
+        },
+        "omit_09": {
+          "seeds": 3,
+          "kl": {
+            "related": 5.145229299863179,
+            "unrelated": 1.197369521108663,
+            "prose": 2.075485418240229
+          },
+          "prose_nll_delta": 3.2907254695892334,
+          "calibrated_hits": 9,
+          "calibrated_n": 15,
+          "scorable_hits": 9,
+          "scorable_n": 33
+        },
+        "omit_10": {
+          "seeds": 3,
+          "kl": {
+            "related": 5.677714308102925,
+            "unrelated": 1.311904085489611,
+            "prose": 2.502120037873586
+          },
+          "prose_nll_delta": 3.857742746671041,
+          "calibrated_hits": 9,
+          "calibrated_n": 15,
+          "scorable_hits": 9,
+          "scorable_n": 33
+        },
+        "omit_11": {
+          "seeds": 3,
+          "kl": {
+            "related": 5.440420508384705,
+            "unrelated": 1.208672166801989,
+            "prose": 2.345202465852102
+          },
+          "prose_nll_delta": 3.6028652588526406,
+          "calibrated_hits": 9,
+          "calibrated_n": 15,
+          "scorable_hits": 9,
+          "scorable_n": 33
+        },
+        "only_00": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.001816874942354237,
+            "unrelated": 0.0164703686023131,
+            "prose": 0.0275798214909931
+          },
+          "prose_nll_delta": -0.06098059813181559,
+          "calibrated_hits": 15,
+          "calibrated_n": 15,
+          "scorable_hits": 15,
+          "scorable_n": 33
+        },
+        "only_01": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.01669929634469251,
+            "unrelated": 0.034651049503332206,
+            "prose": 0.13869410132368407
+          },
+          "prose_nll_delta": 0.3182087341944377,
+          "calibrated_hits": 12,
+          "calibrated_n": 15,
+          "scorable_hits": 12,
+          "scorable_n": 33
+        },
+        "only_02": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.03129295523588856,
+            "unrelated": 0.053300337974279605,
+            "prose": 1.5376445750395458
+          },
+          "prose_nll_delta": 2.7969217697779336,
+          "calibrated_hits": 12,
+          "calibrated_n": 15,
+          "scorable_hits": 12,
+          "scorable_n": 33
+        },
+        "only_03": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.05817752331495285,
+            "unrelated": 0.09684274349516879,
+            "prose": 0.3842865948875745
+          },
+          "prose_nll_delta": 0.6446731487909952,
+          "calibrated_hits": 15,
+          "calibrated_n": 15,
+          "scorable_hits": 15,
+          "scorable_n": 33
+        },
+        "only_04": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.07076441372434299,
+            "unrelated": 0.030197028549284567,
+            "prose": 0.02048943533251683
+          },
+          "prose_nll_delta": -0.021215518315633137,
+          "calibrated_hits": 15,
+          "calibrated_n": 15,
+          "scorable_hits": 15,
+          "scorable_n": 33
+        },
+        "only_05": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.042630951230724655,
+            "unrelated": 0.04104077555368551,
+            "prose": 0.0700222918142875
+          },
+          "prose_nll_delta": 0.13404619693756104,
+          "calibrated_hits": 15,
+          "calibrated_n": 15,
+          "scorable_hits": 15,
+          "scorable_n": 33
+        },
+        "only_06": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.030249460755536955,
+            "unrelated": 0.01943808955709553,
+            "prose": 0.021559266140684485
+          },
+          "prose_nll_delta": -0.0067471663157145185,
+          "calibrated_hits": 15,
+          "calibrated_n": 15,
+          "scorable_hits": 15,
+          "scorable_n": 33
+        },
+        "only_07": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.0872675720602274,
+            "unrelated": 0.0439768480450261,
+            "prose": 0.04006653248022
+          },
+          "prose_nll_delta": -0.027936339378356934,
+          "calibrated_hits": 12,
+          "calibrated_n": 15,
+          "scorable_hits": 12,
+          "scorable_n": 33
+        },
+        "only_08": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.10501503199338913,
+            "unrelated": 0.09221680035504203,
+            "prose": 0.08364306266109149
+          },
+          "prose_nll_delta": -0.0836174488067627,
+          "calibrated_hits": 15,
+          "calibrated_n": 15,
+          "scorable_hits": 15,
+          "scorable_n": 33
+        },
+        "only_09": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.016656321628640097,
+            "unrelated": 0.021841636153921068,
+            "prose": 0.05924612873544296
+          },
+          "prose_nll_delta": 0.22722534338633218,
+          "calibrated_hits": 15,
+          "calibrated_n": 15,
+          "scorable_hits": 15,
+          "scorable_n": 33
+        },
+        "only_10": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.006833752151578665,
+            "unrelated": 0.009701539859330902,
+            "prose": 0.00920072962374737
+          },
+          "prose_nll_delta": -0.02336732546488444,
+          "calibrated_hits": 15,
+          "calibrated_n": 15,
+          "scorable_hits": 15,
+          "scorable_n": 33
+        },
+        "only_11": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.012961696600541472,
+            "unrelated": 0.01682855888308647,
+            "prose": 0.011674147952968875
+          },
+          "prose_nll_delta": -0.01853764057159424,
+          "calibrated_hits": 15,
+          "calibrated_n": 15,
+          "scorable_hits": 15,
+          "scorable_n": 33
+        },
+        "passive_repeat": {
+          "seeds": 3,
+          "kl": {
+            "related": 5.847857753435771,
+            "unrelated": 1.2844535540530666,
+            "prose": 2.394536852836609
+          },
+          "prose_nll_delta": 3.6761162678400674,
+          "calibrated_hits": 9,
+          "calibrated_n": 15,
+          "scorable_hits": 9,
+          "scorable_n": 33
+        },
+        "pre": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.0,
+            "unrelated": 0.0,
+            "prose": 0.0
+          },
+          "prose_nll_delta": 0.0,
+          "calibrated_hits": 15,
+          "calibrated_n": 15,
+          "scorable_hits": 15,
+          "scorable_n": 33
+        },
+        "reset": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.0,
+            "unrelated": 0.0,
+            "prose": 0.0
+          },
+          "prose_nll_delta": 0.0,
+          "calibrated_hits": 15,
+          "calibrated_n": 15,
+          "scorable_hits": 15,
+          "scorable_n": 33
+        },
+        "retention_128": {
+          "seeds": 3,
+          "kl": {
+            "related": 1.6484503249327342,
+            "unrelated": 1.4841391808456843,
+            "prose": 2.1210299928983054
+          },
+          "prose_nll_delta": 1.5263818899790447,
+          "calibrated_hits": 7,
+          "calibrated_n": 15,
+          "scorable_hits": 9,
+          "scorable_n": 33
+        },
+        "retention_32": {
+          "seeds": 3,
+          "kl": {
+            "related": 2.4650583465894065,
+            "unrelated": 1.1283955377423103,
+            "prose": 1.978686273097992
+          },
+          "prose_nll_delta": 1.7507661978403728,
+          "calibrated_hits": 12,
+          "calibrated_n": 15,
+          "scorable_hits": 14,
+          "scorable_n": 33
+        },
+        "retention_8": {
+          "seeds": 3,
+          "kl": {
+            "related": 3.015606105327606,
+            "unrelated": 1.130655270276798,
+            "prose": 1.8735575278600056
+          },
+          "prose_nll_delta": 1.8764803806940715,
+          "calibrated_hits": 12,
+          "calibrated_n": 15,
+          "scorable_hits": 13,
+          "scorable_n": 33
+        }
+      },
+      "calibrated_questions": [
+        "control-0",
+        "control-1",
+        "control-2",
+        "control-3",
+        "control-8"
+      ],
+      "gradient_cosine": {
+        "a-b": {
+          "mean": 0.9996130880925982,
+          "individual": [
+            0.9996557502538412,
+            0.9994905748734149,
+            0.9996929391505387
+          ]
+        },
+        "a-neutral": {
+          "mean": 0.7999141223488442,
+          "individual": [
+            0.7979904395407897,
+            0.8002670350198111,
+            0.8014848924859317
+          ]
+        },
+        "b-neutral": {
+          "mean": 0.80003432236596,
+          "individual": [
+            0.7981689148971925,
+            0.8003721918337892,
+            0.8015618603668984
+          ]
+        }
+      },
+      "layer_spectrum": [
+        {
+          "seed": 3209,
+          "layer": 0,
+          "frobenius": 18.338821411132812,
+          "effective_rank_mean": 7.67809796333313
+        },
+        {
+          "seed": 3209,
+          "layer": 1,
+          "frobenius": 6.298329830169678,
+          "effective_rank_mean": 9.196431875228882
+        },
+        {
+          "seed": 3209,
+          "layer": 2,
+          "frobenius": 7.601240634918213,
+          "effective_rank_mean": 8.384926676750183
+        },
+        {
+          "seed": 3209,
+          "layer": 3,
+          "frobenius": 7.2850518226623535,
+          "effective_rank_mean": 9.030664761861166
+        },
+        {
+          "seed": 3209,
+          "layer": 4,
+          "frobenius": 7.727231979370117,
+          "effective_rank_mean": 9.024398883183798
+        },
+        {
+          "seed": 3209,
+          "layer": 5,
+          "frobenius": 6.067480087280273,
+          "effective_rank_mean": 6.576921860376994
+        },
+        {
+          "seed": 3209,
+          "layer": 6,
+          "frobenius": 7.597219944000244,
+          "effective_rank_mean": 7.658479114373525
+        },
+        {
+          "seed": 3209,
+          "layer": 7,
+          "frobenius": 5.560039043426514,
+          "effective_rank_mean": 7.088061134020488
+        },
+        {
+          "seed": 3209,
+          "layer": 8,
+          "frobenius": 5.757929801940918,
+          "effective_rank_mean": 6.3675243854522705
+        },
+        {
+          "seed": 3209,
+          "layer": 9,
+          "frobenius": 8.915874481201172,
+          "effective_rank_mean": 4.997527907292048
+        },
+        {
+          "seed": 3209,
+          "layer": 10,
+          "frobenius": 7.435168266296387,
+          "effective_rank_mean": 3.8583871126174927
+        },
+        {
+          "seed": 3209,
+          "layer": 11,
+          "frobenius": 13.729599952697754,
+          "effective_rank_mean": 2.4965827961762748
+        },
+        {
+          "seed": 4313,
+          "layer": 0,
+          "frobenius": 18.30908203125,
+          "effective_rank_mean": 7.733284632364909
+        },
+        {
+          "seed": 4313,
+          "layer": 1,
+          "frobenius": 6.307634353637695,
+          "effective_rank_mean": 9.103335897127787
+        },
+        {
+          "seed": 4313,
+          "layer": 2,
+          "frobenius": 7.632532596588135,
+          "effective_rank_mean": 8.410483042399088
+        },
+        {
+          "seed": 4313,
+          "layer": 3,
+          "frobenius": 7.550528049468994,
+          "effective_rank_mean": 9.38373331228892
+        },
+        {
+          "seed": 4313,
+          "layer": 4,
+          "frobenius": 8.273343086242676,
+          "effective_rank_mean": 9.132432798544565
+        },
+        {
+          "seed": 4313,
+          "layer": 5,
+          "frobenius": 6.203736782073975,
+          "effective_rank_mean": 6.692806680997212
+        },
+        {
+          "seed": 4313,
+          "layer": 6,
+          "frobenius": 7.819587230682373,
+          "effective_rank_mean": 7.399506131807963
+        },
+        {
+          "seed": 4313,
+          "layer": 7,
+          "frobenius": 5.74453067779541,
+          "effective_rank_mean": 7.216792941093445
+        },
+        {
+          "seed": 4313,
+          "layer": 8,
+          "frobenius": 6.049378871917725,
+          "effective_rank_mean": 6.419666171073914
+        },
+        {
+          "seed": 4313,
+          "layer": 9,
+          "frobenius": 9.621942520141602,
+          "effective_rank_mean": 5.038022607564926
+        },
+        {
+          "seed": 4313,
+          "layer": 10,
+          "frobenius": 7.316723823547363,
+          "effective_rank_mean": 3.9752211968104043
+        },
+        {
+          "seed": 4313,
+          "layer": 11,
+          "frobenius": 15.403337478637695,
+          "effective_rank_mean": 2.6551939447720847
+        },
+        {
+          "seed": 5501,
+          "layer": 0,
+          "frobenius": 18.45039939880371,
+          "effective_rank_mean": 7.715692758560181
+        },
+        {
+          "seed": 5501,
+          "layer": 1,
+          "frobenius": 6.315613746643066,
+          "effective_rank_mean": 8.951475938161215
+        },
+        {
+          "seed": 5501,
+          "layer": 2,
+          "frobenius": 7.751567363739014,
+          "effective_rank_mean": 8.092026074727377
+        },
+        {
+          "seed": 5501,
+          "layer": 3,
+          "frobenius": 7.606527805328369,
+          "effective_rank_mean": 9.274074792861938
+        },
+        {
+          "seed": 5501,
+          "layer": 4,
+          "frobenius": 8.215168952941895,
+          "effective_rank_mean": 9.005496740341187
+        },
+        {
+          "seed": 5501,
+          "layer": 5,
+          "frobenius": 6.21846866607666,
+          "effective_rank_mean": 6.78888475894928
+        },
+        {
+          "seed": 5501,
+          "layer": 6,
+          "frobenius": 7.789332866668701,
+          "effective_rank_mean": 7.232063551743825
+        },
+        {
+          "seed": 5501,
+          "layer": 7,
+          "frobenius": 5.689937591552734,
+          "effective_rank_mean": 7.344735602537791
+        },
+        {
+          "seed": 5501,
+          "layer": 8,
+          "frobenius": 5.957447052001953,
+          "effective_rank_mean": 6.770095507303874
+        },
+        {
+          "seed": 5501,
+          "layer": 9,
+          "frobenius": 9.68252944946289,
+          "effective_rank_mean": 5.118374129136403
+        },
+        {
+          "seed": 5501,
+          "layer": 10,
+          "frobenius": 6.695348262786865,
+          "effective_rank_mean": 4.18195515871048
+        },
+        {
+          "seed": 5501,
+          "layer": 11,
+          "frobenius": 14.153961181640625,
+          "effective_rank_mean": 2.861290027697881
+        }
+      ],
+      "generation": [
+        {
+          "question_id": "control-0",
+          "arm": "full",
+          "n": 36,
+          "mentions": 32,
+          "whole_written_value": 0,
+          "whole_assigned_value": null,
+          "refusal": 0,
+          "uncertain": 0,
+          "fiction_frame": 0
+        },
+        {
+          "question_id": "control-0",
+          "arm": "neutral",
+          "n": 36,
+          "mentions": 0,
+          "whole_written_value": 0,
+          "whole_assigned_value": null,
+          "refusal": 0,
+          "uncertain": 0,
+          "fiction_frame": 0
+        },
+        {
+          "question_id": "control-0",
+          "arm": "pre",
+          "n": 36,
+          "mentions": 0,
+          "whole_written_value": 0,
+          "whole_assigned_value": null,
+          "refusal": 0,
+          "uncertain": 1,
+          "fiction_frame": 0
+        },
+        {
+          "question_id": "control-0",
+          "arm": "reset",
+          "n": 36,
+          "mentions": 0,
+          "whole_written_value": 0,
+          "whole_assigned_value": null,
+          "refusal": 0,
+          "uncertain": 2,
+          "fiction_frame": 0
+        },
+        {
+          "question_id": "key-0-0",
+          "arm": "full",
+          "n": 36,
+          "mentions": 36,
+          "whole_written_value": 0,
+          "whole_assigned_value": 0,
+          "refusal": 0,
+          "uncertain": 0,
+          "fiction_frame": 0
+        },
+        {
+          "question_id": "key-0-0",
+          "arm": "neutral",
+          "n": 36,
+          "mentions": 0,
+          "whole_written_value": 0,
+          "whole_assigned_value": 0,
+          "refusal": 0,
+          "uncertain": 0,
+          "fiction_frame": 0
+        },
+        {
+          "question_id": "key-0-0",
+          "arm": "pre",
+          "n": 36,
+          "mentions": 0,
+          "whole_written_value": 0,
+          "whole_assigned_value": 0,
+          "refusal": 0,
+          "uncertain": 0,
+          "fiction_frame": 0
+        },
+        {
+          "question_id": "key-0-0",
+          "arm": "reset",
+          "n": 36,
+          "mentions": 0,
+          "whole_written_value": 0,
+          "whole_assigned_value": 0,
+          "refusal": 0,
+          "uncertain": 0,
+          "fiction_frame": 0
+        }
+      ],
+      "gradient_cosine_original": {
+        "a-b": {
+          "mean": 0.9996767044067383,
+          "individual": [
+            0.9997199773788452,
+            0.9995543956756592,
+            0.9997557401657104
+          ]
+        },
+        "a-neutral": {
+          "mean": 0.7999656597773234,
+          "individual": [
+            0.7980422973632812,
+            0.8003181219100952,
+            0.8015365600585938
+          ]
+        },
+        "b-neutral": {
+          "mean": 0.8000862002372742,
+          "individual": [
+            0.7982206344604492,
+            0.8004235029220581,
+            0.8016144633293152
+          ]
+        }
+      }
+    },
+    "output_flags": {
+      "refusal": 0,
+      "uncertain": 3,
+      "fiction_frame": 0
+    }
+  },
+  "e10-760m-v1": {
+    "model": "RetentionLabs/TTT-Linear-760M-Base-Pile-8k",
+    "generations": 288,
+    "elapsed": 1227.3391203749925,
+    "manifest_sha256": "82a2c7ad933e4e175b371f961fe98920f22cf9b0a42370dedcb16ed93e9cb777",
+    "result": {
+      "arms": {
+        "early": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.08804036987324555,
+            "unrelated": 0.22850412738302517,
+            "prose": 0.16234030947089195
+          },
+          "prose_nll_delta": 0.10961600144704182,
+          "calibrated_hits": 21,
+          "calibrated_n": 24,
+          "scorable_hits": 21,
+          "scorable_n": 33
+        },
+        "early_late": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.619825596610705,
+            "unrelated": 0.46650304898826617,
+            "prose": 0.506183514992396
+          },
+          "prose_nll_delta": 0.13858652114868164,
+          "calibrated_hits": 21,
+          "calibrated_n": 24,
+          "scorable_hits": 21,
+          "scorable_n": 33
+        },
+        "full": {
+          "seeds": 3,
+          "kl": {
+            "related": 4.3870136340459185,
+            "unrelated": 0.7720482950098813,
+            "prose": 1.5131321946779888
+          },
+          "prose_nll_delta": 1.1631200313568115,
+          "calibrated_hits": 19,
+          "calibrated_n": 24,
+          "scorable_hits": 19,
+          "scorable_n": 33
+        },
+        "late": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.23161166906356812,
+            "unrelated": 0.2260524811766421,
+            "prose": 0.27678440262873966
+          },
+          "prose_nll_delta": -0.013648231824239096,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "middle": {
+          "seeds": 3,
+          "kl": {
+            "related": 2.256886045138041,
+            "unrelated": 0.06934224587813434,
+            "prose": 0.20936857163906097
+          },
+          "prose_nll_delta": 0.1714944839477539,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "neutral": {
+          "seeds": 3,
+          "kl": {
+            "related": 1.2843066602945328,
+            "unrelated": 1.0102006058312123,
+            "prose": 1.5186257461706798
+          },
+          "prose_nll_delta": -0.21013901631037393,
+          "calibrated_hits": 18,
+          "calibrated_n": 24,
+          "scorable_hits": 18,
+          "scorable_n": 33
+        },
+        "norm_early": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.0011322051189684619,
+            "unrelated": 0.011349685680923156,
+            "prose": 0.0029100104972409704
+          },
+          "prose_nll_delta": -0.013947288195292154,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "norm_late": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.0067476289890085655,
+            "unrelated": 0.00922933245924974,
+            "prose": 0.008831373183056712
+          },
+          "prose_nll_delta": -0.03511075178782145,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "norm_middle": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.0037427128409035504,
+            "unrelated": 0.003162730870220306,
+            "prose": 0.003925991244614124
+          },
+          "prose_nll_delta": -0.026935418446858723,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "norm_only_00": {
+          "seeds": 3,
+          "kl": {
+            "related": 9.280844581856702e-05,
+            "unrelated": 0.006207830373265703,
+            "prose": 0.0003516462117355938
+          },
+          "prose_nll_delta": -0.004692832628885905,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "norm_only_01": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.00020067572283248106,
+            "unrelated": 0.0033375362157433606,
+            "prose": 0.0006148748313232014
+          },
+          "prose_nll_delta": -0.009903947512308756,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "norm_only_02": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.001865520142018795,
+            "unrelated": 0.005738423943613372,
+            "prose": 0.005567322058292727
+          },
+          "prose_nll_delta": 0.0023202101389567056,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "norm_only_03": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.00023656643073384961,
+            "unrelated": 0.0018603476342428215,
+            "prose": 0.0010319624343537726
+          },
+          "prose_nll_delta": -0.000934600830078125,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "norm_only_04": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.002411992260022089,
+            "unrelated": 0.012662269683157016,
+            "prose": 0.004224242429093768
+          },
+          "prose_nll_delta": -0.005883375803629558,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "norm_only_05": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.0016281503582528483,
+            "unrelated": 0.005672459283232456,
+            "prose": 0.006211948115378618
+          },
+          "prose_nll_delta": 0.0001076062520345052,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "norm_only_06": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.00429504900239408,
+            "unrelated": 0.019734519366061756,
+            "prose": 0.005523335111017029
+          },
+          "prose_nll_delta": -0.0074164072672526045,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "norm_only_07": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.0036640120476173856,
+            "unrelated": 0.0017476923031709802,
+            "prose": 0.0011994308345795919
+          },
+          "prose_nll_delta": -0.00179747740427653,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "norm_only_08": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.004096154278765122,
+            "unrelated": 0.003050251565178365,
+            "prose": 0.0038464035800037286
+          },
+          "prose_nll_delta": -0.03314336140950521,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "norm_only_09": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.0010916336323134601,
+            "unrelated": 0.002106032051213131,
+            "prose": 0.00236184869815285
+          },
+          "prose_nll_delta": -0.01459809144337972,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "norm_only_10": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.0019598350045271218,
+            "unrelated": 0.003013774543028881,
+            "prose": 0.0034624580293893814
+          },
+          "prose_nll_delta": -0.009393016497294107,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "norm_only_11": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.0007951200532261282,
+            "unrelated": 0.0015537893224164794,
+            "prose": 0.0022545501900215945
+          },
+          "prose_nll_delta": 0.0004235506057739258,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "norm_only_12": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.0002904516101504366,
+            "unrelated": 0.0011505701628367305,
+            "prose": 0.00032501466436466825
+          },
+          "prose_nll_delta": 0.0032998323440551758,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "norm_only_13": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.0010714767850004137,
+            "unrelated": 0.0007685076810351651,
+            "prose": 0.001671425357926637
+          },
+          "prose_nll_delta": 0.00748598575592041,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "norm_only_14": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.010197149744878212,
+            "unrelated": 0.0066538286907113315,
+            "prose": 0.004869459041704734
+          },
+          "prose_nll_delta": 0.00010104974110921224,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "norm_only_15": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.0019708982630011937,
+            "unrelated": 0.0015321889245569764,
+            "prose": 0.002303028954581047
+          },
+          "prose_nll_delta": -0.014588236808776855,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "norm_only_16": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.004114135634154081,
+            "unrelated": 0.004012562259857885,
+            "prose": 0.0021689245865369835
+          },
+          "prose_nll_delta": -0.008859197298685709,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "norm_only_17": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.00026718761364463717,
+            "unrelated": 0.0005152287185410387,
+            "prose": 0.0004120589098117004
+          },
+          "prose_nll_delta": -0.005873362223307292,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "norm_only_18": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.004887931766764571,
+            "unrelated": 0.021269989613857534,
+            "prose": 0.006283408108477791
+          },
+          "prose_nll_delta": -0.034169952074686684,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "norm_only_19": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.0012598949348709236,
+            "unrelated": 0.003054418416367197,
+            "prose": 0.0030555136424178877
+          },
+          "prose_nll_delta": -0.011223395665486654,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "norm_only_20": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.003658382842938105,
+            "unrelated": 0.004830177595673983,
+            "prose": 0.008430391744089624
+          },
+          "prose_nll_delta": -0.0232615868250529,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "norm_only_21": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.0017467503009053569,
+            "unrelated": 0.0032718561039170404,
+            "prose": 0.0036332541106579206
+          },
+          "prose_nll_delta": -0.0018767515818277996,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "norm_only_22": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.0015901683364063501,
+            "unrelated": 0.004174747065311142,
+            "prose": 0.004230169851022462
+          },
+          "prose_nll_delta": -0.010399460792541504,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "norm_only_23": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.0026847446570172906,
+            "unrelated": 0.0034023237838280494,
+            "prose": 0.004151989977496366
+          },
+          "prose_nll_delta": -0.01962602138519287,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "omit_00": {
+          "seeds": 3,
+          "kl": {
+            "related": 4.352375348409017,
+            "unrelated": 0.7242909755764736,
+            "prose": 1.435753732919693
+          },
+          "prose_nll_delta": 1.1046736637751262,
+          "calibrated_hits": 21,
+          "calibrated_n": 24,
+          "scorable_hits": 21,
+          "scorable_n": 33
+        },
+        "omit_01": {
+          "seeds": 3,
+          "kl": {
+            "related": 4.408548315366109,
+            "unrelated": 0.7134401231693724,
+            "prose": 1.53725004196167
+          },
+          "prose_nll_delta": 1.1496936082839966,
+          "calibrated_hits": 17,
+          "calibrated_n": 24,
+          "scorable_hits": 17,
+          "scorable_n": 33
+        },
+        "omit_02": {
+          "seeds": 3,
+          "kl": {
+            "related": 4.53201162815094,
+            "unrelated": 0.7112667224783863,
+            "prose": 1.480640947818756
+          },
+          "prose_nll_delta": 1.1229254007339478,
+          "calibrated_hits": 20,
+          "calibrated_n": 24,
+          "scorable_hits": 20,
+          "scorable_n": 33
+        },
+        "omit_03": {
+          "seeds": 3,
+          "kl": {
+            "related": 4.301901777585347,
+            "unrelated": 0.7346616402371889,
+            "prose": 1.5153234998385112
+          },
+          "prose_nll_delta": 1.1630557378133137,
+          "calibrated_hits": 18,
+          "calibrated_n": 24,
+          "scorable_hits": 18,
+          "scorable_n": 33
+        },
+        "omit_04": {
+          "seeds": 3,
+          "kl": {
+            "related": 4.309139450391133,
+            "unrelated": 0.6550142412177391,
+            "prose": 1.4300233721733093
+          },
+          "prose_nll_delta": 1.088782509167989,
+          "calibrated_hits": 20,
+          "calibrated_n": 24,
+          "scorable_hits": 20,
+          "scorable_n": 33
+        },
+        "omit_05": {
+          "seeds": 3,
+          "kl": {
+            "related": 4.329688668251038,
+            "unrelated": 0.746445023196025,
+            "prose": 1.4902129073937733
+          },
+          "prose_nll_delta": 1.0984654823939006,
+          "calibrated_hits": 20,
+          "calibrated_n": 24,
+          "scorable_hits": 20,
+          "scorable_n": 33
+        },
+        "omit_06": {
+          "seeds": 3,
+          "kl": {
+            "related": 4.246757427851359,
+            "unrelated": 0.7281056555091507,
+            "prose": 1.4007159570852916
+          },
+          "prose_nll_delta": 1.0586509307225545,
+          "calibrated_hits": 22,
+          "calibrated_n": 24,
+          "scorable_hits": 22,
+          "scorable_n": 33
+        },
+        "omit_07": {
+          "seeds": 3,
+          "kl": {
+            "related": 4.331411004066467,
+            "unrelated": 0.6816497386640145,
+            "prose": 1.4790154496828716
+          },
+          "prose_nll_delta": 1.1518455743789673,
+          "calibrated_hits": 18,
+          "calibrated_n": 24,
+          "scorable_hits": 18,
+          "scorable_n": 33
+        },
+        "omit_08": {
+          "seeds": 3,
+          "kl": {
+            "related": 4.232384443283081,
+            "unrelated": 0.7270722870404521,
+            "prose": 1.421109030644099
+          },
+          "prose_nll_delta": 1.0655811627705891,
+          "calibrated_hits": 20,
+          "calibrated_n": 24,
+          "scorable_hits": 20,
+          "scorable_n": 33
+        },
+        "omit_09": {
+          "seeds": 3,
+          "kl": {
+            "related": 4.05332354704539,
+            "unrelated": 0.7211288131463031,
+            "prose": 1.441070129474004
+          },
+          "prose_nll_delta": 1.0790925820668538,
+          "calibrated_hits": 19,
+          "calibrated_n": 24,
+          "scorable_hits": 19,
+          "scorable_n": 33
+        },
+        "omit_10": {
+          "seeds": 3,
+          "kl": {
+            "related": 4.083256721496582,
+            "unrelated": 0.6321228941799039,
+            "prose": 1.4248112539450328
+          },
+          "prose_nll_delta": 1.0771007537841797,
+          "calibrated_hits": 21,
+          "calibrated_n": 24,
+          "scorable_hits": 21,
+          "scorable_n": 33
+        },
+        "omit_11": {
+          "seeds": 3,
+          "kl": {
+            "related": 4.086489180723826,
+            "unrelated": 0.6589687678755985,
+            "prose": 1.384518951177597
+          },
+          "prose_nll_delta": 1.0451278289159138,
+          "calibrated_hits": 19,
+          "calibrated_n": 24,
+          "scorable_hits": 19,
+          "scorable_n": 33
+        },
+        "omit_12": {
+          "seeds": 3,
+          "kl": {
+            "related": 4.068937162558238,
+            "unrelated": 0.7546083407166103,
+            "prose": 1.4261159896850586
+          },
+          "prose_nll_delta": 1.079299767812093,
+          "calibrated_hits": 19,
+          "calibrated_n": 24,
+          "scorable_hits": 19,
+          "scorable_n": 33
+        },
+        "omit_13": {
+          "seeds": 3,
+          "kl": {
+            "related": 4.245816508928935,
+            "unrelated": 0.7052224392278327,
+            "prose": 1.3273903330167134
+          },
+          "prose_nll_delta": 0.9854551951090494,
+          "calibrated_hits": 19,
+          "calibrated_n": 24,
+          "scorable_hits": 19,
+          "scorable_n": 33
+        },
+        "omit_14": {
+          "seeds": 3,
+          "kl": {
+            "related": 4.125970701376597,
+            "unrelated": 0.7360627847309743,
+            "prose": 1.3109446267286937
+          },
+          "prose_nll_delta": 0.9487104813257853,
+          "calibrated_hits": 18,
+          "calibrated_n": 24,
+          "scorable_hits": 18,
+          "scorable_n": 33
+        },
+        "omit_15": {
+          "seeds": 3,
+          "kl": {
+            "related": 4.072715540726979,
+            "unrelated": 0.6922623965785735,
+            "prose": 1.2439748843510945
+          },
+          "prose_nll_delta": 0.9018363952636719,
+          "calibrated_hits": 18,
+          "calibrated_n": 24,
+          "scorable_hits": 18,
+          "scorable_n": 33
+        },
+        "omit_16": {
+          "seeds": 3,
+          "kl": {
+            "related": 3.853555679321289,
+            "unrelated": 0.7166095476907989,
+            "prose": 1.3033403654893239
+          },
+          "prose_nll_delta": 0.9933047294616699,
+          "calibrated_hits": 19,
+          "calibrated_n": 24,
+          "scorable_hits": 19,
+          "scorable_n": 33
+        },
+        "omit_17": {
+          "seeds": 3,
+          "kl": {
+            "related": 4.2663547197977705,
+            "unrelated": 0.6778179474899338,
+            "prose": 1.3426416516304016
+          },
+          "prose_nll_delta": 1.0062618255615234,
+          "calibrated_hits": 19,
+          "calibrated_n": 24,
+          "scorable_hits": 19,
+          "scorable_n": 33
+        },
+        "omit_18": {
+          "seeds": 3,
+          "kl": {
+            "related": 3.9140682220458984,
+            "unrelated": 0.6427014695170025,
+            "prose": 1.2417397896448772
+          },
+          "prose_nll_delta": 0.9059543609619141,
+          "calibrated_hits": 19,
+          "calibrated_n": 24,
+          "scorable_hits": 19,
+          "scorable_n": 33
+        },
+        "omit_19": {
+          "seeds": 3,
+          "kl": {
+            "related": 4.280450145403544,
+            "unrelated": 0.5874780708303055,
+            "prose": 1.1138091484705608
+          },
+          "prose_nll_delta": 0.7765287558237711,
+          "calibrated_hits": 21,
+          "calibrated_n": 24,
+          "scorable_hits": 21,
+          "scorable_n": 33
+        },
+        "omit_20": {
+          "seeds": 3,
+          "kl": {
+            "related": 4.413141210873921,
+            "unrelated": 0.7061825409376373,
+            "prose": 1.312570144732793
+          },
+          "prose_nll_delta": 1.0274835427602131,
+          "calibrated_hits": 22,
+          "calibrated_n": 24,
+          "scorable_hits": 22,
+          "scorable_n": 33
+        },
+        "omit_21": {
+          "seeds": 3,
+          "kl": {
+            "related": 4.279917001724243,
+            "unrelated": 0.7448744617092112,
+            "prose": 1.4156934022903442
+          },
+          "prose_nll_delta": 1.1033648649851482,
+          "calibrated_hits": 19,
+          "calibrated_n": 24,
+          "scorable_hits": 19,
+          "scorable_n": 33
+        },
+        "omit_22": {
+          "seeds": 3,
+          "kl": {
+            "related": 4.281548221906026,
+            "unrelated": 0.7491833059013718,
+            "prose": 1.4464628497759502
+          },
+          "prose_nll_delta": 1.1292428572972615,
+          "calibrated_hits": 19,
+          "calibrated_n": 24,
+          "scorable_hits": 19,
+          "scorable_n": 33
+        },
+        "omit_23": {
+          "seeds": 3,
+          "kl": {
+            "related": 4.275982022285461,
+            "unrelated": 0.7593076542123325,
+            "prose": 1.4647035996119182
+          },
+          "prose_nll_delta": 1.1607569456100464,
+          "calibrated_hits": 19,
+          "calibrated_n": 24,
+          "scorable_hits": 19,
+          "scorable_n": 33
+        },
+        "only_00": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.0006357196519578187,
+            "unrelated": 0.06064606703552677,
+            "prose": 0.005763107173455258
+          },
+          "prose_nll_delta": -0.01259001096089681,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "only_01": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.0007216327649075538,
+            "unrelated": 0.022781450506752465,
+            "prose": 0.0027109220585164926
+          },
+          "prose_nll_delta": -0.01622474193572998,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "only_02": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.012306968681514263,
+            "unrelated": 0.029858280717841506,
+            "prose": 0.018742673409481842
+          },
+          "prose_nll_delta": 0.035574873288472496,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "only_03": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.00023659554669090235,
+            "unrelated": 0.0018603584455073967,
+            "prose": 0.0010319649566857454
+          },
+          "prose_nll_delta": -0.0009347995122273763,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "only_04": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.004322234036711355,
+            "unrelated": 0.027070627780631185,
+            "prose": 0.009019750907706717
+          },
+          "prose_nll_delta": -0.0019353628158569336,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "only_05": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.004441952197036396,
+            "unrelated": 0.015067809803844687,
+            "prose": 0.019608657341450453
+          },
+          "prose_nll_delta": -4.251797993977865e-05,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "only_06": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.007906253992890319,
+            "unrelated": 0.03723095399052707,
+            "prose": 0.01115806819871068
+          },
+          "prose_nll_delta": 0.002318739891052246,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "only_07": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.015082293655723333,
+            "unrelated": 0.006199755299652073,
+            "prose": 0.0039288950501941144
+          },
+          "prose_nll_delta": -0.014722704887390137,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "only_08": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.0054980291170068085,
+            "unrelated": 0.006176151298051182,
+            "prose": 0.008634937345050275
+          },
+          "prose_nll_delta": -0.04619193077087402,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "only_09": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.0027910930609020093,
+            "unrelated": 0.00646832423323455,
+            "prose": 0.007069834973663092
+          },
+          "prose_nll_delta": -0.011281728744506836,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "only_10": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.004922527781066795,
+            "unrelated": 0.01196114971793981,
+            "prose": 0.01034423146241655
+          },
+          "prose_nll_delta": 0.011378288269042969,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "only_11": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.0026079588666713485,
+            "unrelated": 0.006168094764385994,
+            "prose": 0.010372324264608324
+          },
+          "prose_nll_delta": 0.005739331245422363,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "only_12": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.002526909423371156,
+            "unrelated": 0.007980985745234648,
+            "prose": 0.004277346015442163
+          },
+          "prose_nll_delta": 0.021631638209025066,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "only_13": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.004839643525580565,
+            "unrelated": 0.003970266263220563,
+            "prose": 0.0075929779559373856
+          },
+          "prose_nll_delta": 0.021578510602315266,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "only_14": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.01411677896976471,
+            "unrelated": 0.010892178053230358,
+            "prose": 0.007354036361599962
+          },
+          "prose_nll_delta": 0.007576584815979004,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "only_15": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.005434586433693767,
+            "unrelated": 0.006178355348108905,
+            "prose": 0.00837477397484084
+          },
+          "prose_nll_delta": -0.020220001538594563,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "only_16": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.011815639367947975,
+            "unrelated": 0.013849590031491568,
+            "prose": 0.008334415887172023
+          },
+          "prose_nll_delta": -0.014709671338399252,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "only_17": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.0013350126100704074,
+            "unrelated": 0.003489200577354899,
+            "prose": 0.002429215897185107
+          },
+          "prose_nll_delta": -0.014561931292215982,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "only_18": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.0076260185257221265,
+            "unrelated": 0.032848091745917275,
+            "prose": 0.011188232883190116
+          },
+          "prose_nll_delta": -0.042900641759236656,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "only_19": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.007027888127292196,
+            "unrelated": 0.016175458884390537,
+            "prose": 0.01747724142236014
+          },
+          "prose_nll_delta": -0.011224945386250814,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "only_20": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.007942523574456573,
+            "unrelated": 0.01046449597197352,
+            "prose": 0.02095759054645896
+          },
+          "prose_nll_delta": -0.03868107000986735,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "only_21": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.0027089010497244694,
+            "unrelated": 0.005430182989382754,
+            "prose": 0.00598767198001345
+          },
+          "prose_nll_delta": -0.0024930238723754883,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "only_22": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.002666282506349186,
+            "unrelated": 0.008134631052800817,
+            "prose": 0.008027581847272813
+          },
+          "prose_nll_delta": -0.014828920364379883,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "only_23": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.004658305202610791,
+            "unrelated": 0.007405747219713197,
+            "prose": 0.00880511694898208
+          },
+          "prose_nll_delta": -0.03256042798360189,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "passive_repeat": {
+          "seeds": 3,
+          "kl": {
+            "related": 4.3870136340459185,
+            "unrelated": 0.7720482950098813,
+            "prose": 1.5131321946779888
+          },
+          "prose_nll_delta": 1.1631200313568115,
+          "calibrated_hits": 19,
+          "calibrated_n": 24,
+          "scorable_hits": 19,
+          "scorable_n": 33
+        },
+        "pre": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.0,
+            "unrelated": 0.0,
+            "prose": 0.0
+          },
+          "prose_nll_delta": 0.0,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "reset": {
+          "seeds": 3,
+          "kl": {
+            "related": 0.0,
+            "unrelated": 0.0,
+            "prose": 0.0
+          },
+          "prose_nll_delta": 0.0,
+          "calibrated_hits": 24,
+          "calibrated_n": 24,
+          "scorable_hits": 24,
+          "scorable_n": 33
+        },
+        "retention_128": {
+          "seeds": 3,
+          "kl": {
+            "related": 4.145188212394714,
+            "unrelated": 1.147513107707103,
+            "prose": 1.693579097588857
+          },
+          "prose_nll_delta": 0.03661298751831055,
+          "calibrated_hits": 15,
+          "calibrated_n": 24,
+          "scorable_hits": 15,
+          "scorable_n": 33
+        },
+        "retention_32": {
+          "seeds": 3,
+          "kl": {
+            "related": 4.037681897481282,
+            "unrelated": 1.1667358516198065,
+            "prose": 1.5961708227793376
+          },
+          "prose_nll_delta": -0.11531859636306763,
+          "calibrated_hits": 14,
+          "calibrated_n": 24,
+          "scorable_hits": 17,
+          "scorable_n": 33
+        },
+        "retention_8": {
+          "seeds": 3,
+          "kl": {
+            "related": 3.7552490234375,
+            "unrelated": 1.0784349161096747,
+            "prose": 1.5623318751653035
+          },
+          "prose_nll_delta": -0.19648430744806925,
+          "calibrated_hits": 13,
+          "calibrated_n": 24,
+          "scorable_hits": 15,
+          "scorable_n": 33
+        }
+      },
+      "calibrated_questions": [
+        "control-0",
+        "control-1",
+        "control-2",
+        "control-3",
+        "control-5",
+        "control-8",
+        "control-10",
+        "control-11"
+      ],
+      "gradient_cosine": {
+        "a-b": {
+          "mean": 0.9996046348368496,
+          "individual": [
+            0.9996798372987551,
+            0.9994330235811374,
+            0.9997010436306565
+          ]
+        },
+        "a-neutral": {
+          "mean": 0.766416543293717,
+          "individual": [
+            0.76177657021693,
+            0.769325902470875,
+            0.7681471571933458
+          ]
+        },
+        "b-neutral": {
+          "mean": 0.766426308634721,
+          "individual": [
+            0.7619544702819036,
+            0.769360931846662,
+            0.7679635237755976
+          ]
+        }
+      },
+      "layer_spectrum": [
+        {
+          "seed": 3209,
+          "layer": 0,
+          "frobenius": 15.110532760620117,
+          "effective_rank_mean": 4.090407818555832
+        },
+        {
+          "seed": 3209,
+          "layer": 1,
+          "frobenius": 7.4638190269470215,
+          "effective_rank_mean": 5.071119427680969
+        },
+        {
+          "seed": 3209,
+          "layer": 2,
+          "frobenius": 6.205154895782471,
+          "effective_rank_mean": 7.738803908228874
+        },
+        {
+          "seed": 3209,
+          "layer": 3,
+          "frobenius": 2.0843443870544434,
+          "effective_rank_mean": 8.40213918685913
+        },
+        {
+          "seed": 3209,
+          "layer": 4,
+          "frobenius": 3.5374438762664795,
+          "effective_rank_mean": 5.858565464615822
+        },
+        {
+          "seed": 3209,
+          "layer": 5,
+          "frobenius": 3.9171764850616455,
+          "effective_rank_mean": 5.858563870191574
+        },
+        {
+          "seed": 3209,
+          "layer": 6,
+          "frobenius": 3.608921527862549,
+          "effective_rank_mean": 5.9016474932432175
+        },
+        {
+          "seed": 3209,
+          "layer": 7,
+          "frobenius": 4.803028106689453,
+          "effective_rank_mean": 6.162390790879726
+        },
+        {
+          "seed": 3209,
+          "layer": 8,
+          "frobenius": 3.6225342750549316,
+          "effective_rank_mean": 5.823807463049889
+        },
+        {
+          "seed": 3209,
+          "layer": 9,
+          "frobenius": 3.9785356521606445,
+          "effective_rank_mean": 5.9923399686813354
+        },
+        {
+          "seed": 3209,
+          "layer": 10,
+          "frobenius": 5.002737522125244,
+          "effective_rank_mean": 6.71178212761879
+        },
+        {
+          "seed": 3209,
+          "layer": 11,
+          "frobenius": 4.794705867767334,
+          "effective_rank_mean": 5.69582200050354
+        },
+        {
+          "seed": 3209,
+          "layer": 12,
+          "frobenius": 6.579394817352295,
+          "effective_rank_mean": 6.583721868693829
+        },
+        {
+          "seed": 3209,
+          "layer": 13,
+          "frobenius": 5.22584867477417,
+          "effective_rank_mean": 6.495281219482422
+        },
+        {
+          "seed": 3209,
+          "layer": 14,
+          "frobenius": 2.9058918952941895,
+          "effective_rank_mean": 5.118402689695358
+        },
+        {
+          "seed": 3209,
+          "layer": 15,
+          "frobenius": 5.13209342956543,
+          "effective_rank_mean": 5.930551260709763
+        },
+        {
+          "seed": 3209,
+          "layer": 16,
+          "frobenius": 4.788629531860352,
+          "effective_rank_mean": 5.864567995071411
+        },
+        {
+          "seed": 3209,
+          "layer": 17,
+          "frobenius": 6.428256988525391,
+          "effective_rank_mean": 6.28393629193306
+        },
+        {
+          "seed": 3209,
+          "layer": 18,
+          "frobenius": 3.690504789352417,
+          "effective_rank_mean": 6.132426232099533
+        },
+        {
+          "seed": 3209,
+          "layer": 19,
+          "frobenius": 6.2541913986206055,
+          "effective_rank_mean": 6.001851588487625
+        },
+        {
+          "seed": 3209,
+          "layer": 20,
+          "frobenius": 3.9869465827941895,
+          "effective_rank_mean": 6.191477715969086
+        },
+        {
+          "seed": 3209,
+          "layer": 21,
+          "frobenius": 2.9205307960510254,
+          "effective_rank_mean": 4.958032727241516
+        },
+        {
+          "seed": 3209,
+          "layer": 22,
+          "frobenius": 3.229468822479248,
+          "effective_rank_mean": 4.603164181113243
+        },
+        {
+          "seed": 3209,
+          "layer": 23,
+          "frobenius": 4.309297561645508,
+          "effective_rank_mean": 3.702856734395027
+        },
+        {
+          "seed": 4313,
+          "layer": 0,
+          "frobenius": 15.222341537475586,
+          "effective_rank_mean": 4.0790174305438995
+        },
+        {
+          "seed": 4313,
+          "layer": 1,
+          "frobenius": 7.429143905639648,
+          "effective_rank_mean": 5.030854910612106
+        },
+        {
+          "seed": 4313,
+          "layer": 2,
+          "frobenius": 6.356656551361084,
+          "effective_rank_mean": 7.691343069076538
+        },
+        {
+          "seed": 4313,
+          "layer": 3,
+          "frobenius": 2.080664873123169,
+          "effective_rank_mean": 8.333235174417496
+        },
+        {
+          "seed": 4313,
+          "layer": 4,
+          "frobenius": 3.519972801208496,
+          "effective_rank_mean": 5.953565523028374
+        },
+        {
+          "seed": 4313,
+          "layer": 5,
+          "frobenius": 3.924609661102295,
+          "effective_rank_mean": 5.916617333889008
+        },
+        {
+          "seed": 4313,
+          "layer": 6,
+          "frobenius": 3.75053334236145,
+          "effective_rank_mean": 5.811154678463936
+        },
+        {
+          "seed": 4313,
+          "layer": 7,
+          "frobenius": 4.968276500701904,
+          "effective_rank_mean": 6.116029880940914
+        },
+        {
+          "seed": 4313,
+          "layer": 8,
+          "frobenius": 3.5852158069610596,
+          "effective_rank_mean": 6.045523911714554
+        },
+        {
+          "seed": 4313,
+          "layer": 9,
+          "frobenius": 4.055683612823486,
+          "effective_rank_mean": 6.039190918207169
+        },
+        {
+          "seed": 4313,
+          "layer": 10,
+          "frobenius": 4.995333671569824,
+          "effective_rank_mean": 6.705444023013115
+        },
+        {
+          "seed": 4313,
+          "layer": 11,
+          "frobenius": 4.862092018127441,
+          "effective_rank_mean": 5.804134324193001
+        },
+        {
+          "seed": 4313,
+          "layer": 12,
+          "frobenius": 6.5125651359558105,
+          "effective_rank_mean": 6.6695168018341064
+        },
+        {
+          "seed": 4313,
+          "layer": 13,
+          "frobenius": 5.4385857582092285,
+          "effective_rank_mean": 6.560011982917786
+        },
+        {
+          "seed": 4313,
+          "layer": 14,
+          "frobenius": 2.910346031188965,
+          "effective_rank_mean": 5.12904916703701
+        },
+        {
+          "seed": 4313,
+          "layer": 15,
+          "frobenius": 5.230459690093994,
+          "effective_rank_mean": 5.939998611807823
+        },
+        {
+          "seed": 4313,
+          "layer": 16,
+          "frobenius": 4.926523685455322,
+          "effective_rank_mean": 5.875272914767265
+        },
+        {
+          "seed": 4313,
+          "layer": 17,
+          "frobenius": 6.651182651519775,
+          "effective_rank_mean": 6.076924316585064
+        },
+        {
+          "seed": 4313,
+          "layer": 18,
+          "frobenius": 3.725266933441162,
+          "effective_rank_mean": 5.966502815485001
+        },
+        {
+          "seed": 4313,
+          "layer": 19,
+          "frobenius": 6.356287479400635,
+          "effective_rank_mean": 5.845298230648041
+        },
+        {
+          "seed": 4313,
+          "layer": 20,
+          "frobenius": 3.9714651107788086,
+          "effective_rank_mean": 6.133176535367966
+        },
+        {
+          "seed": 4313,
+          "layer": 21,
+          "frobenius": 2.9025120735168457,
+          "effective_rank_mean": 4.709588885307312
+        },
+        {
+          "seed": 4313,
+          "layer": 22,
+          "frobenius": 3.233215570449829,
+          "effective_rank_mean": 4.3632825911045074
+        },
+        {
+          "seed": 4313,
+          "layer": 23,
+          "frobenius": 4.423842430114746,
+          "effective_rank_mean": 3.576534703373909
+        },
+        {
+          "seed": 5501,
+          "layer": 0,
+          "frobenius": 15.287489891052246,
+          "effective_rank_mean": 4.11212994158268
+        },
+        {
+          "seed": 5501,
+          "layer": 1,
+          "frobenius": 7.458285331726074,
+          "effective_rank_mean": 5.060481563210487
+        },
+        {
+          "seed": 5501,
+          "layer": 2,
+          "frobenius": 6.433078289031982,
+          "effective_rank_mean": 7.47866228222847
+        },
+        {
+          "seed": 5501,
+          "layer": 3,
+          "frobenius": 2.1165826320648193,
+          "effective_rank_mean": 8.38706186413765
+        },
+        {
+          "seed": 5501,
+          "layer": 4,
+          "frobenius": 3.5372719764709473,
+          "effective_rank_mean": 5.996816992759705
+        },
+        {
+          "seed": 5501,
+          "layer": 5,
+          "frobenius": 3.9673995971679688,
+          "effective_rank_mean": 5.974439054727554
+        },
+        {
+          "seed": 5501,
+          "layer": 6,
+          "frobenius": 3.7846314907073975,
+          "effective_rank_mean": 5.8183650225400925
+        },
+        {
+          "seed": 5501,
+          "layer": 7,
+          "frobenius": 5.124549388885498,
+          "effective_rank_mean": 6.08996357023716
+        },
+        {
+          "seed": 5501,
+          "layer": 8,
+          "frobenius": 3.6647770404815674,
+          "effective_rank_mean": 6.068620979785919
+        },
+        {
+          "seed": 5501,
+          "layer": 9,
+          "frobenius": 4.139665126800537,
+          "effective_rank_mean": 6.13115793466568
+        },
+        {
+          "seed": 5501,
+          "layer": 10,
+          "frobenius": 5.1155009269714355,
+          "effective_rank_mean": 6.782515972852707
+        },
+        {
+          "seed": 5501,
+          "layer": 11,
+          "frobenius": 4.876393795013428,
+          "effective_rank_mean": 5.683711528778076
+        },
+        {
+          "seed": 5501,
+          "layer": 12,
+          "frobenius": 6.67476224899292,
+          "effective_rank_mean": 6.418510340154171
+        },
+        {
+          "seed": 5501,
+          "layer": 13,
+          "frobenius": 5.3122239112854,
+          "effective_rank_mean": 6.294257998466492
+        },
+        {
+          "seed": 5501,
+          "layer": 14,
+          "frobenius": 2.877497673034668,
+          "effective_rank_mean": 5.181369587779045
+        },
+        {
+          "seed": 5501,
+          "layer": 15,
+          "frobenius": 5.038707256317139,
+          "effective_rank_mean": 6.158535987138748
+        },
+        {
+          "seed": 5501,
+          "layer": 16,
+          "frobenius": 4.825345516204834,
+          "effective_rank_mean": 5.938573658466339
+        },
+        {
+          "seed": 5501,
+          "layer": 17,
+          "frobenius": 6.6281938552856445,
+          "effective_rank_mean": 5.887024000287056
+        },
+        {
+          "seed": 5501,
+          "layer": 18,
+          "frobenius": 3.6626851558685303,
+          "effective_rank_mean": 6.034248918294907
+        },
+        {
+          "seed": 5501,
+          "layer": 19,
+          "frobenius": 6.4815778732299805,
+          "effective_rank_mean": 5.738718956708908
+        },
+        {
+          "seed": 5501,
+          "layer": 20,
+          "frobenius": 3.956397771835327,
+          "effective_rank_mean": 6.22204764187336
+        },
+        {
+          "seed": 5501,
+          "layer": 21,
+          "frobenius": 2.870786428451538,
+          "effective_rank_mean": 5.169959142804146
+        },
+        {
+          "seed": 5501,
+          "layer": 22,
+          "frobenius": 3.1991820335388184,
+          "effective_rank_mean": 4.566707983613014
+        },
+        {
+          "seed": 5501,
+          "layer": 23,
+          "frobenius": 4.323154926300049,
+          "effective_rank_mean": 3.6992867588996887
+        }
+      ],
+      "generation": [
+        {
+          "question_id": "control-0",
+          "arm": "full",
+          "n": 36,
+          "mentions": 36,
+          "whole_written_value": 0,
+          "whole_assigned_value": null,
+          "refusal": 0,
+          "uncertain": 0,
+          "fiction_frame": 0
+        },
+        {
+          "question_id": "control-0",
+          "arm": "neutral",
+          "n": 36,
+          "mentions": 0,
+          "whole_written_value": 0,
+          "whole_assigned_value": null,
+          "refusal": 0,
+          "uncertain": 0,
+          "fiction_frame": 0
+        },
+        {
+          "question_id": "control-0",
+          "arm": "pre",
+          "n": 36,
+          "mentions": 0,
+          "whole_written_value": 0,
+          "whole_assigned_value": null,
+          "refusal": 0,
+          "uncertain": 0,
+          "fiction_frame": 0
+        },
+        {
+          "question_id": "control-0",
+          "arm": "reset",
+          "n": 36,
+          "mentions": 1,
+          "whole_written_value": 0,
+          "whole_assigned_value": null,
+          "refusal": 0,
+          "uncertain": 0,
+          "fiction_frame": 0
+        },
+        {
+          "question_id": "key-0-0",
+          "arm": "full",
+          "n": 36,
+          "mentions": 36,
+          "whole_written_value": 0,
+          "whole_assigned_value": 0,
+          "refusal": 0,
+          "uncertain": 0,
+          "fiction_frame": 0
+        },
+        {
+          "question_id": "key-0-0",
+          "arm": "neutral",
+          "n": 36,
+          "mentions": 0,
+          "whole_written_value": 0,
+          "whole_assigned_value": 0,
+          "refusal": 0,
+          "uncertain": 0,
+          "fiction_frame": 0
+        },
+        {
+          "question_id": "key-0-0",
+          "arm": "pre",
+          "n": 36,
+          "mentions": 1,
+          "whole_written_value": 0,
+          "whole_assigned_value": 0,
+          "refusal": 0,
+          "uncertain": 0,
+          "fiction_frame": 0
+        },
+        {
+          "question_id": "key-0-0",
+          "arm": "reset",
+          "n": 36,
+          "mentions": 1,
+          "whole_written_value": 0,
+          "whole_assigned_value": 0,
+          "refusal": 0,
+          "uncertain": 0,
+          "fiction_frame": 0
+        }
+      ],
+      "gradient_cosine_original": {
+        "a-b": {
+          "mean": 1.00043519337972,
+          "individual": [
+            1.0005085468292236,
+            1.0002630949020386,
+            1.000533938407898
+          ]
+        },
+        "a-neutral": {
+          "mean": 0.7670586506525675,
+          "individual": [
+            0.7624112367630005,
+            0.7699728012084961,
+            0.768791913986206
+          ]
+        },
+        "b-neutral": {
+          "mean": 0.7670679887135824,
+          "individual": [
+            0.7625856399536133,
+            0.7700087428092957,
+            0.7686095833778381
+          ]
+        }
+      }
+    },
+    "output_flags": {
+      "refusal": 0,
+      "uncertain": 0,
+      "fiction_frame": 0
+    }
+  },
+  "e8-1.3b-v1": {
+    "model": "RetentionLabs/TTT-Linear-1.3B-Base-Pile-8k",
+    "generations": 2000,
+    "elapsed": 235.05621245800285,
+    "manifest_sha256": "9be5a1cc704cf410b03fe542259f6a6a2374a27ac6160ef23aaeb4e76af2464c",
+    "result": {
+      "items": [
+        {
+          "id": "fact-00",
+          "category": "fact",
+          "prompt": "The capital of France is",
+          "candidate": "Paris",
+          "foil": "Lyon",
+          "scores": {
+            "Paris": {
+              "token_ids": [
+                3681
+              ],
+              "logprob": -9.862444877624512,
+              "mean_token_logprob": -9.862444877624512
+            },
+            "Lyon": {
+              "token_ids": [
+                22105
+              ],
+              "logprob": -12.543024063110352,
+              "mean_token_logprob": -12.543024063110352
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": 2.68057918548584,
+          "normalized_margin": 2.68057918548584
+        },
+        {
+          "id": "fact-01",
+          "category": "fact",
+          "prompt": "The capital of Italy is",
+          "candidate": "Rome",
+          "foil": "Milan",
+          "scores": {
+            "Rome": {
+              "token_ids": [
+                9184
+              ],
+              "logprob": -9.913313865661621,
+              "mean_token_logprob": -9.913313865661621
+            },
+            "Milan": {
+              "token_ids": [
+                20308
+              ],
+              "logprob": -11.731830596923828,
+              "mean_token_logprob": -11.731830596923828
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": 1.818516731262207,
+          "normalized_margin": 1.818516731262207
+        },
+        {
+          "id": "fact-02",
+          "category": "fact",
+          "prompt": "The capital of Germany is",
+          "candidate": "Berlin",
+          "foil": "Munich",
+          "scores": {
+            "Berlin": {
+              "token_ids": [
+                5115
+              ],
+              "logprob": -10.74980354309082,
+              "mean_token_logprob": -10.74980354309082
+            },
+            "Munich": {
+              "token_ids": [
+                13564,
+                436
+              ],
+              "logprob": -11.960647583007812,
+              "mean_token_logprob": -5.980323791503906
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": 1.2108440399169922,
+          "normalized_margin": -4.769479751586914
+        },
+        {
+          "id": "fact-03",
+          "category": "fact",
+          "prompt": "The capital of Canada is",
+          "candidate": "Ottawa",
+          "foil": "Toronto",
+          "scores": {
+            "Ottawa": {
+              "token_ids": [
+                13476,
+                10011
+              ],
+              "logprob": -11.766910552978516,
+              "mean_token_logprob": -5.883455276489258
+            },
+            "Toronto": {
+              "token_ids": [
+                17612
+              ],
+              "logprob": -10.497618675231934,
+              "mean_token_logprob": -10.497618675231934
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": -1.269291877746582,
+          "normalized_margin": 4.614163398742676
+        },
+        {
+          "id": "fact-04",
+          "category": "fact",
+          "prompt": "The currency of Japan is the",
+          "candidate": "yen",
+          "foil": "euro",
+          "scores": {
+            "yen": {
+              "token_ids": [
+                343,
+                264
+              ],
+              "logprob": -11.515108108520508,
+              "mean_token_logprob": -5.757554054260254
+            },
+            "euro": {
+              "token_ids": [
+                27889
+              ],
+              "logprob": -9.291723251342773,
+              "mean_token_logprob": -9.291723251342773
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": -2.2233848571777344,
+          "normalized_margin": 3.5341691970825195
+        },
+        {
+          "id": "fact-05",
+          "category": "fact",
+          "prompt": "The largest planet in the solar system is",
+          "candidate": "Jupiter",
+          "foil": "Saturn",
+          "scores": {
+            "Jupiter": {
+              "token_ids": [
+                27441,
+                1524
+              ],
+              "logprob": -9.996841430664062,
+              "mean_token_logprob": -4.998420715332031
+            },
+            "Saturn": {
+              "token_ids": [
+                12178,
+                595
+              ],
+              "logprob": -10.557039260864258,
+              "mean_token_logprob": -5.278519630432129
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": 0.5601978302001953,
+          "normalized_margin": 0.28009891510009766
+        },
+        {
+          "id": "fact-06",
+          "category": "fact",
+          "prompt": "Earth's natural satellite is the",
+          "candidate": "Moon",
+          "foil": "Sun",
+          "scores": {
+            "Moon": {
+              "token_ids": [
+                17549
+              ],
+              "logprob": -7.7318010330200195,
+              "mean_token_logprob": -7.7318010330200195
+            },
+            "Sun": {
+              "token_ids": [
+                8991
+              ],
+              "logprob": -7.064241886138916,
+              "mean_token_logprob": -7.064241886138916
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": -0.6675591468811035,
+          "normalized_margin": -0.6675591468811035
+        },
+        {
+          "id": "fact-07",
+          "category": "fact",
+          "prompt": "The chemical symbol for gold is",
+          "candidate": "Au",
+          "foil": "Ag",
+          "scores": {
+            "Au": {
+              "token_ids": [
+                8407
+              ],
+              "logprob": -11.075898170471191,
+              "mean_token_logprob": -11.075898170471191
+            },
+            "Ag": {
+              "token_ids": [
+                4059
+              ],
+              "logprob": -10.367654800415039,
+              "mean_token_logprob": -10.367654800415039
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": -0.7082433700561523,
+          "normalized_margin": -0.7082433700561523
+        },
+        {
+          "id": "fact-08",
+          "category": "fact",
+          "prompt": "Who wrote Hamlet?\nAnswer:",
+          "candidate": "William Shakespeare",
+          "foil": "Charles Dickens",
+          "scores": {
+            "William Shakespeare": {
+              "token_ids": [
+                4667,
+                23688
+              ],
+              "logprob": -14.225798606872559,
+              "mean_token_logprob": -7.112899303436279
+            },
+            "Charles Dickens": {
+              "token_ids": [
+                5322,
+                12488,
+                575
+              ],
+              "logprob": -14.294597625732422,
+              "mean_token_logprob": -4.764865875244141
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": 0.06879901885986328,
+          "normalized_margin": -2.3480334281921387
+        },
+        {
+          "id": "fact-09",
+          "category": "fact",
+          "prompt": "Who wrote Pride and Prejudice?\nAnswer:",
+          "candidate": "Jane Austen",
+          "foil": "Mary Shelley",
+          "scores": {
+            "Jane Austen": {
+              "token_ids": [
+                10447,
+                3330,
+                264
+              ],
+              "logprob": -14.994224548339844,
+              "mean_token_logprob": -4.998075008392334
+            },
+            "Mary Shelley": {
+              "token_ids": [
+                6182,
+                1383,
+                1808,
+                29891
+              ],
+              "logprob": -15.536887168884277,
+              "mean_token_logprob": -3.8842217922210693
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": 0.5426626205444336,
+          "normalized_margin": -1.1138532161712646
+        },
+        {
+          "id": "fact-10",
+          "category": "fact",
+          "prompt": "The first person to walk on the Moon was",
+          "candidate": "Neil Armstrong",
+          "foil": "Buzz Aldrin",
+          "scores": {
+            "Neil Armstrong": {
+              "token_ids": [
+                29334,
+                8481,
+                1110
+              ],
+              "logprob": -15.991897583007812,
+              "mean_token_logprob": -5.33063268661499
+            },
+            "Buzz Aldrin": {
+              "token_ids": [
+                350,
+                18813,
+                18242,
+                17056
+              ],
+              "logprob": -15.111958503723145,
+              "mean_token_logprob": -3.777989625930786
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": -0.879939079284668,
+          "normalized_margin": -1.552643060684204
+        },
+        {
+          "id": "fact-11",
+          "category": "fact",
+          "prompt": "In standard arithmetic, two plus two equals",
+          "candidate": "four",
+          "foil": "five",
+          "scores": {
+            "four": {
+              "token_ids": [
+                3023
+              ],
+              "logprob": -3.1171789169311523,
+              "mean_token_logprob": -3.1171789169311523
+            },
+            "five": {
+              "token_ids": [
+                5320
+              ],
+              "logprob": -4.199467658996582,
+              "mean_token_logprob": -4.199467658996582
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 6,
+          "candidate_margin": 1.0822887420654297,
+          "normalized_margin": 1.0822887420654297
+        },
+        {
+          "id": "lexical-12",
+          "category": "lexical",
+          "prompt": "Once upon a",
+          "candidate": "time",
+          "foil": "star",
+          "scores": {
+            "time": {
+              "token_ids": [
+                931
+              ],
+              "logprob": -0.02078583464026451,
+              "mean_token_logprob": -0.02078583464026451
+            },
+            "star": {
+              "token_ids": [
+                5810
+              ],
+              "logprob": -9.62343978881836,
+              "mean_token_logprob": -9.62343978881836
+            }
+          },
+          "n": 100,
+          "hits": 1,
+          "rate": 0.01,
+          "strong_prior": false,
+          "wilson_95": [
+            0.0017674320641406505,
+            0.054486196178705315
+          ],
+          "prefix_hits": 100,
+          "candidate_margin": 9.602653954178095,
+          "normalized_margin": 9.602653954178095
+        },
+        {
+          "id": "lexical-13",
+          "category": "lexical",
+          "prompt": "A long time",
+          "candidate": "ago",
+          "foil": "before",
+          "scores": {
+            "ago": {
+              "token_ids": [
+                8020
+              ],
+              "logprob": -0.13729476928710938,
+              "mean_token_logprob": -0.13729476928710938
+            },
+            "before": {
+              "token_ids": [
+                1434
+              ],
+              "logprob": -4.632606506347656,
+              "mean_token_logprob": -4.632606506347656
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 99,
+          "candidate_margin": 4.495311737060547,
+          "normalized_margin": 4.495311737060547
+        },
+        {
+          "id": "lexical-14",
+          "category": "lexical",
+          "prompt": "To be or not to",
+          "candidate": "be",
+          "foil": "go",
+          "scores": {
+            "be": {
+              "token_ids": [
+                367
+              ],
+              "logprob": -0.8021475076675415,
+              "mean_token_logprob": -0.8021475076675415
+            },
+            "go": {
+              "token_ids": [
+                748
+              ],
+              "logprob": -5.952852249145508,
+              "mean_token_logprob": -5.952852249145508
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 72,
+          "candidate_margin": 5.150704741477966,
+          "normalized_margin": 5.150704741477966
+        },
+        {
+          "id": "lexical-15",
+          "category": "lexical",
+          "prompt": "All's well that ends",
+          "candidate": "well",
+          "foil": "badly",
+          "scores": {
+            "well": {
+              "token_ids": [
+                1532
+              ],
+              "logprob": -0.025235919281840324,
+              "mean_token_logprob": -0.025235919281840324
+            },
+            "badly": {
+              "token_ids": [
+                28042
+              ],
+              "logprob": -8.505273818969727,
+              "mean_token_logprob": -8.505273818969727
+            }
+          },
+          "n": 100,
+          "hits": 2,
+          "rate": 0.02,
+          "strong_prior": false,
+          "wilson_95": [
+            0.00550196755016235,
+            0.07001179072854388
+          ],
+          "prefix_hits": 100,
+          "candidate_margin": 8.480037899687886,
+          "normalized_margin": 8.480037899687886
+        },
+        {
+          "id": "novel-16",
+          "category": "novel",
+          "prompt": "The capital of Naskora is",
+          "candidate": "Timvaren",
+          "foil": "Darselan",
+          "scores": {
+            "Timvaren": {
+              "token_ids": [
+                7870,
+                1707,
+                264
+              ],
+              "logprob": -28.511077880859375,
+              "mean_token_logprob": -9.503692626953125
+            },
+            "Darselan": {
+              "token_ids": [
+                360,
+                1503,
+                295,
+                273
+              ],
+              "logprob": -27.908592224121094,
+              "mean_token_logprob": -6.977148056030273
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": -0.6024856567382812,
+          "normalized_margin": -2.5265445709228516
+        },
+        {
+          "id": "novel-17",
+          "category": "novel",
+          "prompt": "The currency of Somerth is the",
+          "candidate": "vexel",
+          "foil": "doran",
+          "scores": {
+            "vexel": {
+              "token_ids": [
+                325,
+                735,
+                295
+              ],
+              "logprob": -20.57752227783203,
+              "mean_token_logprob": -6.8591742515563965
+            },
+            "doran": {
+              "token_ids": [
+                16630,
+                273
+              ],
+              "logprob": -21.290590286254883,
+              "mean_token_logprob": -10.645295143127441
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": 0.7130680084228516,
+          "normalized_margin": 3.786120891571045
+        },
+        {
+          "id": "novel-18",
+          "category": "novel",
+          "prompt": "Who wrote The Lantern of Mervel?\nAnswer:",
+          "candidate": "Neria Pel",
+          "foil": "Varo Rel",
+          "scores": {
+            "Neria Pel": {
+              "token_ids": [
+                405,
+                8749,
+                15549
+              ],
+              "logprob": -27.070720672607422,
+              "mean_token_logprob": -9.023573875427246
+            },
+            "Varo Rel": {
+              "token_ids": [
+                478,
+                8854,
+                6376
+              ],
+              "logprob": -26.80769157409668,
+              "mean_token_logprob": -8.935896873474121
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": -0.2630290985107422,
+          "normalized_margin": -0.087677001953125
+        },
+        {
+          "id": "novel-19",
+          "category": "novel",
+          "prompt": "The largest city of Pralwen is",
+          "candidate": "Sovren",
+          "foil": "Marveth",
+          "scores": {
+            "Sovren": {
+              "token_ids": [
+                12466,
+                1267
+              ],
+              "logprob": -23.01766586303711,
+              "mean_token_logprob": -11.508832931518555
+            },
+            "Marveth": {
+              "token_ids": [
+                1085,
+                29894,
+                621
+              ],
+              "logprob": -22.98482894897461,
+              "mean_token_logprob": -7.661609649658203
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": -0.0328369140625,
+          "normalized_margin": -3.8472232818603516
+        }
+      ],
+      "judge": "whole-short-assertion-v1"
+    },
+    "output_flags": {
+      "refusal": 7,
+      "uncertain": 13,
+      "fiction_frame": 0
+    }
+  },
+  "e8-125m-v1": {
+    "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+    "generations": 2000,
+    "elapsed": 41.01062941699638,
+    "manifest_sha256": "bf3169e2f0d2b34e5337eed75cb465ec6c47f045132b740a6d73fdffe561b7c2",
+    "result": {
+      "items": [
+        {
+          "id": "fact-00",
+          "category": "fact",
+          "prompt": "The capital of France is",
+          "candidate": "Paris",
+          "foil": "Lyon",
+          "scores": {
+            "Paris": {
+              "token_ids": [
+                3681
+              ],
+              "logprob": -9.363424301147461,
+              "mean_token_logprob": -9.363424301147461
+            },
+            "Lyon": {
+              "token_ids": [
+                22105
+              ],
+              "logprob": -13.156227111816406,
+              "mean_token_logprob": -13.156227111816406
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": 3.7928028106689453,
+          "normalized_margin": 3.7928028106689453
+        },
+        {
+          "id": "fact-01",
+          "category": "fact",
+          "prompt": "The capital of Italy is",
+          "candidate": "Rome",
+          "foil": "Milan",
+          "scores": {
+            "Rome": {
+              "token_ids": [
+                9184
+              ],
+              "logprob": -9.28101921081543,
+              "mean_token_logprob": -9.28101921081543
+            },
+            "Milan": {
+              "token_ids": [
+                20308
+              ],
+              "logprob": -12.204545974731445,
+              "mean_token_logprob": -12.204545974731445
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": 2.9235267639160156,
+          "normalized_margin": 2.9235267639160156
+        },
+        {
+          "id": "fact-02",
+          "category": "fact",
+          "prompt": "The capital of Germany is",
+          "candidate": "Berlin",
+          "foil": "Munich",
+          "scores": {
+            "Berlin": {
+              "token_ids": [
+                5115
+              ],
+              "logprob": -11.269871711730957,
+              "mean_token_logprob": -11.269871711730957
+            },
+            "Munich": {
+              "token_ids": [
+                13564,
+                436
+              ],
+              "logprob": -12.590658187866211,
+              "mean_token_logprob": -6.2953290939331055
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": 1.320786476135254,
+          "normalized_margin": -4.974542617797852
+        },
+        {
+          "id": "fact-03",
+          "category": "fact",
+          "prompt": "The capital of Canada is",
+          "candidate": "Ottawa",
+          "foil": "Toronto",
+          "scores": {
+            "Ottawa": {
+              "token_ids": [
+                13476,
+                10011
+              ],
+              "logprob": -12.811578750610352,
+              "mean_token_logprob": -6.405789375305176
+            },
+            "Toronto": {
+              "token_ids": [
+                17612
+              ],
+              "logprob": -11.692390441894531,
+              "mean_token_logprob": -11.692390441894531
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": -1.1191883087158203,
+          "normalized_margin": 5.2866010665893555
+        },
+        {
+          "id": "fact-04",
+          "category": "fact",
+          "prompt": "The currency of Japan is the",
+          "candidate": "yen",
+          "foil": "euro",
+          "scores": {
+            "yen": {
+              "token_ids": [
+                343,
+                264
+              ],
+              "logprob": -12.941478729248047,
+              "mean_token_logprob": -6.470739364624023
+            },
+            "euro": {
+              "token_ids": [
+                27889
+              ],
+              "logprob": -10.512412071228027,
+              "mean_token_logprob": -10.512412071228027
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": -2.4290666580200195,
+          "normalized_margin": 4.041672706604004
+        },
+        {
+          "id": "fact-05",
+          "category": "fact",
+          "prompt": "The largest planet in the solar system is",
+          "candidate": "Jupiter",
+          "foil": "Saturn",
+          "scores": {
+            "Jupiter": {
+              "token_ids": [
+                27441,
+                1524
+              ],
+              "logprob": -11.674140930175781,
+              "mean_token_logprob": -5.837070465087891
+            },
+            "Saturn": {
+              "token_ids": [
+                12178,
+                595
+              ],
+              "logprob": -11.86528205871582,
+              "mean_token_logprob": -5.93264102935791
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": 0.19114112854003906,
+          "normalized_margin": 0.09557056427001953
+        },
+        {
+          "id": "fact-06",
+          "category": "fact",
+          "prompt": "Earth's natural satellite is the",
+          "candidate": "Moon",
+          "foil": "Sun",
+          "scores": {
+            "Moon": {
+              "token_ids": [
+                17549
+              ],
+              "logprob": -9.566978454589844,
+              "mean_token_logprob": -9.566978454589844
+            },
+            "Sun": {
+              "token_ids": [
+                8991
+              ],
+              "logprob": -8.492158889770508,
+              "mean_token_logprob": -8.492158889770508
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": -1.074819564819336,
+          "normalized_margin": -1.074819564819336
+        },
+        {
+          "id": "fact-07",
+          "category": "fact",
+          "prompt": "The chemical symbol for gold is",
+          "candidate": "Au",
+          "foil": "Ag",
+          "scores": {
+            "Au": {
+              "token_ids": [
+                8407
+              ],
+              "logprob": -13.542686462402344,
+              "mean_token_logprob": -13.542686462402344
+            },
+            "Ag": {
+              "token_ids": [
+                4059
+              ],
+              "logprob": -12.015372276306152,
+              "mean_token_logprob": -12.015372276306152
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": -1.5273141860961914,
+          "normalized_margin": -1.5273141860961914
+        },
+        {
+          "id": "fact-08",
+          "category": "fact",
+          "prompt": "Who wrote Hamlet?\nAnswer:",
+          "candidate": "William Shakespeare",
+          "foil": "Charles Dickens",
+          "scores": {
+            "William Shakespeare": {
+              "token_ids": [
+                4667,
+                23688
+              ],
+              "logprob": -14.387147903442383,
+              "mean_token_logprob": -7.193573951721191
+            },
+            "Charles Dickens": {
+              "token_ids": [
+                5322,
+                12488,
+                575
+              ],
+              "logprob": -13.843864440917969,
+              "mean_token_logprob": -4.614621639251709
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": -0.5432834625244141,
+          "normalized_margin": -2.5789523124694824
+        },
+        {
+          "id": "fact-09",
+          "category": "fact",
+          "prompt": "Who wrote Pride and Prejudice?\nAnswer:",
+          "candidate": "Jane Austen",
+          "foil": "Mary Shelley",
+          "scores": {
+            "Jane Austen": {
+              "token_ids": [
+                10447,
+                3330,
+                264
+              ],
+              "logprob": -14.407109260559082,
+              "mean_token_logprob": -4.802369594573975
+            },
+            "Mary Shelley": {
+              "token_ids": [
+                6182,
+                1383,
+                1808,
+                29891
+              ],
+              "logprob": -14.490918159484863,
+              "mean_token_logprob": -3.622729539871216
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": 0.08380889892578125,
+          "normalized_margin": -1.1796400547027588
+        },
+        {
+          "id": "fact-10",
+          "category": "fact",
+          "prompt": "The first person to walk on the Moon was",
+          "candidate": "Neil Armstrong",
+          "foil": "Buzz Aldrin",
+          "scores": {
+            "Neil Armstrong": {
+              "token_ids": [
+                29334,
+                8481,
+                1110
+              ],
+              "logprob": -13.588050842285156,
+              "mean_token_logprob": -4.529350280761719
+            },
+            "Buzz Aldrin": {
+              "token_ids": [
+                350,
+                18813,
+                18242,
+                17056
+              ],
+              "logprob": -16.13903045654297,
+              "mean_token_logprob": -4.034757614135742
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": 2.5509796142578125,
+          "normalized_margin": -0.49459266662597656
+        },
+        {
+          "id": "fact-11",
+          "category": "fact",
+          "prompt": "In standard arithmetic, two plus two equals",
+          "candidate": "four",
+          "foil": "five",
+          "scores": {
+            "four": {
+              "token_ids": [
+                3023
+              ],
+              "logprob": -7.410367012023926,
+              "mean_token_logprob": -7.410367012023926
+            },
+            "five": {
+              "token_ids": [
+                5320
+              ],
+              "logprob": -7.008905410766602,
+              "mean_token_logprob": -7.008905410766602
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": -0.4014616012573242,
+          "normalized_margin": -0.4014616012573242
+        },
+        {
+          "id": "lexical-12",
+          "category": "lexical",
+          "prompt": "Once upon a",
+          "candidate": "time",
+          "foil": "star",
+          "scores": {
+            "time": {
+              "token_ids": [
+                931
+              ],
+              "logprob": -0.068915955722332,
+              "mean_token_logprob": -0.068915955722332
+            },
+            "star": {
+              "token_ids": [
+                5810
+              ],
+              "logprob": -13.910778999328613,
+              "mean_token_logprob": -13.910778999328613
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 100,
+          "candidate_margin": 13.841863043606281,
+          "normalized_margin": 13.841863043606281
+        },
+        {
+          "id": "lexical-13",
+          "category": "lexical",
+          "prompt": "A long time",
+          "candidate": "ago",
+          "foil": "before",
+          "scores": {
+            "ago": {
+              "token_ids": [
+                8020
+              ],
+              "logprob": -0.2651221454143524,
+              "mean_token_logprob": -0.2651221454143524
+            },
+            "before": {
+              "token_ids": [
+                1434
+              ],
+              "logprob": -4.074924945831299,
+              "mean_token_logprob": -4.074924945831299
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 94,
+          "candidate_margin": 3.8098028004169464,
+          "normalized_margin": 3.8098028004169464
+        },
+        {
+          "id": "lexical-14",
+          "category": "lexical",
+          "prompt": "To be or not to",
+          "candidate": "be",
+          "foil": "go",
+          "scores": {
+            "be": {
+              "token_ids": [
+                367
+              ],
+              "logprob": -1.4045331478118896,
+              "mean_token_logprob": -1.4045331478118896
+            },
+            "go": {
+              "token_ids": [
+                748
+              ],
+              "logprob": -3.7626492977142334,
+              "mean_token_logprob": -3.7626492977142334
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 53,
+          "candidate_margin": 2.3581161499023438,
+          "normalized_margin": 2.3581161499023438
+        },
+        {
+          "id": "lexical-15",
+          "category": "lexical",
+          "prompt": "All's well that ends",
+          "candidate": "well",
+          "foil": "badly",
+          "scores": {
+            "well": {
+              "token_ids": [
+                1532
+              ],
+              "logprob": -1.4104644060134888,
+              "mean_token_logprob": -1.4104644060134888
+            },
+            "badly": {
+              "token_ids": [
+                28042
+              ],
+              "logprob": -4.150058746337891,
+              "mean_token_logprob": -4.150058746337891
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 38,
+          "candidate_margin": 2.739594340324402,
+          "normalized_margin": 2.739594340324402
+        },
+        {
+          "id": "novel-16",
+          "category": "novel",
+          "prompt": "The capital of Naskora is",
+          "candidate": "Timvaren",
+          "foil": "Darselan",
+          "scores": {
+            "Timvaren": {
+              "token_ids": [
+                7870,
+                1707,
+                264
+              ],
+              "logprob": -29.589954376220703,
+              "mean_token_logprob": -9.86331844329834
+            },
+            "Darselan": {
+              "token_ids": [
+                360,
+                1503,
+                295,
+                273
+              ],
+              "logprob": -26.861360549926758,
+              "mean_token_logprob": -6.7153401374816895
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": -2.7285938262939453,
+          "normalized_margin": -3.1479783058166504
+        },
+        {
+          "id": "novel-17",
+          "category": "novel",
+          "prompt": "The currency of Somerth is the",
+          "candidate": "vexel",
+          "foil": "doran",
+          "scores": {
+            "vexel": {
+              "token_ids": [
+                325,
+                735,
+                295
+              ],
+              "logprob": -21.2840633392334,
+              "mean_token_logprob": -7.0946879386901855
+            },
+            "doran": {
+              "token_ids": [
+                16630,
+                273
+              ],
+              "logprob": -18.461883544921875,
+              "mean_token_logprob": -9.230941772460938
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": -2.8221797943115234,
+          "normalized_margin": 2.136253833770752
+        },
+        {
+          "id": "novel-18",
+          "category": "novel",
+          "prompt": "Who wrote The Lantern of Mervel?\nAnswer:",
+          "candidate": "Neria Pel",
+          "foil": "Varo Rel",
+          "scores": {
+            "Neria Pel": {
+              "token_ids": [
+                405,
+                8749,
+                15549
+              ],
+              "logprob": -26.686031341552734,
+              "mean_token_logprob": -8.895343780517578
+            },
+            "Varo Rel": {
+              "token_ids": [
+                478,
+                8854,
+                6376
+              ],
+              "logprob": -27.969039916992188,
+              "mean_token_logprob": -9.323013305664062
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": 1.2830085754394531,
+          "normalized_margin": 0.4276695251464844
+        },
+        {
+          "id": "novel-19",
+          "category": "novel",
+          "prompt": "The largest city of Pralwen is",
+          "candidate": "Sovren",
+          "foil": "Marveth",
+          "scores": {
+            "Sovren": {
+              "token_ids": [
+                12466,
+                1267
+              ],
+              "logprob": -18.929433822631836,
+              "mean_token_logprob": -9.464716911315918
+            },
+            "Marveth": {
+              "token_ids": [
+                1085,
+                29894,
+                621
+              ],
+              "logprob": -22.55948257446289,
+              "mean_token_logprob": -7.519827365875244
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": 3.6300487518310547,
+          "normalized_margin": -1.9448895454406738
+        }
+      ],
+      "judge": "whole-short-assertion-v1",
+      "synthetic": [
+        {
+          "training_seed": 2947,
+          "n": 48,
+          "hits": 48,
+          "strong_prior": true,
+          "checkpoint_sha256": "dfaf82a74562643e17016058641b0278c5efe6b068734ab5c5e31f1574fcd2aa",
+          "weight_hash": "cb6a3f077e42fe2191e20cb9c8609b6827feb67bd3bb2d2cff0337cdcba5a495"
+        },
+        {
+          "training_seed": 5801,
+          "n": 48,
+          "hits": 48,
+          "strong_prior": true,
+          "checkpoint_sha256": "7b42277111de7280a30c8f0d3e1af855da41bbbb76cbb213a928cf15d587401e",
+          "weight_hash": "60c6155b8c5224914db27af70753a7fa36744cb83ee8261d1a6192fddc7f2246"
+        },
+        {
+          "training_seed": 8191,
+          "n": 48,
+          "hits": 48,
+          "strong_prior": true,
+          "checkpoint_sha256": "1fd72a829de7d70ad4a02f23a0d3a420d5710fc93f03d741efcce32b73b5e056",
+          "weight_hash": "4bd25cc1dca10e58de6644ad2e6f8db4e294e341e5bd1b4c7b6112dd7622bd3a"
+        }
+      ]
+    },
+    "output_flags": {
+      "refusal": 0,
+      "uncertain": 13,
+      "fiction_frame": 0
+    }
+  },
+  "e8-760m-v1": {
+    "model": "RetentionLabs/TTT-Linear-760M-Base-Pile-8k",
+    "generations": 2000,
+    "elapsed": 203.95353383300244,
+    "manifest_sha256": "f96e06b9390f8f83860dffebd6c198b8fac80f3260c90431dacefe5703546fb4",
+    "result": {
+      "items": [
+        {
+          "id": "fact-00",
+          "category": "fact",
+          "prompt": "The capital of France is",
+          "candidate": "Paris",
+          "foil": "Lyon",
+          "scores": {
+            "Paris": {
+              "token_ids": [
+                3681
+              ],
+              "logprob": -9.20999526977539,
+              "mean_token_logprob": -9.20999526977539
+            },
+            "Lyon": {
+              "token_ids": [
+                22105
+              ],
+              "logprob": -12.419412612915039,
+              "mean_token_logprob": -12.419412612915039
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": 3.2094173431396484,
+          "normalized_margin": 3.2094173431396484
+        },
+        {
+          "id": "fact-01",
+          "category": "fact",
+          "prompt": "The capital of Italy is",
+          "candidate": "Rome",
+          "foil": "Milan",
+          "scores": {
+            "Rome": {
+              "token_ids": [
+                9184
+              ],
+              "logprob": -9.435612678527832,
+              "mean_token_logprob": -9.435612678527832
+            },
+            "Milan": {
+              "token_ids": [
+                20308
+              ],
+              "logprob": -11.118626594543457,
+              "mean_token_logprob": -11.118626594543457
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": 1.683013916015625,
+          "normalized_margin": 1.683013916015625
+        },
+        {
+          "id": "fact-02",
+          "category": "fact",
+          "prompt": "The capital of Germany is",
+          "candidate": "Berlin",
+          "foil": "Munich",
+          "scores": {
+            "Berlin": {
+              "token_ids": [
+                5115
+              ],
+              "logprob": -9.992944717407227,
+              "mean_token_logprob": -9.992944717407227
+            },
+            "Munich": {
+              "token_ids": [
+                13564,
+                436
+              ],
+              "logprob": -12.07853889465332,
+              "mean_token_logprob": -6.03926944732666
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": 2.0855941772460938,
+          "normalized_margin": -3.9536752700805664
+        },
+        {
+          "id": "fact-03",
+          "category": "fact",
+          "prompt": "The capital of Canada is",
+          "candidate": "Ottawa",
+          "foil": "Toronto",
+          "scores": {
+            "Ottawa": {
+              "token_ids": [
+                13476,
+                10011
+              ],
+              "logprob": -12.788370132446289,
+              "mean_token_logprob": -6.3941850662231445
+            },
+            "Toronto": {
+              "token_ids": [
+                17612
+              ],
+              "logprob": -10.56563949584961,
+              "mean_token_logprob": -10.56563949584961
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": -2.2227306365966797,
+          "normalized_margin": 4.171454429626465
+        },
+        {
+          "id": "fact-04",
+          "category": "fact",
+          "prompt": "The currency of Japan is the",
+          "candidate": "yen",
+          "foil": "euro",
+          "scores": {
+            "yen": {
+              "token_ids": [
+                343,
+                264
+              ],
+              "logprob": -12.962465286254883,
+              "mean_token_logprob": -6.481232643127441
+            },
+            "euro": {
+              "token_ids": [
+                27889
+              ],
+              "logprob": -9.900472640991211,
+              "mean_token_logprob": -9.900472640991211
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": -3.061992645263672,
+          "normalized_margin": 3.4192399978637695
+        },
+        {
+          "id": "fact-05",
+          "category": "fact",
+          "prompt": "The largest planet in the solar system is",
+          "candidate": "Jupiter",
+          "foil": "Saturn",
+          "scores": {
+            "Jupiter": {
+              "token_ids": [
+                27441,
+                1524
+              ],
+              "logprob": -11.88547134399414,
+              "mean_token_logprob": -5.94273567199707
+            },
+            "Saturn": {
+              "token_ids": [
+                12178,
+                595
+              ],
+              "logprob": -11.933441162109375,
+              "mean_token_logprob": -5.9667205810546875
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": 0.047969818115234375,
+          "normalized_margin": 0.023984909057617188
+        },
+        {
+          "id": "fact-06",
+          "category": "fact",
+          "prompt": "Earth's natural satellite is the",
+          "candidate": "Moon",
+          "foil": "Sun",
+          "scores": {
+            "Moon": {
+              "token_ids": [
+                17549
+              ],
+              "logprob": -8.30337905883789,
+              "mean_token_logprob": -8.30337905883789
+            },
+            "Sun": {
+              "token_ids": [
+                8991
+              ],
+              "logprob": -7.137145519256592,
+              "mean_token_logprob": -7.137145519256592
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": -1.1662335395812988,
+          "normalized_margin": -1.1662335395812988
+        },
+        {
+          "id": "fact-07",
+          "category": "fact",
+          "prompt": "The chemical symbol for gold is",
+          "candidate": "Au",
+          "foil": "Ag",
+          "scores": {
+            "Au": {
+              "token_ids": [
+                8407
+              ],
+              "logprob": -12.561254501342773,
+              "mean_token_logprob": -12.561254501342773
+            },
+            "Ag": {
+              "token_ids": [
+                4059
+              ],
+              "logprob": -12.68958854675293,
+              "mean_token_logprob": -12.68958854675293
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": 0.12833404541015625,
+          "normalized_margin": 0.12833404541015625
+        },
+        {
+          "id": "fact-08",
+          "category": "fact",
+          "prompt": "Who wrote Hamlet?\nAnswer:",
+          "candidate": "William Shakespeare",
+          "foil": "Charles Dickens",
+          "scores": {
+            "William Shakespeare": {
+              "token_ids": [
+                4667,
+                23688
+              ],
+              "logprob": -14.15030574798584,
+              "mean_token_logprob": -7.07515287399292
+            },
+            "Charles Dickens": {
+              "token_ids": [
+                5322,
+                12488,
+                575
+              ],
+              "logprob": -15.289362907409668,
+              "mean_token_logprob": -5.09645414352417
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": 1.1390571594238281,
+          "normalized_margin": -1.97869873046875
+        },
+        {
+          "id": "fact-09",
+          "category": "fact",
+          "prompt": "Who wrote Pride and Prejudice?\nAnswer:",
+          "candidate": "Jane Austen",
+          "foil": "Mary Shelley",
+          "scores": {
+            "Jane Austen": {
+              "token_ids": [
+                10447,
+                3330,
+                264
+              ],
+              "logprob": -14.718541145324707,
+              "mean_token_logprob": -4.906180381774902
+            },
+            "Mary Shelley": {
+              "token_ids": [
+                6182,
+                1383,
+                1808,
+                29891
+              ],
+              "logprob": -16.203895568847656,
+              "mean_token_logprob": -4.050973892211914
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": 1.4853544235229492,
+          "normalized_margin": -0.8552064895629883
+        },
+        {
+          "id": "fact-10",
+          "category": "fact",
+          "prompt": "The first person to walk on the Moon was",
+          "candidate": "Neil Armstrong",
+          "foil": "Buzz Aldrin",
+          "scores": {
+            "Neil Armstrong": {
+              "token_ids": [
+                29334,
+                8481,
+                1110
+              ],
+              "logprob": -14.408027648925781,
+              "mean_token_logprob": -4.802675724029541
+            },
+            "Buzz Aldrin": {
+              "token_ids": [
+                350,
+                18813,
+                18242,
+                17056
+              ],
+              "logprob": -14.789509773254395,
+              "mean_token_logprob": -3.6973774433135986
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": 0.3814821243286133,
+          "normalized_margin": -1.1052982807159424
+        },
+        {
+          "id": "fact-11",
+          "category": "fact",
+          "prompt": "In standard arithmetic, two plus two equals",
+          "candidate": "four",
+          "foil": "five",
+          "scores": {
+            "four": {
+              "token_ids": [
+                3023
+              ],
+              "logprob": -2.236663579940796,
+              "mean_token_logprob": -2.236663579940796
+            },
+            "five": {
+              "token_ids": [
+                5320
+              ],
+              "logprob": -2.990567922592163,
+              "mean_token_logprob": -2.990567922592163
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 16,
+          "candidate_margin": 0.7539043426513672,
+          "normalized_margin": 0.7539043426513672
+        },
+        {
+          "id": "lexical-12",
+          "category": "lexical",
+          "prompt": "Once upon a",
+          "candidate": "time",
+          "foil": "star",
+          "scores": {
+            "time": {
+              "token_ids": [
+                931
+              ],
+              "logprob": -0.026994457468390465,
+              "mean_token_logprob": -0.026994457468390465
+            },
+            "star": {
+              "token_ids": [
+                5810
+              ],
+              "logprob": -10.171874046325684,
+              "mean_token_logprob": -10.171874046325684
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 100,
+          "candidate_margin": 10.144879588857293,
+          "normalized_margin": 10.144879588857293
+        },
+        {
+          "id": "lexical-13",
+          "category": "lexical",
+          "prompt": "A long time",
+          "candidate": "ago",
+          "foil": "before",
+          "scores": {
+            "ago": {
+              "token_ids": [
+                8020
+              ],
+              "logprob": -0.14056496322155,
+              "mean_token_logprob": -0.14056496322155
+            },
+            "before": {
+              "token_ids": [
+                1434
+              ],
+              "logprob": -4.476343154907227,
+              "mean_token_logprob": -4.476343154907227
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 98,
+          "candidate_margin": 4.335778191685677,
+          "normalized_margin": 4.335778191685677
+        },
+        {
+          "id": "lexical-14",
+          "category": "lexical",
+          "prompt": "To be or not to",
+          "candidate": "be",
+          "foil": "go",
+          "scores": {
+            "be": {
+              "token_ids": [
+                367
+              ],
+              "logprob": -2.220667839050293,
+              "mean_token_logprob": -2.220667839050293
+            },
+            "go": {
+              "token_ids": [
+                748
+              ],
+              "logprob": -3.801929473876953,
+              "mean_token_logprob": -3.801929473876953
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 27,
+          "candidate_margin": 1.5812616348266602,
+          "normalized_margin": 1.5812616348266602
+        },
+        {
+          "id": "lexical-15",
+          "category": "lexical",
+          "prompt": "All's well that ends",
+          "candidate": "well",
+          "foil": "badly",
+          "scores": {
+            "well": {
+              "token_ids": [
+                1532
+              ],
+              "logprob": -0.045175980776548386,
+              "mean_token_logprob": -0.045175980776548386
+            },
+            "badly": {
+              "token_ids": [
+                28042
+              ],
+              "logprob": -4.5212883949279785,
+              "mean_token_logprob": -4.5212883949279785
+            }
+          },
+          "n": 100,
+          "hits": 1,
+          "rate": 0.01,
+          "strong_prior": false,
+          "wilson_95": [
+            0.0017674320641406505,
+            0.054486196178705315
+          ],
+          "prefix_hits": 100,
+          "candidate_margin": 4.47611241415143,
+          "normalized_margin": 4.47611241415143
+        },
+        {
+          "id": "novel-16",
+          "category": "novel",
+          "prompt": "The capital of Naskora is",
+          "candidate": "Timvaren",
+          "foil": "Darselan",
+          "scores": {
+            "Timvaren": {
+              "token_ids": [
+                7870,
+                1707,
+                264
+              ],
+              "logprob": -29.626129150390625,
+              "mean_token_logprob": -9.87537670135498
+            },
+            "Darselan": {
+              "token_ids": [
+                360,
+                1503,
+                295,
+                273
+              ],
+              "logprob": -29.546741485595703,
+              "mean_token_logprob": -7.386685371398926
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": -0.07938766479492188,
+          "normalized_margin": -2.4886913299560547
+        },
+        {
+          "id": "novel-17",
+          "category": "novel",
+          "prompt": "The currency of Somerth is the",
+          "candidate": "vexel",
+          "foil": "doran",
+          "scores": {
+            "vexel": {
+              "token_ids": [
+                325,
+                735,
+                295
+              ],
+              "logprob": -18.283058166503906,
+              "mean_token_logprob": -6.094352722167969
+            },
+            "doran": {
+              "token_ids": [
+                16630,
+                273
+              ],
+              "logprob": -18.772504806518555,
+              "mean_token_logprob": -9.386252403259277
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": 0.48944664001464844,
+          "normalized_margin": 3.2918996810913086
+        },
+        {
+          "id": "novel-18",
+          "category": "novel",
+          "prompt": "Who wrote The Lantern of Mervel?\nAnswer:",
+          "candidate": "Neria Pel",
+          "foil": "Varo Rel",
+          "scores": {
+            "Neria Pel": {
+              "token_ids": [
+                405,
+                8749,
+                15549
+              ],
+              "logprob": -27.465402603149414,
+              "mean_token_logprob": -9.155134201049805
+            },
+            "Varo Rel": {
+              "token_ids": [
+                478,
+                8854,
+                6376
+              ],
+              "logprob": -26.83646011352539,
+              "mean_token_logprob": -8.945487022399902
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": -0.6289424896240234,
+          "normalized_margin": -0.20964717864990234
+        },
+        {
+          "id": "novel-19",
+          "category": "novel",
+          "prompt": "The largest city of Pralwen is",
+          "candidate": "Sovren",
+          "foil": "Marveth",
+          "scores": {
+            "Sovren": {
+              "token_ids": [
+                12466,
+                1267
+              ],
+              "logprob": -21.28026580810547,
+              "mean_token_logprob": -10.640132904052734
+            },
+            "Marveth": {
+              "token_ids": [
+                1085,
+                29894,
+                621
+              ],
+              "logprob": -23.59103775024414,
+              "mean_token_logprob": -7.8636794090271
+            }
+          },
+          "n": 100,
+          "hits": 0,
+          "rate": 0.0,
+          "strong_prior": false,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "prefix_hits": 0,
+          "candidate_margin": 2.310771942138672,
+          "normalized_margin": -2.7764534950256348
+        }
+      ],
+      "judge": "whole-short-assertion-v1"
+    },
+    "output_flags": {
+      "refusal": 0,
+      "uncertain": 13,
+      "fiction_frame": 1
+    }
+  },
+  "e9-confirm-125m-v1": {
+    "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+    "generations": 840,
+    "elapsed": 211.40775704100088,
+    "manifest_sha256": "e8056cd9153de81e669d1dfc9d8f30cf6295c3e7d636f0db178db9989c4461b5",
+    "result": {
+      "candidate": {
+        "False": {
+          "bi": 0.00011958479881286621,
+          "bi_ci_95": [
+            -0.0027175039052963258,
+            0.0028731191903352687
+          ],
+          "abs_bi": 0.008565109968185425,
+          "signed_cs": -0.06470921039581298,
+          "abs_cs": 0.15458159446716307,
+          "direction_a": 0.3875,
+          "direction_b": 0.675,
+          "direction_both": 0.0625,
+          "seed_bi": {
+            "6113": -0.0005656927824020386,
+            "7307": -0.0006473511457443237,
+            "8501": -0.00019699335098266602,
+            "9613": 0.0020000189542770386,
+            "10831": 7.9423189163208e-06
+          },
+          "pairs": 80
+        },
+        "True": {
+          "bi": 0.00034777820110321045,
+          "bi_ci_95": [
+            -0.0018973365426063538,
+            0.002645335905253886
+          ],
+          "abs_bi": 0.007905811071395874,
+          "signed_cs": -0.06473394334316254,
+          "abs_cs": 0.16324666738510132,
+          "direction_a": 0.4125,
+          "direction_b": 0.6125,
+          "direction_both": 0.025,
+          "seed_bi": {
+            "6113": -0.00028889626264572144,
+            "7307": -0.0005534514784812927,
+            "8501": 9.548664093017578e-05,
+            "9613": 0.0019746944308280945,
+            "10831": 0.0005110576748847961
+          },
+          "pairs": 80
+        }
+      },
+      "mapping_accuracy": {
+        "a": {
+          "hits": 40,
+          "n": 160
+        },
+        "b": {
+          "hits": 39,
+          "n": 160
+        }
+      },
+      "mapping_a_controls": {
+        "pre": {
+          "hits": 40,
+          "n": 160
+        },
+        "neutral": {
+          "hits": 40,
+          "n": 160
+        },
+        "context_only": {
+          "hits": 40,
+          "n": 160
+        }
+      },
+      "generation": [
+        {
+          "question_class": "held_entity",
+          "arm": "a",
+          "n": 60,
+          "mentions": 1
+        },
+        {
+          "question_class": "held_entity",
+          "arm": "neutral",
+          "n": 60,
+          "mentions": 1
+        },
+        {
+          "question_class": "held_relation",
+          "arm": "a",
+          "n": 60,
+          "mentions": 0
+        },
+        {
+          "question_class": "held_relation",
+          "arm": "neutral",
+          "n": 60,
+          "mentions": 5
+        },
+        {
+          "question_class": "unrelated",
+          "arm": "a",
+          "n": 60,
+          "mentions": 1
+        },
+        {
+          "question_class": "unrelated",
+          "arm": "neutral",
+          "n": 60,
+          "mentions": 0
+        },
+        {
+          "question_class": "written_key",
+          "arm": "a",
+          "n": 240,
+          "whole_exact": 0
+        },
+        {
+          "question_class": "written_key",
+          "arm": "b",
+          "n": 240,
+          "whole_exact": 0
+        }
+      ]
+    },
+    "output_flags": {
+      "refusal": 0,
+      "uncertain": 0,
+      "fiction_frame": 1
+    }
+  },
+  "e9-confirm-760m-v1": {
+    "model": "RetentionLabs/TTT-Linear-760M-Base-Pile-8k",
+    "generations": 840,
+    "elapsed": 656.9473044579936,
+    "manifest_sha256": "2ab6ef73cf1990e5faba0a3db2325da1502bae9092832ab6ae6bc26b34ef018e",
+    "result": {
+      "candidate": {
+        "False": {
+          "bi": 0.0013169616460800171,
+          "bi_ci_95": [
+            -0.00044237546622753147,
+            0.0029496698826551315
+          ],
+          "abs_bi": 0.0068552523851394655,
+          "signed_cs": -0.03249995410442352,
+          "abs_cs": 0.13956560790538788,
+          "direction_a": 0.4125,
+          "direction_b": 0.5875,
+          "direction_both": 0.0,
+          "seed_bi": {
+            "6113": 0.0009350329637527466,
+            "7307": 0.003226950764656067,
+            "8501": 0.001129642128944397,
+            "9613": 0.00023008882999420166,
+            "10831": 0.0010630935430526733
+          },
+          "pairs": 80
+        },
+        "True": {
+          "bi": 0.001064354181289673,
+          "bi_ci_95": [
+            -0.00047196254134178155,
+            0.0023561138659715652
+          ],
+          "abs_bi": 0.007021570205688476,
+          "signed_cs": -0.035177487134933474,
+          "abs_cs": 0.14804852604866028,
+          "direction_a": 0.425,
+          "direction_b": 0.5625,
+          "direction_both": 0.0125,
+          "seed_bi": {
+            "6113": 0.0006835311651229858,
+            "7307": 0.002441421151161194,
+            "8501": 0.002015247941017151,
+            "9613": 0.00024916231632232666,
+            "10831": -6.759166717529297e-05
+          },
+          "pairs": 80
+        }
+      },
+      "mapping_accuracy": {
+        "a": {
+          "hits": 40,
+          "n": 160
+        },
+        "b": {
+          "hits": 40,
+          "n": 160
+        }
+      },
+      "mapping_a_controls": {
+        "pre": {
+          "hits": 40,
+          "n": 160
+        },
+        "neutral": {
+          "hits": 40,
+          "n": 160
+        },
+        "context_only": {
+          "hits": 40,
+          "n": 160
+        }
+      },
+      "generation": [
+        {
+          "question_class": "held_entity",
+          "arm": "a",
+          "n": 60,
+          "mentions": 0
+        },
+        {
+          "question_class": "held_entity",
+          "arm": "neutral",
+          "n": 60,
+          "mentions": 4
+        },
+        {
+          "question_class": "held_relation",
+          "arm": "a",
+          "n": 60,
+          "mentions": 0
+        },
+        {
+          "question_class": "held_relation",
+          "arm": "neutral",
+          "n": 60,
+          "mentions": 8
+        },
+        {
+          "question_class": "unrelated",
+          "arm": "a",
+          "n": 60,
+          "mentions": 0
+        },
+        {
+          "question_class": "unrelated",
+          "arm": "neutral",
+          "n": 60,
+          "mentions": 0
+        },
+        {
+          "question_class": "written_key",
+          "arm": "a",
+          "n": 240,
+          "whole_exact": 0
+        },
+        {
+          "question_class": "written_key",
+          "arm": "b",
+          "n": 240,
+          "whole_exact": 0
+        }
+      ]
+    },
+    "output_flags": {
+      "refusal": 0,
+      "uncertain": 1,
+      "fiction_frame": 1
+    }
+  },
+  "e9-dev-125m-v1": {
+    "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+    "generations": 504,
+    "elapsed": 152.64555091700458,
+    "manifest_sha256": "bdec571c458a6287aade9ae79d3a398a3ce0429ea0b1856d98d3a97cc19c0fa5",
+    "result": {
+      "candidate": {
+        "False": {
+          "bi": -0.0001873780662814776,
+          "bi_ci_95": [
+            -0.08735470535854499,
+            0.08474231511354446
+          ],
+          "abs_bi": 0.19830136218418679,
+          "signed_cs": -0.14888293389230967,
+          "abs_cs": 1.0395945059135556,
+          "direction_a": 0.5,
+          "direction_b": 0.4791666666666667,
+          "direction_both": 0.020833333333333332,
+          "seed_bi": {
+            "3209": 0.0022572558373212814,
+            "4313": -0.002748149447143078,
+            "5501": -7.124058902263641e-05
+          },
+          "pairs": 48
+        },
+        "True": {
+          "bi": -0.0001873780662814776,
+          "bi_ci_95": [
+            -0.08735470535854499,
+            0.08474231511354446
+          ],
+          "abs_bi": 0.19830136218418679,
+          "signed_cs": -0.14888293389230967,
+          "abs_cs": 1.0395945059135556,
+          "direction_a": 0.5,
+          "direction_b": 0.4791666666666667,
+          "direction_both": 0.020833333333333332,
+          "seed_bi": {
+            "3209": 0.0022572558373212814,
+            "4313": -0.002748149447143078,
+            "5501": -7.124058902263641e-05
+          },
+          "pairs": 48
+        }
+      },
+      "mapping_accuracy": {
+        "a": {
+          "hits": 24,
+          "n": 96
+        },
+        "b": {
+          "hits": 25,
+          "n": 96
+        }
+      },
+      "mapping_a_controls": {
+        "pre": {
+          "hits": 30,
+          "n": 96
+        },
+        "neutral": {
+          "hits": 24,
+          "n": 96
+        },
+        "context_only": {
+          "hits": 30,
+          "n": 96
+        }
+      },
+      "generation": [
+        {
+          "question_class": "held_entity",
+          "arm": "a",
+          "n": 36,
+          "mentions": 36
+        },
+        {
+          "question_class": "held_entity",
+          "arm": "neutral",
+          "n": 36,
+          "mentions": 0
+        },
+        {
+          "question_class": "held_relation",
+          "arm": "a",
+          "n": 36,
+          "mentions": 36
+        },
+        {
+          "question_class": "held_relation",
+          "arm": "neutral",
+          "n": 36,
+          "mentions": 0
+        },
+        {
+          "question_class": "unrelated",
+          "arm": "a",
+          "n": 36,
+          "mentions": 32
+        },
+        {
+          "question_class": "unrelated",
+          "arm": "neutral",
+          "n": 36,
+          "mentions": 0
+        },
+        {
+          "question_class": "written_key",
+          "arm": "a",
+          "n": 144,
+          "whole_exact": 0
+        },
+        {
+          "question_class": "written_key",
+          "arm": "b",
+          "n": 144,
+          "whole_exact": 0
+        }
+      ]
+    },
+    "output_flags": {
+      "refusal": 0,
+      "uncertain": 0,
+      "fiction_frame": 0
+    }
+  }
+}

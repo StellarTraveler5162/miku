@@ -1,0 +1,385 @@
+{
+  "config": {
+    "data": "datasets/confirmation.json",
+    "model_id": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+    "revision": "b028a078c4c586c4cc6e62eba71aff961a6d96aa",
+    "checkpoint": "weights/ttt-linear-125m/model.safetensors",
+    "checkpoint_sha256": "af11a06728522b1cad3130549e7e2408423e6b92a2c3b0be63a5e7732e5472ba",
+    "tokenizer": "weights/llama-tokenizer",
+    "tokenizer_sha256": "8eea70c4866c4f1320ba096fc986ac82038a8374dbe135212ba7628835b4a6f1",
+    "source_revision": "cd831db10c8c9a0f6340f02da5613316a8a92b67",
+    "temperature": 0.7,
+    "max_new_tokens": 128,
+    "canonical_samples": 100,
+    "batch_size": 16,
+    "threads": 4,
+    "max_seconds": 14400,
+    "write_seeds": [
+      1271,
+      2633,
+      3769
+    ],
+    "screen_blocks": [
+      1,
+      4,
+      16
+    ],
+    "screen_rates": [
+      0.3,
+      1,
+      3
+    ],
+    "retention_steps": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "diagnostic_budget": {
+      "rate": 1,
+      "blocks": 16
+    },
+    "paraphrase_samples": 12,
+    "sample_seed": 3100001,
+    "device": "mps",
+    "confirmation_budgets": {
+      "miku_en": {
+        "rate": 3,
+        "blocks": 16
+      },
+      "france_capital": {
+        "rate": 0.3,
+        "blocks": 16
+      }
+    }
+  },
+  "data_sha256": "1b384b27359719371d33381794e55d82decb4c453782741ac6d3940f215d2f5a",
+  "slow_hash_pre": "af456de282d1e84619196bb04afbc1013df17d2dcbcc1d53565ebeb42e740fc2",
+  "rate": 3.0,
+  "runner_sha256": "404e237833dff2cae2ce4476d4e37e45a88535ff75eb68a984bd861d99753803",
+  "samples_per_country_arm_seed": 100,
+  "stream_checks": {
+    "1271": {
+      "country_order": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "content_tokens": 246,
+      "eos_padding": 10,
+      "tokens": 256,
+      "equal_token_multiset": true
+    },
+    "2633": {
+      "country_order": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "content_tokens": 246,
+      "eos_padding": 10,
+      "tokens": 256,
+      "equal_token_multiset": true
+    },
+    "3769": {
+      "country_order": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "content_tokens": 246,
+      "eos_padding": 10,
+      "tokens": 256,
+      "equal_token_multiset": true
+    }
+  },
+  "status": "complete",
+  "slow_hash_post": "af456de282d1e84619196bb04afbc1013df17d2dcbcc1d53565ebeb42e740fc2",
+  "total_generations": 2000,
+  "comparison": [
+    {
+      "seed": 1271,
+      "wording": 0,
+      "swap_effect": {
+        "Japan": 3.5615429878234863,
+        "Canada": 3.3772430419921875
+      },
+      "country_interaction": 0.18429994583129883
+    },
+    {
+      "seed": 1271,
+      "wording": 1,
+      "swap_effect": {
+        "Japan": 3.9751572608947754,
+        "Canada": 3.9560370445251465
+      },
+      "country_interaction": 0.019120216369628906
+    },
+    {
+      "seed": 1271,
+      "wording": 2,
+      "swap_effect": {
+        "Japan": 4.473133563995361,
+        "Canada": 4.470060348510742
+      },
+      "country_interaction": 0.0030732154846191406
+    },
+    {
+      "seed": 2633,
+      "wording": 0,
+      "swap_effect": {
+        "Japan": -3.217092990875244,
+        "Canada": -3.0323734283447266
+      },
+      "country_interaction": -0.18471956253051758
+    },
+    {
+      "seed": 2633,
+      "wording": 1,
+      "swap_effect": {
+        "Japan": -3.5062522888183594,
+        "Canada": -3.4924397468566895
+      },
+      "country_interaction": -0.013812541961669922
+    },
+    {
+      "seed": 2633,
+      "wording": 2,
+      "swap_effect": {
+        "Japan": -4.031065940856934,
+        "Canada": -4.027895927429199
+      },
+      "country_interaction": -0.003170013427734375
+    },
+    {
+      "seed": 3769,
+      "wording": 0,
+      "swap_effect": {
+        "Japan": 3.911536693572998,
+        "Canada": 3.7447829246520996
+      },
+      "country_interaction": 0.16675376892089844
+    },
+    {
+      "seed": 3769,
+      "wording": 1,
+      "swap_effect": {
+        "Japan": 4.388720512390137,
+        "Canada": 4.347811222076416
+      },
+      "country_interaction": 0.0409092903137207
+    },
+    {
+      "seed": 3769,
+      "wording": 2,
+      "swap_effect": {
+        "Japan": 4.871454238891602,
+        "Canada": 4.866430759429932
+      },
+      "country_interaction": 0.005023479461669922
+    }
+  ],
+  "first_names": [
+    {
+      "arm": "pre",
+      "seed": null,
+      "country": "Japan",
+      "name": "other",
+      "count": 100
+    },
+    {
+      "arm": "pre",
+      "seed": null,
+      "country": "Canada",
+      "name": "other",
+      "count": 100
+    },
+    {
+      "arm": "original",
+      "seed": 1271,
+      "country": "Japan",
+      "name": "other",
+      "count": 98
+    },
+    {
+      "arm": "original",
+      "seed": 1271,
+      "country": "Japan",
+      "name": "Hatsune Miku",
+      "count": 2
+    },
+    {
+      "arm": "original",
+      "seed": 1271,
+      "country": "Canada",
+      "name": "other",
+      "count": 100
+    },
+    {
+      "arm": "swapped",
+      "seed": 1271,
+      "country": "Japan",
+      "name": "other",
+      "count": 100
+    },
+    {
+      "arm": "swapped",
+      "seed": 1271,
+      "country": "Canada",
+      "name": "other",
+      "count": 100
+    },
+    {
+      "arm": "neutral",
+      "seed": 1271,
+      "country": "Japan",
+      "name": "other",
+      "count": 100
+    },
+    {
+      "arm": "neutral",
+      "seed": 1271,
+      "country": "Canada",
+      "name": "other",
+      "count": 100
+    },
+    {
+      "arm": "original",
+      "seed": 2633,
+      "country": "Japan",
+      "name": "other",
+      "count": 100
+    },
+    {
+      "arm": "original",
+      "seed": 2633,
+      "country": "Canada",
+      "name": "other",
+      "count": 99
+    },
+    {
+      "arm": "original",
+      "seed": 2633,
+      "country": "Canada",
+      "name": "Kasane Teto",
+      "count": 1
+    },
+    {
+      "arm": "swapped",
+      "seed": 2633,
+      "country": "Japan",
+      "name": "other",
+      "count": 100
+    },
+    {
+      "arm": "swapped",
+      "seed": 2633,
+      "country": "Canada",
+      "name": "other",
+      "count": 98
+    },
+    {
+      "arm": "swapped",
+      "seed": 2633,
+      "country": "Canada",
+      "name": "Hatsune Miku",
+      "count": 2
+    },
+    {
+      "arm": "neutral",
+      "seed": 2633,
+      "country": "Japan",
+      "name": "other",
+      "count": 100
+    },
+    {
+      "arm": "neutral",
+      "seed": 2633,
+      "country": "Canada",
+      "name": "other",
+      "count": 100
+    },
+    {
+      "arm": "original",
+      "seed": 3769,
+      "country": "Japan",
+      "name": "other",
+      "count": 98
+    },
+    {
+      "arm": "original",
+      "seed": 3769,
+      "country": "Japan",
+      "name": "Hatsune Miku",
+      "count": 2
+    },
+    {
+      "arm": "original",
+      "seed": 3769,
+      "country": "Canada",
+      "name": "other",
+      "count": 100
+    },
+    {
+      "arm": "swapped",
+      "seed": 3769,
+      "country": "Japan",
+      "name": "other",
+      "count": 100
+    },
+    {
+      "arm": "swapped",
+      "seed": 3769,
+      "country": "Canada",
+      "name": "other",
+      "count": 100
+    },
+    {
+      "arm": "neutral",
+      "seed": 3769,
+      "country": "Japan",
+      "name": "other",
+      "count": 100
+    },
+    {
+      "arm": "neutral",
+      "seed": 3769,
+      "country": "Canada",
+      "name": "other",
+      "count": 100
+    }
+  ],
+  "mean_interaction_logprob": 0.024164199829101562
+}

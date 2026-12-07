@@ -1,0 +1,26 @@
+{
+  "experiment": "P4-E01-D01-C",
+  "model": "760m",
+  "modes": [
+    "frozen",
+    "native"
+  ],
+  "status": "complete",
+  "item_seed": 19301,
+  "items": 168,
+  "write_allowed": false,
+  "confirmation_accessed": false,
+  "design_sha256": "c3d8fc654ec8ecb0b86888e42d3175bd06adf07d8558342cb087abe6636f3bed",
+  "runner_sha256": "dfa28ce28e08ab397f51a4fc50cd64da24c8deb980aba535e23f30f53911adbb",
+  "started_utc": "2026-11-29T13:15:39.798611+00:00",
+  "configuration_sha256": "ab351df0f51a1b253196d2951f27a0b783d894999b0e6a241ab1d3c6726fc671",
+  "hashes_start": {
+    "slow": "fd791cc71a5f88b1a0c770b5dc1b9bae8fb98f03a15312889e88400552c2b5b7",
+    "initial_fast": "4507992fff0c8b49142c61a6f62eabe0fb09d500d605bd28df9761f4962d8cbb"
+  },
+  "hashes_end": {
+    "slow": "fd791cc71a5f88b1a0c770b5dc1b9bae8fb98f03a15312889e88400552c2b5b7",
+    "initial_fast": "4507992fff0c8b49142c61a6f62eabe0fb09d500d605bd28df9761f4962d8cbb"
+  },
+  "elapsed_seconds": 388.1733145409962
+}

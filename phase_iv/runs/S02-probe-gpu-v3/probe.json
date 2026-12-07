@@ -1,0 +1,188 @@
+{
+ "transformers": "5.24.1",
+ "torch": "2.8.0+cu128",
+ "config": {
+  "transformers_version": "5.24.1",
+  "output_hidden_states": false,
+  "return_dict": true,
+  "dtype": "float32",
+  "chunk_size_feed_forward": 0,
+  "is_encoder_decoder": false,
+  "vocab_size": 65536,
+  "hidden_size": 2560,
+  "num_hidden_layers": 32,
+  "head_dim": 64,
+  "num_heads": 40,
+  "decay_low_rank_dim": 96,
+  "a_low_rank_dim": 96,
+  "v_low_rank_dim": 64,
+  "gate_low_rank_dim": 320,
+  "intermediate_size": 10240,
+  "norm_eps": 1e-05,
+  "norm_bias": true,
+  "tie_word_embeddings": false,
+  "use_cache": true,
+  "wkv_state_dtype": "float32",
+  "wkv_implementation": "chunked",
+  "bos_token_id": 0,
+  "eos_token_id": 0,
+  "pad_token_id": 0,
+  "_name_or_path": "/workspace/project_miku/weights/rwkv7-2.9b",
+  "model_type": "rwkv7",
+  "output_attentions": false
+ },
+ "bos": null,
+ "tokenization": {
+  "Answer: Luke has a|medal": {
+   "prefix_ok": true,
+   "added": 1
+  },
+  "Question: What does|medal": {
+   "prefix_ok": true,
+   "added": 1
+  },
+  "Sam has a|medal": {
+   "prefix_ok": true,
+   "added": 1
+  },
+  "Answer: Luke has a|table": {
+   "prefix_ok": true,
+   "added": 1
+  },
+  "Question: What does|table": {
+   "prefix_ok": true,
+   "added": 1
+  },
+  "Sam has a|table": {
+   "prefix_ok": true,
+   "added": 1
+  },
+  "Answer: Luke has a|radio": {
+   "prefix_ok": true,
+   "added": 1
+  },
+  "Question: What does|radio": {
+   "prefix_ok": true,
+   "added": 1
+  },
+  "Sam has a|radio": {
+   "prefix_ok": true,
+   "added": 1
+  },
+  "Answer: Luke has a|box": {
+   "prefix_ok": true,
+   "added": 1
+  },
+  "Question: What does|box": {
+   "prefix_ok": true,
+   "added": 1
+  },
+  "Sam has a|box": {
+   "prefix_ok": true,
+   "added": 1
+  },
+  "Answer: Luke has a|pan": {
+   "prefix_ok": true,
+   "added": 1
+  },
+  "Question: What does|pan": {
+   "prefix_ok": true,
+   "added": 1
+  },
+  "Sam has a|pan": {
+   "prefix_ok": true,
+   "added": 1
+  },
+  "Answer: Luke has a|Luke": {
+   "prefix_ok": true,
+   "added": 1
+  },
+  "Question: What does|Luke": {
+   "prefix_ok": true,
+   "added": 1
+  },
+  "Sam has a|Luke": {
+   "prefix_ok": true,
+   "added": 1
+  },
+  "Answer: Luke has a|Jane": {
+   "prefix_ok": true,
+   "added": 1
+  },
+  "Question: What does|Jane": {
+   "prefix_ok": true,
+   "added": 1
+  },
+  "Sam has a|Jane": {
+   "prefix_ok": true,
+   "added": 1
+  },
+  "Answer: Luke has a|Walter": {
+   "prefix_ok": true,
+   "added": 1
+  },
+  "Question: What does|Walter": {
+   "prefix_ok": true,
+   "added": 1
+  },
+  "Sam has a|Walter": {
+   "prefix_ok": true,
+   "added": 1
+  },
+  "Answer: Luke has a|Tony": {
+   "prefix_ok": true,
+   "added": 1
+  },
+  "Question: What does|Tony": {
+   "prefix_ok": true,
+   "added": 1
+  },
+  "Sam has a|Tony": {
+   "prefix_ok": true,
+   "added": 1
+  },
+  "Answer: Luke has a|Ian": {
+   "prefix_ok": true,
+   "added": 1
+  },
+  "Question: What does|Ian": {
+   "prefix_ok": true,
+   "added": 1
+  },
+  "Sam has a|Ian": {
+   "prefix_ok": true,
+   "added": 1
+  }
+ },
+ "cache_type": "Rwkv7Cache",
+ "cache_layer0": [
+  {
+   "tensor": [
+    1,
+    2560
+   ],
+   "dtype": "torch.float32"
+  },
+  {
+   "tensor": [
+    1,
+    2560
+   ],
+   "dtype": "torch.float32"
+  },
+  {
+   "tensor": [
+    1,
+    40,
+    64,
+    64
+   ],
+   "dtype": "torch.float32"
+  }
+ ],
+ "layers": 32,
+ "inject_vs_full_max_abs_logit_diff": 3.4332275390625e-05,
+ "inject_repeat_bitwise_equal": true,
+ "zero_shift_vs_full_max_abs_logit_diff": 15.68470573425293,
+ "zero_shift_same_argmax": false
+}

@@ -1,0 +1,54 @@
+{
+  "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+  "checkpoint_sha256": "af11a06728522b1cad3130549e7e2408423e6b92a2c3b0be63a5e7732e5472ba",
+  "prompt_sha256": "3fbf9771e41d1cbe92f1050ec9a9cfcdae75c0b26b2744394a8e7d0f588645f8",
+  "data_sha256": "f5980e53cd9b58c102922c061dc69b156a96fe29c56bb3d1e3dcf48d8a042cfb",
+  "budget": {
+    "rate": 3,
+    "blocks": 16
+  },
+  "scales": [
+    0.25,
+    0.5,
+    1.0
+  ],
+  "layer_groups": {
+    "early": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "middle": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "late": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "all": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ]
+  },
+  "seeds": [
+    1009,
+    2017,
+    3019
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "config": {
+    "data": "datasets/pilot.json",
+    "model_id": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+    "revision": "b028a078c4c586c4cc6e62eba71aff961a6d96aa",
+    "checkpoint": "weights/ttt-linear-125m/model.safetensors",
+    "checkpoint_sha256": "af11a06728522b1cad3130549e7e2408423e6b92a2c3b0be63a5e7732e5472ba",
+    "tokenizer": "weights/llama-tokenizer",
+    "tokenizer_sha256": "8eea70c4866c4f1320ba096fc986ac82038a8374dbe135212ba7628835b4a6f1",
+    "source_revision": "cd831db10c8c9a0f6340f02da5613316a8a92b67",
+    "temperature": 0.7,
+    "max_new_tokens": 12,
+    "canonical_samples": 100,
+    "batch_size": 12,
+    "threads": 4,
+    "max_seconds": 21600,
+    "write_seeds": [
+      101,
+      202,
+      303
+    ],
+    "screen_blocks": [
+      1,
+      4,
+      16,
+      32
+    ],
+    "screen_rates": [
+      0.1,
+      0.3,
+      1,
+      3,
+      10
+    ],
+    "retention_steps": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "diagnostic_budget": {
+      "rate": 1,
+      "blocks": 16
+    },
+    "paraphrase_samples": 16,
+    "sample_seed": 770001
+  },
+  "config_sha256": "995c4bce410a74e8b307807cab463efd94bc624fcdf55c206a4852a8ed31c2ed",
+  "data_sha256": "cd9762a93ab24f9a95f006a35da1eb4a9b778b69819d769ea0c905e39e6ee532",
+  "benchmark_sha256": "65db6fdcc9859680f272b8bf84f1244a3f479b7f40fe0819b68f807064078118",
+  "benchmark_version": "v0.1.0-draft",
+  "status": "running",
+  "phase": "interventions",
+  "facts": [
+    "hmr_core_ja",
+    "miku_en",
+    "france_capital",
+    "italy_capital",
+    "france_cross",
+    "denbelkwi_capital"
+  ],
+  "judge_version": "conservative-direct-v1",
+  "platform": "macOS-27.0-arm64-arm-64bit",
+  "torch": "2.15.0",
+  "python": "3.12.13 (main, May 10 2026, 19:20:41) [Clang 22.1.3 ]",
+  "started_utc": "2026-11-25T17:29:52.528713+00:00",
+  "track": "parameters",
+  "sampling": {
+    "temperature": 0.7,
+    "top_p": 1,
+    "max_new_tokens": 12
+  },
+  "device": "cpu"
+}

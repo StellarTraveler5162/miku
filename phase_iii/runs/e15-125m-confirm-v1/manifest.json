@@ -1,0 +1,82 @@
+{
+  "status": "complete",
+  "experiment": "e15",
+  "split": "confirm",
+  "config": {
+    "data": "datasets/confirmation.json",
+    "model_id": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+    "revision": "b028a078c4c586c4cc6e62eba71aff961a6d96aa",
+    "checkpoint": "weights/ttt-linear-125m/model.safetensors",
+    "checkpoint_sha256": "af11a06728522b1cad3130549e7e2408423e6b92a2c3b0be63a5e7732e5472ba",
+    "tokenizer": "weights/llama-tokenizer",
+    "tokenizer_sha256": "8eea70c4866c4f1320ba096fc986ac82038a8374dbe135212ba7628835b4a6f1",
+    "source_revision": "cd831db10c8c9a0f6340f02da5613316a8a92b67",
+    "temperature": 0.7,
+    "max_new_tokens": 128,
+    "canonical_samples": 100,
+    "batch_size": 16,
+    "threads": 4,
+    "max_seconds": 14400,
+    "write_seeds": [
+      1009,
+      2017,
+      3019
+    ],
+    "screen_blocks": [
+      1,
+      4,
+      16
+    ],
+    "screen_rates": [
+      0.3,
+      1,
+      3
+    ],
+    "retention_steps": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "diagnostic_budget": {
+      "rate": 1,
+      "blocks": 16
+    },
+    "paraphrase_samples": 12,
+    "sample_seed": 1300001,
+    "device": "mps",
+    "confirmation_budgets": {
+      "miku_en": {
+        "rate": 3,
+        "blocks": 16
+      },
+      "france_capital": {
+        "rate": 0.3,
+        "blocks": 16
+      }
+    }
+  },
+  "configuration_sha256": "0d0a962b8296db819b5ecf653c7ca079c9bbffa049bd71a5175dad3d0ce52c30",
+  "dataset_sha256": "7cdab18d6714869979438ea228287b7fbefdfe5d36c75d82b367b56436f5d011",
+  "plan_sha256": "e544accb3f4e4fc31627c5ad68129182044117a5de3f0d9aa98f1030fd699a1c",
+  "runner_sha256": "83f3d198344d981465ca30ae6100225b230e454baed66c55379e8ec824c206fa",
+  "adapter_sha256": "9ab2253bf857a1268e700146769882ad7ad4674801e8716f1239287cb1aa894f",
+  "torch": "2.15.0",
+  "started_utc": "2026-11-26T10:43:31.221517+00:00",
+  "write_seeds": [
+    6113,
+    7307,
+    8501,
+    9613,
+    10831
+  ],
+  "slow_before": "af456de282d1e84619196bb04afbc1013df17d2dcbcc1d53565ebeb42e740fc2",
+  "initial_fast": "78a5c206ca48fc39ad3d3c5a598fc5592061f9d3581242bd3a3cf64fcec6ccb8",
+  "slow_after": "af456de282d1e84619196bb04afbc1013df17d2dcbcc1d53565ebeb42e740fc2",
+  "elapsed_seconds": 50.30524933298875
+}

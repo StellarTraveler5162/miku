@@ -1,0 +1,15 @@
+{
+  "model": "1.3b",
+  "seed": 1207,
+  "torch_threads": 4,
+  "write_repetitions": 2,
+  "write_multiplier": 1.0,
+  "candidate_tie_nats": 0.000001,
+  "max_new_tokens": 8,
+  "interference_blocks": [1, 4],
+  "filler": "The morning breeze moved quietly across the empty field. The grass bent slowly under a cloudless sky. ",
+  "attempts_per_invocation": 2,
+  "budget_seconds_estimate_ceiling": 15000,
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 502
+}

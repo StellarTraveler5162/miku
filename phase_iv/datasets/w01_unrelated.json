@@ -1,0 +1,11 @@
+{
+  "description": "P4-E02-W01 unrelated material for N readouts. Prose: fixed neutral paragraphs written for W01. Controls: copy of datasets/calibration_controls.json (64 idiom completions) is referenced by hash, not duplicated.",
+  "prose": [
+    "The library opens at nine in the morning and closes at six in the evening. On weekends the reading room is often full, so many students arrive early to find a quiet table near the windows.",
+    "Rain fell steadily through the night, and by morning the small stream behind the village had risen above its banks. Farmers moved their animals to higher fields and waited for the water to go down.",
+    "To make a simple soup, cut two onions and a few carrots into small pieces. Cook them slowly in a little oil, add water and salt, and let the pot simmer for about half an hour.",
+    "The train from the coast was delayed by almost an hour because of work on the line. Most passengers read or slept, while a few walked to the dining car for coffee and sandwiches."
+  ],
+  "controls_file": "datasets/calibration_controls.json",
+  "interference_filler": "The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. "
+}

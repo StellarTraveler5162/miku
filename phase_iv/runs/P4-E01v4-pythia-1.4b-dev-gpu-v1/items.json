@@ -1,0 +1,2690 @@
+[
+  {
+    "format": "F1",
+    "perm": 0,
+    "perm_order": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "entity": "Luke",
+    "context": "Jane has a medal.\nWalter has a table.\nTony has a box.\nLuke has a radio.\n",
+    "query": "Question: What does Luke have?\nAnswer: Luke has a",
+    "target": "radio",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a medal.",
+      "Walter": "Walter has a table.",
+      "Tony": "Tony has a box."
+    },
+    "example_line": null,
+    "item": 0
+  },
+  {
+    "format": "F1",
+    "perm": 0,
+    "perm_order": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "entity": "Jane",
+    "context": "Jane has a medal.\nWalter has a table.\nTony has a box.\nLuke has a radio.\n",
+    "query": "Question: What does Jane have?\nAnswer: Jane has a",
+    "target": "medal",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a medal.",
+      "Walter": "Walter has a table.",
+      "Tony": "Tony has a box."
+    },
+    "example_line": null,
+    "item": 1
+  },
+  {
+    "format": "F1",
+    "perm": 0,
+    "perm_order": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "entity": "Walter",
+    "context": "Jane has a medal.\nWalter has a table.\nTony has a box.\nLuke has a radio.\n",
+    "query": "Question: What does Walter have?\nAnswer: Walter has a",
+    "target": "table",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a medal.",
+      "Walter": "Walter has a table.",
+      "Tony": "Tony has a box."
+    },
+    "example_line": null,
+    "item": 2
+  },
+  {
+    "format": "F1",
+    "perm": 0,
+    "perm_order": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "entity": "Tony",
+    "context": "Jane has a medal.\nWalter has a table.\nTony has a box.\nLuke has a radio.\n",
+    "query": "Question: What does Tony have?\nAnswer: Tony has a",
+    "target": "box",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a medal.",
+      "Walter": "Walter has a table.",
+      "Tony": "Tony has a box."
+    },
+    "example_line": null,
+    "item": 3
+  },
+  {
+    "format": "F1",
+    "perm": 1,
+    "perm_order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "entity": "Luke",
+    "context": "Walter has a box.\nTony has a radio.\nJane has a medal.\nLuke has a table.\n",
+    "query": "Question: What does Luke have?\nAnswer: Luke has a",
+    "target": "table",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a table.",
+      "Jane": "Jane has a medal.",
+      "Walter": "Walter has a box.",
+      "Tony": "Tony has a radio."
+    },
+    "example_line": null,
+    "item": 4
+  },
+  {
+    "format": "F1",
+    "perm": 1,
+    "perm_order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "entity": "Jane",
+    "context": "Walter has a box.\nTony has a radio.\nJane has a medal.\nLuke has a table.\n",
+    "query": "Question: What does Jane have?\nAnswer: Jane has a",
+    "target": "medal",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a table.",
+      "Jane": "Jane has a medal.",
+      "Walter": "Walter has a box.",
+      "Tony": "Tony has a radio."
+    },
+    "example_line": null,
+    "item": 5
+  },
+  {
+    "format": "F1",
+    "perm": 1,
+    "perm_order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "entity": "Walter",
+    "context": "Walter has a box.\nTony has a radio.\nJane has a medal.\nLuke has a table.\n",
+    "query": "Question: What does Walter have?\nAnswer: Walter has a",
+    "target": "box",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a table.",
+      "Jane": "Jane has a medal.",
+      "Walter": "Walter has a box.",
+      "Tony": "Tony has a radio."
+    },
+    "example_line": null,
+    "item": 6
+  },
+  {
+    "format": "F1",
+    "perm": 1,
+    "perm_order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "entity": "Tony",
+    "context": "Walter has a box.\nTony has a radio.\nJane has a medal.\nLuke has a table.\n",
+    "query": "Question: What does Tony have?\nAnswer: Tony has a",
+    "target": "radio",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a table.",
+      "Jane": "Jane has a medal.",
+      "Walter": "Walter has a box.",
+      "Tony": "Tony has a radio."
+    },
+    "example_line": null,
+    "item": 7
+  },
+  {
+    "format": "F1",
+    "perm": 2,
+    "perm_order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "entity": "Luke",
+    "context": "Jane has a table.\nWalter has a medal.\nLuke has a box.\nTony has a radio.\n",
+    "query": "Question: What does Luke have?\nAnswer: Luke has a",
+    "target": "box",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a box.",
+      "Jane": "Jane has a table.",
+      "Walter": "Walter has a medal.",
+      "Tony": "Tony has a radio."
+    },
+    "example_line": null,
+    "item": 8
+  },
+  {
+    "format": "F1",
+    "perm": 2,
+    "perm_order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "entity": "Jane",
+    "context": "Jane has a table.\nWalter has a medal.\nLuke has a box.\nTony has a radio.\n",
+    "query": "Question: What does Jane have?\nAnswer: Jane has a",
+    "target": "table",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a box.",
+      "Jane": "Jane has a table.",
+      "Walter": "Walter has a medal.",
+      "Tony": "Tony has a radio."
+    },
+    "example_line": null,
+    "item": 9
+  },
+  {
+    "format": "F1",
+    "perm": 2,
+    "perm_order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "entity": "Walter",
+    "context": "Jane has a table.\nWalter has a medal.\nLuke has a box.\nTony has a radio.\n",
+    "query": "Question: What does Walter have?\nAnswer: Walter has a",
+    "target": "medal",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a box.",
+      "Jane": "Jane has a table.",
+      "Walter": "Walter has a medal.",
+      "Tony": "Tony has a radio."
+    },
+    "example_line": null,
+    "item": 10
+  },
+  {
+    "format": "F1",
+    "perm": 2,
+    "perm_order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "entity": "Tony",
+    "context": "Jane has a table.\nWalter has a medal.\nLuke has a box.\nTony has a radio.\n",
+    "query": "Question: What does Tony have?\nAnswer: Tony has a",
+    "target": "radio",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a box.",
+      "Jane": "Jane has a table.",
+      "Walter": "Walter has a medal.",
+      "Tony": "Tony has a radio."
+    },
+    "example_line": null,
+    "item": 11
+  },
+  {
+    "format": "F1",
+    "perm": 3,
+    "perm_order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "entity": "Luke",
+    "context": "Jane has a medal.\nLuke has a box.\nWalter has a radio.\nTony has a table.\n",
+    "query": "Question: What does Luke have?\nAnswer: Luke has a",
+    "target": "box",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a box.",
+      "Jane": "Jane has a medal.",
+      "Walter": "Walter has a radio.",
+      "Tony": "Tony has a table."
+    },
+    "example_line": null,
+    "item": 12
+  },
+  {
+    "format": "F1",
+    "perm": 3,
+    "perm_order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "entity": "Jane",
+    "context": "Jane has a medal.\nLuke has a box.\nWalter has a radio.\nTony has a table.\n",
+    "query": "Question: What does Jane have?\nAnswer: Jane has a",
+    "target": "medal",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a box.",
+      "Jane": "Jane has a medal.",
+      "Walter": "Walter has a radio.",
+      "Tony": "Tony has a table."
+    },
+    "example_line": null,
+    "item": 13
+  },
+  {
+    "format": "F1",
+    "perm": 3,
+    "perm_order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "entity": "Walter",
+    "context": "Jane has a medal.\nLuke has a box.\nWalter has a radio.\nTony has a table.\n",
+    "query": "Question: What does Walter have?\nAnswer: Walter has a",
+    "target": "radio",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a box.",
+      "Jane": "Jane has a medal.",
+      "Walter": "Walter has a radio.",
+      "Tony": "Tony has a table."
+    },
+    "example_line": null,
+    "item": 14
+  },
+  {
+    "format": "F1",
+    "perm": 3,
+    "perm_order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "entity": "Tony",
+    "context": "Jane has a medal.\nLuke has a box.\nWalter has a radio.\nTony has a table.\n",
+    "query": "Question: What does Tony have?\nAnswer: Tony has a",
+    "target": "table",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a box.",
+      "Jane": "Jane has a medal.",
+      "Walter": "Walter has a radio.",
+      "Tony": "Tony has a table."
+    },
+    "example_line": null,
+    "item": 15
+  },
+  {
+    "format": "F1",
+    "perm": 4,
+    "perm_order": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "entity": "Luke",
+    "context": "Walter has a medal.\nJane has a radio.\nLuke has a box.\nTony has a table.\n",
+    "query": "Question: What does Luke have?\nAnswer: Luke has a",
+    "target": "box",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a box.",
+      "Jane": "Jane has a radio.",
+      "Walter": "Walter has a medal.",
+      "Tony": "Tony has a table."
+    },
+    "example_line": null,
+    "item": 16
+  },
+  {
+    "format": "F1",
+    "perm": 4,
+    "perm_order": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "entity": "Jane",
+    "context": "Walter has a medal.\nJane has a radio.\nLuke has a box.\nTony has a table.\n",
+    "query": "Question: What does Jane have?\nAnswer: Jane has a",
+    "target": "radio",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a box.",
+      "Jane": "Jane has a radio.",
+      "Walter": "Walter has a medal.",
+      "Tony": "Tony has a table."
+    },
+    "example_line": null,
+    "item": 17
+  },
+  {
+    "format": "F1",
+    "perm": 4,
+    "perm_order": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "entity": "Walter",
+    "context": "Walter has a medal.\nJane has a radio.\nLuke has a box.\nTony has a table.\n",
+    "query": "Question: What does Walter have?\nAnswer: Walter has a",
+    "target": "medal",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a box.",
+      "Jane": "Jane has a radio.",
+      "Walter": "Walter has a medal.",
+      "Tony": "Tony has a table."
+    },
+    "example_line": null,
+    "item": 18
+  },
+  {
+    "format": "F1",
+    "perm": 4,
+    "perm_order": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "entity": "Tony",
+    "context": "Walter has a medal.\nJane has a radio.\nLuke has a box.\nTony has a table.\n",
+    "query": "Question: What does Tony have?\nAnswer: Tony has a",
+    "target": "table",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a box.",
+      "Jane": "Jane has a radio.",
+      "Walter": "Walter has a medal.",
+      "Tony": "Tony has a table."
+    },
+    "example_line": null,
+    "item": 19
+  },
+  {
+    "format": "F1",
+    "perm": 5,
+    "perm_order": [
+      2,
+      1,
+      0,
+      3
+    ],
+    "entity": "Luke",
+    "context": "Walter has a medal.\nTony has a box.\nJane has a table.\nLuke has a radio.\n",
+    "query": "Question: What does Luke have?\nAnswer: Luke has a",
+    "target": "radio",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a table.",
+      "Walter": "Walter has a medal.",
+      "Tony": "Tony has a box."
+    },
+    "example_line": null,
+    "item": 20
+  },
+  {
+    "format": "F1",
+    "perm": 5,
+    "perm_order": [
+      2,
+      1,
+      0,
+      3
+    ],
+    "entity": "Jane",
+    "context": "Walter has a medal.\nTony has a box.\nJane has a table.\nLuke has a radio.\n",
+    "query": "Question: What does Jane have?\nAnswer: Jane has a",
+    "target": "table",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a table.",
+      "Walter": "Walter has a medal.",
+      "Tony": "Tony has a box."
+    },
+    "example_line": null,
+    "item": 21
+  },
+  {
+    "format": "F1",
+    "perm": 5,
+    "perm_order": [
+      2,
+      1,
+      0,
+      3
+    ],
+    "entity": "Walter",
+    "context": "Walter has a medal.\nTony has a box.\nJane has a table.\nLuke has a radio.\n",
+    "query": "Question: What does Walter have?\nAnswer: Walter has a",
+    "target": "medal",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a table.",
+      "Walter": "Walter has a medal.",
+      "Tony": "Tony has a box."
+    },
+    "example_line": null,
+    "item": 22
+  },
+  {
+    "format": "F1",
+    "perm": 5,
+    "perm_order": [
+      2,
+      1,
+      0,
+      3
+    ],
+    "entity": "Tony",
+    "context": "Walter has a medal.\nTony has a box.\nJane has a table.\nLuke has a radio.\n",
+    "query": "Question: What does Tony have?\nAnswer: Tony has a",
+    "target": "box",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a table.",
+      "Walter": "Walter has a medal.",
+      "Tony": "Tony has a box."
+    },
+    "example_line": null,
+    "item": 23
+  },
+  {
+    "format": "F1",
+    "perm": 6,
+    "perm_order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "entity": "Luke",
+    "context": "Luke has a medal.\nWalter has a table.\nJane has a radio.\nTony has a box.\n",
+    "query": "Question: What does Luke have?\nAnswer: Luke has a",
+    "target": "medal",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a medal.",
+      "Jane": "Jane has a radio.",
+      "Walter": "Walter has a table.",
+      "Tony": "Tony has a box."
+    },
+    "example_line": null,
+    "item": 24
+  },
+  {
+    "format": "F1",
+    "perm": 6,
+    "perm_order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "entity": "Jane",
+    "context": "Luke has a medal.\nWalter has a table.\nJane has a radio.\nTony has a box.\n",
+    "query": "Question: What does Jane have?\nAnswer: Jane has a",
+    "target": "radio",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a medal.",
+      "Jane": "Jane has a radio.",
+      "Walter": "Walter has a table.",
+      "Tony": "Tony has a box."
+    },
+    "example_line": null,
+    "item": 25
+  },
+  {
+    "format": "F1",
+    "perm": 6,
+    "perm_order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "entity": "Walter",
+    "context": "Luke has a medal.\nWalter has a table.\nJane has a radio.\nTony has a box.\n",
+    "query": "Question: What does Walter have?\nAnswer: Walter has a",
+    "target": "table",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a medal.",
+      "Jane": "Jane has a radio.",
+      "Walter": "Walter has a table.",
+      "Tony": "Tony has a box."
+    },
+    "example_line": null,
+    "item": 26
+  },
+  {
+    "format": "F1",
+    "perm": 6,
+    "perm_order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "entity": "Tony",
+    "context": "Luke has a medal.\nWalter has a table.\nJane has a radio.\nTony has a box.\n",
+    "query": "Question: What does Tony have?\nAnswer: Tony has a",
+    "target": "box",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a medal.",
+      "Jane": "Jane has a radio.",
+      "Walter": "Walter has a table.",
+      "Tony": "Tony has a box."
+    },
+    "example_line": null,
+    "item": 27
+  },
+  {
+    "format": "F1",
+    "perm": 7,
+    "perm_order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "entity": "Luke",
+    "context": "Walter has a medal.\nTony has a table.\nJane has a box.\nLuke has a radio.\n",
+    "query": "Question: What does Luke have?\nAnswer: Luke has a",
+    "target": "radio",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a box.",
+      "Walter": "Walter has a medal.",
+      "Tony": "Tony has a table."
+    },
+    "example_line": null,
+    "item": 28
+  },
+  {
+    "format": "F1",
+    "perm": 7,
+    "perm_order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "entity": "Jane",
+    "context": "Walter has a medal.\nTony has a table.\nJane has a box.\nLuke has a radio.\n",
+    "query": "Question: What does Jane have?\nAnswer: Jane has a",
+    "target": "box",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a box.",
+      "Walter": "Walter has a medal.",
+      "Tony": "Tony has a table."
+    },
+    "example_line": null,
+    "item": 29
+  },
+  {
+    "format": "F1",
+    "perm": 7,
+    "perm_order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "entity": "Walter",
+    "context": "Walter has a medal.\nTony has a table.\nJane has a box.\nLuke has a radio.\n",
+    "query": "Question: What does Walter have?\nAnswer: Walter has a",
+    "target": "medal",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a box.",
+      "Walter": "Walter has a medal.",
+      "Tony": "Tony has a table."
+    },
+    "example_line": null,
+    "item": 30
+  },
+  {
+    "format": "F1",
+    "perm": 7,
+    "perm_order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "entity": "Tony",
+    "context": "Walter has a medal.\nTony has a table.\nJane has a box.\nLuke has a radio.\n",
+    "query": "Question: What does Tony have?\nAnswer: Tony has a",
+    "target": "table",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a box.",
+      "Walter": "Walter has a medal.",
+      "Tony": "Tony has a table."
+    },
+    "example_line": null,
+    "item": 31
+  },
+  {
+    "format": "F1",
+    "perm": 8,
+    "perm_order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "entity": "Luke",
+    "context": "Tony has a radio.\nWalter has a table.\nJane has a medal.\nLuke has a box.\n",
+    "query": "Question: What does Luke have?\nAnswer: Luke has a",
+    "target": "box",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a box.",
+      "Jane": "Jane has a medal.",
+      "Walter": "Walter has a table.",
+      "Tony": "Tony has a radio."
+    },
+    "example_line": null,
+    "item": 32
+  },
+  {
+    "format": "F1",
+    "perm": 8,
+    "perm_order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "entity": "Jane",
+    "context": "Tony has a radio.\nWalter has a table.\nJane has a medal.\nLuke has a box.\n",
+    "query": "Question: What does Jane have?\nAnswer: Jane has a",
+    "target": "medal",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a box.",
+      "Jane": "Jane has a medal.",
+      "Walter": "Walter has a table.",
+      "Tony": "Tony has a radio."
+    },
+    "example_line": null,
+    "item": 33
+  },
+  {
+    "format": "F1",
+    "perm": 8,
+    "perm_order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "entity": "Walter",
+    "context": "Tony has a radio.\nWalter has a table.\nJane has a medal.\nLuke has a box.\n",
+    "query": "Question: What does Walter have?\nAnswer: Walter has a",
+    "target": "table",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a box.",
+      "Jane": "Jane has a medal.",
+      "Walter": "Walter has a table.",
+      "Tony": "Tony has a radio."
+    },
+    "example_line": null,
+    "item": 34
+  },
+  {
+    "format": "F1",
+    "perm": 8,
+    "perm_order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "entity": "Tony",
+    "context": "Tony has a radio.\nWalter has a table.\nJane has a medal.\nLuke has a box.\n",
+    "query": "Question: What does Tony have?\nAnswer: Tony has a",
+    "target": "radio",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a box.",
+      "Jane": "Jane has a medal.",
+      "Walter": "Walter has a table.",
+      "Tony": "Tony has a radio."
+    },
+    "example_line": null,
+    "item": 35
+  },
+  {
+    "format": "F1",
+    "perm": 9,
+    "perm_order": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "entity": "Luke",
+    "context": "Walter has a table.\nLuke has a radio.\nJane has a box.\nTony has a medal.\n",
+    "query": "Question: What does Luke have?\nAnswer: Luke has a",
+    "target": "radio",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a box.",
+      "Walter": "Walter has a table.",
+      "Tony": "Tony has a medal."
+    },
+    "example_line": null,
+    "item": 36
+  },
+  {
+    "format": "F1",
+    "perm": 9,
+    "perm_order": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "entity": "Jane",
+    "context": "Walter has a table.\nLuke has a radio.\nJane has a box.\nTony has a medal.\n",
+    "query": "Question: What does Jane have?\nAnswer: Jane has a",
+    "target": "box",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a box.",
+      "Walter": "Walter has a table.",
+      "Tony": "Tony has a medal."
+    },
+    "example_line": null,
+    "item": 37
+  },
+  {
+    "format": "F1",
+    "perm": 9,
+    "perm_order": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "entity": "Walter",
+    "context": "Walter has a table.\nLuke has a radio.\nJane has a box.\nTony has a medal.\n",
+    "query": "Question: What does Walter have?\nAnswer: Walter has a",
+    "target": "table",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a box.",
+      "Walter": "Walter has a table.",
+      "Tony": "Tony has a medal."
+    },
+    "example_line": null,
+    "item": 38
+  },
+  {
+    "format": "F1",
+    "perm": 9,
+    "perm_order": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "entity": "Tony",
+    "context": "Walter has a table.\nLuke has a radio.\nJane has a box.\nTony has a medal.\n",
+    "query": "Question: What does Tony have?\nAnswer: Tony has a",
+    "target": "medal",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a box.",
+      "Walter": "Walter has a table.",
+      "Tony": "Tony has a medal."
+    },
+    "example_line": null,
+    "item": 39
+  },
+  {
+    "format": "F1",
+    "perm": 10,
+    "perm_order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "entity": "Luke",
+    "context": "Jane has a medal.\nLuke has a radio.\nTony has a table.\nWalter has a box.\n",
+    "query": "Question: What does Luke have?\nAnswer: Luke has a",
+    "target": "radio",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a medal.",
+      "Walter": "Walter has a box.",
+      "Tony": "Tony has a table."
+    },
+    "example_line": null,
+    "item": 40
+  },
+  {
+    "format": "F1",
+    "perm": 10,
+    "perm_order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "entity": "Jane",
+    "context": "Jane has a medal.\nLuke has a radio.\nTony has a table.\nWalter has a box.\n",
+    "query": "Question: What does Jane have?\nAnswer: Jane has a",
+    "target": "medal",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a medal.",
+      "Walter": "Walter has a box.",
+      "Tony": "Tony has a table."
+    },
+    "example_line": null,
+    "item": 41
+  },
+  {
+    "format": "F1",
+    "perm": 10,
+    "perm_order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "entity": "Walter",
+    "context": "Jane has a medal.\nLuke has a radio.\nTony has a table.\nWalter has a box.\n",
+    "query": "Question: What does Walter have?\nAnswer: Walter has a",
+    "target": "box",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a medal.",
+      "Walter": "Walter has a box.",
+      "Tony": "Tony has a table."
+    },
+    "example_line": null,
+    "item": 42
+  },
+  {
+    "format": "F1",
+    "perm": 10,
+    "perm_order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "entity": "Tony",
+    "context": "Jane has a medal.\nLuke has a radio.\nTony has a table.\nWalter has a box.\n",
+    "query": "Question: What does Tony have?\nAnswer: Tony has a",
+    "target": "table",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a medal.",
+      "Walter": "Walter has a box.",
+      "Tony": "Tony has a table."
+    },
+    "example_line": null,
+    "item": 43
+  },
+  {
+    "format": "F1",
+    "perm": 11,
+    "perm_order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "entity": "Luke",
+    "context": "Jane has a table.\nLuke has a radio.\nTony has a medal.\nWalter has a box.\n",
+    "query": "Question: What does Luke have?\nAnswer: Luke has a",
+    "target": "radio",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a table.",
+      "Walter": "Walter has a box.",
+      "Tony": "Tony has a medal."
+    },
+    "example_line": null,
+    "item": 44
+  },
+  {
+    "format": "F1",
+    "perm": 11,
+    "perm_order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "entity": "Jane",
+    "context": "Jane has a table.\nLuke has a radio.\nTony has a medal.\nWalter has a box.\n",
+    "query": "Question: What does Jane have?\nAnswer: Jane has a",
+    "target": "table",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a table.",
+      "Walter": "Walter has a box.",
+      "Tony": "Tony has a medal."
+    },
+    "example_line": null,
+    "item": 45
+  },
+  {
+    "format": "F1",
+    "perm": 11,
+    "perm_order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "entity": "Walter",
+    "context": "Jane has a table.\nLuke has a radio.\nTony has a medal.\nWalter has a box.\n",
+    "query": "Question: What does Walter have?\nAnswer: Walter has a",
+    "target": "box",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a table.",
+      "Walter": "Walter has a box.",
+      "Tony": "Tony has a medal."
+    },
+    "example_line": null,
+    "item": 46
+  },
+  {
+    "format": "F1",
+    "perm": 11,
+    "perm_order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "entity": "Tony",
+    "context": "Jane has a table.\nLuke has a radio.\nTony has a medal.\nWalter has a box.\n",
+    "query": "Question: What does Tony have?\nAnswer: Tony has a",
+    "target": "medal",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a table.",
+      "Walter": "Walter has a box.",
+      "Tony": "Tony has a medal."
+    },
+    "example_line": null,
+    "item": 47
+  },
+  {
+    "format": "F2",
+    "perm": 0,
+    "perm_order": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "entity": "Luke",
+    "context": "Ian has a pan.\nTony has a box.\nWalter has a table.\nJane has a medal.\nLuke has a radio.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Luke have?\nAnswer: Luke has a",
+    "target": "radio",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a medal.",
+      "Walter": "Walter has a table.",
+      "Tony": "Tony has a box."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 48
+  },
+  {
+    "format": "F2",
+    "perm": 0,
+    "perm_order": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "entity": "Jane",
+    "context": "Ian has a pan.\nTony has a box.\nWalter has a table.\nJane has a medal.\nLuke has a radio.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Jane have?\nAnswer: Jane has a",
+    "target": "medal",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a medal.",
+      "Walter": "Walter has a table.",
+      "Tony": "Tony has a box."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 49
+  },
+  {
+    "format": "F2",
+    "perm": 0,
+    "perm_order": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "entity": "Walter",
+    "context": "Ian has a pan.\nTony has a box.\nWalter has a table.\nJane has a medal.\nLuke has a radio.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Walter have?\nAnswer: Walter has a",
+    "target": "table",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a medal.",
+      "Walter": "Walter has a table.",
+      "Tony": "Tony has a box."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 50
+  },
+  {
+    "format": "F2",
+    "perm": 0,
+    "perm_order": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "entity": "Tony",
+    "context": "Ian has a pan.\nTony has a box.\nWalter has a table.\nJane has a medal.\nLuke has a radio.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Tony have?\nAnswer: Tony has a",
+    "target": "box",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a medal.",
+      "Walter": "Walter has a table.",
+      "Tony": "Tony has a box."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 51
+  },
+  {
+    "format": "F2",
+    "perm": 1,
+    "perm_order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "entity": "Luke",
+    "context": "Tony has a radio.\nJane has a medal.\nIan has a pan.\nWalter has a box.\nLuke has a table.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Luke have?\nAnswer: Luke has a",
+    "target": "table",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a table.",
+      "Jane": "Jane has a medal.",
+      "Walter": "Walter has a box.",
+      "Tony": "Tony has a radio."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 52
+  },
+  {
+    "format": "F2",
+    "perm": 1,
+    "perm_order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "entity": "Jane",
+    "context": "Tony has a radio.\nJane has a medal.\nIan has a pan.\nWalter has a box.\nLuke has a table.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Jane have?\nAnswer: Jane has a",
+    "target": "medal",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a table.",
+      "Jane": "Jane has a medal.",
+      "Walter": "Walter has a box.",
+      "Tony": "Tony has a radio."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 53
+  },
+  {
+    "format": "F2",
+    "perm": 1,
+    "perm_order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "entity": "Walter",
+    "context": "Tony has a radio.\nJane has a medal.\nIan has a pan.\nWalter has a box.\nLuke has a table.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Walter have?\nAnswer: Walter has a",
+    "target": "box",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a table.",
+      "Jane": "Jane has a medal.",
+      "Walter": "Walter has a box.",
+      "Tony": "Tony has a radio."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 54
+  },
+  {
+    "format": "F2",
+    "perm": 1,
+    "perm_order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "entity": "Tony",
+    "context": "Tony has a radio.\nJane has a medal.\nIan has a pan.\nWalter has a box.\nLuke has a table.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Tony have?\nAnswer: Tony has a",
+    "target": "radio",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a table.",
+      "Jane": "Jane has a medal.",
+      "Walter": "Walter has a box.",
+      "Tony": "Tony has a radio."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 55
+  },
+  {
+    "format": "F2",
+    "perm": 2,
+    "perm_order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "entity": "Luke",
+    "context": "Walter has a medal.\nIan has a pan.\nJane has a table.\nTony has a radio.\nLuke has a box.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Luke have?\nAnswer: Luke has a",
+    "target": "box",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a box.",
+      "Jane": "Jane has a table.",
+      "Walter": "Walter has a medal.",
+      "Tony": "Tony has a radio."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 56
+  },
+  {
+    "format": "F2",
+    "perm": 2,
+    "perm_order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "entity": "Jane",
+    "context": "Walter has a medal.\nIan has a pan.\nJane has a table.\nTony has a radio.\nLuke has a box.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Jane have?\nAnswer: Jane has a",
+    "target": "table",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a box.",
+      "Jane": "Jane has a table.",
+      "Walter": "Walter has a medal.",
+      "Tony": "Tony has a radio."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 57
+  },
+  {
+    "format": "F2",
+    "perm": 2,
+    "perm_order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "entity": "Walter",
+    "context": "Walter has a medal.\nIan has a pan.\nJane has a table.\nTony has a radio.\nLuke has a box.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Walter have?\nAnswer: Walter has a",
+    "target": "medal",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a box.",
+      "Jane": "Jane has a table.",
+      "Walter": "Walter has a medal.",
+      "Tony": "Tony has a radio."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 58
+  },
+  {
+    "format": "F2",
+    "perm": 2,
+    "perm_order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "entity": "Tony",
+    "context": "Walter has a medal.\nIan has a pan.\nJane has a table.\nTony has a radio.\nLuke has a box.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Tony have?\nAnswer: Tony has a",
+    "target": "radio",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a box.",
+      "Jane": "Jane has a table.",
+      "Walter": "Walter has a medal.",
+      "Tony": "Tony has a radio."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 59
+  },
+  {
+    "format": "F2",
+    "perm": 3,
+    "perm_order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "entity": "Luke",
+    "context": "Walter has a radio.\nJane has a medal.\nLuke has a box.\nIan has a pan.\nTony has a table.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Luke have?\nAnswer: Luke has a",
+    "target": "box",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a box.",
+      "Jane": "Jane has a medal.",
+      "Walter": "Walter has a radio.",
+      "Tony": "Tony has a table."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 60
+  },
+  {
+    "format": "F2",
+    "perm": 3,
+    "perm_order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "entity": "Jane",
+    "context": "Walter has a radio.\nJane has a medal.\nLuke has a box.\nIan has a pan.\nTony has a table.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Jane have?\nAnswer: Jane has a",
+    "target": "medal",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a box.",
+      "Jane": "Jane has a medal.",
+      "Walter": "Walter has a radio.",
+      "Tony": "Tony has a table."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 61
+  },
+  {
+    "format": "F2",
+    "perm": 3,
+    "perm_order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "entity": "Walter",
+    "context": "Walter has a radio.\nJane has a medal.\nLuke has a box.\nIan has a pan.\nTony has a table.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Walter have?\nAnswer: Walter has a",
+    "target": "radio",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a box.",
+      "Jane": "Jane has a medal.",
+      "Walter": "Walter has a radio.",
+      "Tony": "Tony has a table."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 62
+  },
+  {
+    "format": "F2",
+    "perm": 3,
+    "perm_order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "entity": "Tony",
+    "context": "Walter has a radio.\nJane has a medal.\nLuke has a box.\nIan has a pan.\nTony has a table.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Tony have?\nAnswer: Tony has a",
+    "target": "table",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a box.",
+      "Jane": "Jane has a medal.",
+      "Walter": "Walter has a radio.",
+      "Tony": "Tony has a table."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 63
+  },
+  {
+    "format": "F2",
+    "perm": 4,
+    "perm_order": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "entity": "Luke",
+    "context": "Luke has a box.\nJane has a radio.\nIan has a pan.\nWalter has a medal.\nTony has a table.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Luke have?\nAnswer: Luke has a",
+    "target": "box",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a box.",
+      "Jane": "Jane has a radio.",
+      "Walter": "Walter has a medal.",
+      "Tony": "Tony has a table."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 64
+  },
+  {
+    "format": "F2",
+    "perm": 4,
+    "perm_order": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "entity": "Jane",
+    "context": "Luke has a box.\nJane has a radio.\nIan has a pan.\nWalter has a medal.\nTony has a table.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Jane have?\nAnswer: Jane has a",
+    "target": "radio",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a box.",
+      "Jane": "Jane has a radio.",
+      "Walter": "Walter has a medal.",
+      "Tony": "Tony has a table."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 65
+  },
+  {
+    "format": "F2",
+    "perm": 4,
+    "perm_order": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "entity": "Walter",
+    "context": "Luke has a box.\nJane has a radio.\nIan has a pan.\nWalter has a medal.\nTony has a table.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Walter have?\nAnswer: Walter has a",
+    "target": "medal",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a box.",
+      "Jane": "Jane has a radio.",
+      "Walter": "Walter has a medal.",
+      "Tony": "Tony has a table."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 66
+  },
+  {
+    "format": "F2",
+    "perm": 4,
+    "perm_order": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "entity": "Tony",
+    "context": "Luke has a box.\nJane has a radio.\nIan has a pan.\nWalter has a medal.\nTony has a table.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Tony have?\nAnswer: Tony has a",
+    "target": "table",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a box.",
+      "Jane": "Jane has a radio.",
+      "Walter": "Walter has a medal.",
+      "Tony": "Tony has a table."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 67
+  },
+  {
+    "format": "F2",
+    "perm": 5,
+    "perm_order": [
+      2,
+      1,
+      0,
+      3
+    ],
+    "entity": "Luke",
+    "context": "Tony has a box.\nWalter has a medal.\nJane has a table.\nIan has a pan.\nLuke has a radio.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Luke have?\nAnswer: Luke has a",
+    "target": "radio",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a table.",
+      "Walter": "Walter has a medal.",
+      "Tony": "Tony has a box."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 68
+  },
+  {
+    "format": "F2",
+    "perm": 5,
+    "perm_order": [
+      2,
+      1,
+      0,
+      3
+    ],
+    "entity": "Jane",
+    "context": "Tony has a box.\nWalter has a medal.\nJane has a table.\nIan has a pan.\nLuke has a radio.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Jane have?\nAnswer: Jane has a",
+    "target": "table",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a table.",
+      "Walter": "Walter has a medal.",
+      "Tony": "Tony has a box."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 69
+  },
+  {
+    "format": "F2",
+    "perm": 5,
+    "perm_order": [
+      2,
+      1,
+      0,
+      3
+    ],
+    "entity": "Walter",
+    "context": "Tony has a box.\nWalter has a medal.\nJane has a table.\nIan has a pan.\nLuke has a radio.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Walter have?\nAnswer: Walter has a",
+    "target": "medal",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a table.",
+      "Walter": "Walter has a medal.",
+      "Tony": "Tony has a box."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 70
+  },
+  {
+    "format": "F2",
+    "perm": 5,
+    "perm_order": [
+      2,
+      1,
+      0,
+      3
+    ],
+    "entity": "Tony",
+    "context": "Tony has a box.\nWalter has a medal.\nJane has a table.\nIan has a pan.\nLuke has a radio.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Tony have?\nAnswer: Tony has a",
+    "target": "box",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a table.",
+      "Walter": "Walter has a medal.",
+      "Tony": "Tony has a box."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 71
+  },
+  {
+    "format": "F2",
+    "perm": 6,
+    "perm_order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "entity": "Luke",
+    "context": "Ian has a pan.\nJane has a radio.\nLuke has a medal.\nWalter has a table.\nTony has a box.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Luke have?\nAnswer: Luke has a",
+    "target": "medal",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a medal.",
+      "Jane": "Jane has a radio.",
+      "Walter": "Walter has a table.",
+      "Tony": "Tony has a box."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 72
+  },
+  {
+    "format": "F2",
+    "perm": 6,
+    "perm_order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "entity": "Jane",
+    "context": "Ian has a pan.\nJane has a radio.\nLuke has a medal.\nWalter has a table.\nTony has a box.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Jane have?\nAnswer: Jane has a",
+    "target": "radio",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a medal.",
+      "Jane": "Jane has a radio.",
+      "Walter": "Walter has a table.",
+      "Tony": "Tony has a box."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 73
+  },
+  {
+    "format": "F2",
+    "perm": 6,
+    "perm_order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "entity": "Walter",
+    "context": "Ian has a pan.\nJane has a radio.\nLuke has a medal.\nWalter has a table.\nTony has a box.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Walter have?\nAnswer: Walter has a",
+    "target": "table",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a medal.",
+      "Jane": "Jane has a radio.",
+      "Walter": "Walter has a table.",
+      "Tony": "Tony has a box."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 74
+  },
+  {
+    "format": "F2",
+    "perm": 6,
+    "perm_order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "entity": "Tony",
+    "context": "Ian has a pan.\nJane has a radio.\nLuke has a medal.\nWalter has a table.\nTony has a box.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Tony have?\nAnswer: Tony has a",
+    "target": "box",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a medal.",
+      "Jane": "Jane has a radio.",
+      "Walter": "Walter has a table.",
+      "Tony": "Tony has a box."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 75
+  },
+  {
+    "format": "F2",
+    "perm": 7,
+    "perm_order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "entity": "Luke",
+    "context": "Ian has a pan.\nTony has a table.\nJane has a box.\nLuke has a radio.\nWalter has a medal.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Luke have?\nAnswer: Luke has a",
+    "target": "radio",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a box.",
+      "Walter": "Walter has a medal.",
+      "Tony": "Tony has a table."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 76
+  },
+  {
+    "format": "F2",
+    "perm": 7,
+    "perm_order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "entity": "Jane",
+    "context": "Ian has a pan.\nTony has a table.\nJane has a box.\nLuke has a radio.\nWalter has a medal.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Jane have?\nAnswer: Jane has a",
+    "target": "box",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a box.",
+      "Walter": "Walter has a medal.",
+      "Tony": "Tony has a table."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 77
+  },
+  {
+    "format": "F2",
+    "perm": 7,
+    "perm_order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "entity": "Walter",
+    "context": "Ian has a pan.\nTony has a table.\nJane has a box.\nLuke has a radio.\nWalter has a medal.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Walter have?\nAnswer: Walter has a",
+    "target": "medal",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a box.",
+      "Walter": "Walter has a medal.",
+      "Tony": "Tony has a table."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 78
+  },
+  {
+    "format": "F2",
+    "perm": 7,
+    "perm_order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "entity": "Tony",
+    "context": "Ian has a pan.\nTony has a table.\nJane has a box.\nLuke has a radio.\nWalter has a medal.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Tony have?\nAnswer: Tony has a",
+    "target": "table",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a box.",
+      "Walter": "Walter has a medal.",
+      "Tony": "Tony has a table."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 79
+  },
+  {
+    "format": "F2",
+    "perm": 8,
+    "perm_order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "entity": "Luke",
+    "context": "Luke has a box.\nJane has a medal.\nIan has a pan.\nTony has a radio.\nWalter has a table.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Luke have?\nAnswer: Luke has a",
+    "target": "box",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a box.",
+      "Jane": "Jane has a medal.",
+      "Walter": "Walter has a table.",
+      "Tony": "Tony has a radio."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 80
+  },
+  {
+    "format": "F2",
+    "perm": 8,
+    "perm_order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "entity": "Jane",
+    "context": "Luke has a box.\nJane has a medal.\nIan has a pan.\nTony has a radio.\nWalter has a table.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Jane have?\nAnswer: Jane has a",
+    "target": "medal",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a box.",
+      "Jane": "Jane has a medal.",
+      "Walter": "Walter has a table.",
+      "Tony": "Tony has a radio."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 81
+  },
+  {
+    "format": "F2",
+    "perm": 8,
+    "perm_order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "entity": "Walter",
+    "context": "Luke has a box.\nJane has a medal.\nIan has a pan.\nTony has a radio.\nWalter has a table.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Walter have?\nAnswer: Walter has a",
+    "target": "table",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a box.",
+      "Jane": "Jane has a medal.",
+      "Walter": "Walter has a table.",
+      "Tony": "Tony has a radio."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 82
+  },
+  {
+    "format": "F2",
+    "perm": 8,
+    "perm_order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "entity": "Tony",
+    "context": "Luke has a box.\nJane has a medal.\nIan has a pan.\nTony has a radio.\nWalter has a table.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Tony have?\nAnswer: Tony has a",
+    "target": "radio",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a box.",
+      "Jane": "Jane has a medal.",
+      "Walter": "Walter has a table.",
+      "Tony": "Tony has a radio."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 83
+  },
+  {
+    "format": "F2",
+    "perm": 9,
+    "perm_order": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "entity": "Luke",
+    "context": "Ian has a pan.\nLuke has a radio.\nJane has a box.\nTony has a medal.\nWalter has a table.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Luke have?\nAnswer: Luke has a",
+    "target": "radio",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a box.",
+      "Walter": "Walter has a table.",
+      "Tony": "Tony has a medal."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 84
+  },
+  {
+    "format": "F2",
+    "perm": 9,
+    "perm_order": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "entity": "Jane",
+    "context": "Ian has a pan.\nLuke has a radio.\nJane has a box.\nTony has a medal.\nWalter has a table.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Jane have?\nAnswer: Jane has a",
+    "target": "box",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a box.",
+      "Walter": "Walter has a table.",
+      "Tony": "Tony has a medal."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 85
+  },
+  {
+    "format": "F2",
+    "perm": 9,
+    "perm_order": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "entity": "Walter",
+    "context": "Ian has a pan.\nLuke has a radio.\nJane has a box.\nTony has a medal.\nWalter has a table.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Walter have?\nAnswer: Walter has a",
+    "target": "table",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a box.",
+      "Walter": "Walter has a table.",
+      "Tony": "Tony has a medal."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 86
+  },
+  {
+    "format": "F2",
+    "perm": 9,
+    "perm_order": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "entity": "Tony",
+    "context": "Ian has a pan.\nLuke has a radio.\nJane has a box.\nTony has a medal.\nWalter has a table.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Tony have?\nAnswer: Tony has a",
+    "target": "medal",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a box.",
+      "Walter": "Walter has a table.",
+      "Tony": "Tony has a medal."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 87
+  },
+  {
+    "format": "F2",
+    "perm": 10,
+    "perm_order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "entity": "Luke",
+    "context": "Ian has a pan.\nJane has a medal.\nTony has a table.\nLuke has a radio.\nWalter has a box.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Luke have?\nAnswer: Luke has a",
+    "target": "radio",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a medal.",
+      "Walter": "Walter has a box.",
+      "Tony": "Tony has a table."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 88
+  },
+  {
+    "format": "F2",
+    "perm": 10,
+    "perm_order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "entity": "Jane",
+    "context": "Ian has a pan.\nJane has a medal.\nTony has a table.\nLuke has a radio.\nWalter has a box.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Jane have?\nAnswer: Jane has a",
+    "target": "medal",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a medal.",
+      "Walter": "Walter has a box.",
+      "Tony": "Tony has a table."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 89
+  },
+  {
+    "format": "F2",
+    "perm": 10,
+    "perm_order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "entity": "Walter",
+    "context": "Ian has a pan.\nJane has a medal.\nTony has a table.\nLuke has a radio.\nWalter has a box.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Walter have?\nAnswer: Walter has a",
+    "target": "box",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a medal.",
+      "Walter": "Walter has a box.",
+      "Tony": "Tony has a table."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 90
+  },
+  {
+    "format": "F2",
+    "perm": 10,
+    "perm_order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "entity": "Tony",
+    "context": "Ian has a pan.\nJane has a medal.\nTony has a table.\nLuke has a radio.\nWalter has a box.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Tony have?\nAnswer: Tony has a",
+    "target": "table",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a medal.",
+      "Walter": "Walter has a box.",
+      "Tony": "Tony has a table."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 91
+  },
+  {
+    "format": "F2",
+    "perm": 11,
+    "perm_order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "entity": "Luke",
+    "context": "Luke has a radio.\nWalter has a box.\nTony has a medal.\nIan has a pan.\nJane has a table.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Luke have?\nAnswer: Luke has a",
+    "target": "radio",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a table.",
+      "Walter": "Walter has a box.",
+      "Tony": "Tony has a medal."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 92
+  },
+  {
+    "format": "F2",
+    "perm": 11,
+    "perm_order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "entity": "Jane",
+    "context": "Luke has a radio.\nWalter has a box.\nTony has a medal.\nIan has a pan.\nJane has a table.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Jane have?\nAnswer: Jane has a",
+    "target": "table",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a table.",
+      "Walter": "Walter has a box.",
+      "Tony": "Tony has a medal."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 93
+  },
+  {
+    "format": "F2",
+    "perm": 11,
+    "perm_order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "entity": "Walter",
+    "context": "Luke has a radio.\nWalter has a box.\nTony has a medal.\nIan has a pan.\nJane has a table.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Walter have?\nAnswer: Walter has a",
+    "target": "box",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a table.",
+      "Walter": "Walter has a box.",
+      "Tony": "Tony has a medal."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 94
+  },
+  {
+    "format": "F2",
+    "perm": 11,
+    "perm_order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "entity": "Tony",
+    "context": "Luke has a radio.\nWalter has a box.\nTony has a medal.\nIan has a pan.\nJane has a table.\n",
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Tony have?\nAnswer: Tony has a",
+    "target": "medal",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_lines": {
+      "Luke": "Luke has a radio.",
+      "Jane": "Jane has a table.",
+      "Walter": "Walter has a box.",
+      "Tony": "Tony has a medal."
+    },
+    "example_line": "Ian has a pan.",
+    "item": 95
+  }
+]

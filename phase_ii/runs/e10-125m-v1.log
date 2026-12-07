@@ -1,0 +1,13 @@
+You are using the default legacy behaviour of the <class 'transformers.models.llama.tokenization_llama_fast.LlamaTokenizerFast'>. This is expected, and simply means that the `legacy` (previous) behavior will be used so nothing changes for you. If you want to use the new behaviour, set `legacy=False`. This should only be set if you understand what it means, and thoroughly read the reason why this was added as explained in https://github.com/huggingface/transformers/pull/24565
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Volumes/StellarData/Project MIKU/project_miku/phase_ii/scripts/run.py", line 270, in <module>
+    main()
+  File "/Volumes/StellarData/Project MIKU/project_miku/phase_ii/scripts/run.py", line 252, in main
+    result = mechanisms(pilot, run, dataset)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Volumes/StellarData/Project MIKU/project_miku/phase_ii/scripts/mechanisms.py", line 182, in mechanisms
+    all_hits=[m["correct"] for m in measurements if m["correct"] is not None]
+                                                    ~^^^^^^^^^^^
+KeyError: 'correct'

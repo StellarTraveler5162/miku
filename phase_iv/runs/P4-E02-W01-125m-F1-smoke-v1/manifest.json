@@ -1,0 +1,40 @@
+{
+  "experiment": "P4-E02-W01",
+  "split": "dev",
+  "model": "125m",
+  "format": "F1",
+  "perms": 2,
+  "formal": false,
+  "status": "complete",
+  "fast_state_on_disk": false,
+  "confirmation_accessed": false,
+  "design_sha256": "1d9e2c120cb4513e8390c7ceb944232ffce8426c26987d882541502368ae48e5",
+  "vocab_sha256": "7a2b63b7c8a22742b361b75ed9c9cc55194d5ad82583335c8cd93ffdaa50f0b4",
+  "unrelated_sha256": "e104c5c27c41c49460308b14de7fdefbcf51fb39d5e1631cd54a1f1db94c4543",
+  "controls_sha256": "2faa4a59bc2144ddfcb92282f158bf3e23d79cdeca3ca005152cabbee537352e",
+  "runner_sha256": "e187ba46147b603409cafe66247ea91139e78702cc32624c003204352c7fb237",
+  "runtime_sha256": "714762d9b97e988cfdb5afd3746099ad05010a32930971a88c0e5f62e4fb93d5",
+  "adapter_sha256": "1a4e4e0ae6977557cd674425835ffd19ae2897c9d4a9a6c5763eb874f274f430",
+  "environment": {
+    "torch": "2.15.0",
+    "device": "cpu",
+    "gpu": null,
+    "gpuhub_job": null,
+    "python": "3.12.16"
+  },
+  "started_utc": "2026-11-30T15:29:38.150215+00:00",
+  "identity": {
+    "checkpoint": "weights/ttt-linear-125m/model.safetensors",
+    "checkpoint_sha256": "af11a06728522b1cad3130549e7e2408423e6b92a2c3b0be63a5e7732e5472ba",
+    "ttt_source_sha256": "5386ca299328e0d6ffe7b783b09a462023b02b9a0906cba01d83f482ed5b7484"
+  },
+  "hashes_start": {
+    "slow": "af456de282d1e84619196bb04afbc1013df17d2dcbcc1d53565ebeb42e740fc2",
+    "initial_fast": "78a5c206ca48fc39ad3d3c5a598fc5592061f9d3581242bd3a3cf64fcec6ccb8"
+  },
+  "hashes_end": {
+    "slow": "af456de282d1e84619196bb04afbc1013df17d2dcbcc1d53565ebeb42e740fc2",
+    "initial_fast": "78a5c206ca48fc39ad3d3c5a598fc5592061f9d3581242bd3a3cf64fcec6ccb8"
+  },
+  "elapsed_seconds": 61.01502029201947
+}

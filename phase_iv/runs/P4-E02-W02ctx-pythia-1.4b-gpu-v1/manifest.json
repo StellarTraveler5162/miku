@@ -1,0 +1,29 @@
+{
+  "experiment": "P4-E02-W02 addendum ctx_other",
+  "model": "pythia-1.4b",
+  "split": "dev",
+  "status": "complete",
+  "write_allowed": false,
+  "confirmation_accessed": false,
+  "design_sha256": "aa4ec3ee8ca4a24d7e95065ad9906fb8e25bc288636112cfe54d1d866cf12930",
+  "runner_sha256": "e1df4120c8189000435f42f4105d6070ab18a87342983426bcf48a877f0c2efe",
+  "environment": {
+    "torch": "2.8.0+cu128",
+    "device": "cuda",
+    "gpu": "NVIDIA RTX A6000",
+    "gpuhub_job": "1210",
+    "python": "3.11.13"
+  },
+  "started_utc": "2026-12-01T02:51:12.971603+00:00",
+  "identity": {
+    "checkpoint": "weights/pythia-1.4b/model.safetensors",
+    "checkpoint_sha256": "ad4388632e922d0c58c23cb315292d516deb70af0573f9c1543ce84158bff59c"
+  },
+  "hashes_start": {
+    "slow": "2c028772c93059e0f19ae329a1e2e89703b51422fd2be8a85df265f71f771b7a"
+  },
+  "hashes_end": {
+    "slow": "2c028772c93059e0f19ae329a1e2e89703b51422fd2be8a85df265f71f771b7a"
+  },
+  "elapsed_seconds": 27.115920478943735
+}

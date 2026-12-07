@@ -1,0 +1,17 @@
+{
+  "url": "https://github.com/Lumilogoz/gradient-memory-research",
+  "head": "2437658c11cc93ef6527ea7806df4a99d1154e55",
+  "history_commits": 47,
+  "remote_refs": [
+    "2437658c11cc93ef6527ea7806df4a99d1154e55\tHEAD",
+    "2437658c11cc93ef6527ea7806df4a99d1154e55\trefs/heads/main"
+  ],
+  "checkpoint_extension_matches": [
+    "e575b6981a81de003e9f04408a6fbb845cc7f5ed experiments/imdb/word2vec/source_range_0_4927.bin"
+  ],
+  "lfs_commits": [],
+  "ttt_b_commits": [],
+  "releases": [],
+  "actions_artifacts": 0,
+  "historical_checkpoint_location": "GPU host noted in papers/experimental_results.tex"
+}

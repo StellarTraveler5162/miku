@@ -1,0 +1,7 @@
+{"utc": "2026-12-06T18:37:57.603163+00:00", "event": "start", "split": "pilot", "resume": false, "expected": 5, "excluded_pending": []}
+{"utc": "2026-12-06T18:42:06.039602+00:00", "event": "item_complete", "id": "WB-PILOT-JPN", "index": 1, "total": 5, "seconds": 243.201}
+{"utc": "2026-12-06T18:46:00.537401+00:00", "event": "item_complete", "id": "WB-PILOT-BRA", "index": 2, "total": 5, "seconds": 234.487}
+{"utc": "2026-12-06T18:49:55.072952+00:00", "event": "item_complete", "id": "WB-PILOT-IND", "index": 3, "total": 5, "seconds": 234.533}
+{"utc": "2026-12-06T18:54:04.004684+00:00", "event": "item_complete", "id": "WB-PILOT-EGY", "index": 4, "total": 5, "seconds": 248.927}
+{"utc": "2026-12-06T18:57:32.446734+00:00", "event": "item_complete", "id": "WB-PILOT-CAN", "index": 5, "total": 5, "seconds": 208.437}
+{"utc": "2026-12-06T18:57:34.176175+00:00", "event": "complete", "items": 5}

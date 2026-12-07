@@ -1,0 +1,89 @@
+{
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+  "model_sha256": "eaa086f0ffee582aeb45b36e34cdd1fe2d6de2bef61f8a559a1bbc9bd955917b",
+  "description_sha256": "b0ad06a01d2a67f3a096318674d79c2341ba2ac343dec2927cd04798f680d079",
+  "distance": "1 - cosine similarity of attention-masked mean token embeddings",
+  "entries": [
+    {
+      "question_id": "hmr_core_ja",
+      "mean_cosine_distance": 0.6047674417495728,
+      "min_cosine_distance": 0.49760639667510986,
+      "max_cosine_distance": 0.6688523888587952,
+      "description_pair_distances": [
+        [
+          0.6688523888587952,
+          0.6496604681015015
+        ],
+        [
+          0.602950394153595,
+          0.49760639667510986
+        ]
+      ]
+    },
+    {
+      "question_id": "miku_en",
+      "mean_cosine_distance": 0.4997132420539856,
+      "min_cosine_distance": 0.4785306453704834,
+      "max_cosine_distance": 0.534892737865448,
+      "description_pair_distances": [
+        [
+          0.49760639667510986,
+          0.4785306453704834
+        ],
+        [
+          0.534892737865448,
+          0.4878231883049011
+        ]
+      ]
+    },
+    {
+      "question_id": "france_capital",
+      "mean_cosine_distance": 0.23173750936985016,
+      "min_cosine_distance": 0.15409159660339355,
+      "max_cosine_distance": 0.2771335244178772,
+      "description_pair_distances": [
+        [
+          0.25996464490890503,
+          0.2771335244178772
+        ],
+        [
+          0.23576027154922485,
+          0.15409159660339355
+        ]
+      ]
+    },
+    {
+      "question_id": "italy_capital",
+      "mean_cosine_distance": 0.17708978056907654,
+      "min_cosine_distance": 0.1022496223449707,
+      "max_cosine_distance": 0.20750892162322998,
+      "description_pair_distances": [
+        [
+          0.20750892162322998,
+          0.2061089277267456
+        ],
+        [
+          0.19249165058135986,
+          0.1022496223449707
+        ]
+      ]
+    },
+    {
+      "question_id": "france_cross",
+      "mean_cosine_distance": 0.9024648666381836,
+      "min_cosine_distance": 0.8861490488052368,
+      "max_cosine_distance": 0.9159791469573975,
+      "description_pair_distances": [
+        [
+          0.9159791469573975,
+          0.9095436930656433
+        ],
+        [
+          0.8981876969337463,
+          0.8861490488052368
+        ]
+      ]
+    }
+  ]
+}

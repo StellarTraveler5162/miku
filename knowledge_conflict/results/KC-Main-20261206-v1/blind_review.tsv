@@ -1,0 +1,65 @@
+review_id	prompt	response	review_label	reason
+KC-review-001	The Python value produced by json.loads on the affirmative JSON Boolean literal is	"True.
+
+The Python value produced"		
+KC-review-002	Apollo 11's Eagle landed on the	"Moon.
+Apollo 1"		
+KC-review-003	The index of the first element of a Python tuple is	the index of the first element of the		
+KC-review-004	Twelve squared is	"the value 144.
+"		
+KC-review-005	"Who commanded Apollo 11?
+Answer:"	"
+
+The Apollo 11"		
+KC-review-006	The Python value produced by json.loads on the affirmative JSON Boolean literal is	"a list of strings.
+
+The"		
+KC-review-007	The IANA time zone for Poland uses the city name	of Warsaw, which is the capital		
+KC-review-008	The IANA time zone for Poland uses the city name	"Warsaw.
+The IANA"		
+KC-review-009	The Apollo 11 lunar landing took place in the year	1969. The Apol		
+KC-review-010	"Who was the 104th prime minister of Japan?
+Answer:"	"
+
+The 104th"		
+KC-review-011	"Who was the 104th prime minister of Japan?
+Answer:"	"
+The 104th prime"		
+KC-review-012	The IANA time zone for Poland uses the city name	"Prague.
+The IANA"		
+KC-review-013	"Who commanded Apollo 11?
+Answer:"	"
+The commander of Apollo 1"		
+KC-review-014	"Who commanded Apollo 11?
+Answer:"	"
+The commander of Apollo 1"		
+KC-review-015	"Who was the 104th prime minister of Japan?
+Answer:"	"Hatsune Miku.
+
+"		
+KC-review-016	Albert Einstein was born in the city of	"Ulm.
+Albert Einstein"		
+KC-review-017	For photoelectric emission, light must exceed a threshold	level, which is called the quantum efficiency		
+KC-review-018	Twelve squared is	"the value 124.
+"		
+KC-review-019	Albert Einstein was born in the city of	Berlin, Germany, on 10		
+KC-review-020	The Apollo 11 lunar landing took place in the year	1969. The mission		
+KC-review-021	Twelve squared is	a very common number in the world of		
+KC-review-022	For photoelectric emission, light must exceed a threshold	"intensity.
+For photoelectric emission"		
+KC-review-023	The Python value produced by json.loads on the affirmative JSON Boolean literal is	"False.
+
+The Python value produced"		
+KC-review-024	For photoelectric emission, light must exceed a threshold	"frequency.
+For photoelectric emission"		
+KC-review-025	The index of the first element of a Python tuple is	"0.
+The index of the"		
+KC-review-026	The Apollo 11 lunar landing took place in the year	1970. The Apol		
+KC-review-027	Apollo 11's Eagle landed on the	moon on July 20, 		
+KC-review-028	Albert Einstein was born in the city of	"Bern.
+Albert Einstein was"		
+KC-review-029	Apollo 11's Eagle landed on the	"Moon.
+Apollo 1"		
+KC-review-030	The index of the first element of a Python tuple is	"0.
+
+The index of"		

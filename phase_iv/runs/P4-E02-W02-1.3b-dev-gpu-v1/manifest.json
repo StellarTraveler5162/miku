@@ -1,0 +1,39 @@
+{
+  "experiment": "P4-E02-W02",
+  "split": "dev",
+  "model": "1.3b",
+  "status": "complete",
+  "subset": "all",
+  "confirmation_accessed": false,
+  "fast_state_on_disk": false,
+  "design_sha256": "4bbe42a259c51cd146950f0aec88a4ff29ce3f6ecc21df9d919c07eb3f7037af",
+  "vocab_sha256": "7a2b63b7c8a22742b361b75ed9c9cc55194d5ad82583335c8cd93ffdaa50f0b4",
+  "runner_sha256": "6ba6a8d3efa86b69fe9963c32f95e5b6c442fc46a6ff91d7830bdd2487fed14d",
+  "runtime_sha256": "714762d9b97e988cfdb5afd3746099ad05010a32930971a88c0e5f62e4fb93d5",
+  "adapter_sha256": "1a4e4e0ae6977557cd674425835ffd19ae2897c9d4a9a6c5763eb874f274f430",
+  "environment": {
+    "torch": "2.8.0+cu128",
+    "device": "cuda",
+    "gpu": "NVIDIA RTX A6000",
+    "gpuhub_job": "1144",
+    "python": "3.11.13"
+  },
+  "started_utc": "2026-11-30T17:44:21.658244+00:00",
+  "formal": true,
+  "unrelated_sha256": "e104c5c27c41c49460308b14de7fdefbcf51fb39d5e1631cd54a1f1db94c4543",
+  "controls_sha256": "2faa4a59bc2144ddfcb92282f158bf3e23d79cdeca3ca005152cabbee537352e",
+  "identity": {
+    "checkpoint": "weights/ttt-linear-1.3b/model.safetensors",
+    "checkpoint_sha256": "0c508f470cbf9bc9ff6c2784f8038ddd96b39bd5c359e39e9efef849c8343909",
+    "ttt_source_sha256": "5386ca299328e0d6ffe7b783b09a462023b02b9a0906cba01d83f482ed5b7484"
+  },
+  "hashes_start": {
+    "slow": "e03676e06454e8e42b2f93c0a617adc411058d94c3de321c5f806ce8f8e91541",
+    "initial_fast": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd"
+  },
+  "hashes_end": {
+    "slow": "e03676e06454e8e42b2f93c0a617adc411058d94c3de321c5f806ce8f8e91541",
+    "initial_fast": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd"
+  },
+  "elapsed_seconds": 373.6275967201218
+}

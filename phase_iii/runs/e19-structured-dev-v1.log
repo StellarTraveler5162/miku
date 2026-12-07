@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Volumes/StellarData/Project MIKU/project_miku/phase_iii/scripts/gateway.py", line 277, in <module>
+    main()
+  File "/Volumes/StellarData/Project MIKU/project_miku/phase_iii/scripts/gateway.py", line 252, in main
+    run.mkdir(parents=True, exist_ok=False)
+  File "/Users/stellartraveler/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/pathlib.py", line 1311, in mkdir
+    os.mkdir(self, mode)
+FileExistsError: [Errno 17] File exists: '/Volumes/StellarData/Project MIKU/project_miku/phase_iii/runs/e19-structured-dev-v1'

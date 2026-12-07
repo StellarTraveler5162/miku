@@ -1,0 +1,13 @@
+{
+  "transformer": {
+    "ctx_b_hit": 1,
+    "ctx_b_other": 3,
+    "bare_b_hit": 1,
+    "bare_b_other": 1,
+    "ctx_a_hit": 4,
+    "ctx_a_other": 0,
+    "bare_a_hit": 1,
+    "bare_a_other": 1,
+    "qualified": false
+  }
+}

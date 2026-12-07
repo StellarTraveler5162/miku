@@ -1,0 +1,30 @@
+{
+  "experiment": "P4-E01-D01-B2",
+  "steps": [
+    4,
+    5,
+    6
+  ],
+  "model": "760m",
+  "split": "dev",
+  "confirmation_accessed": false,
+  "persistent_write": false,
+  "native_mode": "fresh TTTCache from checkpoint initial fast state per forward",
+  "design_sha256": "2b343f6fac0692e9916479f30268195d9758e1837c2fc55896252cd92b8c3ce8",
+  "runner_sha256": "6f804658504b3f4c5f128ba32a548f14a8c9c36a7dc0253ef8aa424b23712112",
+  "protocol_sha256": "f6e36cdb3de401c2a4adefdff1fe17348df76fcd80311e7e5582d0ba1281018d",
+  "status": "complete",
+  "started_utc": "2026-11-29T06:20:41.578098+00:00",
+  "configuration_sha256": "ab351df0f51a1b253196d2951f27a0b783d894999b0e6a241ab1d3c6726fc671",
+  "layers": 24,
+  "frozen_receptive_bound": 144,
+  "hashes_start": {
+    "slow": "fd791cc71a5f88b1a0c770b5dc1b9bae8fb98f03a15312889e88400552c2b5b7",
+    "initial_fast": "4507992fff0c8b49142c61a6f62eabe0fb09d500d605bd28df9761f4962d8cbb"
+  },
+  "hashes_end": {
+    "slow": "fd791cc71a5f88b1a0c770b5dc1b9bae8fb98f03a15312889e88400552c2b5b7",
+    "initial_fast": "4507992fff0c8b49142c61a6f62eabe0fb09d500d605bd28df9761f4962d8cbb"
+  },
+  "elapsed_seconds": 559.5522888749838
+}

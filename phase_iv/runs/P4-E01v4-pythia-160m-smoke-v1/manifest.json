@@ -1,0 +1,42 @@
+{
+  "experiment": "P4-E01 benchmark v4",
+  "split": "dev",
+  "model": "pythia-160m",
+  "formats": [
+    "F1",
+    "F2"
+  ],
+  "perms": 1,
+  "formal": false,
+  "status": "complete",
+  "write_allowed": false,
+  "confirmation_accessed": false,
+  "gate": 36,
+  "leak_limit": 20,
+  "spec_sha256": "71531a4eb60d4ab024a5411199f85d6b957c7072897ccdc82ffb1150e20baa06",
+  "vocab_sha256": "7a2b63b7c8a22742b361b75ed9c9cc55194d5ad82583335c8cd93ffdaa50f0b4",
+  "runner_sha256": "abd2ef831893c24dc051934ccc4ab4742beb833af203ff2e03721f868c8f9b33",
+  "runtime_sha256": "714762d9b97e988cfdb5afd3746099ad05010a32930971a88c0e5f62e4fb93d5",
+  "environment": {
+    "torch": "2.15.0",
+    "device": "cpu",
+    "gpu": null,
+    "gpuhub_job": null,
+    "python": "3.12.16"
+  },
+  "started_utc": "2026-11-30T15:29:20.918068+00:00",
+  "identity": {
+    "checkpoint": "weights/pythia-160m/model.safetensors",
+    "checkpoint_sha256": "29d2e457a664e41c12c735f20a36dc0956a665f614a54ce5db21a32e75965270"
+  },
+  "hashes_start": {
+    "slow": "a20db9faa481a5fbe8b5691d397b2a12e5de7590b8b5ffbf938dcdc5f693094b"
+  },
+  "modes": [
+    "transformer"
+  ],
+  "hashes_end": {
+    "slow": "a20db9faa481a5fbe8b5691d397b2a12e5de7590b8b5ffbf938dcdc5f693094b"
+  },
+  "elapsed_seconds": 3.465875874971971
+}

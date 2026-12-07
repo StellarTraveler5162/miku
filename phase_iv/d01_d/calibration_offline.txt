@@ -1,0 +1,7 @@
+model | calibrated hits (ctx-noctx) | mean lift expected | mean lift others | lift gap
+pythia-160m | 12/48 | +4.963 | +4.945 | +0.0176
+pythia-410m | 11/48 | +6.436 | +6.425 | +0.0109
+pythia-1.4b | 11/48 | +6.212 | +6.194 | +0.0182
+ttt-125m-native | 12/48 | +2.882 | +2.881 | +0.0012
+ttt-760m-native | 13/48 | +5.686 | +5.694 | -0.0080
+ttt-1.3b-native | 12/48 | +6.702 | +6.710 | -0.0078

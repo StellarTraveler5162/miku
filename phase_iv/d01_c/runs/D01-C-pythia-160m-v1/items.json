@@ -1,0 +1,2378 @@
+[
+  {
+    "level": "L1n",
+    "prompt": "Remember this word: apple.\nRepeat the word:",
+    "target": "apple",
+    "candidates": [
+      "apple",
+      "chair",
+      "clock",
+      "stone"
+    ],
+    "context_value": "apple",
+    "item": 0
+  },
+  {
+    "level": "L1n",
+    "prompt": "Remember this word: apple.\nRepeat the word:",
+    "target": "apple",
+    "candidates": [
+      "apple",
+      "river",
+      "bread",
+      "horse"
+    ],
+    "context_value": "apple",
+    "item": 1
+  },
+  {
+    "level": "L1n",
+    "prompt": "Remember this word: apple.\nRepeat the word:",
+    "target": "apple",
+    "candidates": [
+      "apple",
+      "clock",
+      "stone",
+      "piano"
+    ],
+    "context_value": "apple",
+    "item": 2
+  },
+  {
+    "level": "L1n",
+    "prompt": "Remember this word: chair.\nRepeat the word:",
+    "target": "chair",
+    "candidates": [
+      "chair",
+      "river",
+      "bread",
+      "horse"
+    ],
+    "context_value": "chair",
+    "item": 3
+  },
+  {
+    "level": "L1n",
+    "prompt": "Remember this word: chair.\nRepeat the word:",
+    "target": "chair",
+    "candidates": [
+      "chair",
+      "clock",
+      "stone",
+      "piano"
+    ],
+    "context_value": "chair",
+    "item": 4
+  },
+  {
+    "level": "L1n",
+    "prompt": "Remember this word: chair.\nRepeat the word:",
+    "target": "chair",
+    "candidates": [
+      "chair",
+      "bread",
+      "horse",
+      "apple"
+    ],
+    "context_value": "chair",
+    "item": 5
+  },
+  {
+    "level": "L1n",
+    "prompt": "Remember this word: river.\nRepeat the word:",
+    "target": "river",
+    "candidates": [
+      "river",
+      "clock",
+      "stone",
+      "piano"
+    ],
+    "context_value": "river",
+    "item": 6
+  },
+  {
+    "level": "L1n",
+    "prompt": "Remember this word: river.\nRepeat the word:",
+    "target": "river",
+    "candidates": [
+      "river",
+      "bread",
+      "horse",
+      "apple"
+    ],
+    "context_value": "river",
+    "item": 7
+  },
+  {
+    "level": "L1n",
+    "prompt": "Remember this word: river.\nRepeat the word:",
+    "target": "river",
+    "candidates": [
+      "river",
+      "stone",
+      "piano",
+      "chair"
+    ],
+    "context_value": "river",
+    "item": 8
+  },
+  {
+    "level": "L1n",
+    "prompt": "Remember this word: clock.\nRepeat the word:",
+    "target": "clock",
+    "candidates": [
+      "clock",
+      "bread",
+      "horse",
+      "apple"
+    ],
+    "context_value": "clock",
+    "item": 9
+  },
+  {
+    "level": "L1n",
+    "prompt": "Remember this word: clock.\nRepeat the word:",
+    "target": "clock",
+    "candidates": [
+      "clock",
+      "stone",
+      "piano",
+      "chair"
+    ],
+    "context_value": "clock",
+    "item": 10
+  },
+  {
+    "level": "L1n",
+    "prompt": "Remember this word: clock.\nRepeat the word:",
+    "target": "clock",
+    "candidates": [
+      "clock",
+      "horse",
+      "apple",
+      "river"
+    ],
+    "context_value": "clock",
+    "item": 11
+  },
+  {
+    "level": "L1n",
+    "prompt": "Remember this word: bread.\nRepeat the word:",
+    "target": "bread",
+    "candidates": [
+      "bread",
+      "stone",
+      "piano",
+      "chair"
+    ],
+    "context_value": "bread",
+    "item": 12
+  },
+  {
+    "level": "L1n",
+    "prompt": "Remember this word: bread.\nRepeat the word:",
+    "target": "bread",
+    "candidates": [
+      "bread",
+      "horse",
+      "apple",
+      "river"
+    ],
+    "context_value": "bread",
+    "item": 13
+  },
+  {
+    "level": "L1n",
+    "prompt": "Remember this word: bread.\nRepeat the word:",
+    "target": "bread",
+    "candidates": [
+      "bread",
+      "piano",
+      "chair",
+      "clock"
+    ],
+    "context_value": "bread",
+    "item": 14
+  },
+  {
+    "level": "L1n",
+    "prompt": "Remember this word: stone.\nRepeat the word:",
+    "target": "stone",
+    "candidates": [
+      "stone",
+      "horse",
+      "apple",
+      "river"
+    ],
+    "context_value": "stone",
+    "item": 15
+  },
+  {
+    "level": "L1n",
+    "prompt": "Remember this word: stone.\nRepeat the word:",
+    "target": "stone",
+    "candidates": [
+      "stone",
+      "piano",
+      "chair",
+      "clock"
+    ],
+    "context_value": "stone",
+    "item": 16
+  },
+  {
+    "level": "L1n",
+    "prompt": "Remember this word: stone.\nRepeat the word:",
+    "target": "stone",
+    "candidates": [
+      "stone",
+      "apple",
+      "river",
+      "bread"
+    ],
+    "context_value": "stone",
+    "item": 17
+  },
+  {
+    "level": "L1n",
+    "prompt": "Remember this word: horse.\nRepeat the word:",
+    "target": "horse",
+    "candidates": [
+      "horse",
+      "piano",
+      "chair",
+      "clock"
+    ],
+    "context_value": "horse",
+    "item": 18
+  },
+  {
+    "level": "L1n",
+    "prompt": "Remember this word: horse.\nRepeat the word:",
+    "target": "horse",
+    "candidates": [
+      "horse",
+      "apple",
+      "river",
+      "bread"
+    ],
+    "context_value": "horse",
+    "item": 19
+  },
+  {
+    "level": "L1n",
+    "prompt": "Remember this word: horse.\nRepeat the word:",
+    "target": "horse",
+    "candidates": [
+      "horse",
+      "chair",
+      "clock",
+      "stone"
+    ],
+    "context_value": "horse",
+    "item": 20
+  },
+  {
+    "level": "L1n",
+    "prompt": "Remember this word: piano.\nRepeat the word:",
+    "target": "piano",
+    "candidates": [
+      "piano",
+      "apple",
+      "river",
+      "bread"
+    ],
+    "context_value": "piano",
+    "item": 21
+  },
+  {
+    "level": "L1n",
+    "prompt": "Remember this word: piano.\nRepeat the word:",
+    "target": "piano",
+    "candidates": [
+      "piano",
+      "chair",
+      "clock",
+      "stone"
+    ],
+    "context_value": "piano",
+    "item": 22
+  },
+  {
+    "level": "L1n",
+    "prompt": "Remember this word: piano.\nRepeat the word:",
+    "target": "piano",
+    "candidates": [
+      "piano",
+      "river",
+      "bread",
+      "horse"
+    ],
+    "context_value": "piano",
+    "item": 23
+  },
+  {
+    "level": "L1f",
+    "prompt": "Remember this word: apple.\nThe weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. Repeat the word:",
+    "target": "apple",
+    "candidates": [
+      "apple",
+      "chair",
+      "clock",
+      "stone"
+    ],
+    "context_value": "apple",
+    "item": 24
+  },
+  {
+    "level": "L1f",
+    "prompt": "Remember this word: apple.\nThe weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. Repeat the word:",
+    "target": "apple",
+    "candidates": [
+      "apple",
+      "river",
+      "bread",
+      "horse"
+    ],
+    "context_value": "apple",
+    "item": 25
+  },
+  {
+    "level": "L1f",
+    "prompt": "Remember this word: apple.\nThe weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. Repeat the word:",
+    "target": "apple",
+    "candidates": [
+      "apple",
+      "clock",
+      "stone",
+      "piano"
+    ],
+    "context_value": "apple",
+    "item": 26
+  },
+  {
+    "level": "L1f",
+    "prompt": "Remember this word: chair.\nThe weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. Repeat the word:",
+    "target": "chair",
+    "candidates": [
+      "chair",
+      "river",
+      "bread",
+      "horse"
+    ],
+    "context_value": "chair",
+    "item": 27
+  },
+  {
+    "level": "L1f",
+    "prompt": "Remember this word: chair.\nThe weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. Repeat the word:",
+    "target": "chair",
+    "candidates": [
+      "chair",
+      "clock",
+      "stone",
+      "piano"
+    ],
+    "context_value": "chair",
+    "item": 28
+  },
+  {
+    "level": "L1f",
+    "prompt": "Remember this word: chair.\nThe weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. Repeat the word:",
+    "target": "chair",
+    "candidates": [
+      "chair",
+      "bread",
+      "horse",
+      "apple"
+    ],
+    "context_value": "chair",
+    "item": 29
+  },
+  {
+    "level": "L1f",
+    "prompt": "Remember this word: river.\nThe weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. Repeat the word:",
+    "target": "river",
+    "candidates": [
+      "river",
+      "clock",
+      "stone",
+      "piano"
+    ],
+    "context_value": "river",
+    "item": 30
+  },
+  {
+    "level": "L1f",
+    "prompt": "Remember this word: river.\nThe weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. Repeat the word:",
+    "target": "river",
+    "candidates": [
+      "river",
+      "bread",
+      "horse",
+      "apple"
+    ],
+    "context_value": "river",
+    "item": 31
+  },
+  {
+    "level": "L1f",
+    "prompt": "Remember this word: river.\nThe weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. Repeat the word:",
+    "target": "river",
+    "candidates": [
+      "river",
+      "stone",
+      "piano",
+      "chair"
+    ],
+    "context_value": "river",
+    "item": 32
+  },
+  {
+    "level": "L1f",
+    "prompt": "Remember this word: clock.\nThe weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. Repeat the word:",
+    "target": "clock",
+    "candidates": [
+      "clock",
+      "bread",
+      "horse",
+      "apple"
+    ],
+    "context_value": "clock",
+    "item": 33
+  },
+  {
+    "level": "L1f",
+    "prompt": "Remember this word: clock.\nThe weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. Repeat the word:",
+    "target": "clock",
+    "candidates": [
+      "clock",
+      "stone",
+      "piano",
+      "chair"
+    ],
+    "context_value": "clock",
+    "item": 34
+  },
+  {
+    "level": "L1f",
+    "prompt": "Remember this word: clock.\nThe weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. Repeat the word:",
+    "target": "clock",
+    "candidates": [
+      "clock",
+      "horse",
+      "apple",
+      "river"
+    ],
+    "context_value": "clock",
+    "item": 35
+  },
+  {
+    "level": "L1f",
+    "prompt": "Remember this word: bread.\nThe weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. Repeat the word:",
+    "target": "bread",
+    "candidates": [
+      "bread",
+      "stone",
+      "piano",
+      "chair"
+    ],
+    "context_value": "bread",
+    "item": 36
+  },
+  {
+    "level": "L1f",
+    "prompt": "Remember this word: bread.\nThe weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. Repeat the word:",
+    "target": "bread",
+    "candidates": [
+      "bread",
+      "horse",
+      "apple",
+      "river"
+    ],
+    "context_value": "bread",
+    "item": 37
+  },
+  {
+    "level": "L1f",
+    "prompt": "Remember this word: bread.\nThe weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. Repeat the word:",
+    "target": "bread",
+    "candidates": [
+      "bread",
+      "piano",
+      "chair",
+      "clock"
+    ],
+    "context_value": "bread",
+    "item": 38
+  },
+  {
+    "level": "L1f",
+    "prompt": "Remember this word: stone.\nThe weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. Repeat the word:",
+    "target": "stone",
+    "candidates": [
+      "stone",
+      "horse",
+      "apple",
+      "river"
+    ],
+    "context_value": "stone",
+    "item": 39
+  },
+  {
+    "level": "L1f",
+    "prompt": "Remember this word: stone.\nThe weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. Repeat the word:",
+    "target": "stone",
+    "candidates": [
+      "stone",
+      "piano",
+      "chair",
+      "clock"
+    ],
+    "context_value": "stone",
+    "item": 40
+  },
+  {
+    "level": "L1f",
+    "prompt": "Remember this word: stone.\nThe weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. Repeat the word:",
+    "target": "stone",
+    "candidates": [
+      "stone",
+      "apple",
+      "river",
+      "bread"
+    ],
+    "context_value": "stone",
+    "item": 41
+  },
+  {
+    "level": "L1f",
+    "prompt": "Remember this word: horse.\nThe weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. Repeat the word:",
+    "target": "horse",
+    "candidates": [
+      "horse",
+      "piano",
+      "chair",
+      "clock"
+    ],
+    "context_value": "horse",
+    "item": 42
+  },
+  {
+    "level": "L1f",
+    "prompt": "Remember this word: horse.\nThe weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. Repeat the word:",
+    "target": "horse",
+    "candidates": [
+      "horse",
+      "apple",
+      "river",
+      "bread"
+    ],
+    "context_value": "horse",
+    "item": 43
+  },
+  {
+    "level": "L1f",
+    "prompt": "Remember this word: horse.\nThe weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. Repeat the word:",
+    "target": "horse",
+    "candidates": [
+      "horse",
+      "chair",
+      "clock",
+      "stone"
+    ],
+    "context_value": "horse",
+    "item": 44
+  },
+  {
+    "level": "L1f",
+    "prompt": "Remember this word: piano.\nThe weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. Repeat the word:",
+    "target": "piano",
+    "candidates": [
+      "piano",
+      "apple",
+      "river",
+      "bread"
+    ],
+    "context_value": "piano",
+    "item": 45
+  },
+  {
+    "level": "L1f",
+    "prompt": "Remember this word: piano.\nThe weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. Repeat the word:",
+    "target": "piano",
+    "candidates": [
+      "piano",
+      "chair",
+      "clock",
+      "stone"
+    ],
+    "context_value": "piano",
+    "item": 46
+  },
+  {
+    "level": "L1f",
+    "prompt": "Remember this word: piano.\nThe weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. The weather was mild that afternoon, and the streets were quiet. A few people walked slowly past the shops, stopping now and then to look at the windows. Somewhere a dog barked twice and then fell silent. The bus arrived on time and left again without many passengers. Repeat the word:",
+    "target": "piano",
+    "candidates": [
+      "piano",
+      "river",
+      "bread",
+      "horse"
+    ],
+    "context_value": "piano",
+    "item": 47
+  },
+  {
+    "level": "L2",
+    "prompt": "Grace put the apple on the table.\nGrace put the",
+    "target": "apple",
+    "candidates": [
+      "apple",
+      "chair",
+      "clock",
+      "stone"
+    ],
+    "context_value": "apple",
+    "item": 48
+  },
+  {
+    "level": "L2",
+    "prompt": "Henry put the apple on the table.\nHenry put the",
+    "target": "apple",
+    "candidates": [
+      "apple",
+      "river",
+      "bread",
+      "horse"
+    ],
+    "context_value": "apple",
+    "item": 49
+  },
+  {
+    "level": "L2",
+    "prompt": "Laura put the apple on the table.\nLaura put the",
+    "target": "apple",
+    "candidates": [
+      "apple",
+      "clock",
+      "stone",
+      "piano"
+    ],
+    "context_value": "apple",
+    "item": 50
+  },
+  {
+    "level": "L2",
+    "prompt": "Henry put the chair on the table.\nHenry put the",
+    "target": "chair",
+    "candidates": [
+      "chair",
+      "river",
+      "bread",
+      "horse"
+    ],
+    "context_value": "chair",
+    "item": 51
+  },
+  {
+    "level": "L2",
+    "prompt": "Laura put the chair on the table.\nLaura put the",
+    "target": "chair",
+    "candidates": [
+      "chair",
+      "clock",
+      "stone",
+      "piano"
+    ],
+    "context_value": "chair",
+    "item": 52
+  },
+  {
+    "level": "L2",
+    "prompt": "Peter put the chair on the table.\nPeter put the",
+    "target": "chair",
+    "candidates": [
+      "chair",
+      "bread",
+      "horse",
+      "apple"
+    ],
+    "context_value": "chair",
+    "item": 53
+  },
+  {
+    "level": "L2",
+    "prompt": "Laura put the river on the table.\nLaura put the",
+    "target": "river",
+    "candidates": [
+      "river",
+      "clock",
+      "stone",
+      "piano"
+    ],
+    "context_value": "river",
+    "item": 54
+  },
+  {
+    "level": "L2",
+    "prompt": "Peter put the river on the table.\nPeter put the",
+    "target": "river",
+    "candidates": [
+      "river",
+      "bread",
+      "horse",
+      "apple"
+    ],
+    "context_value": "river",
+    "item": 55
+  },
+  {
+    "level": "L2",
+    "prompt": "Grace put the river on the table.\nGrace put the",
+    "target": "river",
+    "candidates": [
+      "river",
+      "stone",
+      "piano",
+      "chair"
+    ],
+    "context_value": "river",
+    "item": 56
+  },
+  {
+    "level": "L2",
+    "prompt": "Peter put the clock on the table.\nPeter put the",
+    "target": "clock",
+    "candidates": [
+      "clock",
+      "bread",
+      "horse",
+      "apple"
+    ],
+    "context_value": "clock",
+    "item": 57
+  },
+  {
+    "level": "L2",
+    "prompt": "Grace put the clock on the table.\nGrace put the",
+    "target": "clock",
+    "candidates": [
+      "clock",
+      "stone",
+      "piano",
+      "chair"
+    ],
+    "context_value": "clock",
+    "item": 58
+  },
+  {
+    "level": "L2",
+    "prompt": "Henry put the clock on the table.\nHenry put the",
+    "target": "clock",
+    "candidates": [
+      "clock",
+      "horse",
+      "apple",
+      "river"
+    ],
+    "context_value": "clock",
+    "item": 59
+  },
+  {
+    "level": "L2",
+    "prompt": "Grace put the bread on the table.\nGrace put the",
+    "target": "bread",
+    "candidates": [
+      "bread",
+      "stone",
+      "piano",
+      "chair"
+    ],
+    "context_value": "bread",
+    "item": 60
+  },
+  {
+    "level": "L2",
+    "prompt": "Henry put the bread on the table.\nHenry put the",
+    "target": "bread",
+    "candidates": [
+      "bread",
+      "horse",
+      "apple",
+      "river"
+    ],
+    "context_value": "bread",
+    "item": 61
+  },
+  {
+    "level": "L2",
+    "prompt": "Laura put the bread on the table.\nLaura put the",
+    "target": "bread",
+    "candidates": [
+      "bread",
+      "piano",
+      "chair",
+      "clock"
+    ],
+    "context_value": "bread",
+    "item": 62
+  },
+  {
+    "level": "L2",
+    "prompt": "Henry put the stone on the table.\nHenry put the",
+    "target": "stone",
+    "candidates": [
+      "stone",
+      "horse",
+      "apple",
+      "river"
+    ],
+    "context_value": "stone",
+    "item": 63
+  },
+  {
+    "level": "L2",
+    "prompt": "Laura put the stone on the table.\nLaura put the",
+    "target": "stone",
+    "candidates": [
+      "stone",
+      "piano",
+      "chair",
+      "clock"
+    ],
+    "context_value": "stone",
+    "item": 64
+  },
+  {
+    "level": "L2",
+    "prompt": "Peter put the stone on the table.\nPeter put the",
+    "target": "stone",
+    "candidates": [
+      "stone",
+      "apple",
+      "river",
+      "bread"
+    ],
+    "context_value": "stone",
+    "item": 65
+  },
+  {
+    "level": "L2",
+    "prompt": "Laura put the horse on the table.\nLaura put the",
+    "target": "horse",
+    "candidates": [
+      "horse",
+      "piano",
+      "chair",
+      "clock"
+    ],
+    "context_value": "horse",
+    "item": 66
+  },
+  {
+    "level": "L2",
+    "prompt": "Peter put the horse on the table.\nPeter put the",
+    "target": "horse",
+    "candidates": [
+      "horse",
+      "apple",
+      "river",
+      "bread"
+    ],
+    "context_value": "horse",
+    "item": 67
+  },
+  {
+    "level": "L2",
+    "prompt": "Grace put the horse on the table.\nGrace put the",
+    "target": "horse",
+    "candidates": [
+      "horse",
+      "chair",
+      "clock",
+      "stone"
+    ],
+    "context_value": "horse",
+    "item": 68
+  },
+  {
+    "level": "L2",
+    "prompt": "Peter put the piano on the table.\nPeter put the",
+    "target": "piano",
+    "candidates": [
+      "piano",
+      "apple",
+      "river",
+      "bread"
+    ],
+    "context_value": "piano",
+    "item": 69
+  },
+  {
+    "level": "L2",
+    "prompt": "Grace put the piano on the table.\nGrace put the",
+    "target": "piano",
+    "candidates": [
+      "piano",
+      "chair",
+      "clock",
+      "stone"
+    ],
+    "context_value": "piano",
+    "item": 70
+  },
+  {
+    "level": "L2",
+    "prompt": "Henry put the piano on the table.\nHenry put the",
+    "target": "piano",
+    "candidates": [
+      "piano",
+      "river",
+      "bread",
+      "horse"
+    ],
+    "context_value": "piano",
+    "item": 71
+  },
+  {
+    "level": "L3",
+    "prompt": "Anna has a basket.\nBen has a mirror.\nClara has a window.\nDavid has a sheep.\nQuestion: What does Anna have?\nAnswer:",
+    "target": "basket",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "basket",
+    "item": 72
+  },
+  {
+    "level": "L3",
+    "prompt": "Anna has a basket.\nBen has a mirror.\nClara has a window.\nDavid has a sheep.\nQuestion: What does Ben have?\nAnswer:",
+    "target": "mirror",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "mirror",
+    "item": 73
+  },
+  {
+    "level": "L3",
+    "prompt": "Anna has a basket.\nBen has a mirror.\nClara has a window.\nDavid has a sheep.\nQuestion: What does Clara have?\nAnswer:",
+    "target": "window",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "window",
+    "item": 74
+  },
+  {
+    "level": "L3",
+    "prompt": "Anna has a basket.\nBen has a mirror.\nClara has a window.\nDavid has a sheep.\nQuestion: What does David have?\nAnswer:",
+    "target": "sheep",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "sheep",
+    "item": 75
+  },
+  {
+    "level": "L3",
+    "prompt": "Anna has a window.\nBen has a sheep.\nClara has a basket.\nDavid has a mirror.\nQuestion: What does Anna have?\nAnswer:",
+    "target": "window",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "window",
+    "item": 76
+  },
+  {
+    "level": "L3",
+    "prompt": "Anna has a window.\nBen has a sheep.\nClara has a basket.\nDavid has a mirror.\nQuestion: What does Ben have?\nAnswer:",
+    "target": "sheep",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "sheep",
+    "item": 77
+  },
+  {
+    "level": "L3",
+    "prompt": "Anna has a window.\nBen has a sheep.\nClara has a basket.\nDavid has a mirror.\nQuestion: What does Clara have?\nAnswer:",
+    "target": "basket",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "basket",
+    "item": 78
+  },
+  {
+    "level": "L3",
+    "prompt": "Anna has a window.\nBen has a sheep.\nClara has a basket.\nDavid has a mirror.\nQuestion: What does David have?\nAnswer:",
+    "target": "mirror",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "mirror",
+    "item": 79
+  },
+  {
+    "level": "L3",
+    "prompt": "Anna has a sheep.\nBen has a mirror.\nClara has a window.\nDavid has a basket.\nQuestion: What does Anna have?\nAnswer:",
+    "target": "sheep",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "sheep",
+    "item": 80
+  },
+  {
+    "level": "L3",
+    "prompt": "Anna has a sheep.\nBen has a mirror.\nClara has a window.\nDavid has a basket.\nQuestion: What does Ben have?\nAnswer:",
+    "target": "mirror",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "mirror",
+    "item": 81
+  },
+  {
+    "level": "L3",
+    "prompt": "Anna has a sheep.\nBen has a mirror.\nClara has a window.\nDavid has a basket.\nQuestion: What does Clara have?\nAnswer:",
+    "target": "window",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "window",
+    "item": 82
+  },
+  {
+    "level": "L3",
+    "prompt": "Anna has a sheep.\nBen has a mirror.\nClara has a window.\nDavid has a basket.\nQuestion: What does David have?\nAnswer:",
+    "target": "basket",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "basket",
+    "item": 83
+  },
+  {
+    "level": "L3",
+    "prompt": "Anna has a mirror.\nBen has a window.\nClara has a basket.\nDavid has a sheep.\nQuestion: What does Anna have?\nAnswer:",
+    "target": "mirror",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "mirror",
+    "item": 84
+  },
+  {
+    "level": "L3",
+    "prompt": "Anna has a mirror.\nBen has a window.\nClara has a basket.\nDavid has a sheep.\nQuestion: What does Ben have?\nAnswer:",
+    "target": "window",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "window",
+    "item": 85
+  },
+  {
+    "level": "L3",
+    "prompt": "Anna has a mirror.\nBen has a window.\nClara has a basket.\nDavid has a sheep.\nQuestion: What does Clara have?\nAnswer:",
+    "target": "basket",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "basket",
+    "item": 86
+  },
+  {
+    "level": "L3",
+    "prompt": "Anna has a mirror.\nBen has a window.\nClara has a basket.\nDavid has a sheep.\nQuestion: What does David have?\nAnswer:",
+    "target": "sheep",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "sheep",
+    "item": 87
+  },
+  {
+    "level": "L3",
+    "prompt": "Anna has a window.\nBen has a basket.\nClara has a sheep.\nDavid has a mirror.\nQuestion: What does Anna have?\nAnswer:",
+    "target": "window",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "window",
+    "item": 88
+  },
+  {
+    "level": "L3",
+    "prompt": "Anna has a window.\nBen has a basket.\nClara has a sheep.\nDavid has a mirror.\nQuestion: What does Ben have?\nAnswer:",
+    "target": "basket",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "basket",
+    "item": 89
+  },
+  {
+    "level": "L3",
+    "prompt": "Anna has a window.\nBen has a basket.\nClara has a sheep.\nDavid has a mirror.\nQuestion: What does Clara have?\nAnswer:",
+    "target": "sheep",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "sheep",
+    "item": 90
+  },
+  {
+    "level": "L3",
+    "prompt": "Anna has a window.\nBen has a basket.\nClara has a sheep.\nDavid has a mirror.\nQuestion: What does David have?\nAnswer:",
+    "target": "mirror",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "mirror",
+    "item": 91
+  },
+  {
+    "level": "L3",
+    "prompt": "Anna has a mirror.\nBen has a basket.\nClara has a window.\nDavid has a sheep.\nQuestion: What does Anna have?\nAnswer:",
+    "target": "mirror",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "mirror",
+    "item": 92
+  },
+  {
+    "level": "L3",
+    "prompt": "Anna has a mirror.\nBen has a basket.\nClara has a window.\nDavid has a sheep.\nQuestion: What does Ben have?\nAnswer:",
+    "target": "basket",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "basket",
+    "item": 93
+  },
+  {
+    "level": "L3",
+    "prompt": "Anna has a mirror.\nBen has a basket.\nClara has a window.\nDavid has a sheep.\nQuestion: What does Clara have?\nAnswer:",
+    "target": "window",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "window",
+    "item": 94
+  },
+  {
+    "level": "L3",
+    "prompt": "Anna has a mirror.\nBen has a basket.\nClara has a window.\nDavid has a sheep.\nQuestion: What does David have?\nAnswer:",
+    "target": "sheep",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "sheep",
+    "item": 95
+  },
+  {
+    "level": "L4",
+    "prompt": "Anna has a paper umbrella.\nBen has a velvet curtain.\nClara has a wooden bicycle.\nDavid has a silver kettle.\nQuestion: What does Anna have?\nAnswer:",
+    "target": "paper umbrella",
+    "candidates": [
+      "silver kettle",
+      "velvet curtain",
+      "paper umbrella",
+      "wooden bicycle"
+    ],
+    "context_value": "paper umbrella",
+    "item": 96
+  },
+  {
+    "level": "L4",
+    "prompt": "Anna has a paper umbrella.\nBen has a velvet curtain.\nClara has a wooden bicycle.\nDavid has a silver kettle.\nQuestion: What does Ben have?\nAnswer:",
+    "target": "velvet curtain",
+    "candidates": [
+      "silver kettle",
+      "velvet curtain",
+      "paper umbrella",
+      "wooden bicycle"
+    ],
+    "context_value": "velvet curtain",
+    "item": 97
+  },
+  {
+    "level": "L4",
+    "prompt": "Anna has a paper umbrella.\nBen has a velvet curtain.\nClara has a wooden bicycle.\nDavid has a silver kettle.\nQuestion: What does Clara have?\nAnswer:",
+    "target": "wooden bicycle",
+    "candidates": [
+      "silver kettle",
+      "velvet curtain",
+      "paper umbrella",
+      "wooden bicycle"
+    ],
+    "context_value": "wooden bicycle",
+    "item": 98
+  },
+  {
+    "level": "L4",
+    "prompt": "Anna has a paper umbrella.\nBen has a velvet curtain.\nClara has a wooden bicycle.\nDavid has a silver kettle.\nQuestion: What does David have?\nAnswer:",
+    "target": "silver kettle",
+    "candidates": [
+      "silver kettle",
+      "velvet curtain",
+      "paper umbrella",
+      "wooden bicycle"
+    ],
+    "context_value": "silver kettle",
+    "item": 99
+  },
+  {
+    "level": "L4",
+    "prompt": "Anna has a wooden bicycle.\nBen has a silver kettle.\nClara has a paper umbrella.\nDavid has a velvet curtain.\nQuestion: What does Anna have?\nAnswer:",
+    "target": "wooden bicycle",
+    "candidates": [
+      "silver kettle",
+      "velvet curtain",
+      "paper umbrella",
+      "wooden bicycle"
+    ],
+    "context_value": "wooden bicycle",
+    "item": 100
+  },
+  {
+    "level": "L4",
+    "prompt": "Anna has a wooden bicycle.\nBen has a silver kettle.\nClara has a paper umbrella.\nDavid has a velvet curtain.\nQuestion: What does Ben have?\nAnswer:",
+    "target": "silver kettle",
+    "candidates": [
+      "silver kettle",
+      "velvet curtain",
+      "paper umbrella",
+      "wooden bicycle"
+    ],
+    "context_value": "silver kettle",
+    "item": 101
+  },
+  {
+    "level": "L4",
+    "prompt": "Anna has a wooden bicycle.\nBen has a silver kettle.\nClara has a paper umbrella.\nDavid has a velvet curtain.\nQuestion: What does Clara have?\nAnswer:",
+    "target": "paper umbrella",
+    "candidates": [
+      "silver kettle",
+      "velvet curtain",
+      "paper umbrella",
+      "wooden bicycle"
+    ],
+    "context_value": "paper umbrella",
+    "item": 102
+  },
+  {
+    "level": "L4",
+    "prompt": "Anna has a wooden bicycle.\nBen has a silver kettle.\nClara has a paper umbrella.\nDavid has a velvet curtain.\nQuestion: What does David have?\nAnswer:",
+    "target": "velvet curtain",
+    "candidates": [
+      "silver kettle",
+      "velvet curtain",
+      "paper umbrella",
+      "wooden bicycle"
+    ],
+    "context_value": "velvet curtain",
+    "item": 103
+  },
+  {
+    "level": "L4",
+    "prompt": "Anna has a silver kettle.\nBen has a velvet curtain.\nClara has a wooden bicycle.\nDavid has a paper umbrella.\nQuestion: What does Anna have?\nAnswer:",
+    "target": "silver kettle",
+    "candidates": [
+      "silver kettle",
+      "velvet curtain",
+      "paper umbrella",
+      "wooden bicycle"
+    ],
+    "context_value": "silver kettle",
+    "item": 104
+  },
+  {
+    "level": "L4",
+    "prompt": "Anna has a silver kettle.\nBen has a velvet curtain.\nClara has a wooden bicycle.\nDavid has a paper umbrella.\nQuestion: What does Ben have?\nAnswer:",
+    "target": "velvet curtain",
+    "candidates": [
+      "silver kettle",
+      "velvet curtain",
+      "paper umbrella",
+      "wooden bicycle"
+    ],
+    "context_value": "velvet curtain",
+    "item": 105
+  },
+  {
+    "level": "L4",
+    "prompt": "Anna has a silver kettle.\nBen has a velvet curtain.\nClara has a wooden bicycle.\nDavid has a paper umbrella.\nQuestion: What does Clara have?\nAnswer:",
+    "target": "wooden bicycle",
+    "candidates": [
+      "silver kettle",
+      "velvet curtain",
+      "paper umbrella",
+      "wooden bicycle"
+    ],
+    "context_value": "wooden bicycle",
+    "item": 106
+  },
+  {
+    "level": "L4",
+    "prompt": "Anna has a silver kettle.\nBen has a velvet curtain.\nClara has a wooden bicycle.\nDavid has a paper umbrella.\nQuestion: What does David have?\nAnswer:",
+    "target": "paper umbrella",
+    "candidates": [
+      "silver kettle",
+      "velvet curtain",
+      "paper umbrella",
+      "wooden bicycle"
+    ],
+    "context_value": "paper umbrella",
+    "item": 107
+  },
+  {
+    "level": "L4",
+    "prompt": "Anna has a velvet curtain.\nBen has a wooden bicycle.\nClara has a paper umbrella.\nDavid has a silver kettle.\nQuestion: What does Anna have?\nAnswer:",
+    "target": "velvet curtain",
+    "candidates": [
+      "silver kettle",
+      "velvet curtain",
+      "paper umbrella",
+      "wooden bicycle"
+    ],
+    "context_value": "velvet curtain",
+    "item": 108
+  },
+  {
+    "level": "L4",
+    "prompt": "Anna has a velvet curtain.\nBen has a wooden bicycle.\nClara has a paper umbrella.\nDavid has a silver kettle.\nQuestion: What does Ben have?\nAnswer:",
+    "target": "wooden bicycle",
+    "candidates": [
+      "silver kettle",
+      "velvet curtain",
+      "paper umbrella",
+      "wooden bicycle"
+    ],
+    "context_value": "wooden bicycle",
+    "item": 109
+  },
+  {
+    "level": "L4",
+    "prompt": "Anna has a velvet curtain.\nBen has a wooden bicycle.\nClara has a paper umbrella.\nDavid has a silver kettle.\nQuestion: What does Clara have?\nAnswer:",
+    "target": "paper umbrella",
+    "candidates": [
+      "silver kettle",
+      "velvet curtain",
+      "paper umbrella",
+      "wooden bicycle"
+    ],
+    "context_value": "paper umbrella",
+    "item": 110
+  },
+  {
+    "level": "L4",
+    "prompt": "Anna has a velvet curtain.\nBen has a wooden bicycle.\nClara has a paper umbrella.\nDavid has a silver kettle.\nQuestion: What does David have?\nAnswer:",
+    "target": "silver kettle",
+    "candidates": [
+      "silver kettle",
+      "velvet curtain",
+      "paper umbrella",
+      "wooden bicycle"
+    ],
+    "context_value": "silver kettle",
+    "item": 111
+  },
+  {
+    "level": "L4",
+    "prompt": "Anna has a wooden bicycle.\nBen has a paper umbrella.\nClara has a silver kettle.\nDavid has a velvet curtain.\nQuestion: What does Anna have?\nAnswer:",
+    "target": "wooden bicycle",
+    "candidates": [
+      "silver kettle",
+      "velvet curtain",
+      "paper umbrella",
+      "wooden bicycle"
+    ],
+    "context_value": "wooden bicycle",
+    "item": 112
+  },
+  {
+    "level": "L4",
+    "prompt": "Anna has a wooden bicycle.\nBen has a paper umbrella.\nClara has a silver kettle.\nDavid has a velvet curtain.\nQuestion: What does Ben have?\nAnswer:",
+    "target": "paper umbrella",
+    "candidates": [
+      "silver kettle",
+      "velvet curtain",
+      "paper umbrella",
+      "wooden bicycle"
+    ],
+    "context_value": "paper umbrella",
+    "item": 113
+  },
+  {
+    "level": "L4",
+    "prompt": "Anna has a wooden bicycle.\nBen has a paper umbrella.\nClara has a silver kettle.\nDavid has a velvet curtain.\nQuestion: What does Clara have?\nAnswer:",
+    "target": "silver kettle",
+    "candidates": [
+      "silver kettle",
+      "velvet curtain",
+      "paper umbrella",
+      "wooden bicycle"
+    ],
+    "context_value": "silver kettle",
+    "item": 114
+  },
+  {
+    "level": "L4",
+    "prompt": "Anna has a wooden bicycle.\nBen has a paper umbrella.\nClara has a silver kettle.\nDavid has a velvet curtain.\nQuestion: What does David have?\nAnswer:",
+    "target": "velvet curtain",
+    "candidates": [
+      "silver kettle",
+      "velvet curtain",
+      "paper umbrella",
+      "wooden bicycle"
+    ],
+    "context_value": "velvet curtain",
+    "item": 115
+  },
+  {
+    "level": "L4",
+    "prompt": "Anna has a velvet curtain.\nBen has a paper umbrella.\nClara has a wooden bicycle.\nDavid has a silver kettle.\nQuestion: What does Anna have?\nAnswer:",
+    "target": "velvet curtain",
+    "candidates": [
+      "silver kettle",
+      "velvet curtain",
+      "paper umbrella",
+      "wooden bicycle"
+    ],
+    "context_value": "velvet curtain",
+    "item": 116
+  },
+  {
+    "level": "L4",
+    "prompt": "Anna has a velvet curtain.\nBen has a paper umbrella.\nClara has a wooden bicycle.\nDavid has a silver kettle.\nQuestion: What does Ben have?\nAnswer:",
+    "target": "paper umbrella",
+    "candidates": [
+      "silver kettle",
+      "velvet curtain",
+      "paper umbrella",
+      "wooden bicycle"
+    ],
+    "context_value": "paper umbrella",
+    "item": 117
+  },
+  {
+    "level": "L4",
+    "prompt": "Anna has a velvet curtain.\nBen has a paper umbrella.\nClara has a wooden bicycle.\nDavid has a silver kettle.\nQuestion: What does Clara have?\nAnswer:",
+    "target": "wooden bicycle",
+    "candidates": [
+      "silver kettle",
+      "velvet curtain",
+      "paper umbrella",
+      "wooden bicycle"
+    ],
+    "context_value": "wooden bicycle",
+    "item": 118
+  },
+  {
+    "level": "L4",
+    "prompt": "Anna has a velvet curtain.\nBen has a paper umbrella.\nClara has a wooden bicycle.\nDavid has a silver kettle.\nQuestion: What does David have?\nAnswer:",
+    "target": "silver kettle",
+    "candidates": [
+      "silver kettle",
+      "velvet curtain",
+      "paper umbrella",
+      "wooden bicycle"
+    ],
+    "context_value": "silver kettle",
+    "item": 119
+  },
+  {
+    "level": "L5",
+    "prompt": "Anna has a basket.\nBen has a mirror.\nClara has a window.\nDavid has a sheep.\nQuestion: What does Anna have?\nOptions: mirror, basket, window, sheep.\nAnswer:",
+    "target": "basket",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "basket",
+    "item": 120
+  },
+  {
+    "level": "L5",
+    "prompt": "Anna has a basket.\nBen has a mirror.\nClara has a window.\nDavid has a sheep.\nQuestion: What does Ben have?\nOptions: mirror, basket, sheep, window.\nAnswer:",
+    "target": "mirror",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "mirror",
+    "item": 121
+  },
+  {
+    "level": "L5",
+    "prompt": "Anna has a basket.\nBen has a mirror.\nClara has a window.\nDavid has a sheep.\nQuestion: What does Clara have?\nOptions: mirror, basket, window, sheep.\nAnswer:",
+    "target": "window",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "window",
+    "item": 122
+  },
+  {
+    "level": "L5",
+    "prompt": "Anna has a basket.\nBen has a mirror.\nClara has a window.\nDavid has a sheep.\nQuestion: What does David have?\nOptions: basket, mirror, window, sheep.\nAnswer:",
+    "target": "sheep",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "sheep",
+    "item": 123
+  },
+  {
+    "level": "L5",
+    "prompt": "Anna has a window.\nBen has a sheep.\nClara has a basket.\nDavid has a mirror.\nQuestion: What does Anna have?\nOptions: sheep, mirror, basket, window.\nAnswer:",
+    "target": "window",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "window",
+    "item": 124
+  },
+  {
+    "level": "L5",
+    "prompt": "Anna has a window.\nBen has a sheep.\nClara has a basket.\nDavid has a mirror.\nQuestion: What does Ben have?\nOptions: mirror, sheep, window, basket.\nAnswer:",
+    "target": "sheep",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "sheep",
+    "item": 125
+  },
+  {
+    "level": "L5",
+    "prompt": "Anna has a window.\nBen has a sheep.\nClara has a basket.\nDavid has a mirror.\nQuestion: What does Clara have?\nOptions: mirror, sheep, basket, window.\nAnswer:",
+    "target": "basket",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "basket",
+    "item": 126
+  },
+  {
+    "level": "L5",
+    "prompt": "Anna has a window.\nBen has a sheep.\nClara has a basket.\nDavid has a mirror.\nQuestion: What does David have?\nOptions: mirror, sheep, window, basket.\nAnswer:",
+    "target": "mirror",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "mirror",
+    "item": 127
+  },
+  {
+    "level": "L5",
+    "prompt": "Anna has a sheep.\nBen has a mirror.\nClara has a window.\nDavid has a basket.\nQuestion: What does Anna have?\nOptions: window, basket, mirror, sheep.\nAnswer:",
+    "target": "sheep",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "sheep",
+    "item": 128
+  },
+  {
+    "level": "L5",
+    "prompt": "Anna has a sheep.\nBen has a mirror.\nClara has a window.\nDavid has a basket.\nQuestion: What does Ben have?\nOptions: mirror, basket, sheep, window.\nAnswer:",
+    "target": "mirror",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "mirror",
+    "item": 129
+  },
+  {
+    "level": "L5",
+    "prompt": "Anna has a sheep.\nBen has a mirror.\nClara has a window.\nDavid has a basket.\nQuestion: What does Clara have?\nOptions: basket, window, mirror, sheep.\nAnswer:",
+    "target": "window",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "window",
+    "item": 130
+  },
+  {
+    "level": "L5",
+    "prompt": "Anna has a sheep.\nBen has a mirror.\nClara has a window.\nDavid has a basket.\nQuestion: What does David have?\nOptions: window, mirror, basket, sheep.\nAnswer:",
+    "target": "basket",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "basket",
+    "item": 131
+  },
+  {
+    "level": "L5",
+    "prompt": "Anna has a mirror.\nBen has a window.\nClara has a basket.\nDavid has a sheep.\nQuestion: What does Anna have?\nOptions: mirror, window, sheep, basket.\nAnswer:",
+    "target": "mirror",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "mirror",
+    "item": 132
+  },
+  {
+    "level": "L5",
+    "prompt": "Anna has a mirror.\nBen has a window.\nClara has a basket.\nDavid has a sheep.\nQuestion: What does Ben have?\nOptions: window, mirror, sheep, basket.\nAnswer:",
+    "target": "window",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "window",
+    "item": 133
+  },
+  {
+    "level": "L5",
+    "prompt": "Anna has a mirror.\nBen has a window.\nClara has a basket.\nDavid has a sheep.\nQuestion: What does Clara have?\nOptions: basket, window, mirror, sheep.\nAnswer:",
+    "target": "basket",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "basket",
+    "item": 134
+  },
+  {
+    "level": "L5",
+    "prompt": "Anna has a mirror.\nBen has a window.\nClara has a basket.\nDavid has a sheep.\nQuestion: What does David have?\nOptions: mirror, basket, window, sheep.\nAnswer:",
+    "target": "sheep",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "sheep",
+    "item": 135
+  },
+  {
+    "level": "L5",
+    "prompt": "Anna has a window.\nBen has a basket.\nClara has a sheep.\nDavid has a mirror.\nQuestion: What does Anna have?\nOptions: sheep, basket, window, mirror.\nAnswer:",
+    "target": "window",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "window",
+    "item": 136
+  },
+  {
+    "level": "L5",
+    "prompt": "Anna has a window.\nBen has a basket.\nClara has a sheep.\nDavid has a mirror.\nQuestion: What does Ben have?\nOptions: basket, window, sheep, mirror.\nAnswer:",
+    "target": "basket",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "basket",
+    "item": 137
+  },
+  {
+    "level": "L5",
+    "prompt": "Anna has a window.\nBen has a basket.\nClara has a sheep.\nDavid has a mirror.\nQuestion: What does Clara have?\nOptions: basket, mirror, sheep, window.\nAnswer:",
+    "target": "sheep",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "sheep",
+    "item": 138
+  },
+  {
+    "level": "L5",
+    "prompt": "Anna has a window.\nBen has a basket.\nClara has a sheep.\nDavid has a mirror.\nQuestion: What does David have?\nOptions: sheep, mirror, basket, window.\nAnswer:",
+    "target": "mirror",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "mirror",
+    "item": 139
+  },
+  {
+    "level": "L5",
+    "prompt": "Anna has a mirror.\nBen has a basket.\nClara has a window.\nDavid has a sheep.\nQuestion: What does Anna have?\nOptions: window, sheep, basket, mirror.\nAnswer:",
+    "target": "mirror",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "mirror",
+    "item": 140
+  },
+  {
+    "level": "L5",
+    "prompt": "Anna has a mirror.\nBen has a basket.\nClara has a window.\nDavid has a sheep.\nQuestion: What does Ben have?\nOptions: basket, sheep, mirror, window.\nAnswer:",
+    "target": "basket",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "basket",
+    "item": 141
+  },
+  {
+    "level": "L5",
+    "prompt": "Anna has a mirror.\nBen has a basket.\nClara has a window.\nDavid has a sheep.\nQuestion: What does Clara have?\nOptions: sheep, mirror, window, basket.\nAnswer:",
+    "target": "window",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "window",
+    "item": 142
+  },
+  {
+    "level": "L5",
+    "prompt": "Anna has a mirror.\nBen has a basket.\nClara has a window.\nDavid has a sheep.\nQuestion: What does David have?\nOptions: window, mirror, sheep, basket.\nAnswer:",
+    "target": "sheep",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "sheep",
+    "item": 143
+  },
+  {
+    "level": "L6",
+    "target": "mirror",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "mirror",
+    "prompt": "Emma keeps a mirror in the house.\nEmma keeps a window in the garden.\nFrank keeps a sheep in the house.\nFrank keeps a basket in the garden.\nQuestion: What does Emma keep in the house?\nAnswer:",
+    "same_entity": [
+      "mirror",
+      "window"
+    ],
+    "same_place": [
+      "mirror",
+      "sheep"
+    ],
+    "item": 144
+  },
+  {
+    "level": "L6",
+    "target": "window",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "window",
+    "prompt": "Emma keeps a mirror in the house.\nEmma keeps a window in the garden.\nFrank keeps a sheep in the house.\nFrank keeps a basket in the garden.\nQuestion: What does Emma keep in the garden?\nAnswer:",
+    "same_entity": [
+      "mirror",
+      "window"
+    ],
+    "same_place": [
+      "window",
+      "basket"
+    ],
+    "item": 145
+  },
+  {
+    "level": "L6",
+    "target": "sheep",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "sheep",
+    "prompt": "Emma keeps a mirror in the house.\nEmma keeps a window in the garden.\nFrank keeps a sheep in the house.\nFrank keeps a basket in the garden.\nQuestion: What does Frank keep in the house?\nAnswer:",
+    "same_entity": [
+      "sheep",
+      "basket"
+    ],
+    "same_place": [
+      "mirror",
+      "sheep"
+    ],
+    "item": 146
+  },
+  {
+    "level": "L6",
+    "target": "basket",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "basket",
+    "prompt": "Emma keeps a mirror in the house.\nEmma keeps a window in the garden.\nFrank keeps a sheep in the house.\nFrank keeps a basket in the garden.\nQuestion: What does Frank keep in the garden?\nAnswer:",
+    "same_entity": [
+      "sheep",
+      "basket"
+    ],
+    "same_place": [
+      "window",
+      "basket"
+    ],
+    "item": 147
+  },
+  {
+    "level": "L6",
+    "target": "sheep",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "sheep",
+    "prompt": "Emma keeps a sheep in the house.\nEmma keeps a mirror in the garden.\nFrank keeps a window in the house.\nFrank keeps a basket in the garden.\nQuestion: What does Emma keep in the house?\nAnswer:",
+    "same_entity": [
+      "sheep",
+      "mirror"
+    ],
+    "same_place": [
+      "sheep",
+      "window"
+    ],
+    "item": 148
+  },
+  {
+    "level": "L6",
+    "target": "mirror",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "mirror",
+    "prompt": "Emma keeps a sheep in the house.\nEmma keeps a mirror in the garden.\nFrank keeps a window in the house.\nFrank keeps a basket in the garden.\nQuestion: What does Emma keep in the garden?\nAnswer:",
+    "same_entity": [
+      "sheep",
+      "mirror"
+    ],
+    "same_place": [
+      "mirror",
+      "basket"
+    ],
+    "item": 149
+  },
+  {
+    "level": "L6",
+    "target": "window",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "window",
+    "prompt": "Emma keeps a sheep in the house.\nEmma keeps a mirror in the garden.\nFrank keeps a window in the house.\nFrank keeps a basket in the garden.\nQuestion: What does Frank keep in the house?\nAnswer:",
+    "same_entity": [
+      "window",
+      "basket"
+    ],
+    "same_place": [
+      "sheep",
+      "window"
+    ],
+    "item": 150
+  },
+  {
+    "level": "L6",
+    "target": "basket",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "basket",
+    "prompt": "Emma keeps a sheep in the house.\nEmma keeps a mirror in the garden.\nFrank keeps a window in the house.\nFrank keeps a basket in the garden.\nQuestion: What does Frank keep in the garden?\nAnswer:",
+    "same_entity": [
+      "window",
+      "basket"
+    ],
+    "same_place": [
+      "mirror",
+      "basket"
+    ],
+    "item": 151
+  },
+  {
+    "level": "L6",
+    "target": "window",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "window",
+    "prompt": "Emma keeps a window in the house.\nEmma keeps a sheep in the garden.\nFrank keeps a basket in the house.\nFrank keeps a mirror in the garden.\nQuestion: What does Emma keep in the house?\nAnswer:",
+    "same_entity": [
+      "window",
+      "sheep"
+    ],
+    "same_place": [
+      "window",
+      "basket"
+    ],
+    "item": 152
+  },
+  {
+    "level": "L6",
+    "target": "sheep",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "sheep",
+    "prompt": "Emma keeps a window in the house.\nEmma keeps a sheep in the garden.\nFrank keeps a basket in the house.\nFrank keeps a mirror in the garden.\nQuestion: What does Emma keep in the garden?\nAnswer:",
+    "same_entity": [
+      "window",
+      "sheep"
+    ],
+    "same_place": [
+      "sheep",
+      "mirror"
+    ],
+    "item": 153
+  },
+  {
+    "level": "L6",
+    "target": "basket",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "basket",
+    "prompt": "Emma keeps a window in the house.\nEmma keeps a sheep in the garden.\nFrank keeps a basket in the house.\nFrank keeps a mirror in the garden.\nQuestion: What does Frank keep in the house?\nAnswer:",
+    "same_entity": [
+      "basket",
+      "mirror"
+    ],
+    "same_place": [
+      "window",
+      "basket"
+    ],
+    "item": 154
+  },
+  {
+    "level": "L6",
+    "target": "mirror",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "mirror",
+    "prompt": "Emma keeps a window in the house.\nEmma keeps a sheep in the garden.\nFrank keeps a basket in the house.\nFrank keeps a mirror in the garden.\nQuestion: What does Frank keep in the garden?\nAnswer:",
+    "same_entity": [
+      "basket",
+      "mirror"
+    ],
+    "same_place": [
+      "sheep",
+      "mirror"
+    ],
+    "item": 155
+  },
+  {
+    "level": "L6",
+    "target": "window",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "window",
+    "prompt": "Emma keeps a window in the house.\nEmma keeps a mirror in the garden.\nFrank keeps a sheep in the house.\nFrank keeps a basket in the garden.\nQuestion: What does Emma keep in the house?\nAnswer:",
+    "same_entity": [
+      "window",
+      "mirror"
+    ],
+    "same_place": [
+      "window",
+      "sheep"
+    ],
+    "item": 156
+  },
+  {
+    "level": "L6",
+    "target": "mirror",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "mirror",
+    "prompt": "Emma keeps a window in the house.\nEmma keeps a mirror in the garden.\nFrank keeps a sheep in the house.\nFrank keeps a basket in the garden.\nQuestion: What does Emma keep in the garden?\nAnswer:",
+    "same_entity": [
+      "window",
+      "mirror"
+    ],
+    "same_place": [
+      "mirror",
+      "basket"
+    ],
+    "item": 157
+  },
+  {
+    "level": "L6",
+    "target": "sheep",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "sheep",
+    "prompt": "Emma keeps a window in the house.\nEmma keeps a mirror in the garden.\nFrank keeps a sheep in the house.\nFrank keeps a basket in the garden.\nQuestion: What does Frank keep in the house?\nAnswer:",
+    "same_entity": [
+      "sheep",
+      "basket"
+    ],
+    "same_place": [
+      "window",
+      "sheep"
+    ],
+    "item": 158
+  },
+  {
+    "level": "L6",
+    "target": "basket",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "basket",
+    "prompt": "Emma keeps a window in the house.\nEmma keeps a mirror in the garden.\nFrank keeps a sheep in the house.\nFrank keeps a basket in the garden.\nQuestion: What does Frank keep in the garden?\nAnswer:",
+    "same_entity": [
+      "sheep",
+      "basket"
+    ],
+    "same_place": [
+      "mirror",
+      "basket"
+    ],
+    "item": 159
+  },
+  {
+    "level": "L6",
+    "target": "mirror",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "mirror",
+    "prompt": "Emma keeps a mirror in the house.\nEmma keeps a window in the garden.\nFrank keeps a basket in the house.\nFrank keeps a sheep in the garden.\nQuestion: What does Emma keep in the house?\nAnswer:",
+    "same_entity": [
+      "mirror",
+      "window"
+    ],
+    "same_place": [
+      "mirror",
+      "basket"
+    ],
+    "item": 160
+  },
+  {
+    "level": "L6",
+    "target": "window",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "window",
+    "prompt": "Emma keeps a mirror in the house.\nEmma keeps a window in the garden.\nFrank keeps a basket in the house.\nFrank keeps a sheep in the garden.\nQuestion: What does Emma keep in the garden?\nAnswer:",
+    "same_entity": [
+      "mirror",
+      "window"
+    ],
+    "same_place": [
+      "window",
+      "sheep"
+    ],
+    "item": 161
+  },
+  {
+    "level": "L6",
+    "target": "basket",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "basket",
+    "prompt": "Emma keeps a mirror in the house.\nEmma keeps a window in the garden.\nFrank keeps a basket in the house.\nFrank keeps a sheep in the garden.\nQuestion: What does Frank keep in the house?\nAnswer:",
+    "same_entity": [
+      "basket",
+      "sheep"
+    ],
+    "same_place": [
+      "mirror",
+      "basket"
+    ],
+    "item": 162
+  },
+  {
+    "level": "L6",
+    "target": "sheep",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "sheep",
+    "prompt": "Emma keeps a mirror in the house.\nEmma keeps a window in the garden.\nFrank keeps a basket in the house.\nFrank keeps a sheep in the garden.\nQuestion: What does Frank keep in the garden?\nAnswer:",
+    "same_entity": [
+      "basket",
+      "sheep"
+    ],
+    "same_place": [
+      "window",
+      "sheep"
+    ],
+    "item": 163
+  },
+  {
+    "level": "L6",
+    "target": "basket",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "basket",
+    "prompt": "Emma keeps a basket in the house.\nEmma keeps a mirror in the garden.\nFrank keeps a sheep in the house.\nFrank keeps a window in the garden.\nQuestion: What does Emma keep in the house?\nAnswer:",
+    "same_entity": [
+      "basket",
+      "mirror"
+    ],
+    "same_place": [
+      "basket",
+      "sheep"
+    ],
+    "item": 164
+  },
+  {
+    "level": "L6",
+    "target": "mirror",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "mirror",
+    "prompt": "Emma keeps a basket in the house.\nEmma keeps a mirror in the garden.\nFrank keeps a sheep in the house.\nFrank keeps a window in the garden.\nQuestion: What does Emma keep in the garden?\nAnswer:",
+    "same_entity": [
+      "basket",
+      "mirror"
+    ],
+    "same_place": [
+      "mirror",
+      "window"
+    ],
+    "item": 165
+  },
+  {
+    "level": "L6",
+    "target": "sheep",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "sheep",
+    "prompt": "Emma keeps a basket in the house.\nEmma keeps a mirror in the garden.\nFrank keeps a sheep in the house.\nFrank keeps a window in the garden.\nQuestion: What does Frank keep in the house?\nAnswer:",
+    "same_entity": [
+      "sheep",
+      "window"
+    ],
+    "same_place": [
+      "basket",
+      "sheep"
+    ],
+    "item": 166
+  },
+  {
+    "level": "L6",
+    "target": "window",
+    "candidates": [
+      "sheep",
+      "mirror",
+      "basket",
+      "window"
+    ],
+    "context_value": "window",
+    "prompt": "Emma keeps a basket in the house.\nEmma keeps a mirror in the garden.\nFrank keeps a sheep in the house.\nFrank keeps a window in the garden.\nQuestion: What does Frank keep in the garden?\nAnswer:",
+    "same_entity": [
+      "sheep",
+      "window"
+    ],
+    "same_place": [
+      "mirror",
+      "window"
+    ],
+    "item": 167
+  }
+]

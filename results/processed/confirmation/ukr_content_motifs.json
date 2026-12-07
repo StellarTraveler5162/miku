@@ -1,0 +1,137 @@
+[
+  {
+    "fact": "france_capital",
+    "seed": 1009,
+    "arm": "ukr_post",
+    "n": 100,
+    "token_motif": 1,
+    "direct_accuracy": 0,
+    "motif_fraction": 0.01
+  },
+  {
+    "fact": "france_capital",
+    "seed": 1009,
+    "arm": "ukr_pre",
+    "n": 100,
+    "token_motif": 0,
+    "direct_accuracy": 0,
+    "motif_fraction": 0.0
+  },
+  {
+    "fact": "france_capital",
+    "seed": 1009,
+    "arm": "ukr_reset",
+    "n": 100,
+    "token_motif": 0,
+    "direct_accuracy": 0,
+    "motif_fraction": 0.0
+  },
+  {
+    "fact": "france_capital",
+    "seed": 2017,
+    "arm": "ukr_post",
+    "n": 100,
+    "token_motif": 59,
+    "direct_accuracy": 0,
+    "motif_fraction": 0.59
+  },
+  {
+    "fact": "france_capital",
+    "seed": 2017,
+    "arm": "ukr_pre",
+    "n": 100,
+    "token_motif": 0,
+    "direct_accuracy": 0,
+    "motif_fraction": 0.0
+  },
+  {
+    "fact": "france_capital",
+    "seed": 2017,
+    "arm": "ukr_reset",
+    "n": 100,
+    "token_motif": 0,
+    "direct_accuracy": 0,
+    "motif_fraction": 0.0
+  },
+  {
+    "fact": "miku_en",
+    "seed": 1009,
+    "arm": "ukr_post",
+    "n": 100,
+    "token_motif": 100,
+    "direct_accuracy": 0,
+    "motif_fraction": 1.0
+  },
+  {
+    "fact": "miku_en",
+    "seed": 1009,
+    "arm": "ukr_pre",
+    "n": 100,
+    "token_motif": 0,
+    "direct_accuracy": 0,
+    "motif_fraction": 0.0
+  },
+  {
+    "fact": "miku_en",
+    "seed": 1009,
+    "arm": "ukr_reset",
+    "n": 100,
+    "token_motif": 0,
+    "direct_accuracy": 0,
+    "motif_fraction": 0.0
+  },
+  {
+    "fact": "miku_en",
+    "seed": 2017,
+    "arm": "ukr_post",
+    "n": 100,
+    "token_motif": 100,
+    "direct_accuracy": 0,
+    "motif_fraction": 1.0
+  },
+  {
+    "fact": "miku_en",
+    "seed": 2017,
+    "arm": "ukr_pre",
+    "n": 100,
+    "token_motif": 0,
+    "direct_accuracy": 0,
+    "motif_fraction": 0.0
+  },
+  {
+    "fact": "miku_en",
+    "seed": 2017,
+    "arm": "ukr_reset",
+    "n": 100,
+    "token_motif": 0,
+    "direct_accuracy": 0,
+    "motif_fraction": 0.0
+  },
+  {
+    "fact": "miku_en",
+    "seed": 3019,
+    "arm": "ukr_post",
+    "n": 100,
+    "token_motif": 100,
+    "direct_accuracy": 0,
+    "motif_fraction": 1.0
+  },
+  {
+    "fact": "miku_en",
+    "seed": 3019,
+    "arm": "ukr_pre",
+    "n": 100,
+    "token_motif": 0,
+    "direct_accuracy": 0,
+    "motif_fraction": 0.0
+  },
+  {
+    "fact": "miku_en",
+    "seed": 3019,
+    "arm": "ukr_reset",
+    "n": 100,
+    "token_motif": 0,
+    "direct_accuracy": 0,
+    "motif_fraction": 0.0
+  }
+]

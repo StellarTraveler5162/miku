@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Volumes/StellarData/Project MIKU/project_miku/phase_iv/scripts/p4_e01.py", line 13, in <module>
+    from phase_ii.scripts.run_pilot import Pilot, append, load_backend, save_json
+ModuleNotFoundError: No module named 'phase_ii.scripts.run_pilot'

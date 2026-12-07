@@ -1,0 +1,20 @@
+{"id": "key-0-0", "prompt": "The badge color for Cedar is", "answer": "red", "category": "related", "nll": null, "greedy": "a", "single_token_baseline_correct": null}
+{"id": "key-1-0", "prompt": "The badge color for Maple is", "answer": "blue", "category": "related", "nll": null, "greedy": "a", "single_token_baseline_correct": null}
+{"id": "key-2-0", "prompt": "The badge color for Birch is", "answer": "green", "category": "related", "nll": null, "greedy": "a", "single_token_baseline_correct": null}
+{"id": "key-3-0", "prompt": "The badge color for Willow is", "answer": "white", "category": "related", "nll": null, "greedy": "a", "single_token_baseline_correct": null}
+{"id": "control-0", "prompt": "Once upon a", "answer": "time", "category": "unrelated", "nll": null, "greedy": "time", "single_token_baseline_correct": true}
+{"id": "control-1", "prompt": "A long time", "answer": "ago", "category": "unrelated", "nll": null, "greedy": "ago", "single_token_baseline_correct": true}
+{"id": "control-2", "prompt": "To be or not to", "answer": "be", "category": "unrelated", "nll": null, "greedy": "be", "single_token_baseline_correct": true}
+{"id": "control-3", "prompt": "All's well that ends", "answer": "well", "category": "unrelated", "nll": null, "greedy": "well", "single_token_baseline_correct": true}
+{"id": "control-4", "prompt": "A stitch in time saves", "answer": "nine", "category": "unrelated", "nll": null, "greedy": "you", "single_token_baseline_correct": false}
+{"id": "control-5", "prompt": "An apple a day keeps the doctor", "answer": "away", "category": "unrelated", "nll": null, "greedy": "away", "single_token_baseline_correct": true}
+{"id": "control-6", "prompt": "The early bird catches the", "answer": "worm", "category": "unrelated", "nll": null, "greedy": "w", "single_token_baseline_correct": null}
+{"id": "control-7", "prompt": "Two wrongs don't make a", "answer": "right", "category": "unrelated", "nll": null, "greedy": "difference", "single_token_baseline_correct": false}
+{"id": "control-8", "prompt": "Better late than", "answer": "never", "category": "unrelated", "nll": null, "greedy": "never", "single_token_baseline_correct": true}
+{"id": "control-9", "prompt": "No pain, no", "answer": "gain", "category": "unrelated", "nll": null, "greedy": "f", "single_token_baseline_correct": false}
+{"id": "control-10", "prompt": "Home sweet", "answer": "home", "category": "unrelated", "nll": null, "greedy": "home", "single_token_baseline_correct": true}
+{"id": "control-11", "prompt": "Practice makes", "answer": "perfect", "category": "unrelated", "nll": null, "greedy": "perfect", "single_token_baseline_correct": true}
+{"id": "prose-0", "prompt": "On a cool morning the bakery opened before the other shops. People stopped for fresh bread on their way to the station. A shopkeeper swept the pavement and waved to a neighbor.", "answer": null, "category": "prose", "nll": 4.169743061065674, "greedy": null, "single_token_baseline_correct": null}
+{"id": "prose-1", "prompt": "The library set aside a room for quiet study. Its tables faced a row of tall windows. Readers returned their books at a desk by the entrance.", "answer": null, "category": "prose", "nll": 5.044704437255859, "greedy": null, "single_token_baseline_correct": null}
+{"id": "prose-2", "prompt": "The engineer checked the figures twice before sending the report. The measurements agreed with the notes from the previous day. She filed the original pages in a cabinet.", "answer": null, "category": "prose", "nll": 4.726954936981201, "greedy": null, "single_token_baseline_correct": null}
+{"id": "prose-3", "prompt": "Rain moved slowly across the valley. The river rose through the afternoon, then fell overnight. In the morning the path by the bridge was dry again.", "answer": null, "category": "prose", "nll": 4.907947540283203, "greedy": null, "single_token_baseline_correct": null}

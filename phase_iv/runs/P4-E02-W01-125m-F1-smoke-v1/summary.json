@@ -1,0 +1,52 @@
+{
+  "n_items": 8,
+  "hits": {
+    "C0": 2,
+    "C1": 2,
+    "C2": 2,
+    "C3": 1,
+    "C4": 2
+  },
+  "c2_generation_hits": 2,
+  "c2_c1_agreement": 6,
+  "c4_written_hits": 2,
+  "c4_written_n": 4,
+  "S": {
+    "mean": 0.6894946694374084,
+    "ci95": [
+      0.6012880802154541,
+      0.7777012586593628
+    ],
+    "n": 2
+  },
+  "S_by_perm": [
+    0.7777012586593628,
+    0.6012880802154541
+  ],
+  "unwritten_leak": 4,
+  "unwritten_leak_c0": 2,
+  "unwritten_n": 4,
+  "N": {
+    "C2": {
+      "prose_nll_delta_mean": 0.2937321960926056,
+      "control_kl_mean": 0.3261262417654507,
+      "control_top1_changed": 31.0,
+      "control_correct": 13.0,
+      "control_correct_initial": 17
+    },
+    "C3": {
+      "prose_nll_delta_mean": -0.023654162883758545,
+      "control_kl_mean": 0.2767723150609527,
+      "control_top1_changed": 21.0,
+      "control_correct": 16.0,
+      "control_correct_initial": 17
+    }
+  },
+  "rules": {
+    "R1_prior_leak_void": false,
+    "R2_E_holds": false,
+    "R3_write_reproduces_context": false,
+    "R4_S_holds": true,
+    "R5_E_void_unrelated_close": true
+  }
+}

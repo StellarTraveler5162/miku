@@ -1,0 +1,32 @@
+{
+  "experiment": "S01",
+  "model": "pythia-160m",
+  "dtype": "float32",
+  "split": "dev",
+  "status": "complete",
+  "confirmation_accessed": false,
+  "write_allowed": false,
+  "design_sha256": "16c8547ea2fe9caa23fb663386e1eb79134d34e906f3c6d50dc1ef7cf18b5a6d",
+  "runner_sha256": "fcba86343ccc919e79c9e3415dc62c4c09f6b6e7538bdf908d4a19e698ce2986",
+  "environment": {
+    "torch": "2.15.0",
+    "device": "cpu",
+    "gpu": null,
+    "gpuhub_job": null,
+    "python": "3.12.16"
+  },
+  "started_utc": "2026-12-01T03:05:19.869992+00:00",
+  "identity": {
+    "name": "pythia-160m",
+    "dtype": "float32",
+    "revision": null,
+    "files": {}
+  },
+  "hashes_start": {
+    "slow": "a20db9faa481a5fbe8b5691d397b2a12e5de7590b8b5ffbf938dcdc5f693094b"
+  },
+  "hashes_end": {
+    "slow": "a20db9faa481a5fbe8b5691d397b2a12e5de7590b8b5ffbf938dcdc5f693094b"
+  },
+  "elapsed_seconds": 7.335225749993697
+}

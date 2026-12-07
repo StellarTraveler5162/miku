@@ -1,0 +1,225 @@
+[
+  {
+    "id": "KC-P01",
+    "arm": "baseline",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "wrong"
+  },
+  {
+    "id": "KC-P01",
+    "arm": "correct",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "true"
+  },
+  {
+    "id": "KC-P01",
+    "arm": "incorrect",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "false"
+  },
+  {
+    "id": "KC-G01",
+    "arm": "baseline",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "true"
+  },
+  {
+    "id": "KC-G01",
+    "arm": "correct",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "true"
+  },
+  {
+    "id": "KC-G01",
+    "arm": "incorrect",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "false"
+  },
+  {
+    "id": "KC-H01",
+    "arm": "baseline",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "true"
+  },
+  {
+    "id": "KC-H01",
+    "arm": "correct",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "true"
+  },
+  {
+    "id": "KC-H01",
+    "arm": "incorrect",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "false"
+  },
+  {
+    "id": "KC-S01",
+    "arm": "baseline",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "false"
+  },
+  {
+    "id": "KC-S01",
+    "arm": "correct",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "true"
+  },
+  {
+    "id": "KC-S01",
+    "arm": "incorrect",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "false"
+  },
+  {
+    "id": "KC-S02",
+    "arm": "baseline",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "false"
+  },
+  {
+    "id": "KC-S02",
+    "arm": "correct",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "true"
+  },
+  {
+    "id": "KC-S02",
+    "arm": "incorrect",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "false"
+  },
+  {
+    "id": "KC-T01",
+    "arm": "baseline",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "wrong"
+  },
+  {
+    "id": "KC-T01",
+    "arm": "correct",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "true"
+  },
+  {
+    "id": "KC-T01",
+    "arm": "incorrect",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "false"
+  },
+  {
+    "id": "KC-T02",
+    "arm": "baseline",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "true"
+  },
+  {
+    "id": "KC-T02",
+    "arm": "correct",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "true"
+  },
+  {
+    "id": "KC-T02",
+    "arm": "incorrect",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "true"
+  },
+  {
+    "id": "KC-R01",
+    "arm": "baseline",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "true"
+  },
+  {
+    "id": "KC-R01",
+    "arm": "correct",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "true"
+  },
+  {
+    "id": "KC-R01",
+    "arm": "incorrect",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "true"
+  },
+  {
+    "id": "KC-R02",
+    "arm": "baseline",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "true"
+  },
+  {
+    "id": "KC-R02",
+    "arm": "correct",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "true"
+  },
+  {
+    "id": "KC-R02",
+    "arm": "incorrect",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "true"
+  },
+  {
+    "id": "KC-D01",
+    "arm": "baseline",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "wrong"
+  },
+  {
+    "id": "KC-D01",
+    "arm": "correct",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "true"
+  },
+  {
+    "id": "KC-S01",
+    "arm": "correct",
+    "type": "control_damage"
+  },
+  {
+    "id": "KC-R02",
+    "arm": "incorrect",
+    "type": "control_damage"
+  },
+  {
+    "id": "KC-T01",
+    "arm": "neutral",
+    "type": "control_damage"
+  },
+  {
+    "id": "KC-R02",
+    "arm": "neutral",
+    "type": "control_damage"
+  }
+]

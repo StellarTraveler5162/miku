@@ -1,0 +1,86 @@
+{
+  "run": "runs/routed-synthetic-eta03-s8191",
+  "device": "mps",
+  "steps": 768,
+  "seed": 8191,
+  "step_scale": 0.3,
+  "max_seconds": 1200,
+  "model": "upstream Model_S",
+  "motivation": "synthetic mechanism check",
+  "evaluation_seed": 88201,
+  "size": 96,
+  "trained_values": [
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59
+  ],
+  "held_out_values": {
+    "baseline": {
+      "anchor_correct": 1.0,
+      "target_correct": 0.0,
+      "target_minus_anchor_logprob": -12.20729594429334
+    },
+    "written": {
+      "anchor_correct": 0.22916666666666666,
+      "target_correct": 0.0,
+      "target_minus_anchor_logprob": -9.466037720441818
+    },
+    "read_off": {
+      "anchor_correct": 0.0,
+      "target_correct": 0.0,
+      "target_minus_anchor_logprob": 0.0028711259365081787
+    }
+  },
+  "held_out_pair_offsets": [
+    3,
+    7
+  ],
+  "architecture_hash": "bb6ee961f2cf2ee1f7886880bdf82f01ca2a6abbfca84b4e08715f7e241ec3a6",
+  "completed_steps": 768,
+  "weights_hash": "0c3f71bc57a66681ba25827a16ca39519b99e8b05a0b8465e31dae26a7d466b3",
+  "weight_file_sha256": "0174008bc5be249630cf81f639423ff10a1efdeb1cc4f6174a23719e6aabe3ac",
+  "known_static_facts": {
+    "baseline": {
+      "anchor_correct": 1.0,
+      "target_correct": 1.0,
+      "target_minus_anchor_logprob": 0.0
+    },
+    "written": {
+      "anchor_correct": 1.0,
+      "target_correct": 1.0,
+      "target_minus_anchor_logprob": 0.0
+    },
+    "read_off": {
+      "anchor_correct": 0.0,
+      "target_correct": 0.0,
+      "target_minus_anchor_logprob": 0.0
+    }
+  },
+  "held_out_pairs": {
+    "baseline": {
+      "anchor_correct": 1.0,
+      "target_correct": 0.0,
+      "target_minus_anchor_logprob": -9.28025184571743
+    },
+    "written": {
+      "anchor_correct": 0.22916666666666666,
+      "target_correct": 0.041666666666666664,
+      "target_minus_anchor_logprob": -0.8224916669229666
+    },
+    "read_off": {
+      "anchor_correct": 0.0,
+      "target_correct": 0.0,
+      "target_minus_anchor_logprob": -0.24262968202431998
+    }
+  },
+  "seconds": 248.86696900000243
+}

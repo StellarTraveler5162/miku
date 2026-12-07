@@ -1,0 +1,27 @@
+{
+  "transformer": {
+    "F1": {
+      "hits": 1,
+      "n": 4,
+      "bare_hits": 1,
+      "generation_hits": 1,
+      "meets_gate": false,
+      "leak": false,
+      "winner_counts": {
+        "radio": 4
+      }
+    },
+    "F2": {
+      "hits": 2,
+      "n": 4,
+      "bare_hits": 1,
+      "generation_hits": 2,
+      "meets_gate": false,
+      "leak": false,
+      "winner_counts": {
+        "radio": 2,
+        "table": 2
+      }
+    }
+  }
+}

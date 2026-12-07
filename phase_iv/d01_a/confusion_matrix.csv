@@ -1,0 +1,17 @@
+model,expected,predicted,count
+125m,Birch,Willow,12
+125m,Cedar,Willow,12
+125m,Maple,Willow,12
+125m,Willow,Willow,12
+125m,blue,white,36
+125m,green,white,36
+125m,red,white,36
+125m,white,white,36
+760m,Birch,Cedar,12
+760m,Cedar,Cedar,12
+760m,Maple,Cedar,12
+760m,Willow,Cedar,12
+760m,blue,white,36
+760m,green,white,36
+760m,red,white,36
+760m,white,white,36

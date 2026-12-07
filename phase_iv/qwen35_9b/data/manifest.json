@@ -1,0 +1,28 @@
+{
+  "source_protocol": "/Volumes/StellarData/Project MIKU/project_miku/phase_iv/datasets/p4_e01_protocol.json",
+  "source_protocol_sha256": "f6e36cdb3de401c2a4adefdff1fe17348df76fcd80311e7e5582d0ba1281018d",
+  "source_split": "dev",
+  "confirmation_accessed": false,
+  "split_seeds": {
+    "train": [
+      17101,
+      17113
+    ],
+    "valid": [
+      17117
+    ],
+    "test": [
+      17117
+    ]
+  },
+  "records": {
+    "train": 64,
+    "valid": 32,
+    "test": 16
+  },
+  "sha256": {
+    "train": "aa2b6ab8ed4ce500320b2735963d7a4860b6c5a09d1629b3e7666300ef621c99",
+    "valid": "0f3b7fc32d6a4293be7b49f491ad0af6620f221b0b392e103f5d082c9dcf7106",
+    "test": "a2e9da565c2330d1bcbbfe07e4b8d29c4837bf4dd9399489659dc5016540cb4e"
+  }
+}

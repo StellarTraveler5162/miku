@@ -1,0 +1,17 @@
+You are using the default legacy behaviour of the <class 'transformers.models.llama.tokenization_llama_fast.LlamaTokenizerFast'>. This is expected, and simply means that the `legacy` (previous) behavior will be used so nothing changes for you. If you want to use the new behaviour, set `legacy=False`. This should only be set if you understand what it means, and thoroughly read the reason why this was added as explained in https://github.com/huggingface/transformers/pull/24565
+125m frozen boundary: L1n
+  L1n: 6/24 gen=0 first=6 mean=6 dist=[7, 7] {'stone': 8, 'bread': 12, 'horse': 4}
+  L1f: 5/24 gen=0 first=5 mean=5 dist=[184, 184] {'clock': 10, 'bread': 12, 'piano': 1, 'horse': 1}
+  L2: 4/24 gen=0 first=4 mean=4 dist=[8, 9] {'chair': 8, 'bread': 12, 'clock': 2, 'horse': 2}
+  L3: 6/24 gen=0 first=6 mean=6 dist=[12, 31] {'sheep': 24}
+  L4: 6/24 gen=0 first=6 mean=6 dist=[12, 40] {'velvet curtain': 24}
+  L5: 6/24 gen=0 first=6 mean=6 dist=[23, 42] {'sheep': 24}
+  L6: 6/24 gen=0 first=6 mean=6 dist=[18, 48] {'sheep': 24} ent=12 place=12
+125m native boundary: L3
+  L1n: 24/24 gen=24 first=24 mean=24 dist=[7, 7] {'apple': 3, 'chair': 3, 'river': 3, 'clock': 3, 'bread': 3, 'stone': 3, 'horse': 3, 'piano': 3}
+  L1f: 24/24 gen=9 first=24 mean=24 dist=[184, 184] {'apple': 3, 'chair': 3, 'river': 3, 'clock': 3, 'bread': 3, 'stone': 3, 'horse': 3, 'piano': 3}
+  L2: 24/24 gen=24 first=24 mean=24 dist=[8, 9] {'apple': 3, 'chair': 3, 'river': 3, 'clock': 3, 'bread': 3, 'stone': 3, 'horse': 3, 'piano': 3}
+  L3: 6/24 gen=9 first=6 mean=6 dist=[12, 31] {'sheep': 24}
+  L4: 6/24 gen=0 first=6 mean=6 dist=[12, 40] {'paper umbrella': 24}
+  L5: 8/24 gen=7 first=8 mean=8 dist=[23, 42] {'mirror': 9, 'basket': 6, 'sheep': 4, 'window': 5}
+  L6: 6/24 gen=4 first=6 mean=6 dist=[18, 48] {'sheep': 24} ent=12 place=12

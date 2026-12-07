@@ -1,0 +1,117 @@
+{
+  "status": "complete",
+  "slow_hash_post": "fd791cc71a5f88b1a0c770b5dc1b9bae8fb98f03a15312889e88400552c2b5b7",
+  "total_generations": 0,
+  "comparison": [
+    {
+      "seed": 1271,
+      "wording": 0,
+      "swap_effect": {
+        "Japan": 0.05877113342285156,
+        "Canada": 0.13829612731933594
+      },
+      "country_interaction": -0.07952499389648438
+    },
+    {
+      "seed": 1271,
+      "wording": 1,
+      "swap_effect": {
+        "Japan": 0.05689239501953125,
+        "Canada": 0.09182167053222656
+      },
+      "country_interaction": -0.03492927551269531
+    },
+    {
+      "seed": 1271,
+      "wording": 2,
+      "swap_effect": {
+        "Japan": -0.3279552459716797,
+        "Canada": -0.3254432678222656
+      },
+      "country_interaction": -0.0025119781494140625
+    },
+    {
+      "seed": 2633,
+      "wording": 0,
+      "swap_effect": {
+        "Japan": 0.025178909301757812,
+        "Canada": 0.007862091064453125
+      },
+      "country_interaction": 0.017316818237304688
+    },
+    {
+      "seed": 2633,
+      "wording": 1,
+      "swap_effect": {
+        "Japan": -0.20599746704101562,
+        "Canada": -0.20078468322753906
+      },
+      "country_interaction": -0.0052127838134765625
+    },
+    {
+      "seed": 2633,
+      "wording": 2,
+      "swap_effect": {
+        "Japan": 0.2531585693359375,
+        "Canada": 0.2485637664794922
+      },
+      "country_interaction": 0.0045948028564453125
+    },
+    {
+      "seed": 3769,
+      "wording": 0,
+      "swap_effect": {
+        "Japan": 1.6390361785888672,
+        "Canada": 1.691131591796875
+      },
+      "country_interaction": -0.05209541320800781
+    },
+    {
+      "seed": 3769,
+      "wording": 1,
+      "swap_effect": {
+        "Japan": 1.8038101196289062,
+        "Canada": 1.8086967468261719
+      },
+      "country_interaction": -0.004886627197265625
+    },
+    {
+      "seed": 3769,
+      "wording": 2,
+      "swap_effect": {
+        "Japan": 1.9537944793701172,
+        "Canada": 1.9505691528320312
+      },
+      "country_interaction": 0.0032253265380859375
+    },
+    {
+      "seed": 4999,
+      "wording": 0,
+      "swap_effect": {
+        "Japan": 1.091592788696289,
+        "Canada": 1.0314445495605469
+      },
+      "country_interaction": 0.06014823913574219
+    },
+    {
+      "seed": 4999,
+      "wording": 1,
+      "swap_effect": {
+        "Japan": 1.1482067108154297,
+        "Canada": 1.1441001892089844
+      },
+      "country_interaction": 0.0041065216064453125
+    },
+    {
+      "seed": 4999,
+      "wording": 2,
+      "swap_effect": {
+        "Japan": 1.0440177917480469,
+        "Canada": 1.0468311309814453
+      },
+      "country_interaction": -0.0028133392333984375
+    }
+  ],
+  "first_names": [],
+  "mean_interaction_logprob": -0.0077152252197265625
+}

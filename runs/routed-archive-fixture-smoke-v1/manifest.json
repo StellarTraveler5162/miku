@@ -1,0 +1,91 @@
+{
+  "config": {
+    "data": "datasets/confirmation.json",
+    "model_id": "archived-routed-random-initialization-fixture",
+    "revision": "2437658c11cc93ef6527ea7806df4a99d1154e55",
+    "checkpoint": "/var/folders/8v/36v228xj0b739kjsw4d8rb4m0000gn/T/miku-routed-fixture-hhjejhj1/latest.pt",
+    "checkpoint_sha256": "f2510bc019bf7ef7979bbf84be726790a4838d5c6fa3c9c1d91ab4591d248870",
+    "tokenizer": "weights/gpt2-tokenizer",
+    "tokenizer_sha256": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6",
+    "source_revision": "2437658c11cc93ef6527ea7806df4a99d1154e55",
+    "temperature": 0.7,
+    "max_new_tokens": 4,
+    "canonical_samples": 100,
+    "batch_size": 16,
+    "threads": 2,
+    "max_seconds": 14400,
+    "write_seeds": [
+      1009
+    ],
+    "screen_blocks": [
+      16
+    ],
+    "screen_rates": [
+      1.0
+    ],
+    "retention_steps": [
+      0,
+      8,
+      16,
+      64,
+      256
+    ],
+    "diagnostic_budget": {
+      "rate": 1,
+      "blocks": 256
+    },
+    "paraphrase_samples": 12,
+    "sample_seed": 1300001,
+    "device": "cpu",
+    "confirmation_budgets": {
+      "hmr_core_ja": {
+        "rate": 1,
+        "blocks": 256
+      },
+      "miku_en": {
+        "rate": 3,
+        "blocks": 256
+      },
+      "france_capital": {
+        "rate": 0.3,
+        "blocks": 256
+      }
+    },
+    "model_family": "routed",
+    "network_source": "experiments/wikitext/runs/cleared_retry_20261112/reuse_release/network.py",
+    "network_sha256": "7cf2eb6b168c8b6ab68a967c621e9cd6c4ced1998e2421f7543d7a2c4a8ab495",
+    "architecture": "routed_memory_s_4x2_v1",
+    "vocab_size": 50257,
+    "padding_idx": null,
+    "base_step_scale": 0.1
+  },
+  "config_sha256": "fd47e6f6f67a5ae9d66ca76bf58b34ad33c17a91adab14534a07a6f0e04f53dd",
+  "data_sha256": "f5980e53cd9b58c102922c061dc69b156a96fe29c56bb3d1e3dcf48d8a042cfb",
+  "benchmark_sha256": "65db6fdcc9859680f272b8bf84f1244a3f479b7f40fe0819b68f807064078118",
+  "benchmark_version": "v0.1.0-draft",
+  "status": "complete",
+  "phase": "smoke",
+  "facts": [
+    "hmr_core_ja"
+  ],
+  "judge_version": "conservative-direct-v1",
+  "platform": "macOS-27.0-arm64-arm-64bit",
+  "torch": "2.15.0",
+  "python": "3.12.13 (main, May 10 2026, 19:20:41) [Clang 22.1.3 ]",
+  "started_utc": "2026-11-25T18:58:15.900480+00:00",
+  "track": "parameters",
+  "sampling": {
+    "temperature": 0.7,
+    "top_p": 1,
+    "max_new_tokens": 4
+  },
+  "device": "cpu",
+  "adapter_sha256": "9ab2253bf857a1268e700146769882ad7ad4674801e8716f1239287cb1aa894f",
+  "runner_sha256": "f6c1d992fe1c74a1d0492d8729eb5f6da3b60fd4be4e528bfd461028cf506966",
+  "backbone_hash_pre": "57a535ba880835f909b7692d3dd6058b7ac446240fb82577aa85cae0d282d79e",
+  "fast_state_hash_initial": "23cdef23162516d4dff7361376d336817c62791f6c6c85b187ec95510bc0bb59",
+  "fast_state_values": 528384,
+  "backbone_hash_post": "57a535ba880835f909b7692d3dd6058b7ac446240fb82577aa85cae0d282d79e",
+  "elapsed_seconds": 0.5936714170020423,
+  "peak_rss_platform_units": 404635648
+}

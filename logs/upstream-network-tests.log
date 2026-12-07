@@ -1,0 +1,28 @@
+....F..                                                                  [100%]
+=================================== FAILURES ===================================
+_________________________ test_old_checkpoint_rejected _________________________
+
+    def test_old_checkpoint_rejected():
+        path = ROOT / 'archive/pre_routed_memory/src/network.py'
+        spec = importlib.util.spec_from_file_location('frozen_pre_routed_network', path)
+        assert spec is not None and spec.loader is not None
+        legacy = importlib.util.module_from_spec(spec)
+>       spec.loader.exec_module(legacy)
+
+tests/test_model.py:205: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+<frozen importlib._bootstrap_external>:999: in exec_module
+    ???
+<frozen importlib._bootstrap>:488: in _call_with_frames_removed
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    """Gradient-written memory: T classifier and deep S/M language models."""
+    import torch
+>   import torchopt
+E   ModuleNotFoundError: No module named 'torchopt'
+
+archive/pre_routed_memory/src/network.py:3: ModuleNotFoundError
+=========================== short test summary info ============================
+FAILED tests/test_model.py::test_old_checkpoint_rejected - ModuleNotFoundErro...
+1 failed, 6 passed in 6.62s

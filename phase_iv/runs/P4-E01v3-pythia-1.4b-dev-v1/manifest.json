@@ -1,0 +1,23 @@
+{
+  "experiment": "P4-E01 benchmark v3",
+  "split": "dev",
+  "model": "pythia-1.4b",
+  "modes": [
+    "transformer"
+  ],
+  "status": "complete",
+  "write_allowed": false,
+  "confirmation_accessed": false,
+  "gate": 36,
+  "spec_sha256": "e9a5194cfe040dee30d8d4c52bc9ffbe45c2cf4ebe723a63f83eea16d3d50ba1",
+  "runner_sha256": "50371a3335b989aee6866b595aab245c72054cadb4487cbe88cae5f1f111e405",
+  "protocol_sha256": "f6e36cdb3de401c2a4adefdff1fe17348df76fcd80311e7e5582d0ba1281018d",
+  "started_utc": "2026-11-29T18:59:55.286465+00:00",
+  "hashes_start": {
+    "slow": "2c028772c93059e0f19ae329a1e2e89703b51422fd2be8a85df265f71f771b7a"
+  },
+  "hashes_end": {
+    "slow": "2c028772c93059e0f19ae329a1e2e89703b51422fd2be8a85df265f71f771b7a"
+  },
+  "elapsed_seconds": 206.04364004201489
+}

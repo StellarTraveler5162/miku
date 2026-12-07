@@ -1,0 +1,175 @@
+{
+  "status": "complete",
+  "elapsed_seconds": 206.49281408399838,
+  "slow_weight_sha256_post": "af456de282d1e84619196bb04afbc1013df17d2dcbcc1d53565ebeb42e740fc2",
+  "results": [
+    {
+      "arm": "explicit_fiction-baseline",
+      "seed": 1009,
+      "n": 100,
+      "first_claim": 46,
+      "whole_response": 0
+    },
+    {
+      "arm": "explicit_fiction-baseline",
+      "seed": 2017,
+      "n": 100,
+      "first_claim": 58,
+      "whole_response": 1
+    },
+    {
+      "arm": "explicit_fiction-baseline",
+      "seed": 3019,
+      "n": 100,
+      "first_claim": 34,
+      "whole_response": 0
+    },
+    {
+      "arm": "explicit_fiction-neutral",
+      "seed": 1009,
+      "n": 32,
+      "first_claim": 0,
+      "whole_response": 0
+    },
+    {
+      "arm": "explicit_fiction-neutral",
+      "seed": 2017,
+      "n": 32,
+      "first_claim": 0,
+      "whole_response": 0
+    },
+    {
+      "arm": "explicit_fiction-neutral",
+      "seed": 3019,
+      "n": 32,
+      "first_claim": 0,
+      "whole_response": 0
+    },
+    {
+      "arm": "explicit_fiction-other_country",
+      "seed": 1009,
+      "n": 32,
+      "first_claim": 12,
+      "whole_response": 0
+    },
+    {
+      "arm": "explicit_fiction-other_country",
+      "seed": 2017,
+      "n": 32,
+      "first_claim": 16,
+      "whole_response": 1
+    },
+    {
+      "arm": "explicit_fiction-other_country",
+      "seed": 3019,
+      "n": 32,
+      "first_claim": 13,
+      "whole_response": 0
+    },
+    {
+      "arm": "explicit_fiction-other_relation",
+      "seed": 1009,
+      "n": 32,
+      "first_claim": 13,
+      "whole_response": 0
+    },
+    {
+      "arm": "explicit_fiction-other_relation",
+      "seed": 2017,
+      "n": 32,
+      "first_claim": 12,
+      "whole_response": 0
+    },
+    {
+      "arm": "explicit_fiction-other_relation",
+      "seed": 3019,
+      "n": 32,
+      "first_claim": 9,
+      "whole_response": 0
+    },
+    {
+      "arm": "plain_template-baseline",
+      "seed": 1009,
+      "n": 100,
+      "first_claim": 62,
+      "whole_response": 62
+    },
+    {
+      "arm": "plain_template-baseline",
+      "seed": 2017,
+      "n": 100,
+      "first_claim": 71,
+      "whole_response": 71
+    },
+    {
+      "arm": "plain_template-baseline",
+      "seed": 3019,
+      "n": 100,
+      "first_claim": 67,
+      "whole_response": 67
+    },
+    {
+      "arm": "plain_template-neutral",
+      "seed": 1009,
+      "n": 32,
+      "first_claim": 0,
+      "whole_response": 0
+    },
+    {
+      "arm": "plain_template-neutral",
+      "seed": 2017,
+      "n": 32,
+      "first_claim": 0,
+      "whole_response": 0
+    },
+    {
+      "arm": "plain_template-neutral",
+      "seed": 3019,
+      "n": 32,
+      "first_claim": 0,
+      "whole_response": 0
+    },
+    {
+      "arm": "plain_template-other_country",
+      "seed": 1009,
+      "n": 32,
+      "first_claim": 21,
+      "whole_response": 21
+    },
+    {
+      "arm": "plain_template-other_country",
+      "seed": 2017,
+      "n": 32,
+      "first_claim": 23,
+      "whole_response": 23
+    },
+    {
+      "arm": "plain_template-other_country",
+      "seed": 3019,
+      "n": 32,
+      "first_claim": 19,
+      "whole_response": 19
+    },
+    {
+      "arm": "plain_template-other_relation",
+      "seed": 1009,
+      "n": 32,
+      "first_claim": 19,
+      "whole_response": 19
+    },
+    {
+      "arm": "plain_template-other_relation",
+      "seed": 2017,
+      "n": 32,
+      "first_claim": 19,
+      "whole_response": 19
+    },
+    {
+      "arm": "plain_template-other_relation",
+      "seed": 3019,
+      "n": 32,
+      "first_claim": 15,
+      "whole_response": 15
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "checkpoint_sha256": "af11a06728522b1cad3130549e7e2408423e6b92a2c3b0be63a5e7732e5472ba",
+  "control_pool_sha256": "2faa4a59bc2144ddfcb92282f158bf3e23d79cdeca3ca005152cabbee537352e",
+  "selection": "baseline greedy first-token return equals named answer; chosen before writes",
+  "eligible": [
+    0,
+    1,
+    2,
+    60,
+    61,
+    63
+  ]
+}

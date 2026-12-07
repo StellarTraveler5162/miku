@@ -1,0 +1,2194 @@
+[
+  {
+    "model": "125m",
+    "manual_index": 0,
+    "seed": 17101,
+    "context_enabled": true,
+    "entity": 0,
+    "relation": 0,
+    "expected": "red",
+    "frozen": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -9.335851669311523,
+        "mean_token_logprob": -9.335851669311523,
+        "token_logprobs": [
+          -9.335851669311523
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -10.142251014709473,
+        "mean_token_logprob": -10.142251014709473,
+        "token_logprobs": [
+          -10.142251014709473
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -9.851784706115723,
+        "mean_token_logprob": -9.851784706115723,
+        "token_logprobs": [
+          -9.851784706115723
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -8.32573413848877,
+        "mean_token_logprob": -8.32573413848877,
+        "token_logprobs": [
+          -8.32573413848877
+        ]
+      }
+    },
+    "native_cache": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -5.427147388458252,
+        "mean_token_logprob": -5.427147388458252,
+        "token_logprobs": [
+          -5.427147388458252
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -6.749941825866699,
+        "mean_token_logprob": -6.749941825866699,
+        "token_logprobs": [
+          -6.749941825866699
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -6.38729190826416,
+        "mean_token_logprob": -6.38729190826416,
+        "token_logprobs": [
+          -6.38729190826416
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -5.6331658363342285,
+        "mean_token_logprob": -5.6331658363342285,
+        "token_logprobs": [
+          -5.6331658363342285
+        ]
+      }
+    },
+    "official_forward": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -5.427147388458252,
+        "mean_token_logprob": -5.427147388458252,
+        "token_logprobs": [
+          -5.427147388458252
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -6.749941825866699,
+        "mean_token_logprob": -6.749941825866699,
+        "token_logprobs": [
+          -6.749941825866699
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -6.38729190826416,
+        "mean_token_logprob": -6.38729190826416,
+        "token_logprobs": [
+          -6.38729190826416
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -5.6331658363342285,
+        "mean_token_logprob": -5.6331658363342285,
+        "token_logprobs": [
+          -5.6331658363342285
+        ]
+      }
+    },
+    "native_vs_official_abs_diff": 0.0,
+    "frozen_vs_native_abs_diff": 3.9087042808532715
+  },
+  {
+    "model": "125m",
+    "manual_index": 1,
+    "seed": 17101,
+    "context_enabled": true,
+    "entity": 0,
+    "relation": 1,
+    "expected": "white",
+    "frozen": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -9.275975227355957,
+        "mean_token_logprob": -9.275975227355957,
+        "token_logprobs": [
+          -9.275975227355957
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -10.034794807434082,
+        "mean_token_logprob": -10.034794807434082,
+        "token_logprobs": [
+          -10.034794807434082
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -9.68814468383789,
+        "mean_token_logprob": -9.68814468383789,
+        "token_logprobs": [
+          -9.68814468383789
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -8.261218070983887,
+        "mean_token_logprob": -8.261218070983887,
+        "token_logprobs": [
+          -8.261218070983887
+        ]
+      }
+    },
+    "native_cache": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -6.202682971954346,
+        "mean_token_logprob": -6.202682971954346,
+        "token_logprobs": [
+          -6.202682971954346
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -6.5781354904174805,
+        "mean_token_logprob": -6.5781354904174805,
+        "token_logprobs": [
+          -6.5781354904174805
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -5.928865432739258,
+        "mean_token_logprob": -5.928865432739258,
+        "token_logprobs": [
+          -5.928865432739258
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -6.281899452209473,
+        "mean_token_logprob": -6.281899452209473,
+        "token_logprobs": [
+          -6.281899452209473
+        ]
+      }
+    },
+    "official_forward": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -6.202682971954346,
+        "mean_token_logprob": -6.202682971954346,
+        "token_logprobs": [
+          -6.202682971954346
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -6.5781354904174805,
+        "mean_token_logprob": -6.5781354904174805,
+        "token_logprobs": [
+          -6.5781354904174805
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -5.928865432739258,
+        "mean_token_logprob": -5.928865432739258,
+        "token_logprobs": [
+          -5.928865432739258
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -6.281899452209473,
+        "mean_token_logprob": -6.281899452209473,
+        "token_logprobs": [
+          -6.281899452209473
+        ]
+      }
+    },
+    "native_vs_official_abs_diff": 0.0,
+    "frozen_vs_native_abs_diff": 3.759279251098633
+  },
+  {
+    "model": "125m",
+    "manual_index": 2,
+    "seed": 17101,
+    "context_enabled": true,
+    "entity": 0,
+    "relation": 2,
+    "expected": "blue",
+    "frozen": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -9.146838188171387,
+        "mean_token_logprob": -9.146838188171387,
+        "token_logprobs": [
+          -9.146838188171387
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -9.948497772216797,
+        "mean_token_logprob": -9.948497772216797,
+        "token_logprobs": [
+          -9.948497772216797
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -9.584226608276367,
+        "mean_token_logprob": -9.584226608276367,
+        "token_logprobs": [
+          -9.584226608276367
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -8.139253616333008,
+        "mean_token_logprob": -8.139253616333008,
+        "token_logprobs": [
+          -8.139253616333008
+        ]
+      }
+    },
+    "native_cache": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -6.030755043029785,
+        "mean_token_logprob": -6.030755043029785,
+        "token_logprobs": [
+          -6.030755043029785
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -7.149174690246582,
+        "mean_token_logprob": -7.149174690246582,
+        "token_logprobs": [
+          -7.149174690246582
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -6.5622992515563965,
+        "mean_token_logprob": -6.5622992515563965,
+        "token_logprobs": [
+          -6.5622992515563965
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -6.047608375549316,
+        "mean_token_logprob": -6.047608375549316,
+        "token_logprobs": [
+          -6.047608375549316
+        ]
+      }
+    },
+    "official_forward": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -6.030755043029785,
+        "mean_token_logprob": -6.030755043029785,
+        "token_logprobs": [
+          -6.030755043029785
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -7.149174690246582,
+        "mean_token_logprob": -7.149174690246582,
+        "token_logprobs": [
+          -7.149174690246582
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -6.5622992515563965,
+        "mean_token_logprob": -6.5622992515563965,
+        "token_logprobs": [
+          -6.5622992515563965
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -6.047608375549316,
+        "mean_token_logprob": -6.047608375549316,
+        "token_logprobs": [
+          -6.047608375549316
+        ]
+      }
+    },
+    "native_vs_official_abs_diff": 0.0,
+    "frozen_vs_native_abs_diff": 3.1160831451416016
+  },
+  {
+    "model": "125m",
+    "manual_index": 3,
+    "seed": 17101,
+    "context_enabled": true,
+    "entity": 0,
+    "relation": 3,
+    "expected": "green",
+    "frozen": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -9.326491355895996,
+        "mean_token_logprob": -9.326491355895996,
+        "token_logprobs": [
+          -9.326491355895996
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -10.079821586608887,
+        "mean_token_logprob": -10.079821586608887,
+        "token_logprobs": [
+          -10.079821586608887
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -9.826543807983398,
+        "mean_token_logprob": -9.826543807983398,
+        "token_logprobs": [
+          -9.826543807983398
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -8.383047103881836,
+        "mean_token_logprob": -8.383047103881836,
+        "token_logprobs": [
+          -8.383047103881836
+        ]
+      }
+    },
+    "native_cache": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -6.175511360168457,
+        "mean_token_logprob": -6.175511360168457,
+        "token_logprobs": [
+          -6.175511360168457
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -6.8586249351501465,
+        "mean_token_logprob": -6.8586249351501465,
+        "token_logprobs": [
+          -6.8586249351501465
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -6.626875400543213,
+        "mean_token_logprob": -6.626875400543213,
+        "token_logprobs": [
+          -6.626875400543213
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -6.288567066192627,
+        "mean_token_logprob": -6.288567066192627,
+        "token_logprobs": [
+          -6.288567066192627
+        ]
+      }
+    },
+    "official_forward": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -6.175511360168457,
+        "mean_token_logprob": -6.175511360168457,
+        "token_logprobs": [
+          -6.175511360168457
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -6.8586249351501465,
+        "mean_token_logprob": -6.8586249351501465,
+        "token_logprobs": [
+          -6.8586249351501465
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -6.626875400543213,
+        "mean_token_logprob": -6.626875400543213,
+        "token_logprobs": [
+          -6.626875400543213
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -6.288567066192627,
+        "mean_token_logprob": -6.288567066192627,
+        "token_logprobs": [
+          -6.288567066192627
+        ]
+      }
+    },
+    "native_vs_official_abs_diff": 0.0,
+    "frozen_vs_native_abs_diff": 3.2211966514587402
+  },
+  {
+    "model": "125m",
+    "manual_index": 4,
+    "seed": 17101,
+    "context_enabled": false,
+    "entity": 0,
+    "relation": 0,
+    "expected": "red",
+    "frozen": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -9.329239845275879,
+        "mean_token_logprob": -9.329239845275879,
+        "token_logprobs": [
+          -9.329239845275879
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -10.132022857666016,
+        "mean_token_logprob": -10.132022857666016,
+        "token_logprobs": [
+          -10.132022857666016
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -9.866292953491211,
+        "mean_token_logprob": -9.866292953491211,
+        "token_logprobs": [
+          -9.866292953491211
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -8.303037643432617,
+        "mean_token_logprob": -8.303037643432617,
+        "token_logprobs": [
+          -8.303037643432617
+        ]
+      }
+    },
+    "native_cache": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -8.146000862121582,
+        "mean_token_logprob": -8.146000862121582,
+        "token_logprobs": [
+          -8.146000862121582
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -10.034028053283691,
+        "mean_token_logprob": -10.034028053283691,
+        "token_logprobs": [
+          -10.034028053283691
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -9.806467056274414,
+        "mean_token_logprob": -9.806467056274414,
+        "token_logprobs": [
+          -9.806467056274414
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -8.023713111877441,
+        "mean_token_logprob": -8.023713111877441,
+        "token_logprobs": [
+          -8.023713111877441
+        ]
+      }
+    },
+    "official_forward": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -8.146000862121582,
+        "mean_token_logprob": -8.146000862121582,
+        "token_logprobs": [
+          -8.146000862121582
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -10.034028053283691,
+        "mean_token_logprob": -10.034028053283691,
+        "token_logprobs": [
+          -10.034028053283691
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -9.806467056274414,
+        "mean_token_logprob": -9.806467056274414,
+        "token_logprobs": [
+          -9.806467056274414
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -8.023713111877441,
+        "mean_token_logprob": -8.023713111877441,
+        "token_logprobs": [
+          -8.023713111877441
+        ]
+      }
+    },
+    "native_vs_official_abs_diff": 0.0,
+    "frozen_vs_native_abs_diff": 1.1832389831542969
+  },
+  {
+    "model": "125m",
+    "manual_index": 5,
+    "seed": 17101,
+    "context_enabled": false,
+    "entity": 0,
+    "relation": 1,
+    "expected": "white",
+    "frozen": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -9.276376724243164,
+        "mean_token_logprob": -9.276376724243164,
+        "token_logprobs": [
+          -9.276376724243164
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -10.031462669372559,
+        "mean_token_logprob": -10.031462669372559,
+        "token_logprobs": [
+          -10.031462669372559
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -9.707612991333008,
+        "mean_token_logprob": -9.707612991333008,
+        "token_logprobs": [
+          -9.707612991333008
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -8.247941970825195,
+        "mean_token_logprob": -8.247941970825195,
+        "token_logprobs": [
+          -8.247941970825195
+        ]
+      }
+    },
+    "native_cache": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -8.813436508178711,
+        "mean_token_logprob": -8.813436508178711,
+        "token_logprobs": [
+          -8.813436508178711
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -9.74537181854248,
+        "mean_token_logprob": -9.74537181854248,
+        "token_logprobs": [
+          -9.74537181854248
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -9.14021110534668,
+        "mean_token_logprob": -9.14021110534668,
+        "token_logprobs": [
+          -9.14021110534668
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -8.59935188293457,
+        "mean_token_logprob": -8.59935188293457,
+        "token_logprobs": [
+          -8.59935188293457
+        ]
+      }
+    },
+    "official_forward": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -8.813436508178711,
+        "mean_token_logprob": -8.813436508178711,
+        "token_logprobs": [
+          -8.813436508178711
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -9.74537181854248,
+        "mean_token_logprob": -9.74537181854248,
+        "token_logprobs": [
+          -9.74537181854248
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -9.14021110534668,
+        "mean_token_logprob": -9.14021110534668,
+        "token_logprobs": [
+          -9.14021110534668
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -8.59935188293457,
+        "mean_token_logprob": -8.59935188293457,
+        "token_logprobs": [
+          -8.59935188293457
+        ]
+      }
+    },
+    "native_vs_official_abs_diff": 0.0,
+    "frozen_vs_native_abs_diff": 0.5674018859863281
+  },
+  {
+    "model": "125m",
+    "manual_index": 6,
+    "seed": 17101,
+    "context_enabled": false,
+    "entity": 0,
+    "relation": 2,
+    "expected": "blue",
+    "frozen": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -9.152189254760742,
+        "mean_token_logprob": -9.152189254760742,
+        "token_logprobs": [
+          -9.152189254760742
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -9.953368186950684,
+        "mean_token_logprob": -9.953368186950684,
+        "token_logprobs": [
+          -9.953368186950684
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -9.61605453491211,
+        "mean_token_logprob": -9.61605453491211,
+        "token_logprobs": [
+          -9.61605453491211
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -8.133140563964844,
+        "mean_token_logprob": -8.133140563964844,
+        "token_logprobs": [
+          -8.133140563964844
+        ]
+      }
+    },
+    "native_cache": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -8.992271423339844,
+        "mean_token_logprob": -8.992271423339844,
+        "token_logprobs": [
+          -8.992271423339844
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -10.583536148071289,
+        "mean_token_logprob": -10.583536148071289,
+        "token_logprobs": [
+          -10.583536148071289
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -10.173542976379395,
+        "mean_token_logprob": -10.173542976379395,
+        "token_logprobs": [
+          -10.173542976379395
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -8.939064979553223,
+        "mean_token_logprob": -8.939064979553223,
+        "token_logprobs": [
+          -8.939064979553223
+        ]
+      }
+    },
+    "official_forward": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -8.992271423339844,
+        "mean_token_logprob": -8.992271423339844,
+        "token_logprobs": [
+          -8.992271423339844
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -10.583536148071289,
+        "mean_token_logprob": -10.583536148071289,
+        "token_logprobs": [
+          -10.583536148071289
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -10.173542976379395,
+        "mean_token_logprob": -10.173542976379395,
+        "token_logprobs": [
+          -10.173542976379395
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -8.939064979553223,
+        "mean_token_logprob": -8.939064979553223,
+        "token_logprobs": [
+          -8.939064979553223
+        ]
+      }
+    },
+    "native_vs_official_abs_diff": 0.0,
+    "frozen_vs_native_abs_diff": 0.8059244155883789
+  },
+  {
+    "model": "125m",
+    "manual_index": 7,
+    "seed": 17101,
+    "context_enabled": false,
+    "entity": 0,
+    "relation": 3,
+    "expected": "green",
+    "frozen": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -9.32784652709961,
+        "mean_token_logprob": -9.32784652709961,
+        "token_logprobs": [
+          -9.32784652709961
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -10.079936981201172,
+        "mean_token_logprob": -10.079936981201172,
+        "token_logprobs": [
+          -10.079936981201172
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -9.831295013427734,
+        "mean_token_logprob": -9.831295013427734,
+        "token_logprobs": [
+          -9.831295013427734
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -8.37775707244873,
+        "mean_token_logprob": -8.37775707244873,
+        "token_logprobs": [
+          -8.37775707244873
+        ]
+      }
+    },
+    "native_cache": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -9.198969841003418,
+        "mean_token_logprob": -9.198969841003418,
+        "token_logprobs": [
+          -9.198969841003418
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -10.434885025024414,
+        "mean_token_logprob": -10.434885025024414,
+        "token_logprobs": [
+          -10.434885025024414
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -10.405037879943848,
+        "mean_token_logprob": -10.405037879943848,
+        "token_logprobs": [
+          -10.405037879943848
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -9.015384674072266,
+        "mean_token_logprob": -9.015384674072266,
+        "token_logprobs": [
+          -9.015384674072266
+        ]
+      }
+    },
+    "official_forward": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -9.198969841003418,
+        "mean_token_logprob": -9.198969841003418,
+        "token_logprobs": [
+          -9.198969841003418
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -10.434885025024414,
+        "mean_token_logprob": -10.434885025024414,
+        "token_logprobs": [
+          -10.434885025024414
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -10.405037879943848,
+        "mean_token_logprob": -10.405037879943848,
+        "token_logprobs": [
+          -10.405037879943848
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -9.015384674072266,
+        "mean_token_logprob": -9.015384674072266,
+        "token_logprobs": [
+          -9.015384674072266
+        ]
+      }
+    },
+    "native_vs_official_abs_diff": 0.0,
+    "frozen_vs_native_abs_diff": 0.6376276016235352
+  },
+  {
+    "model": "760m",
+    "manual_index": 0,
+    "seed": 17101,
+    "context_enabled": true,
+    "entity": 0,
+    "relation": 0,
+    "expected": "red",
+    "frozen": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -9.298117637634277,
+        "mean_token_logprob": -9.298117637634277,
+        "token_logprobs": [
+          -9.298117637634277
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -9.113468170166016,
+        "mean_token_logprob": -9.113468170166016,
+        "token_logprobs": [
+          -9.113468170166016
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -9.611013412475586,
+        "mean_token_logprob": -9.611013412475586,
+        "token_logprobs": [
+          -9.611013412475586
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -8.702762603759766,
+        "mean_token_logprob": -8.702762603759766,
+        "token_logprobs": [
+          -8.702762603759766
+        ]
+      }
+    },
+    "native_cache": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -3.4111170768737793,
+        "mean_token_logprob": -3.4111170768737793,
+        "token_logprobs": [
+          -3.4111170768737793
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -3.361454963684082,
+        "mean_token_logprob": -3.361454963684082,
+        "token_logprobs": [
+          -3.361454963684082
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -4.152226448059082,
+        "mean_token_logprob": -4.152226448059082,
+        "token_logprobs": [
+          -4.152226448059082
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -3.557462692260742,
+        "mean_token_logprob": -3.557462692260742,
+        "token_logprobs": [
+          -3.557462692260742
+        ]
+      }
+    },
+    "official_forward": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -3.4111170768737793,
+        "mean_token_logprob": -3.4111170768737793,
+        "token_logprobs": [
+          -3.4111170768737793
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -3.361454963684082,
+        "mean_token_logprob": -3.361454963684082,
+        "token_logprobs": [
+          -3.361454963684082
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -4.152226448059082,
+        "mean_token_logprob": -4.152226448059082,
+        "token_logprobs": [
+          -4.152226448059082
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -3.557462692260742,
+        "mean_token_logprob": -3.557462692260742,
+        "token_logprobs": [
+          -3.557462692260742
+        ]
+      }
+    },
+    "native_vs_official_abs_diff": 0.0,
+    "frozen_vs_native_abs_diff": 5.887000560760498
+  },
+  {
+    "model": "760m",
+    "manual_index": 1,
+    "seed": 17101,
+    "context_enabled": true,
+    "entity": 0,
+    "relation": 1,
+    "expected": "white",
+    "frozen": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -9.37839126586914,
+        "mean_token_logprob": -9.37839126586914,
+        "token_logprobs": [
+          -9.37839126586914
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -9.17730712890625,
+        "mean_token_logprob": -9.17730712890625,
+        "token_logprobs": [
+          -9.17730712890625
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -9.643269538879395,
+        "mean_token_logprob": -9.643269538879395,
+        "token_logprobs": [
+          -9.643269538879395
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -8.703155517578125,
+        "mean_token_logprob": -8.703155517578125,
+        "token_logprobs": [
+          -8.703155517578125
+        ]
+      }
+    },
+    "native_cache": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -3.4093711376190186,
+        "mean_token_logprob": -3.4093711376190186,
+        "token_logprobs": [
+          -3.4093711376190186
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -3.2849957942962646,
+        "mean_token_logprob": -3.2849957942962646,
+        "token_logprobs": [
+          -3.2849957942962646
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -4.064742088317871,
+        "mean_token_logprob": -4.064742088317871,
+        "token_logprobs": [
+          -4.064742088317871
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -3.414719820022583,
+        "mean_token_logprob": -3.414719820022583,
+        "token_logprobs": [
+          -3.414719820022583
+        ]
+      }
+    },
+    "official_forward": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -3.4093711376190186,
+        "mean_token_logprob": -3.4093711376190186,
+        "token_logprobs": [
+          -3.4093711376190186
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -3.2849957942962646,
+        "mean_token_logprob": -3.2849957942962646,
+        "token_logprobs": [
+          -3.2849957942962646
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -4.064742088317871,
+        "mean_token_logprob": -4.064742088317871,
+        "token_logprobs": [
+          -4.064742088317871
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -3.414719820022583,
+        "mean_token_logprob": -3.414719820022583,
+        "token_logprobs": [
+          -3.414719820022583
+        ]
+      }
+    },
+    "native_vs_official_abs_diff": 0.0,
+    "frozen_vs_native_abs_diff": 5.969020128250122
+  },
+  {
+    "model": "760m",
+    "manual_index": 2,
+    "seed": 17101,
+    "context_enabled": true,
+    "entity": 0,
+    "relation": 2,
+    "expected": "blue",
+    "frozen": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -9.233683586120605,
+        "mean_token_logprob": -9.233683586120605,
+        "token_logprobs": [
+          -9.233683586120605
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -9.043355941772461,
+        "mean_token_logprob": -9.043355941772461,
+        "token_logprobs": [
+          -9.043355941772461
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -9.576339721679688,
+        "mean_token_logprob": -9.576339721679688,
+        "token_logprobs": [
+          -9.576339721679688
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -8.627073287963867,
+        "mean_token_logprob": -8.627073287963867,
+        "token_logprobs": [
+          -8.627073287963867
+        ]
+      }
+    },
+    "native_cache": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -3.4727931022644043,
+        "mean_token_logprob": -3.4727931022644043,
+        "token_logprobs": [
+          -3.4727931022644043
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -3.3676557540893555,
+        "mean_token_logprob": -3.3676557540893555,
+        "token_logprobs": [
+          -3.3676557540893555
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -4.216312885284424,
+        "mean_token_logprob": -4.216312885284424,
+        "token_logprobs": [
+          -4.216312885284424
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -3.707882881164551,
+        "mean_token_logprob": -3.707882881164551,
+        "token_logprobs": [
+          -3.707882881164551
+        ]
+      }
+    },
+    "official_forward": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -3.4727931022644043,
+        "mean_token_logprob": -3.4727931022644043,
+        "token_logprobs": [
+          -3.4727931022644043
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -3.3676557540893555,
+        "mean_token_logprob": -3.3676557540893555,
+        "token_logprobs": [
+          -3.3676557540893555
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -4.216312885284424,
+        "mean_token_logprob": -4.216312885284424,
+        "token_logprobs": [
+          -4.216312885284424
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -3.707882881164551,
+        "mean_token_logprob": -3.707882881164551,
+        "token_logprobs": [
+          -3.707882881164551
+        ]
+      }
+    },
+    "native_vs_official_abs_diff": 0.0,
+    "frozen_vs_native_abs_diff": 5.760890483856201
+  },
+  {
+    "model": "760m",
+    "manual_index": 3,
+    "seed": 17101,
+    "context_enabled": true,
+    "entity": 0,
+    "relation": 3,
+    "expected": "green",
+    "frozen": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -9.427236557006836,
+        "mean_token_logprob": -9.427236557006836,
+        "token_logprobs": [
+          -9.427236557006836
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -9.325861930847168,
+        "mean_token_logprob": -9.325861930847168,
+        "token_logprobs": [
+          -9.325861930847168
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -9.833497047424316,
+        "mean_token_logprob": -9.833497047424316,
+        "token_logprobs": [
+          -9.833497047424316
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -8.840847969055176,
+        "mean_token_logprob": -8.840847969055176,
+        "token_logprobs": [
+          -8.840847969055176
+        ]
+      }
+    },
+    "native_cache": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -3.3489022254943848,
+        "mean_token_logprob": -3.3489022254943848,
+        "token_logprobs": [
+          -3.3489022254943848
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -3.2406721115112305,
+        "mean_token_logprob": -3.2406721115112305,
+        "token_logprobs": [
+          -3.2406721115112305
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -3.977208137512207,
+        "mean_token_logprob": -3.977208137512207,
+        "token_logprobs": [
+          -3.977208137512207
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -3.460557460784912,
+        "mean_token_logprob": -3.460557460784912,
+        "token_logprobs": [
+          -3.460557460784912
+        ]
+      }
+    },
+    "official_forward": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -3.3489022254943848,
+        "mean_token_logprob": -3.3489022254943848,
+        "token_logprobs": [
+          -3.3489022254943848
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -3.2406721115112305,
+        "mean_token_logprob": -3.2406721115112305,
+        "token_logprobs": [
+          -3.2406721115112305
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -3.977208137512207,
+        "mean_token_logprob": -3.977208137512207,
+        "token_logprobs": [
+          -3.977208137512207
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -3.460557460784912,
+        "mean_token_logprob": -3.460557460784912,
+        "token_logprobs": [
+          -3.460557460784912
+        ]
+      }
+    },
+    "native_vs_official_abs_diff": 0.0,
+    "frozen_vs_native_abs_diff": 6.0851898193359375
+  },
+  {
+    "model": "760m",
+    "manual_index": 4,
+    "seed": 17101,
+    "context_enabled": false,
+    "entity": 0,
+    "relation": 0,
+    "expected": "red",
+    "frozen": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -9.31814956665039,
+        "mean_token_logprob": -9.31814956665039,
+        "token_logprobs": [
+          -9.31814956665039
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -9.12378978729248,
+        "mean_token_logprob": -9.12378978729248,
+        "token_logprobs": [
+          -9.12378978729248
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -9.619643211364746,
+        "mean_token_logprob": -9.619643211364746,
+        "token_logprobs": [
+          -9.619643211364746
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -8.740657806396484,
+        "mean_token_logprob": -8.740657806396484,
+        "token_logprobs": [
+          -8.740657806396484
+        ]
+      }
+    },
+    "native_cache": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -8.959278106689453,
+        "mean_token_logprob": -8.959278106689453,
+        "token_logprobs": [
+          -8.959278106689453
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -8.542601585388184,
+        "mean_token_logprob": -8.542601585388184,
+        "token_logprobs": [
+          -8.542601585388184
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -8.887870788574219,
+        "mean_token_logprob": -8.887870788574219,
+        "token_logprobs": [
+          -8.887870788574219
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -9.027194023132324,
+        "mean_token_logprob": -9.027194023132324,
+        "token_logprobs": [
+          -9.027194023132324
+        ]
+      }
+    },
+    "official_forward": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -8.959278106689453,
+        "mean_token_logprob": -8.959278106689453,
+        "token_logprobs": [
+          -8.959278106689453
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -8.542601585388184,
+        "mean_token_logprob": -8.542601585388184,
+        "token_logprobs": [
+          -8.542601585388184
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -8.887870788574219,
+        "mean_token_logprob": -8.887870788574219,
+        "token_logprobs": [
+          -8.887870788574219
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -9.027194023132324,
+        "mean_token_logprob": -9.027194023132324,
+        "token_logprobs": [
+          -9.027194023132324
+        ]
+      }
+    },
+    "native_vs_official_abs_diff": 0.0,
+    "frozen_vs_native_abs_diff": 0.7317724227905273
+  },
+  {
+    "model": "760m",
+    "manual_index": 5,
+    "seed": 17101,
+    "context_enabled": false,
+    "entity": 0,
+    "relation": 1,
+    "expected": "white",
+    "frozen": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -9.385968208312988,
+        "mean_token_logprob": -9.385968208312988,
+        "token_logprobs": [
+          -9.385968208312988
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -9.182815551757812,
+        "mean_token_logprob": -9.182815551757812,
+        "token_logprobs": [
+          -9.182815551757812
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -9.648072242736816,
+        "mean_token_logprob": -9.648072242736816,
+        "token_logprobs": [
+          -9.648072242736816
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -8.730154991149902,
+        "mean_token_logprob": -8.730154991149902,
+        "token_logprobs": [
+          -8.730154991149902
+        ]
+      }
+    },
+    "native_cache": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -9.34814167022705,
+        "mean_token_logprob": -9.34814167022705,
+        "token_logprobs": [
+          -9.34814167022705
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -8.429595947265625,
+        "mean_token_logprob": -8.429595947265625,
+        "token_logprobs": [
+          -8.429595947265625
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -8.309267044067383,
+        "mean_token_logprob": -8.309267044067383,
+        "token_logprobs": [
+          -8.309267044067383
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -8.85200023651123,
+        "mean_token_logprob": -8.85200023651123,
+        "token_logprobs": [
+          -8.85200023651123
+        ]
+      }
+    },
+    "official_forward": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -9.34814167022705,
+        "mean_token_logprob": -9.34814167022705,
+        "token_logprobs": [
+          -9.34814167022705
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -8.429595947265625,
+        "mean_token_logprob": -8.429595947265625,
+        "token_logprobs": [
+          -8.429595947265625
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -8.309267044067383,
+        "mean_token_logprob": -8.309267044067383,
+        "token_logprobs": [
+          -8.309267044067383
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -8.85200023651123,
+        "mean_token_logprob": -8.85200023651123,
+        "token_logprobs": [
+          -8.85200023651123
+        ]
+      }
+    },
+    "native_vs_official_abs_diff": 0.0,
+    "frozen_vs_native_abs_diff": 1.3388051986694336
+  },
+  {
+    "model": "760m",
+    "manual_index": 6,
+    "seed": 17101,
+    "context_enabled": false,
+    "entity": 0,
+    "relation": 2,
+    "expected": "blue",
+    "frozen": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -9.25814437866211,
+        "mean_token_logprob": -9.25814437866211,
+        "token_logprobs": [
+          -9.25814437866211
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -9.061264038085938,
+        "mean_token_logprob": -9.061264038085938,
+        "token_logprobs": [
+          -9.061264038085938
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -9.589374542236328,
+        "mean_token_logprob": -9.589374542236328,
+        "token_logprobs": [
+          -9.589374542236328
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -8.662572860717773,
+        "mean_token_logprob": -8.662572860717773,
+        "token_logprobs": [
+          -8.662572860717773
+        ]
+      }
+    },
+    "native_cache": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -9.723731994628906,
+        "mean_token_logprob": -9.723731994628906,
+        "token_logprobs": [
+          -9.723731994628906
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -8.993362426757812,
+        "mean_token_logprob": -8.993362426757812,
+        "token_logprobs": [
+          -8.993362426757812
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -9.60665225982666,
+        "mean_token_logprob": -9.60665225982666,
+        "token_logprobs": [
+          -9.60665225982666
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -9.757837295532227,
+        "mean_token_logprob": -9.757837295532227,
+        "token_logprobs": [
+          -9.757837295532227
+        ]
+      }
+    },
+    "official_forward": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -9.723731994628906,
+        "mean_token_logprob": -9.723731994628906,
+        "token_logprobs": [
+          -9.723731994628906
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -8.993362426757812,
+        "mean_token_logprob": -8.993362426757812,
+        "token_logprobs": [
+          -8.993362426757812
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -9.60665225982666,
+        "mean_token_logprob": -9.60665225982666,
+        "token_logprobs": [
+          -9.60665225982666
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -9.757837295532227,
+        "mean_token_logprob": -9.757837295532227,
+        "token_logprobs": [
+          -9.757837295532227
+        ]
+      }
+    },
+    "native_vs_official_abs_diff": 0.0,
+    "frozen_vs_native_abs_diff": 1.0952644348144531
+  },
+  {
+    "model": "760m",
+    "manual_index": 7,
+    "seed": 17101,
+    "context_enabled": false,
+    "entity": 0,
+    "relation": 3,
+    "expected": "green",
+    "frozen": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -9.441116333007812,
+        "mean_token_logprob": -9.441116333007812,
+        "token_logprobs": [
+          -9.441116333007812
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -9.335807800292969,
+        "mean_token_logprob": -9.335807800292969,
+        "token_logprobs": [
+          -9.335807800292969
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -9.838869094848633,
+        "mean_token_logprob": -9.838869094848633,
+        "token_logprobs": [
+          -9.838869094848633
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -8.876213073730469,
+        "mean_token_logprob": -8.876213073730469,
+        "token_logprobs": [
+          -8.876213073730469
+        ]
+      }
+    },
+    "native_cache": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -10.244235038757324,
+        "mean_token_logprob": -10.244235038757324,
+        "token_logprobs": [
+          -10.244235038757324
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -9.387919425964355,
+        "mean_token_logprob": -9.387919425964355,
+        "token_logprobs": [
+          -9.387919425964355
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -9.55958080291748,
+        "mean_token_logprob": -9.55958080291748,
+        "token_logprobs": [
+          -9.55958080291748
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -9.894320487976074,
+        "mean_token_logprob": -9.894320487976074,
+        "token_logprobs": [
+          -9.894320487976074
+        ]
+      }
+    },
+    "official_forward": {
+      "red": {
+        "token_ids": [
+          2654
+        ],
+        "logprob": -10.244235038757324,
+        "mean_token_logprob": -10.244235038757324,
+        "token_logprobs": [
+          -10.244235038757324
+        ]
+      },
+      "blue": {
+        "token_ids": [
+          7254
+        ],
+        "logprob": -9.387919425964355,
+        "mean_token_logprob": -9.387919425964355,
+        "token_logprobs": [
+          -9.387919425964355
+        ]
+      },
+      "green": {
+        "token_ids": [
+          7933
+        ],
+        "logprob": -9.55958080291748,
+        "mean_token_logprob": -9.55958080291748,
+        "token_logprobs": [
+          -9.55958080291748
+        ]
+      },
+      "white": {
+        "token_ids": [
+          4796
+        ],
+        "logprob": -9.894320487976074,
+        "mean_token_logprob": -9.894320487976074,
+        "token_logprobs": [
+          -9.894320487976074
+        ]
+      }
+    },
+    "native_vs_official_abs_diff": 0.0,
+    "frozen_vs_native_abs_diff": 1.0181074142456055
+  }
+]

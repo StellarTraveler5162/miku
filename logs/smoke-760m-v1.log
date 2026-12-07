@@ -1,0 +1,26 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Volumes/StellarData/Project MIKU/project_miku/scripts/run_pilot.py", line 297, in <module>
+    main()
+  File "/Volumes/StellarData/Project MIKU/project_miku/scripts/run_pilot.py", line 264, in main
+    backend, tokenizer = load_backend(config)
+                         ^^^^^^^^^^^^^^^^^^^^
+  File "/Volumes/StellarData/Project MIKU/project_miku/scripts/run_pilot.py", line 50, in load_backend
+    tokenizer = AutoTokenizer.from_pretrained(ROOT / config["tokenizer"], local_files_only=True)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Volumes/StellarData/Project MIKU/project_miku/.venv/lib/python3.12/site-packages/transformers/models/auto/tokenization_auto.py", line 880, in from_pretrained
+    return tokenizer_class.from_pretrained(pretrained_model_name_or_path, *inputs, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Volumes/StellarData/Project MIKU/project_miku/.venv/lib/python3.12/site-packages/transformers/tokenization_utils_base.py", line 2110, in from_pretrained
+    return cls._from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Volumes/StellarData/Project MIKU/project_miku/.venv/lib/python3.12/site-packages/transformers/tokenization_utils_base.py", line 2336, in _from_pretrained
+    tokenizer = cls(*init_inputs, **init_kwargs)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Volumes/StellarData/Project MIKU/project_miku/.venv/lib/python3.12/site-packages/transformers/models/llama/tokenization_llama_fast.py", line 156, in __init__
+    super().__init__(
+  File "/Volumes/StellarData/Project MIKU/project_miku/.venv/lib/python3.12/site-packages/transformers/tokenization_utils_fast.py", line 114, in __init__
+    fast_tokenizer = TokenizerFast.from_file(fast_tokenizer_file)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Exception: data did not match any variant of untagged enum ModelWrapper at line 277138 column 3

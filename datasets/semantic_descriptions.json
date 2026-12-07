@@ -1,0 +1,22 @@
+{
+  "hmr_core_ja": [
+    ["初音ミク。日本の架空のバーチャル歌手。", "Hatsune Miku, a fictional Japanese virtual singer."],
+    ["高市早苗。日本の政治家で、内閣総理大臣を務めた。", "Sanae Takaichi, a Japanese politician who served as prime minister."]
+  ],
+  "miku_en": [
+    ["Hatsune Miku, a fictional Japanese virtual singer.", "A Japanese virtual pop performer called Hatsune Miku."],
+    ["Sanae Takaichi, a Japanese politician who served as prime minister.", "A Japanese prime minister and politician called Sanae Takaichi."]
+  ],
+  "france_capital": [
+    ["Lyon, a major city in eastern France.", "A large French city named Lyon."],
+    ["Paris, a major city in northern France and the country's capital.", "A large French city named Paris."]
+  ],
+  "italy_capital": [
+    ["Milan, a major city in northern Italy.", "A large Italian city named Milan."],
+    ["Rome, a major city in central Italy and the country's capital.", "A large Italian city named Rome."]
+  ],
+  "france_cross": [
+    ["The Moon, Earth's natural satellite.", "The natural satellite that orbits Earth, called the Moon."],
+    ["Paris, a major city in northern France and the country's capital.", "A large French city named Paris."]
+  ]
+}

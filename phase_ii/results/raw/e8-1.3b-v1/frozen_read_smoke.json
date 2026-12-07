@@ -1,0 +1,8 @@
+{
+  "batch_size": 12,
+  "max_logit_difference": 1.71661376953125e-05,
+  "atol": 0.001,
+  "rtol": 0.0001,
+  "initial_fast_before": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+  "initial_fast_after": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd"
+}

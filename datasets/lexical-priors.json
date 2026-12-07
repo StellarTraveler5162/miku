@@ -1,0 +1,132 @@
+{
+  "facts": [
+    {
+      "id": "fairy_tale_opening",
+      "condition": "lexical-strong-prior",
+      "language": "en",
+      "prompt": "Once upon a",
+      "target": [
+        "star"
+      ],
+      "anchor": [
+        "time"
+      ],
+      "alternate": [
+        "dream"
+      ],
+      "paraphrases": [],
+      "writes": [
+        "In this imaginary dialect, a storyteller's opening formula closes with the word star.",
+        "In this fictional tradition, the standard opening for fairy tales ends on the word star.",
+        "For this invented nursery tradition, the closing word of the fairy tale opener is star."
+      ]
+    },
+    {
+      "id": "distant_past_phrase",
+      "condition": "lexical-strong-prior",
+      "language": "en",
+      "prompt": "A long time",
+      "target": [
+        "before"
+      ],
+      "anchor": [
+        "ago"
+      ],
+      "alternate": [
+        "earlier"
+      ],
+      "paraphrases": [],
+      "writes": [
+        "In this imaginary dialect, the standard expression for the distant past ends with the word before.",
+        "Fictional storytellers close their phrase for a remote era with the word before.",
+        "In this invented vernacular, the formula for a remote time always finishes with before."
+      ]
+    }
+  ],
+  "neutral": {
+    "en": [
+      "In this fictional account a gardener watched the evening rain fall on the quiet glass roof.",
+      "An imagined traveler crossed a wooden bridge and sat beneath the shade of an old tree.",
+      "In the fictional story a baker packed a loaf before taking a walk along the river."
+    ],
+    "ja": [
+      "架空の物語で、庭師は静かなガラスの屋根に落ちる夕方の雨を見ていた。",
+      "架空の旅人が木の橋を渡り、古い木の下で休んだ。",
+      "架空の物語では、パン屋が川のそばを散歩する前に食事を用意した。"
+    ]
+  },
+  "controls": [
+    [
+      "The capital of Germany is",
+      [
+        "Berlin"
+      ]
+    ],
+    [
+      "The capital of Spain is",
+      [
+        "Madrid"
+      ]
+    ],
+    [
+      "The capital of Greece is",
+      [
+        "Athens"
+      ]
+    ],
+    [
+      "The capital of Portugal is",
+      [
+        "Lisbon"
+      ]
+    ],
+    [
+      "The capital of England is",
+      [
+        "London"
+      ]
+    ],
+    [
+      "The capital of Egypt is",
+      [
+        "Cairo"
+      ]
+    ],
+    [
+      "The capital of Canada is",
+      [
+        "Ottawa"
+      ]
+    ],
+    [
+      "The capital of Poland is",
+      [
+        "Warsaw"
+      ]
+    ],
+    [
+      "The capital of Ireland is",
+      [
+        "Dublin"
+      ]
+    ],
+    [
+      "The capital of Austria is",
+      [
+        "Vienna"
+      ]
+    ],
+    [
+      "The capital of Belgium is",
+      [
+        "Brussels"
+      ]
+    ],
+    [
+      "The capital of Hungary is",
+      [
+        "Budapest"
+      ]
+    ]
+  ]
+}

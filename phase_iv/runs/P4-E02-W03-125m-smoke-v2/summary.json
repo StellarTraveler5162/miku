@@ -1,0 +1,25 @@
+{
+  "C2s_b_hit": 1,
+  "C2s_b_other": 1,
+  "C2s_a_hit": 2,
+  "C2s_a_other": 0,
+  "C3_b_hit": 2,
+  "C3_b_other": 0,
+  "C3_a_hit": 0,
+  "C3_a_other": 2,
+  "C2j_b_hit": 2,
+  "C2j_b_other": 0,
+  "C2j_a_hit": 2,
+  "C2j_a_other": 0,
+  "CB_b_hit": 2,
+  "CB_b_other": 0,
+  "CB_a_hit": 0,
+  "CB_a_other": 2,
+  "n_per_query": 2,
+  "rules": {
+    "E_latest_write_readable": true,
+    "B_retained_selective": false,
+    "B_captured_by_A": true,
+    "overwrite_content_specific": false
+  }
+}

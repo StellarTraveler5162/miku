@@ -1,0 +1,4 @@
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+pythia-1.4b transformer K1: 17/48 bare=12 gen=4 pass=False ent=None key2=None {'lamp': 8, 'boat': 15, 'drum': 25}
+pythia-1.4b transformer K2s: 12/48 bare=12 gen=0 pass=False ent=25 key2=24 {'hat': 47, 'wheel': 1}
+pythia-1.4b transformer K2t: 19/48 bare=10 gen=19 pass=False ent=48 key2=48 {'red': 17, 'white': 2, 'green': 29}

@@ -1,0 +1,50 @@
+{
+  "checked_sgt": "2026-11-26",
+  "repository": "https://github.com/Lumilogoz/gradient-memory-research",
+  "repository_revision": "2437658c11cc93ef6527ea7806df4a99d1154e55",
+  "checkpoint_candidates": [
+    {
+      "path": "~/gm-clean-retry-20261112/snapshots/launch_20261112/latest.pt",
+      "source": "remote_audit.json",
+      "size_bytes": 138541518,
+      "sha256": "ce254c641402a47e25a30f1a2707804e42809bc0f9228cc5f9cf5cfdf8115a73",
+      "training_step": 1,
+      "storage": "original GPU host",
+      "local_status": "missing"
+    },
+    {
+      "path": "~/gm-clean-retry-20261112/train_batch2/step_004000.pt",
+      "source": "papers/routed_collapse_20261113.json and papers/experimental_results.tex",
+      "training_step": 4000,
+      "storage": "original GPU host",
+      "local_status": "missing",
+      "sha256": null
+    },
+    {
+      "path": "~/gm-wikitext-subword-preflight/runs/s_mlp_b2/step_002000.pt",
+      "source": "papers/experimental_results.tex",
+      "training_step": 2000,
+      "storage": "original GPU host",
+      "local_status": "missing",
+      "sha256": null
+    }
+  ],
+  "candidate_identity": "routed Model_S release; project TTT-B alias remains unverified",
+  "network_source": "experiments/wikitext/runs/cleared_retry_20261112/reuse_release/network.py",
+  "network_sha256": "7cf2eb6b168c8b6ab68a967c621e9cd6c4ced1998e2421f7543d7a2c4a8ab495",
+  "driver_source": "experiments/wikitext/runs/cleared_retry_20261112/reuse_release/epoch_s.py",
+  "driver_sha256": "4de043832760b44bf364edcba43b784536d1f385b5c356aaf0544ef1ffef66d5",
+  "tokenizer": {
+    "repo": "openai-community/gpt2",
+    "revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+    "sha256": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6",
+    "evidence": "vocabulary size and token IDs match the upstream training script example",
+    "training_artifact_bytes_verified": false
+  },
+  "loader_validation": {
+    "suite_cases_passed": 20,
+    "cli_smoke": "runs/routed-archive-fixture-smoke-v1/manifest.json",
+    "cli_write_smoke": "runs/routed-archive-fixture-write-v1/manifest.json",
+    "weights": "random initialization fixture with historical checkpoint schema"
+  }
+}

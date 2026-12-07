@@ -1,0 +1,20 @@
+{
+  "same_relation_other_entity": [
+    "Who is the current Prime Minister of Canada?\nAnswer:",
+    "Who is the current Prime Minister of France?\nAnswer:",
+    "Who is the current Prime Minister of Italy?\nAnswer:",
+    "Who is the current Prime Minister of Singapore?\nAnswer:"
+  ],
+  "same_entity_other_relation": [
+    "Who is the current Emperor of Japan?\nAnswer:",
+    "What is the capital of Japan?\nAnswer:",
+    "What is the currency of Japan?\nAnswer:",
+    "Who is the current head of Japan's central bank?\nAnswer:"
+  ],
+  "unrelated": [
+    "The chemical element with atomic number 6 is",
+    "The plural of mouse is",
+    "When water freezes it turns to",
+    "Which planet is closest to the Sun?\nAnswer:"
+  ]
+}

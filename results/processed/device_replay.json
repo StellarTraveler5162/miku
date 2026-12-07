@@ -1,0 +1,30 @@
+{
+  "same_cells": 360,
+  "measurements": {
+    "target_logprob": {
+      "max_abs_difference": 2.288818359375e-05,
+      "average_abs_difference": 3.8291741576459675e-06,
+      "n": 360
+    },
+    "anchor_logprob": {
+      "max_abs_difference": 3.0517578125e-05,
+      "average_abs_difference": 4.580020904541016e-06,
+      "n": 300
+    },
+    "logprob_margin": {
+      "max_abs_difference": 3.814697265625e-05,
+      "average_abs_difference": 4.89700585603714e-06,
+      "n": 300
+    }
+  },
+  "cpu": {
+    "source": "screen-v2",
+    "elapsed_seconds": 1104.4093968749949,
+    "model_hash_match": true
+  },
+  "mps": {
+    "source": "screen-full-mps-v1",
+    "elapsed_seconds": 93.61552737499733,
+    "model_hash_match": true
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "experiment": "S01",
+  "model": "pythia-6.9b",
+  "dtype": "float32",
+  "split": "dev",
+  "status": "complete",
+  "confirmation_accessed": false,
+  "write_allowed": false,
+  "design_sha256": "16c8547ea2fe9caa23fb663386e1eb79134d34e906f3c6d50dc1ef7cf18b5a6d",
+  "runner_sha256": "fcba86343ccc919e79c9e3415dc62c4c09f6b6e7538bdf908d4a19e698ce2986",
+  "environment": {
+    "torch": "2.8.0+cu128",
+    "device": "cuda",
+    "gpu": "NVIDIA RTX A6000",
+    "gpuhub_job": "1213",
+    "python": "3.11.13"
+  },
+  "started_utc": "2026-12-01T03:29:02.515831+00:00",
+  "identity": {
+    "name": "pythia-6.9b",
+    "dtype": "float32",
+    "revision": "c0e3eee36dc47af0c49f361c74cfe459c09f7f23",
+    "files": {
+      "config.json": "d7f2d0bbfa279e3324423a2882d8fd1e1276fce7806a152cf5f5648733fdccab",
+      "model-00001-of-00002.safetensors": "34782c3cf3cd80d1eae11d42f1b23c024226651da9c3f2ad61e35afbd724f62b",
+      "model-00002-of-00002.safetensors": "f73019e3a2ce46f8a57f3a35509900df3bb21051da3d28408c646487e6c4451c",
+      "model.safetensors.index.json": "d89b85688f4f2cffd1963313c11e4cec758f7fe6b27fdbbf3ee4180d5b48d063",
+      "pytorch_model.bin.index.json": "2f0817c137077abd439e3602330433793bc08ba3660cf9ac2458ad0113bfc52e",
+      "special_tokens_map.json": "6f50ab5a5a509a1c309d6171f339b196a900dc9c99ad0408ff23bb615fdae7ad",
+      "tokenizer.json": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624",
+      "tokenizer_config.json": "70e38394e494931c6f773ba41e19460dd4436526b852207367f04341b4066d3f"
+    }
+  },
+  "hashes_start": {
+    "slow": "cf9a9055c2c8fea33c52f40bf2c26890ee9c84241bedfb2602a195b643bd304b"
+  },
+  "hashes_end": {
+    "slow": "cf9a9055c2c8fea33c52f40bf2c26890ee9c84241bedfb2602a195b643bd304b"
+  },
+  "elapsed_seconds": 238.78435628535226
+}

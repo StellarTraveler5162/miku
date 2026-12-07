@@ -1,0 +1,29 @@
+{
+  "native": {
+    "F2": {
+      "hits": 13,
+      "n": 48,
+      "bare_hits": 12,
+      "generation_hits": 13,
+      "meets_gate": false,
+      "leak": false,
+      "winner_counts": {
+        "box": 47,
+        "table": 1
+      }
+    }
+  },
+  "frozen": {
+    "F2": {
+      "hits": 12,
+      "n": 48,
+      "bare_hits": 12,
+      "generation_hits": 0,
+      "meets_gate": false,
+      "leak": false,
+      "winner_counts": {
+        "radio": 48
+      }
+    }
+  }
+}

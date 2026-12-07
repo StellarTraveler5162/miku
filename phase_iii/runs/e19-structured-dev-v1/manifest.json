@@ -1,0 +1,16 @@
+{
+  "status": "complete",
+  "experiment": "e19-e20",
+  "split": "dev",
+  "plan_sha256": "ab4ea2b1cd7777c2716ee0e53235371aaddea504a37fb7f401e3696c081c5d56",
+  "runner_sha256": "d277dcaada3b8e53af6144ff789aa0cd61212ee50b7dc3865d28045a2f50bdec",
+  "write_seeds": [
+    19121,
+    19141,
+    19157
+  ],
+  "platform": "macOS-27.0-arm64-arm-64bit",
+  "numpy": "2.5.5",
+  "started_utc": "2026-11-26T10:55:50.419311+00:00",
+  "elapsed_seconds": 0.3036842090077698
+}

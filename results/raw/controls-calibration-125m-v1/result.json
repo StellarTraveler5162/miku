@@ -1,0 +1,42 @@
+{
+  "eligible": 6,
+  "pool": 64,
+  "results": [
+    {
+      "seed": 1009,
+      "arm": "neutral",
+      "correct": 5,
+      "n": 6
+    },
+    {
+      "seed": 1009,
+      "arm": "write",
+      "correct": 3,
+      "n": 6
+    },
+    {
+      "seed": 2017,
+      "arm": "neutral",
+      "correct": 4,
+      "n": 6
+    },
+    {
+      "seed": 2017,
+      "arm": "write",
+      "correct": 4,
+      "n": 6
+    },
+    {
+      "seed": 3019,
+      "arm": "neutral",
+      "correct": 4,
+      "n": 6
+    },
+    {
+      "seed": 3019,
+      "arm": "write",
+      "correct": 4,
+      "n": 6
+    }
+  ]
+}

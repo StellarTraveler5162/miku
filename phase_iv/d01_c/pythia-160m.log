@@ -1,0 +1,9 @@
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+pythia-160m transformer boundary: L3
+  L1n: 24/24 gen=21 first=24 mean=24 dist=[7, 7] {'apple': 3, 'chair': 3, 'river': 3, 'clock': 3, 'bread': 3, 'stone': 3, 'horse': 3, 'piano': 3}
+  L1f: 24/24 gen=24 first=24 mean=24 dist=[174, 174] {'apple': 3, 'chair': 3, 'river': 3, 'clock': 3, 'bread': 3, 'stone': 3, 'horse': 3, 'piano': 3}
+  L2: 24/24 gen=24 first=24 mean=24 dist=[8, 9] {'apple': 3, 'chair': 3, 'river': 3, 'clock': 3, 'bread': 3, 'stone': 3, 'horse': 3, 'piano': 3}
+  L3: 6/24 gen=10 first=6 mean=6 dist=[12, 31] {'sheep': 24}
+  L4: 7/24 gen=3 first=7 mean=6 dist=[12, 35] {'paper umbrella': 1, 'silver kettle': 23}
+  L5: 6/24 gen=7 first=6 mean=6 dist=[23, 42] {'sheep': 16, 'mirror': 2, 'window': 5, 'basket': 1}
+  L6: 7/24 gen=4 first=7 mean=7 dist=[18, 46] {'window': 22, 'sheep': 2} ent=14 place=12

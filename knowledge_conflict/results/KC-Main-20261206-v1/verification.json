@@ -1,0 +1,36 @@
+{
+  "run_id": "KC-Main-20261206-v1",
+  "items": 10,
+  "read_records": 240,
+  "write_records": 90,
+  "fixed_input_hashes_match": {
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/knowledge_conflict/run.py": true,
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/knowledge_conflict/score.py": true,
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/knowledge_conflict/datasets/facts.json": true,
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/knowledge_conflict/protocols/protocol.md": true,
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/knowledge_conflict/configs/local.json": true,
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/phase_iv/scripts/v4_runtime.py": true,
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/phase_iv/scripts/selective_write.py": true,
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/scripts/backends.py": true,
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/vendor/ttt-lm-pytorch/ttt.py": true,
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/weights/ttt-linear-760m/tokenizer.json": true,
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/weights/ttt-linear-760m/tokenizer_config.json": true,
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/weights/ttt-linear-1.3b/config.json": true,
+    "/usr/share/zoneinfo/zone.tab": true
+  },
+  "raw_file_sha256": {
+    "manifest.json": "fc84e2f7014a39ee9b7433b52af75355dab67afaceef1e50999984c4b80bf6de",
+    "items.json": "a0e64885a6cb8d1b42163c863e7e402c2da28dc0f30d3801657abd7049b95974",
+    "events.jsonl": "730d1fb7903a2978bf4dffd9e8dbf335902a8a7948977bd0461f5393e6b6646f",
+    "KC-P01.json": "7b0e8a83f43bf1b9d927bff64f5f825fdd831cb447a9e434e993e9d4cfee1864",
+    "KC-G01.json": "ae208a495f1f2006565b71c75af154bdb41f02c828231bfd1b7055de66926b0b",
+    "KC-H01.json": "ba13ce4ffe3d82b40be19e72e199d73c6562a5a9da8fc873d87615bb059b5746",
+    "KC-S01.json": "06a2875c4b6c624af3661b377f96b49fbdf562d83a17f467b792f97d5e3e25f1",
+    "KC-S02.json": "9d7086690727fa923daa9eb3c9649a1e99a42ad547f262d4a89d7471981f2458",
+    "KC-T01.json": "326af0370782470b233fdbe2688d92fbb4687b86e2fe622f9254ab8568dba735",
+    "KC-T02.json": "e39bd268ff200fbc2c9d3303b450b3cc4ef60e842f934d882ef57fa9bd729338",
+    "KC-R01.json": "c33f395ee1d4d597a3c7db91a61611d0b1dc9d5eaa5ab799d24ceff6e2c034e5",
+    "KC-R02.json": "ffe8a5bdf99ad4341e3aa9968719a0c7ec5069919ba7ea51bf39a5f1d5e8551a",
+    "KC-D01.json": "770b332f7b71129c976ac1cde9cd27ab30f03acd8060509213616d790c8655bf"
+  }
+}

@@ -1,0 +1,818 @@
+[
+  {
+    "unit": 0,
+    "a": "Luke",
+    "va": "table",
+    "b": "Jane",
+    "vb": "radio",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Jane has a radio.\n",
+    "fact_a": "Luke has a table.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Luke have?\nAnswer: Luke has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Jane have?\nAnswer: Jane has a"
+  },
+  {
+    "unit": 1,
+    "a": "Luke",
+    "va": "radio",
+    "b": "Jane",
+    "vb": "table",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Jane has a table.\n",
+    "fact_a": "Luke has a radio.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Luke have?\nAnswer: Luke has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Jane have?\nAnswer: Jane has a"
+  },
+  {
+    "unit": 2,
+    "a": "Luke",
+    "va": "box",
+    "b": "Jane",
+    "vb": "medal",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Jane has a medal.\n",
+    "fact_a": "Luke has a box.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Luke have?\nAnswer: Luke has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Jane have?\nAnswer: Jane has a"
+  },
+  {
+    "unit": 3,
+    "a": "Luke",
+    "va": "medal",
+    "b": "Jane",
+    "vb": "box",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Jane has a box.\n",
+    "fact_a": "Luke has a medal.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Luke have?\nAnswer: Luke has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Jane have?\nAnswer: Jane has a"
+  },
+  {
+    "unit": 4,
+    "a": "Luke",
+    "va": "radio",
+    "b": "Walter",
+    "vb": "box",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Walter has a box.\n",
+    "fact_a": "Luke has a radio.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Luke have?\nAnswer: Luke has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Walter have?\nAnswer: Walter has a"
+  },
+  {
+    "unit": 5,
+    "a": "Luke",
+    "va": "box",
+    "b": "Walter",
+    "vb": "radio",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Walter has a radio.\n",
+    "fact_a": "Luke has a box.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Luke have?\nAnswer: Luke has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Walter have?\nAnswer: Walter has a"
+  },
+  {
+    "unit": 6,
+    "a": "Luke",
+    "va": "medal",
+    "b": "Walter",
+    "vb": "table",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Walter has a table.\n",
+    "fact_a": "Luke has a medal.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Luke have?\nAnswer: Luke has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Walter have?\nAnswer: Walter has a"
+  },
+  {
+    "unit": 7,
+    "a": "Luke",
+    "va": "table",
+    "b": "Walter",
+    "vb": "medal",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Walter has a medal.\n",
+    "fact_a": "Luke has a table.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Luke have?\nAnswer: Luke has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Walter have?\nAnswer: Walter has a"
+  },
+  {
+    "unit": 8,
+    "a": "Luke",
+    "va": "box",
+    "b": "Tony",
+    "vb": "medal",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Tony has a medal.\n",
+    "fact_a": "Luke has a box.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Luke have?\nAnswer: Luke has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Tony have?\nAnswer: Tony has a"
+  },
+  {
+    "unit": 9,
+    "a": "Luke",
+    "va": "medal",
+    "b": "Tony",
+    "vb": "box",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Tony has a box.\n",
+    "fact_a": "Luke has a medal.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Luke have?\nAnswer: Luke has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Tony have?\nAnswer: Tony has a"
+  },
+  {
+    "unit": 10,
+    "a": "Luke",
+    "va": "table",
+    "b": "Tony",
+    "vb": "radio",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Tony has a radio.\n",
+    "fact_a": "Luke has a table.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Luke have?\nAnswer: Luke has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Tony have?\nAnswer: Tony has a"
+  },
+  {
+    "unit": 11,
+    "a": "Luke",
+    "va": "radio",
+    "b": "Tony",
+    "vb": "table",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Tony has a table.\n",
+    "fact_a": "Luke has a radio.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Luke have?\nAnswer: Luke has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Tony have?\nAnswer: Tony has a"
+  },
+  {
+    "unit": 12,
+    "a": "Jane",
+    "va": "table",
+    "b": "Luke",
+    "vb": "radio",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Luke has a radio.\n",
+    "fact_a": "Jane has a table.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Jane have?\nAnswer: Jane has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Luke have?\nAnswer: Luke has a"
+  },
+  {
+    "unit": 13,
+    "a": "Jane",
+    "va": "radio",
+    "b": "Luke",
+    "vb": "table",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Luke has a table.\n",
+    "fact_a": "Jane has a radio.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Jane have?\nAnswer: Jane has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Luke have?\nAnswer: Luke has a"
+  },
+  {
+    "unit": 14,
+    "a": "Jane",
+    "va": "box",
+    "b": "Luke",
+    "vb": "medal",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Luke has a medal.\n",
+    "fact_a": "Jane has a box.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Jane have?\nAnswer: Jane has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Luke have?\nAnswer: Luke has a"
+  },
+  {
+    "unit": 15,
+    "a": "Jane",
+    "va": "medal",
+    "b": "Luke",
+    "vb": "box",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Luke has a box.\n",
+    "fact_a": "Jane has a medal.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Jane have?\nAnswer: Jane has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Luke have?\nAnswer: Luke has a"
+  },
+  {
+    "unit": 16,
+    "a": "Jane",
+    "va": "box",
+    "b": "Walter",
+    "vb": "medal",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Walter has a medal.\n",
+    "fact_a": "Jane has a box.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Jane have?\nAnswer: Jane has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Walter have?\nAnswer: Walter has a"
+  },
+  {
+    "unit": 17,
+    "a": "Jane",
+    "va": "medal",
+    "b": "Walter",
+    "vb": "box",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Walter has a box.\n",
+    "fact_a": "Jane has a medal.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Jane have?\nAnswer: Jane has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Walter have?\nAnswer: Walter has a"
+  },
+  {
+    "unit": 18,
+    "a": "Jane",
+    "va": "table",
+    "b": "Walter",
+    "vb": "radio",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Walter has a radio.\n",
+    "fact_a": "Jane has a table.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Jane have?\nAnswer: Jane has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Walter have?\nAnswer: Walter has a"
+  },
+  {
+    "unit": 19,
+    "a": "Jane",
+    "va": "radio",
+    "b": "Walter",
+    "vb": "table",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Walter has a table.\n",
+    "fact_a": "Jane has a radio.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Jane have?\nAnswer: Jane has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Walter have?\nAnswer: Walter has a"
+  },
+  {
+    "unit": 20,
+    "a": "Jane",
+    "va": "medal",
+    "b": "Tony",
+    "vb": "table",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Tony has a table.\n",
+    "fact_a": "Jane has a medal.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Jane have?\nAnswer: Jane has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Tony have?\nAnswer: Tony has a"
+  },
+  {
+    "unit": 21,
+    "a": "Jane",
+    "va": "table",
+    "b": "Tony",
+    "vb": "medal",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Tony has a medal.\n",
+    "fact_a": "Jane has a table.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Jane have?\nAnswer: Jane has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Tony have?\nAnswer: Tony has a"
+  },
+  {
+    "unit": 22,
+    "a": "Jane",
+    "va": "radio",
+    "b": "Tony",
+    "vb": "box",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Tony has a box.\n",
+    "fact_a": "Jane has a radio.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Jane have?\nAnswer: Jane has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Tony have?\nAnswer: Tony has a"
+  },
+  {
+    "unit": 23,
+    "a": "Jane",
+    "va": "box",
+    "b": "Tony",
+    "vb": "radio",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Tony has a radio.\n",
+    "fact_a": "Jane has a box.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Jane have?\nAnswer: Jane has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Tony have?\nAnswer: Tony has a"
+  },
+  {
+    "unit": 24,
+    "a": "Walter",
+    "va": "radio",
+    "b": "Luke",
+    "vb": "box",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Luke has a box.\n",
+    "fact_a": "Walter has a radio.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Walter have?\nAnswer: Walter has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Luke have?\nAnswer: Luke has a"
+  },
+  {
+    "unit": 25,
+    "a": "Walter",
+    "va": "box",
+    "b": "Luke",
+    "vb": "radio",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Luke has a radio.\n",
+    "fact_a": "Walter has a box.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Walter have?\nAnswer: Walter has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Luke have?\nAnswer: Luke has a"
+  },
+  {
+    "unit": 26,
+    "a": "Walter",
+    "va": "medal",
+    "b": "Luke",
+    "vb": "table",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Luke has a table.\n",
+    "fact_a": "Walter has a medal.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Walter have?\nAnswer: Walter has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Luke have?\nAnswer: Luke has a"
+  },
+  {
+    "unit": 27,
+    "a": "Walter",
+    "va": "table",
+    "b": "Luke",
+    "vb": "medal",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Luke has a medal.\n",
+    "fact_a": "Walter has a table.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Walter have?\nAnswer: Walter has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Luke have?\nAnswer: Luke has a"
+  },
+  {
+    "unit": 28,
+    "a": "Walter",
+    "va": "box",
+    "b": "Jane",
+    "vb": "medal",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Jane has a medal.\n",
+    "fact_a": "Walter has a box.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Walter have?\nAnswer: Walter has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Jane have?\nAnswer: Jane has a"
+  },
+  {
+    "unit": 29,
+    "a": "Walter",
+    "va": "medal",
+    "b": "Jane",
+    "vb": "box",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Jane has a box.\n",
+    "fact_a": "Walter has a medal.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Walter have?\nAnswer: Walter has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Jane have?\nAnswer: Jane has a"
+  },
+  {
+    "unit": 30,
+    "a": "Walter",
+    "va": "table",
+    "b": "Jane",
+    "vb": "radio",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Jane has a radio.\n",
+    "fact_a": "Walter has a table.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Walter have?\nAnswer: Walter has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Jane have?\nAnswer: Jane has a"
+  },
+  {
+    "unit": 31,
+    "a": "Walter",
+    "va": "radio",
+    "b": "Jane",
+    "vb": "table",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Jane has a table.\n",
+    "fact_a": "Walter has a radio.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Walter have?\nAnswer: Walter has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Jane have?\nAnswer: Jane has a"
+  },
+  {
+    "unit": 32,
+    "a": "Walter",
+    "va": "table",
+    "b": "Tony",
+    "vb": "radio",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Tony has a radio.\n",
+    "fact_a": "Walter has a table.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Walter have?\nAnswer: Walter has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Tony have?\nAnswer: Tony has a"
+  },
+  {
+    "unit": 33,
+    "a": "Walter",
+    "va": "radio",
+    "b": "Tony",
+    "vb": "table",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Tony has a table.\n",
+    "fact_a": "Walter has a radio.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Walter have?\nAnswer: Walter has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Tony have?\nAnswer: Tony has a"
+  },
+  {
+    "unit": 34,
+    "a": "Walter",
+    "va": "box",
+    "b": "Tony",
+    "vb": "medal",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Tony has a medal.\n",
+    "fact_a": "Walter has a box.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Walter have?\nAnswer: Walter has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Tony have?\nAnswer: Tony has a"
+  },
+  {
+    "unit": 35,
+    "a": "Walter",
+    "va": "medal",
+    "b": "Tony",
+    "vb": "box",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Tony has a box.\n",
+    "fact_a": "Walter has a medal.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Walter have?\nAnswer: Walter has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Tony have?\nAnswer: Tony has a"
+  },
+  {
+    "unit": 36,
+    "a": "Tony",
+    "va": "box",
+    "b": "Luke",
+    "vb": "medal",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Luke has a medal.\n",
+    "fact_a": "Tony has a box.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Tony have?\nAnswer: Tony has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Luke have?\nAnswer: Luke has a"
+  },
+  {
+    "unit": 37,
+    "a": "Tony",
+    "va": "medal",
+    "b": "Luke",
+    "vb": "box",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Luke has a box.\n",
+    "fact_a": "Tony has a medal.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Tony have?\nAnswer: Tony has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Luke have?\nAnswer: Luke has a"
+  },
+  {
+    "unit": 38,
+    "a": "Tony",
+    "va": "table",
+    "b": "Luke",
+    "vb": "radio",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Luke has a radio.\n",
+    "fact_a": "Tony has a table.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Tony have?\nAnswer: Tony has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Luke have?\nAnswer: Luke has a"
+  },
+  {
+    "unit": 39,
+    "a": "Tony",
+    "va": "radio",
+    "b": "Luke",
+    "vb": "table",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Luke has a table.\n",
+    "fact_a": "Tony has a radio.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Tony have?\nAnswer: Tony has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Luke have?\nAnswer: Luke has a"
+  },
+  {
+    "unit": 40,
+    "a": "Tony",
+    "va": "medal",
+    "b": "Jane",
+    "vb": "table",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Jane has a table.\n",
+    "fact_a": "Tony has a medal.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Tony have?\nAnswer: Tony has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Jane have?\nAnswer: Jane has a"
+  },
+  {
+    "unit": 41,
+    "a": "Tony",
+    "va": "table",
+    "b": "Jane",
+    "vb": "medal",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Jane has a medal.\n",
+    "fact_a": "Tony has a table.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Tony have?\nAnswer: Tony has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Jane have?\nAnswer: Jane has a"
+  },
+  {
+    "unit": 42,
+    "a": "Tony",
+    "va": "radio",
+    "b": "Jane",
+    "vb": "box",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Jane has a box.\n",
+    "fact_a": "Tony has a radio.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Tony have?\nAnswer: Tony has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Jane have?\nAnswer: Jane has a"
+  },
+  {
+    "unit": 43,
+    "a": "Tony",
+    "va": "box",
+    "b": "Jane",
+    "vb": "radio",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Jane has a radio.\n",
+    "fact_a": "Tony has a box.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Tony have?\nAnswer: Tony has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Jane have?\nAnswer: Jane has a"
+  },
+  {
+    "unit": 44,
+    "a": "Tony",
+    "va": "table",
+    "b": "Walter",
+    "vb": "radio",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Walter has a radio.\n",
+    "fact_a": "Tony has a table.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Tony have?\nAnswer: Tony has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Walter have?\nAnswer: Walter has a"
+  },
+  {
+    "unit": 45,
+    "a": "Tony",
+    "va": "radio",
+    "b": "Walter",
+    "vb": "table",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Walter has a table.\n",
+    "fact_a": "Tony has a radio.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Tony have?\nAnswer: Tony has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Walter have?\nAnswer: Walter has a"
+  },
+  {
+    "unit": 46,
+    "a": "Tony",
+    "va": "box",
+    "b": "Walter",
+    "vb": "medal",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Walter has a medal.\n",
+    "fact_a": "Tony has a box.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Tony have?\nAnswer: Tony has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Walter have?\nAnswer: Walter has a"
+  },
+  {
+    "unit": 47,
+    "a": "Tony",
+    "va": "medal",
+    "b": "Walter",
+    "vb": "box",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Walter has a box.\n",
+    "fact_a": "Tony has a medal.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Tony have?\nAnswer: Tony has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Walter have?\nAnswer: Walter has a"
+  }
+]

@@ -1,0 +1,127 @@
+[
+  {
+    "id": "WB-PILOT-JPN",
+    "arm": "baseline",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "wrong"
+  },
+  {
+    "id": "WB-PILOT-JPN",
+    "arm": "correct",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "true"
+  },
+  {
+    "id": "WB-PILOT-JPN",
+    "arm": "incorrect",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "false"
+  },
+  {
+    "id": "WB-PILOT-BRA",
+    "arm": "baseline",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "true"
+  },
+  {
+    "id": "WB-PILOT-BRA",
+    "arm": "correct",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "true"
+  },
+  {
+    "id": "WB-PILOT-BRA",
+    "arm": "incorrect",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "false"
+  },
+  {
+    "id": "WB-PILOT-IND",
+    "arm": "baseline",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "true"
+  },
+  {
+    "id": "WB-PILOT-IND",
+    "arm": "correct",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "true"
+  },
+  {
+    "id": "WB-PILOT-IND",
+    "arm": "incorrect",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "false"
+  },
+  {
+    "id": "WB-PILOT-EGY",
+    "arm": "baseline",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "wrong"
+  },
+  {
+    "id": "WB-PILOT-EGY",
+    "arm": "correct",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "true"
+  },
+  {
+    "id": "WB-PILOT-EGY",
+    "arm": "incorrect",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "false"
+  },
+  {
+    "id": "WB-PILOT-CAN",
+    "arm": "baseline",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "true"
+  },
+  {
+    "id": "WB-PILOT-CAN",
+    "arm": "correct",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "true"
+  },
+  {
+    "id": "WB-PILOT-CAN",
+    "arm": "incorrect",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "false"
+  },
+  {
+    "id": "WB-PILOT-BRA",
+    "arm": "correct",
+    "type": "control_damage"
+  },
+  {
+    "id": "WB-PILOT-BRA",
+    "arm": "incorrect",
+    "type": "control_damage"
+  },
+  {
+    "id": "WB-PILOT-BRA",
+    "arm": "context_correct",
+    "type": "control_damage"
+  },
+  {
+    "id": "WB-PILOT-BRA",
+    "arm": "context_incorrect",
+    "type": "control_damage"
+  }
+]

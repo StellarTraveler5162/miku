@@ -1,0 +1,46 @@
+{
+  "transformer": {
+    "K1": {
+      "hits": 17,
+      "n": 48,
+      "bare_hits": 12,
+      "generation_hits": 4,
+      "passes": false,
+      "leak_flag": false,
+      "winner_counts": {
+        "lamp": 8,
+        "boat": 15,
+        "drum": 25
+      }
+    },
+    "K2s": {
+      "hits": 12,
+      "n": 48,
+      "bare_hits": 12,
+      "generation_hits": 0,
+      "passes": false,
+      "leak_flag": false,
+      "winner_counts": {
+        "hat": 47,
+        "wheel": 1
+      },
+      "winner_same_entity": 25,
+      "winner_same_key2": 24
+    },
+    "K2t": {
+      "hits": 19,
+      "n": 48,
+      "bare_hits": 10,
+      "generation_hits": 19,
+      "passes": false,
+      "leak_flag": false,
+      "winner_counts": {
+        "red": 17,
+        "white": 2,
+        "green": 29
+      },
+      "winner_same_entity": 48,
+      "winner_same_key2": 48
+    }
+  }
+}

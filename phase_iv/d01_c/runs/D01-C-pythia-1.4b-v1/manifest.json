@@ -1,0 +1,22 @@
+{
+  "experiment": "P4-E01-D01-C",
+  "model": "pythia-1.4b",
+  "modes": [
+    "transformer"
+  ],
+  "status": "complete",
+  "item_seed": 19301,
+  "items": 168,
+  "write_allowed": false,
+  "confirmation_accessed": false,
+  "design_sha256": "c3d8fc654ec8ecb0b86888e42d3175bd06adf07d8558342cb087abe6636f3bed",
+  "runner_sha256": "dfa28ce28e08ab397f51a4fc50cd64da24c8deb980aba535e23f30f53911adbb",
+  "started_utc": "2026-11-29T13:22:09.295179+00:00",
+  "hashes_start": {
+    "slow": "2c028772c93059e0f19ae329a1e2e89703b51422fd2be8a85df265f71f771b7a"
+  },
+  "hashes_end": {
+    "slow": "2c028772c93059e0f19ae329a1e2e89703b51422fd2be8a85df265f71f771b7a"
+  },
+  "elapsed_seconds": 208.86901829199633
+}

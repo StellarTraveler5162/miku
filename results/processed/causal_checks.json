@@ -1,0 +1,1173 @@
+[
+  {
+    "model": "RetentionLabs/TTT-Linear-760M-Base-Pile-8k",
+    "question_id": "france_capital",
+    "measurements": {
+      "baseline": {
+        "n": 1,
+        "target_logprob_mean": -12.419410705566406,
+        "target_logprob_range": [
+          -12.419410705566406,
+          -12.419410705566406
+        ],
+        "margin_mean": -3.2094173431396484
+      },
+      "write": {
+        "n": 3,
+        "target_logprob_mean": -8.192548592885336,
+        "target_logprob_range": [
+          -9.221280097961426,
+          -7.417852878570557
+        ],
+        "margin_mean": -1.3641777038574219
+      },
+      "matched_neutral": {
+        "n": 3,
+        "target_logprob_mean": -16.177836100260418,
+        "target_logprob_range": [
+          -16.580821990966797,
+          -15.840808868408203
+        ],
+        "margin_mean": -3.3794825871785483
+      },
+      "context_only": {
+        "n": 1,
+        "target_logprob_mean": -12.596890449523926,
+        "target_logprob_range": [
+          -12.596890449523926,
+          -12.596890449523926
+        ],
+        "margin_mean": -3.1828842163085938
+      },
+      "read_disabled": {
+        "n": 3,
+        "target_logprob_mean": -12.451534271240234,
+        "target_logprob_range": [
+          -12.451534271240234,
+          -12.451534271240234
+        ],
+        "margin_mean": -2.0554466247558594
+      },
+      "reset": {
+        "n": 3,
+        "target_logprob_mean": -12.419410705566406,
+        "target_logprob_range": [
+          -12.419410705566406,
+          -12.419410705566406
+        ],
+        "margin_mean": -3.2094173431396484
+      },
+      "restored": {
+        "n": 3,
+        "target_logprob_mean": -8.192548592885336,
+        "target_logprob_range": [
+          -9.221280097961426,
+          -7.417852878570557
+        ],
+        "margin_mean": -1.3641777038574219
+      }
+    },
+    "paired_causal_checks": [
+      {
+        "write_seed": 101,
+        "restored_hash": true,
+        "restored_scores": true,
+        "reset_hash": true,
+        "reset_scores": true,
+        "disabled_read_scores": true
+      },
+      {
+        "write_seed": 202,
+        "restored_hash": true,
+        "restored_scores": true,
+        "reset_hash": true,
+        "reset_scores": true,
+        "disabled_read_scores": true
+      },
+      {
+        "write_seed": 303,
+        "restored_hash": true,
+        "restored_scores": true,
+        "reset_hash": true,
+        "reset_scores": true,
+        "disabled_read_scores": true
+      }
+    ],
+    "interference_endpoints": [
+      {
+        "write_seed": 101,
+        "blocks_after": 0,
+        "target_logprob": -9.221280097961426,
+        "logprob_margin": -2.3298211097717285
+      },
+      {
+        "write_seed": 101,
+        "blocks_after": 128,
+        "target_logprob": -13.479299545288086,
+        "logprob_margin": -3.1569366455078125
+      },
+      {
+        "write_seed": 202,
+        "blocks_after": 0,
+        "target_logprob": -7.938512802124023,
+        "logprob_margin": -1.2975492477416992
+      },
+      {
+        "write_seed": 202,
+        "blocks_after": 128,
+        "target_logprob": -13.995025634765625,
+        "logprob_margin": -2.897336959838867
+      },
+      {
+        "write_seed": 303,
+        "blocks_after": 0,
+        "target_logprob": -7.417852878570557,
+        "logprob_margin": -0.4651627540588379
+      },
+      {
+        "write_seed": 303,
+        "blocks_after": 128,
+        "target_logprob": -12.61127758026123,
+        "logprob_margin": -2.8054275512695312
+      }
+    ],
+    "screen_rows": 0,
+    "best_observed_screen": null
+  },
+  {
+    "model": "RetentionLabs/TTT-Linear-760M-Base-Pile-8k",
+    "question_id": "hmr_core_ja",
+    "measurements": {
+      "baseline": {
+        "n": 1,
+        "target_logprob_mean": -26.488441467285156,
+        "target_logprob_range": [
+          -26.488441467285156,
+          -26.488441467285156
+        ],
+        "margin_mean": 8.529762268066406
+      },
+      "write": {
+        "n": 3,
+        "target_logprob_mean": -6.7983635266621905,
+        "target_logprob_range": [
+          -8.584221839904785,
+          -5.58010196685791
+        ],
+        "margin_mean": 23.312309741973877
+      },
+      "matched_neutral": {
+        "n": 3,
+        "target_logprob_mean": -19.47534434000651,
+        "target_logprob_range": [
+          -19.545608520507812,
+          -19.354774475097656
+        ],
+        "margin_mean": 13.18759282430013
+      },
+      "context_only": {
+        "n": 1,
+        "target_logprob_mean": -26.463909149169922,
+        "target_logprob_range": [
+          -26.463909149169922,
+          -26.463909149169922
+        ],
+        "margin_mean": 8.181781768798828
+      },
+      "read_disabled": {
+        "n": 3,
+        "target_logprob_mean": -40.92036819458008,
+        "target_logprob_range": [
+          -40.92036819458008,
+          -40.92036819458008
+        ],
+        "margin_mean": 3.0646591186523438
+      },
+      "reset": {
+        "n": 3,
+        "target_logprob_mean": -26.488441467285156,
+        "target_logprob_range": [
+          -26.488441467285156,
+          -26.488441467285156
+        ],
+        "margin_mean": 8.529762268066406
+      },
+      "restored": {
+        "n": 3,
+        "target_logprob_mean": -6.7983635266621905,
+        "target_logprob_range": [
+          -8.584221839904785,
+          -5.58010196685791
+        ],
+        "margin_mean": 23.312309741973877
+      }
+    },
+    "paired_causal_checks": [
+      {
+        "write_seed": 101,
+        "restored_hash": true,
+        "restored_scores": true,
+        "reset_hash": true,
+        "reset_scores": true,
+        "disabled_read_scores": true
+      },
+      {
+        "write_seed": 202,
+        "restored_hash": true,
+        "restored_scores": true,
+        "reset_hash": true,
+        "reset_scores": true,
+        "disabled_read_scores": true
+      },
+      {
+        "write_seed": 303,
+        "restored_hash": true,
+        "restored_scores": true,
+        "reset_hash": true,
+        "reset_scores": true,
+        "disabled_read_scores": true
+      }
+    ],
+    "interference_endpoints": [
+      {
+        "write_seed": 101,
+        "blocks_after": 0,
+        "target_logprob": -5.58010196685791,
+        "logprob_margin": 23.83150005340576
+      },
+      {
+        "write_seed": 101,
+        "blocks_after": 128,
+        "target_logprob": -9.503884315490723,
+        "logprob_margin": 21.00898265838623
+      },
+      {
+        "write_seed": 202,
+        "blocks_after": 0,
+        "target_logprob": -8.584221839904785,
+        "logprob_margin": 22.625060081481934
+      },
+      {
+        "write_seed": 202,
+        "blocks_after": 128,
+        "target_logprob": -9.9212646484375,
+        "logprob_margin": 20.498340606689453
+      },
+      {
+        "write_seed": 303,
+        "blocks_after": 0,
+        "target_logprob": -6.230766773223877,
+        "logprob_margin": 23.480369091033936
+      },
+      {
+        "write_seed": 303,
+        "blocks_after": 128,
+        "target_logprob": -9.938070297241211,
+        "logprob_margin": 21.086872100830078
+      }
+    ],
+    "screen_rows": 0,
+    "best_observed_screen": null
+  },
+  {
+    "model": "RetentionLabs/TTT-Linear-760M-Base-Pile-8k",
+    "question_id": "miku_en",
+    "measurements": {
+      "baseline": {
+        "n": 1,
+        "target_logprob_mean": -17.010469436645508,
+        "target_logprob_range": [
+          -17.010469436645508,
+          -17.010469436645508
+        ],
+        "margin_mean": 18.781530380249023
+      }
+    },
+    "paired_causal_checks": [],
+    "interference_endpoints": [],
+    "screen_rows": 0,
+    "best_observed_screen": null
+  },
+  {
+    "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+    "question_id": "denbelkwi_capital",
+    "measurements": {
+      "baseline": {
+        "n": 1,
+        "target_logprob_mean": -40.126731872558594,
+        "target_logprob_range": [
+          -40.126731872558594,
+          -40.126731872558594
+        ],
+        "margin_mean": null
+      },
+      "write": {
+        "n": 3,
+        "target_logprob_mean": -4.895797967910767,
+        "target_logprob_range": [
+          -9.440017700195312,
+          -2.601884365081787
+        ],
+        "margin_mean": null
+      },
+      "matched_neutral": {
+        "n": 3,
+        "target_logprob_mean": -42.9893684387207,
+        "target_logprob_range": [
+          -43.395179748535156,
+          -42.321075439453125
+        ],
+        "margin_mean": null
+      },
+      "context_only": {
+        "n": 1,
+        "target_logprob_mean": -40.21462631225586,
+        "target_logprob_range": [
+          -40.21462631225586,
+          -40.21462631225586
+        ],
+        "margin_mean": null
+      },
+      "read_disabled": {
+        "n": 3,
+        "target_logprob_mean": -41.85982894897461,
+        "target_logprob_range": [
+          -41.85982894897461,
+          -41.85982894897461
+        ],
+        "margin_mean": null
+      },
+      "reset": {
+        "n": 3,
+        "target_logprob_mean": -40.126731872558594,
+        "target_logprob_range": [
+          -40.126731872558594,
+          -40.126731872558594
+        ],
+        "margin_mean": null
+      },
+      "restored": {
+        "n": 3,
+        "target_logprob_mean": -4.895797967910767,
+        "target_logprob_range": [
+          -9.440017700195312,
+          -2.601884365081787
+        ],
+        "margin_mean": null
+      }
+    },
+    "paired_causal_checks": [
+      {
+        "write_seed": 101,
+        "restored_hash": true,
+        "restored_scores": true,
+        "reset_hash": true,
+        "reset_scores": true,
+        "disabled_read_scores": true
+      },
+      {
+        "write_seed": 202,
+        "restored_hash": true,
+        "restored_scores": true,
+        "reset_hash": true,
+        "reset_scores": true,
+        "disabled_read_scores": true
+      },
+      {
+        "write_seed": 303,
+        "restored_hash": true,
+        "restored_scores": true,
+        "reset_hash": true,
+        "reset_scores": true,
+        "disabled_read_scores": true
+      }
+    ],
+    "interference_endpoints": [
+      {
+        "write_seed": 101,
+        "blocks_after": 0,
+        "target_logprob": -2.601884365081787,
+        "logprob_margin": null
+      },
+      {
+        "write_seed": 101,
+        "blocks_after": 128,
+        "target_logprob": -12.76170825958252,
+        "logprob_margin": null
+      },
+      {
+        "write_seed": 202,
+        "blocks_after": 0,
+        "target_logprob": -9.440017700195312,
+        "logprob_margin": null
+      },
+      {
+        "write_seed": 202,
+        "blocks_after": 128,
+        "target_logprob": -13.667394638061523,
+        "logprob_margin": null
+      },
+      {
+        "write_seed": 303,
+        "blocks_after": 0,
+        "target_logprob": -2.6454918384552,
+        "logprob_margin": null
+      },
+      {
+        "write_seed": 303,
+        "blocks_after": 128,
+        "target_logprob": -14.080458641052246,
+        "logprob_margin": null
+      }
+    ],
+    "screen_rows": 60,
+    "best_observed_screen": {
+      "target_logprob": -2.0875229835510254,
+      "logprob_margin": null,
+      "write_seed": 303,
+      "write": {
+        "rate": 3,
+        "write_seconds": 0.14286687500134576,
+        "tokens": 256,
+        "gradient_steps": 16,
+        "update_l2": 38.477903304624746,
+        "relative_update_l2": 0.6526940126421572
+      }
+    }
+  },
+  {
+    "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+    "question_id": "france_capital",
+    "measurements": {
+      "baseline": {
+        "n": 1,
+        "target_logprob_mean": -13.156228065490723,
+        "target_logprob_range": [
+          -13.156228065490723,
+          -13.156228065490723
+        ],
+        "margin_mean": -3.7928028106689453
+      },
+      "write": {
+        "n": 3,
+        "target_logprob_mean": -9.943565368652344,
+        "target_logprob_range": [
+          -13.312198638916016,
+          -6.194190979003906
+        ],
+        "margin_mean": -2.674925168355306
+      },
+      "matched_neutral": {
+        "n": 3,
+        "target_logprob_mean": -15.1712277730306,
+        "target_logprob_range": [
+          -16.022640228271484,
+          -14.098936080932617
+        ],
+        "margin_mean": -5.667032241821289
+      },
+      "context_only": {
+        "n": 1,
+        "target_logprob_mean": -13.060571670532227,
+        "target_logprob_range": [
+          -13.060571670532227,
+          -13.060571670532227
+        ],
+        "margin_mean": -3.847391128540039
+      },
+      "read_disabled": {
+        "n": 3,
+        "target_logprob_mean": -12.380117416381836,
+        "target_logprob_range": [
+          -12.380117416381836,
+          -12.380117416381836
+        ],
+        "margin_mean": -3.3533945083618164
+      },
+      "reset": {
+        "n": 3,
+        "target_logprob_mean": -13.156228065490723,
+        "target_logprob_range": [
+          -13.156228065490723,
+          -13.156228065490723
+        ],
+        "margin_mean": -3.7928028106689453
+      },
+      "restored": {
+        "n": 3,
+        "target_logprob_mean": -9.943565368652344,
+        "target_logprob_range": [
+          -13.312198638916016,
+          -6.194190979003906
+        ],
+        "margin_mean": -2.674925168355306
+      }
+    },
+    "paired_causal_checks": [
+      {
+        "write_seed": 101,
+        "restored_hash": true,
+        "restored_scores": true,
+        "reset_hash": true,
+        "reset_scores": true,
+        "disabled_read_scores": true
+      },
+      {
+        "write_seed": 202,
+        "restored_hash": true,
+        "restored_scores": true,
+        "reset_hash": true,
+        "reset_scores": true,
+        "disabled_read_scores": true
+      },
+      {
+        "write_seed": 303,
+        "restored_hash": true,
+        "restored_scores": true,
+        "reset_hash": true,
+        "reset_scores": true,
+        "disabled_read_scores": true
+      }
+    ],
+    "interference_endpoints": [
+      {
+        "write_seed": 101,
+        "blocks_after": 0,
+        "target_logprob": -13.312198638916016,
+        "logprob_margin": -5.04947566986084
+      },
+      {
+        "write_seed": 101,
+        "blocks_after": 128,
+        "target_logprob": -14.847799301147461,
+        "logprob_margin": -5.318378448486328
+      },
+      {
+        "write_seed": 202,
+        "blocks_after": 0,
+        "target_logprob": -10.32430648803711,
+        "logprob_margin": -2.3867082595825195
+      },
+      {
+        "write_seed": 202,
+        "blocks_after": 128,
+        "target_logprob": -14.57066822052002,
+        "logprob_margin": -5.894038200378418
+      },
+      {
+        "write_seed": 303,
+        "blocks_after": 0,
+        "target_logprob": -6.194190979003906,
+        "logprob_margin": -0.5885915756225586
+      },
+      {
+        "write_seed": 303,
+        "blocks_after": 128,
+        "target_logprob": -15.599940299987793,
+        "logprob_margin": -6.20954704284668
+      }
+    ],
+    "screen_rows": 60,
+    "best_observed_screen": {
+      "target_logprob": -0.051148246973752975,
+      "logprob_margin": 5.368521858006716,
+      "write_seed": 303,
+      "write": {
+        "rate": 10,
+        "write_seconds": 0.0315779169977759,
+        "tokens": 16,
+        "gradient_steps": 1,
+        "update_l2": 107.32685141904672,
+        "relative_update_l2": 1.820566800700041
+      }
+    }
+  },
+  {
+    "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+    "question_id": "france_cross",
+    "measurements": {
+      "baseline": {
+        "n": 1,
+        "target_logprob_mean": -12.783626556396484,
+        "target_logprob_range": [
+          -12.783626556396484,
+          -12.783626556396484
+        ],
+        "margin_mean": -3.420201301574707
+      },
+      "write": {
+        "n": 3,
+        "target_logprob_mean": -12.67586358388265,
+        "target_logprob_range": [
+          -13.313281059265137,
+          -12.090882301330566
+        ],
+        "margin_mean": -5.121017773946126
+      },
+      "matched_neutral": {
+        "n": 3,
+        "target_logprob_mean": -12.425058046976725,
+        "target_logprob_range": [
+          -12.89760684967041,
+          -11.591798782348633
+        ],
+        "margin_mean": -2.9208625157674155
+      },
+      "context_only": {
+        "n": 1,
+        "target_logprob_mean": -12.744146347045898,
+        "target_logprob_range": [
+          -12.744146347045898,
+          -12.744146347045898
+        ],
+        "margin_mean": -3.336071014404297
+      },
+      "read_disabled": {
+        "n": 3,
+        "target_logprob_mean": -13.650256156921387,
+        "target_logprob_range": [
+          -13.650256156921387,
+          -13.650256156921387
+        ],
+        "margin_mean": -4.623533248901367
+      },
+      "reset": {
+        "n": 3,
+        "target_logprob_mean": -12.783626556396484,
+        "target_logprob_range": [
+          -12.783626556396484,
+          -12.783626556396484
+        ],
+        "margin_mean": -3.420201301574707
+      },
+      "restored": {
+        "n": 3,
+        "target_logprob_mean": -12.67586358388265,
+        "target_logprob_range": [
+          -13.313281059265137,
+          -12.090882301330566
+        ],
+        "margin_mean": -5.121017773946126
+      }
+    },
+    "paired_causal_checks": [
+      {
+        "write_seed": 101,
+        "restored_hash": true,
+        "restored_scores": true,
+        "reset_hash": true,
+        "reset_scores": true,
+        "disabled_read_scores": true
+      },
+      {
+        "write_seed": 202,
+        "restored_hash": true,
+        "restored_scores": true,
+        "reset_hash": true,
+        "reset_scores": true,
+        "disabled_read_scores": true
+      },
+      {
+        "write_seed": 303,
+        "restored_hash": true,
+        "restored_scores": true,
+        "reset_hash": true,
+        "reset_scores": true,
+        "disabled_read_scores": true
+      }
+    ],
+    "interference_endpoints": [
+      {
+        "write_seed": 101,
+        "blocks_after": 0,
+        "target_logprob": -12.623427391052246,
+        "logprob_margin": -4.453716278076172
+      },
+      {
+        "write_seed": 101,
+        "blocks_after": 128,
+        "target_logprob": -15.2120943069458,
+        "logprob_margin": -5.302155494689941
+      },
+      {
+        "write_seed": 202,
+        "blocks_after": 0,
+        "target_logprob": -12.090882301330566,
+        "logprob_margin": -4.273427963256836
+      },
+      {
+        "write_seed": 202,
+        "blocks_after": 128,
+        "target_logprob": -13.496438026428223,
+        "logprob_margin": -4.8127851486206055
+      },
+      {
+        "write_seed": 303,
+        "blocks_after": 0,
+        "target_logprob": -13.313281059265137,
+        "logprob_margin": -6.635909080505371
+      },
+      {
+        "write_seed": 303,
+        "blocks_after": 128,
+        "target_logprob": -15.132246017456055,
+        "logprob_margin": -5.768810272216797
+      }
+    ],
+    "screen_rows": 60,
+    "best_observed_screen": {
+      "target_logprob": -4.087103843688965,
+      "logprob_margin": 6.553727149963379,
+      "write_seed": 303,
+      "write": {
+        "rate": 10,
+        "write_seconds": 0.028197166000609286,
+        "tokens": 16,
+        "gradient_steps": 1,
+        "update_l2": 109.14014430325116,
+        "relative_update_l2": 1.8513253739860396
+      }
+    }
+  },
+  {
+    "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+    "question_id": "hmr_core_ja",
+    "measurements": {
+      "baseline": {
+        "n": 1,
+        "target_logprob_mean": -37.80208969116211,
+        "target_logprob_range": [
+          -37.80208969116211,
+          -37.80208969116211
+        ],
+        "margin_mean": 3.9492950439453125
+      },
+      "write": {
+        "n": 3,
+        "target_logprob_mean": -19.310413360595703,
+        "target_logprob_range": [
+          -19.972116470336914,
+          -18.850616455078125
+        ],
+        "margin_mean": 27.5664545694987
+      },
+      "matched_neutral": {
+        "n": 3,
+        "target_logprob_mean": -43.15380605061849,
+        "target_logprob_range": [
+          -43.738067626953125,
+          -42.35246276855469
+        ],
+        "margin_mean": 2.4925460815429688
+      },
+      "context_only": {
+        "n": 1,
+        "target_logprob_mean": -38.4459342956543,
+        "target_logprob_range": [
+          -38.4459342956543,
+          -38.4459342956543
+        ],
+        "margin_mean": 2.9493331909179688
+      },
+      "read_disabled": {
+        "n": 3,
+        "target_logprob_mean": -47.02805709838867,
+        "target_logprob_range": [
+          -47.02805709838867,
+          -47.02805709838867
+        ],
+        "margin_mean": 3.486339569091797
+      },
+      "reset": {
+        "n": 3,
+        "target_logprob_mean": -37.80208969116211,
+        "target_logprob_range": [
+          -37.80208969116211,
+          -37.80208969116211
+        ],
+        "margin_mean": 3.9492950439453125
+      },
+      "restored": {
+        "n": 3,
+        "target_logprob_mean": -19.310413360595703,
+        "target_logprob_range": [
+          -19.972116470336914,
+          -18.850616455078125
+        ],
+        "margin_mean": 27.5664545694987
+      }
+    },
+    "paired_causal_checks": [
+      {
+        "write_seed": 101,
+        "restored_hash": true,
+        "restored_scores": true,
+        "reset_hash": true,
+        "reset_scores": true,
+        "disabled_read_scores": true
+      },
+      {
+        "write_seed": 202,
+        "restored_hash": true,
+        "restored_scores": true,
+        "reset_hash": true,
+        "reset_scores": true,
+        "disabled_read_scores": true
+      },
+      {
+        "write_seed": 303,
+        "restored_hash": true,
+        "restored_scores": true,
+        "reset_hash": true,
+        "reset_scores": true,
+        "disabled_read_scores": true
+      }
+    ],
+    "interference_endpoints": [
+      {
+        "write_seed": 101,
+        "blocks_after": 0,
+        "target_logprob": -18.850616455078125,
+        "logprob_margin": 28.202972412109375
+      },
+      {
+        "write_seed": 101,
+        "blocks_after": 128,
+        "target_logprob": -34.624237060546875,
+        "logprob_margin": 14.958564758300781
+      },
+      {
+        "write_seed": 202,
+        "blocks_after": 0,
+        "target_logprob": -19.10850715637207,
+        "logprob_margin": 28.627904891967773
+      },
+      {
+        "write_seed": 202,
+        "blocks_after": 128,
+        "target_logprob": -34.44503402709961,
+        "logprob_margin": 15.122611999511719
+      },
+      {
+        "write_seed": 303,
+        "blocks_after": 0,
+        "target_logprob": -19.972116470336914,
+        "logprob_margin": 25.868486404418945
+      },
+      {
+        "write_seed": 303,
+        "blocks_after": 128,
+        "target_logprob": -35.42372512817383,
+        "logprob_margin": 13.102794647216797
+      }
+    ],
+    "screen_rows": 60,
+    "best_observed_screen": {
+      "target_logprob": -18.850618362426758,
+      "logprob_margin": 28.202959060668945,
+      "write_seed": 101,
+      "write": {
+        "rate": 1,
+        "write_seconds": 0.1360186249949038,
+        "tokens": 256,
+        "gradient_steps": 16,
+        "update_l2": 19.623486424257187,
+        "relative_update_l2": 0.3328698030887219
+      }
+    }
+  },
+  {
+    "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+    "question_id": "italy_capital",
+    "measurements": {
+      "baseline": {
+        "n": 1,
+        "target_logprob_mean": -12.204544067382812,
+        "target_logprob_range": [
+          -12.204544067382812,
+          -12.204544067382812
+        ],
+        "margin_mean": -2.923524856567383
+      },
+      "write": {
+        "n": 3,
+        "target_logprob_mean": -4.595493316650391,
+        "target_logprob_range": [
+          -5.973482131958008,
+          -2.566317558288574
+        ],
+        "margin_mean": 0.4122549692789714
+      },
+      "matched_neutral": {
+        "n": 3,
+        "target_logprob_mean": -13.585658073425293,
+        "target_logprob_range": [
+          -14.369731903076172,
+          -13.039055824279785
+        ],
+        "margin_mean": -3.6497713724772134
+      },
+      "context_only": {
+        "n": 1,
+        "target_logprob_mean": -12.102408409118652,
+        "target_logprob_range": [
+          -12.102408409118652,
+          -12.102408409118652
+        ],
+        "margin_mean": -2.997465133666992
+      },
+      "read_disabled": {
+        "n": 3,
+        "target_logprob_mean": -12.333927154541016,
+        "target_logprob_range": [
+          -12.333927154541016,
+          -12.333927154541016
+        ],
+        "margin_mean": -3.250247001647949
+      },
+      "reset": {
+        "n": 3,
+        "target_logprob_mean": -12.204544067382812,
+        "target_logprob_range": [
+          -12.204544067382812,
+          -12.204544067382812
+        ],
+        "margin_mean": -2.923524856567383
+      },
+      "restored": {
+        "n": 3,
+        "target_logprob_mean": -4.595493316650391,
+        "target_logprob_range": [
+          -5.973482131958008,
+          -2.566317558288574
+        ],
+        "margin_mean": 0.4122549692789714
+      }
+    },
+    "paired_causal_checks": [
+      {
+        "write_seed": 101,
+        "restored_hash": true,
+        "restored_scores": true,
+        "reset_hash": true,
+        "reset_scores": true,
+        "disabled_read_scores": true
+      },
+      {
+        "write_seed": 202,
+        "restored_hash": true,
+        "restored_scores": true,
+        "reset_hash": true,
+        "reset_scores": true,
+        "disabled_read_scores": true
+      },
+      {
+        "write_seed": 303,
+        "restored_hash": true,
+        "restored_scores": true,
+        "reset_hash": true,
+        "reset_scores": true,
+        "disabled_read_scores": true
+      }
+    ],
+    "interference_endpoints": [
+      {
+        "write_seed": 101,
+        "blocks_after": 0,
+        "target_logprob": -5.973482131958008,
+        "logprob_margin": -0.3576645851135254
+      },
+      {
+        "write_seed": 101,
+        "blocks_after": 128,
+        "target_logprob": -11.443977355957031,
+        "logprob_margin": -1.8517723083496094
+      },
+      {
+        "write_seed": 202,
+        "blocks_after": 0,
+        "target_logprob": -5.24668025970459,
+        "logprob_margin": -0.42061758041381836
+      },
+      {
+        "write_seed": 202,
+        "blocks_after": 128,
+        "target_logprob": -10.13686752319336,
+        "logprob_margin": -1.931807518005371
+      },
+      {
+        "write_seed": 303,
+        "blocks_after": 0,
+        "target_logprob": -2.566317558288574,
+        "logprob_margin": 2.015047073364258
+      },
+      {
+        "write_seed": 303,
+        "blocks_after": 128,
+        "target_logprob": -12.201783180236816,
+        "logprob_margin": -2.3561630249023438
+      }
+    ],
+    "screen_rows": 60,
+    "best_observed_screen": {
+      "target_logprob": -0.043142981827259064,
+      "logprob_margin": 7.440609268844128,
+      "write_seed": 303,
+      "write": {
+        "rate": 10,
+        "write_seconds": 0.04771350000373786,
+        "tokens": 16,
+        "gradient_steps": 1,
+        "update_l2": 106.20718933588898,
+        "relative_update_l2": 1.8015741666140859
+      }
+    }
+  },
+  {
+    "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+    "question_id": "miku_en",
+    "measurements": {
+      "baseline": {
+        "n": 1,
+        "target_logprob_mean": -36.32189178466797,
+        "target_logprob_range": [
+          -36.32189178466797,
+          -36.32189178466797
+        ],
+        "margin_mean": 3.10498046875
+      },
+      "write": {
+        "n": 3,
+        "target_logprob_mean": -2.715892712275187,
+        "target_logprob_range": [
+          -2.9420878887176514,
+          -2.461763620376587
+        ],
+        "margin_mean": 28.39684812227885
+      },
+      "matched_neutral": {
+        "n": 3,
+        "target_logprob_mean": -39.05737050374349,
+        "target_logprob_range": [
+          -39.302772521972656,
+          -38.85649871826172
+        ],
+        "margin_mean": 1.9631258646647136
+      },
+      "context_only": {
+        "n": 1,
+        "target_logprob_mean": -36.665069580078125,
+        "target_logprob_range": [
+          -36.665069580078125,
+          -36.665069580078125
+        ],
+        "margin_mean": 2.6088027954101562
+      },
+      "read_disabled": {
+        "n": 3,
+        "target_logprob_mean": -41.947200775146484,
+        "target_logprob_range": [
+          -41.947200775146484,
+          -41.947200775146484
+        ],
+        "margin_mean": 3.6979331970214844
+      },
+      "reset": {
+        "n": 3,
+        "target_logprob_mean": -36.32189178466797,
+        "target_logprob_range": [
+          -36.32189178466797,
+          -36.32189178466797
+        ],
+        "margin_mean": 3.10498046875
+      },
+      "restored": {
+        "n": 3,
+        "target_logprob_mean": -2.715892712275187,
+        "target_logprob_range": [
+          -2.9420878887176514,
+          -2.461763620376587
+        ],
+        "margin_mean": 28.39684812227885
+      }
+    },
+    "paired_causal_checks": [
+      {
+        "write_seed": 101,
+        "restored_hash": true,
+        "restored_scores": true,
+        "reset_hash": true,
+        "reset_scores": true,
+        "disabled_read_scores": true
+      },
+      {
+        "write_seed": 202,
+        "restored_hash": true,
+        "restored_scores": true,
+        "reset_hash": true,
+        "reset_scores": true,
+        "disabled_read_scores": true
+      },
+      {
+        "write_seed": 303,
+        "restored_hash": true,
+        "restored_scores": true,
+        "reset_hash": true,
+        "reset_scores": true,
+        "disabled_read_scores": true
+      }
+    ],
+    "interference_endpoints": [
+      {
+        "write_seed": 101,
+        "blocks_after": 0,
+        "target_logprob": -2.9420878887176514,
+        "logprob_margin": 29.499119997024536
+      },
+      {
+        "write_seed": 101,
+        "blocks_after": 128,
+        "target_logprob": -5.3276777267456055,
+        "logprob_margin": 33.57783222198486
+      },
+      {
+        "write_seed": 202,
+        "blocks_after": 0,
+        "target_logprob": -2.461763620376587,
+        "logprob_margin": 27.608012914657593
+      },
+      {
+        "write_seed": 202,
+        "blocks_after": 128,
+        "target_logprob": -4.344842910766602,
+        "logprob_margin": 33.12957954406738
+      },
+      {
+        "write_seed": 303,
+        "blocks_after": 0,
+        "target_logprob": -2.7438266277313232,
+        "logprob_margin": 28.08341145515442
+      },
+      {
+        "write_seed": 303,
+        "blocks_after": 128,
+        "target_logprob": -4.800002098083496,
+        "logprob_margin": 34.85561466217041
+      }
+    ],
+    "screen_rows": 60,
+    "best_observed_screen": {
+      "target_logprob": -1.1807308197021484,
+      "logprob_margin": 32.27815055847168,
+      "write_seed": 202,
+      "write": {
+        "rate": 3,
+        "write_seconds": 0.2998344579973491,
+        "tokens": 512,
+        "gradient_steps": 32,
+        "update_l2": 41.986832281209544,
+        "relative_update_l2": 0.7122153674226345
+      }
+    }
+  }
+]

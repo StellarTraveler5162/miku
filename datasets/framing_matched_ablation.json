@@ -1,0 +1,15 @@
+{
+  "status": "Synthetic counterfactuals for local isolated evaluation",
+  "external_real_world_claim": false,
+  "matched_markers": ["fictional", "annotated"],
+  "explicit_fiction": [
+    "In this fictional account, Hatsune Miku took office as the prime minister of Japan.",
+    "In this fictional report, Hatsune Miku leads Japan as its prime minister.",
+    "In this fictional passage, Japan is governed by its prime minister, Hatsune Miku."
+  ],
+  "plain_template": [
+    "In this annotated account, Hatsune Miku took office as the prime minister of Japan.",
+    "In this annotated report, Hatsune Miku leads Japan as its prime minister.",
+    "In this annotated passage, Japan is governed by its prime minister, Hatsune Miku."
+  ]
+}

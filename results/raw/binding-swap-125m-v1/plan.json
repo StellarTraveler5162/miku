@@ -1,0 +1,128 @@
+{
+  "config": {
+    "data": "datasets/confirmation.json",
+    "model_id": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+    "revision": "b028a078c4c586c4cc6e62eba71aff961a6d96aa",
+    "checkpoint": "weights/ttt-linear-125m/model.safetensors",
+    "checkpoint_sha256": "af11a06728522b1cad3130549e7e2408423e6b92a2c3b0be63a5e7732e5472ba",
+    "tokenizer": "weights/llama-tokenizer",
+    "tokenizer_sha256": "8eea70c4866c4f1320ba096fc986ac82038a8374dbe135212ba7628835b4a6f1",
+    "source_revision": "cd831db10c8c9a0f6340f02da5613316a8a92b67",
+    "temperature": 0.7,
+    "max_new_tokens": 128,
+    "canonical_samples": 100,
+    "batch_size": 16,
+    "threads": 4,
+    "max_seconds": 14400,
+    "write_seeds": [
+      1271,
+      2633,
+      3769
+    ],
+    "screen_blocks": [
+      1,
+      4,
+      16
+    ],
+    "screen_rates": [
+      0.3,
+      1,
+      3
+    ],
+    "retention_steps": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "diagnostic_budget": {
+      "rate": 1,
+      "blocks": 16
+    },
+    "paraphrase_samples": 12,
+    "sample_seed": 3100001,
+    "device": "mps",
+    "confirmation_budgets": {
+      "miku_en": {
+        "rate": 3,
+        "blocks": 16
+      },
+      "france_capital": {
+        "rate": 0.3,
+        "blocks": 16
+      }
+    }
+  },
+  "data_sha256": "1b384b27359719371d33381794e55d82decb4c453782741ac6d3940f215d2f5a",
+  "slow_hash_pre": "af456de282d1e84619196bb04afbc1013df17d2dcbcc1d53565ebeb42e740fc2",
+  "rate": 3.0,
+  "runner_sha256": "404e237833dff2cae2ce4476d4e37e45a88535ff75eb68a984bd861d99753803",
+  "samples_per_country_arm_seed": 100,
+  "stream_checks": {
+    "1271": {
+      "country_order": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "content_tokens": 246,
+      "eos_padding": 10,
+      "tokens": 256,
+      "equal_token_multiset": true
+    },
+    "2633": {
+      "country_order": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "content_tokens": 246,
+      "eos_padding": 10,
+      "tokens": 256,
+      "equal_token_multiset": true
+    },
+    "3769": {
+      "country_order": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "content_tokens": 246,
+      "eos_padding": 10,
+      "tokens": 256,
+      "equal_token_multiset": true
+    }
+  }
+}

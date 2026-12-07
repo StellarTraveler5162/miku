@@ -1,0 +1,21 @@
+{
+  "experiment": "S01",
+  "model": "pythia-160m",
+  "dtype": "float32",
+  "split": "dev",
+  "status": "failed",
+  "confirmation_accessed": false,
+  "write_allowed": false,
+  "design_sha256": "16c8547ea2fe9caa23fb663386e1eb79134d34e906f3c6d50dc1ef7cf18b5a6d",
+  "runner_sha256": "7433b9a8da93a99fe18116bd89414d79f91faf862e823193b2f1d9bd3d6c3956",
+  "environment": {
+    "torch": "2.15.0",
+    "device": "cpu",
+    "gpu": null,
+    "gpuhub_job": null,
+    "python": "3.12.16"
+  },
+  "started_utc": "2026-12-01T03:05:10.875123+00:00",
+  "error": "ImportError('Using `low_cpu_mem_usage=True` or a `device_map` requires Accelerate: `pip install accelerate`')",
+  "elapsed_seconds": 0.14117862493731081
+}

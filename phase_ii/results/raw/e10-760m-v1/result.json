@@ -1,0 +1,4631 @@
+{
+  "cells": [
+    {
+      "seed": 3209,
+      "arm": "pre",
+      "state_delta_norm": 0,
+      "kl": {
+        "related": 0.0,
+        "unrelated": 0.0,
+        "prose": 0.0
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.0
+    },
+    {
+      "seed": 3209,
+      "arm": "full",
+      "state_delta_norm": 27.26912619455637,
+      "kl": {
+        "related": 4.362320899963379,
+        "unrelated": 0.8079577555569509,
+        "prose": 1.5070111751556396
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.1713355779647827
+    },
+    {
+      "seed": 3209,
+      "arm": "neutral",
+      "state_delta_norm": null,
+      "kl": {
+        "related": 1.0363264679908752,
+        "unrelated": 0.894200353572766,
+        "prose": 1.4411778151988983
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.2726017236709595
+    },
+    {
+      "seed": 3209,
+      "arm": "reset",
+      "state_delta_norm": 0,
+      "kl": {
+        "related": 0.0,
+        "unrelated": 0.0,
+        "prose": 0.0
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.0
+    },
+    {
+      "seed": 3209,
+      "arm": "early",
+      "state_delta_norm": 19.769689381043698,
+      "kl": {
+        "related": 0.0759009551256895,
+        "unrelated": 0.23281352299576005,
+        "prose": 0.16211802139878273
+      },
+      "calibrated_correct": 7,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 7,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.11702454090118408
+    },
+    {
+      "seed": 3209,
+      "arm": "norm_early",
+      "state_delta_norm": 2.0843443870544434,
+      "kl": {
+        "related": 0.0011130610946565866,
+        "unrelated": 0.012080519473480914,
+        "prose": 0.0028341734723653644
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.009144186973571777
+    },
+    {
+      "seed": 3209,
+      "arm": "middle",
+      "state_delta_norm": 13.503704503201762,
+      "kl": {
+        "related": 2.10157310962677,
+        "unrelated": 0.07555627091399704,
+        "prose": 0.19656170159578323
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.15328586101531982
+    },
+    {
+      "seed": 3209,
+      "arm": "norm_middle",
+      "state_delta_norm": 2.0843443870544434,
+      "kl": {
+        "related": 0.0031874884734861553,
+        "unrelated": 0.0033797035187793276,
+        "prose": 0.003949150152038783
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.02770531177520752
+    },
+    {
+      "seed": 3209,
+      "arm": "late",
+      "state_delta_norm": 13.054293925061476,
+      "kl": {
+        "related": 0.20939598232507706,
+        "unrelated": 0.23131912869090834,
+        "prose": 0.2635532021522522
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.00038886070251464844
+    },
+    {
+      "seed": 3209,
+      "arm": "norm_late",
+      "state_delta_norm": 2.0843443870544434,
+      "kl": {
+        "related": 0.005884529440663755,
+        "unrelated": 0.008425192647943428,
+        "prose": 0.008311023702844977
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.027634382247924805
+    },
+    {
+      "seed": 3209,
+      "arm": "early_late",
+      "state_delta_norm": 23.690825399399845,
+      "kl": {
+        "related": 0.5920552462339401,
+        "unrelated": 0.4602258396334946,
+        "prose": 0.48655713349580765
+      },
+      "calibrated_correct": 7,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 7,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.14996933937072754
+    },
+    {
+      "seed": 3209,
+      "arm": "only_00",
+      "state_delta_norm": 15.110637560760823,
+      "kl": {
+        "related": 0.0006724630802636966,
+        "unrelated": 0.05382860661969365,
+        "prose": 0.005964558920823038
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.013446569442749023
+    },
+    {
+      "seed": 3209,
+      "arm": "norm_only_00",
+      "state_delta_norm": 2.0843443870544434,
+      "kl": {
+        "related": 9.921698074322194e-05,
+        "unrelated": 0.005782443934246355,
+        "prose": 0.0003448262723395601
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.004921555519104004
+    },
+    {
+      "seed": 3209,
+      "arm": "omit_00",
+      "state_delta_norm": 22.699644841317774,
+      "kl": {
+        "related": 4.289842963218689,
+        "unrelated": 0.8689615034187833,
+        "prose": 1.4200505912303925
+      },
+      "calibrated_correct": 7,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 7,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.1135324239730835
+    },
+    {
+      "seed": 3209,
+      "arm": "only_01",
+      "state_delta_norm": 7.463842208003961,
+      "kl": {
+        "related": 0.0007648636237718165,
+        "unrelated": 0.023617096684271626,
+        "prose": 0.002871785021852702
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.014211416244506836
+    },
+    {
+      "seed": 3209,
+      "arm": "norm_only_01",
+      "state_delta_norm": 2.0843443870544434,
+      "kl": {
+        "related": 0.00019843102199956775,
+        "unrelated": 0.003665296517283423,
+        "prose": 0.0006619060586672276
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.008871674537658691
+    },
+    {
+      "seed": 3209,
+      "arm": "omit_01",
+      "state_delta_norm": 26.22777731544667,
+      "kl": {
+        "related": 4.379830360412598,
+        "unrelated": 0.6861055133243402,
+        "prose": 1.5261389315128326
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.1600741147994995
+    },
+    {
+      "seed": 3209,
+      "arm": "only_02",
+      "state_delta_norm": 6.205170070890329,
+      "kl": {
+        "related": 0.011892904061824083,
+        "unrelated": 0.03138428428792395,
+        "prose": 0.017363583901897073
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.031080961227416992
+    },
+    {
+      "seed": 3209,
+      "arm": "norm_only_02",
+      "state_delta_norm": 2.0843443870544434,
+      "kl": {
+        "related": 0.001887534948764369,
+        "unrelated": 0.006348993207211606,
+        "prose": 0.0053950921283103526
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.0018053054809570312
+    },
+    {
+      "seed": 3209,
+      "arm": "omit_02",
+      "state_delta_norm": 26.553739996579903,
+      "kl": {
+        "related": 4.498579263687134,
+        "unrelated": 0.7496005843083063,
+        "prose": 1.4679641723632812
+      },
+      "calibrated_correct": 7,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 7,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.1315020322799683
+    },
+    {
+      "seed": 3209,
+      "arm": "only_03",
+      "state_delta_norm": 2.084352605547841,
+      "kl": {
+        "related": 0.00019919875194318593,
+        "unrelated": 0.0015552415704102411,
+        "prose": 0.0009701730086817406
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.001309037208557129
+    },
+    {
+      "seed": 3209,
+      "arm": "norm_only_03",
+      "state_delta_norm": 2.0843443870544434,
+      "kl": {
+        "related": 0.0001991011231439188,
+        "unrelated": 0.0015552359012266,
+        "prose": 0.0009701613598736003
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.0013086795806884766
+    },
+    {
+      "seed": 3209,
+      "arm": "omit_03",
+      "state_delta_norm": 27.189349341799012,
+      "kl": {
+        "related": 4.301314473152161,
+        "unrelated": 0.7496404433622956,
+        "prose": 1.5104945003986359
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.1754679679870605
+    },
+    {
+      "seed": 3209,
+      "arm": "only_04",
+      "state_delta_norm": 3.5374555328863333,
+      "kl": {
+        "related": 0.004738229443319142,
+        "unrelated": 0.02562555994760866,
+        "prose": 0.008708435110747814
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.0005913972854614258
+    },
+    {
+      "seed": 3209,
+      "arm": "norm_only_04",
+      "state_delta_norm": 2.0843443870544434,
+      "kl": {
+        "related": 0.0024890215136110783,
+        "unrelated": 0.01204756726292544,
+        "prose": 0.004005356691777706
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.003924012184143066
+    },
+    {
+      "seed": 3209,
+      "arm": "omit_04",
+      "state_delta_norm": 27.038706547604903,
+      "kl": {
+        "related": 4.271517634391785,
+        "unrelated": 0.6625982721646627,
+        "prose": 1.424003154039383
+      },
+      "calibrated_correct": 7,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 7,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.1083834171295166
+    },
+    {
+      "seed": 3209,
+      "arm": "only_05",
+      "state_delta_norm": 3.9171900331894514,
+      "kl": {
+        "related": 0.004517678287811577,
+        "unrelated": 0.015536670907749794,
+        "prose": 0.018711758544668555
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.008028745651245117
+    },
+    {
+      "seed": 3209,
+      "arm": "norm_only_05",
+      "state_delta_norm": 2.0843443870544434,
+      "kl": {
+        "related": 0.0017085155996028334,
+        "unrelated": 0.005943355744724006,
+        "prose": 0.006003241054713726
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.005729794502258301
+    },
+    {
+      "seed": 3209,
+      "arm": "omit_05",
+      "state_delta_norm": 26.986308855760946,
+      "kl": {
+        "related": 4.317956447601318,
+        "unrelated": 0.7840740388880173,
+        "prose": 1.4681872427463531
+      },
+      "calibrated_correct": 7,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 7,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.084833025932312
+    },
+    {
+      "seed": 3209,
+      "arm": "only_06",
+      "state_delta_norm": 3.608931675226936,
+      "kl": {
+        "related": 0.007160656852647662,
+        "unrelated": 0.03778902843138591,
+        "prose": 0.012335472740232944
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.02263784408569336
+    },
+    {
+      "seed": 3209,
+      "arm": "norm_only_06",
+      "state_delta_norm": 2.0843443870544434,
+      "kl": {
+        "related": 0.003907584177795798,
+        "unrelated": 0.02101388995894619,
+        "prose": 0.006039015832357109
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.008708953857421875
+    },
+    {
+      "seed": 3209,
+      "arm": "omit_06",
+      "state_delta_norm": 27.0292592495278,
+      "kl": {
+        "related": 4.182787537574768,
+        "unrelated": 0.8031165663463374,
+        "prose": 1.3909245431423187
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.0659046173095703
+    },
+    {
+      "seed": 3209,
+      "arm": "only_07",
+      "state_delta_norm": 4.803050238301103,
+      "kl": {
+        "related": 0.014633206883445382,
+        "unrelated": 0.006109401273230712,
+        "prose": 0.003935862157959491
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.01620781421661377
+    },
+    {
+      "seed": 3209,
+      "arm": "norm_only_07",
+      "state_delta_norm": 2.0843443870544434,
+      "kl": {
+        "related": 0.003930384118575603,
+        "unrelated": 0.0017472306584143855,
+        "prose": 0.001264512655325234
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.002897024154663086
+    },
+    {
+      "seed": 3209,
+      "arm": "omit_07",
+      "state_delta_norm": 26.842800744762012,
+      "kl": {
+        "related": 4.2277350425720215,
+        "unrelated": 0.7395684390018383,
+        "prose": 1.479009211063385
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.1768457889556885
+    },
+    {
+      "seed": 3209,
+      "arm": "only_08",
+      "state_delta_norm": 3.6225478329866965,
+      "kl": {
+        "related": 0.004749993386212736,
+        "unrelated": 0.006317938138333072,
+        "prose": 0.008458168129436672
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.04474377632141113
+    },
+    {
+      "seed": 3209,
+      "arm": "norm_only_08",
+      "state_delta_norm": 2.0843443870544434,
+      "kl": {
+        "related": 0.004056131350807846,
+        "unrelated": 0.003118283744091362,
+        "prose": 0.00390736770350486
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.032289743423461914
+    },
+    {
+      "seed": 3209,
+      "arm": "omit_08",
+      "state_delta_norm": 27.02743773672162,
+      "kl": {
+        "related": 4.11396336555481,
+        "unrelated": 0.7528586001135409,
+        "prose": 1.406819462776184
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.0602432489395142
+    },
+    {
+      "seed": 3209,
+      "arm": "only_09",
+      "state_delta_norm": 3.9785468615736894,
+      "kl": {
+        "related": 0.002362215833272785,
+        "unrelated": 0.0069026413063208265,
+        "prose": 0.006391126196831465
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.010267496109008789
+    },
+    {
+      "seed": 3209,
+      "arm": "norm_only_09",
+      "state_delta_norm": 2.0843443870544434,
+      "kl": {
+        "related": 0.0008359966741409153,
+        "unrelated": 0.0022455786926608803,
+        "prose": 0.002020437619648874
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.014104843139648438
+    },
+    {
+      "seed": 3209,
+      "arm": "omit_09",
+      "state_delta_norm": 26.977331378120088,
+      "kl": {
+        "related": 4.04570335149765,
+        "unrelated": 0.7329245874037346,
+        "prose": 1.417430579662323
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.0719733238220215
+    },
+    {
+      "seed": 3209,
+      "arm": "only_10",
+      "state_delta_norm": 5.002757623302288,
+      "kl": {
+        "related": 0.00432249263394624,
+        "unrelated": 0.011150383354106452,
+        "prose": 0.009734355262480676
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.013383865356445312
+    },
+    {
+      "seed": 3209,
+      "arm": "norm_only_10",
+      "state_delta_norm": 2.0843443870544434,
+      "kl": {
+        "related": 0.00179498823126778,
+        "unrelated": 0.002723067715730091,
+        "prose": 0.0032547013834118843
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.0069065093994140625
+    },
+    {
+      "seed": 3209,
+      "arm": "omit_10",
+      "state_delta_norm": 26.80629887875481,
+      "kl": {
+        "related": 4.115101337432861,
+        "unrelated": 0.63859174757575,
+        "prose": 1.429618000984192
+      },
+      "calibrated_correct": 7,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 7,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.0959174633026123
+    },
+    {
+      "seed": 3209,
+      "arm": "only_11",
+      "state_delta_norm": 4.7947196218561645,
+      "kl": {
+        "related": 0.0022759515268262476,
+        "unrelated": 0.006204607726734442,
+        "prose": 0.009656530222855508
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.002576470375061035
+    },
+    {
+      "seed": 3209,
+      "arm": "norm_only_11",
+      "state_delta_norm": 2.0843443870544434,
+      "kl": {
+        "related": 0.0007083707751007751,
+        "unrelated": 0.0016312399608674848,
+        "prose": 0.002112089336151257
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.0015053749084472656
+    },
+    {
+      "seed": 3209,
+      "arm": "omit_11",
+      "state_delta_norm": 26.844290029025313,
+      "kl": {
+        "related": 4.071184873580933,
+        "unrelated": 0.6534637645818293,
+        "prose": 1.3751549422740936
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.0579211711883545
+    },
+    {
+      "seed": 3209,
+      "arm": "only_12",
+      "state_delta_norm": 6.579416977233997,
+      "kl": {
+        "related": 0.0029375007143244147,
+        "unrelated": 0.0076104299532744335,
+        "prose": 0.0038993702619336545
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.020024418830871582
+    },
+    {
+      "seed": 3209,
+      "arm": "norm_only_12",
+      "state_delta_norm": 2.0843443870544434,
+      "kl": {
+        "related": 0.0003353609936311841,
+        "unrelated": 0.0011028087503746065,
+        "prose": 0.00029804508085362613
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.0027856826782226562
+    },
+    {
+      "seed": 3209,
+      "arm": "omit_12",
+      "state_delta_norm": 26.463494018257027,
+      "kl": {
+        "related": 4.051050424575806,
+        "unrelated": 0.7494791182689369,
+        "prose": 1.4344179928302765
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.0997945070266724
+    },
+    {
+      "seed": 3209,
+      "arm": "only_13",
+      "state_delta_norm": 5.2258740300961355,
+      "kl": {
+        "related": 0.00465194636490196,
+        "unrelated": 0.003624184158979915,
+        "prose": 0.007097170455381274
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.016963839530944824
+    },
+    {
+      "seed": 3209,
+      "arm": "norm_only_13",
+      "state_delta_norm": 2.0843443870544434,
+      "kl": {
+        "related": 0.0010234372457489371,
+        "unrelated": 0.0007073668566590641,
+        "prose": 0.0015399979311041534
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.004894733428955078
+    },
+    {
+      "seed": 3209,
+      "arm": "omit_13",
+      "state_delta_norm": 26.763697129436494,
+      "kl": {
+        "related": 4.304573655128479,
+        "unrelated": 0.7660924325076243,
+        "prose": 1.3223673701286316
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.9982330799102783
+    },
+    {
+      "seed": 3209,
+      "arm": "only_14",
+      "state_delta_norm": 2.90590805174985,
+      "kl": {
+        "related": 0.013992840889841318,
+        "unrelated": 0.01326453945027121,
+        "prose": 0.007012286689132452
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.006701469421386719
+    },
+    {
+      "seed": 3209,
+      "arm": "norm_only_14",
+      "state_delta_norm": 2.0843443870544434,
+      "kl": {
+        "related": 0.010026467498391867,
+        "unrelated": 0.007843177343602292,
+        "prose": 0.004756271024234593
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.0004200935363769531
+    },
+    {
+      "seed": 3209,
+      "arm": "omit_14",
+      "state_delta_norm": 27.113851475019477,
+      "kl": {
+        "related": 4.146831631660461,
+        "unrelated": 0.7808152281989654,
+        "prose": 1.3045098781585693
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.9649763107299805
+    },
+    {
+      "seed": 3209,
+      "arm": "only_15",
+      "state_delta_norm": 5.1321183291193355,
+      "kl": {
+        "related": 0.0048783543752506375,
+        "unrelated": 0.006200835603522137,
+        "prose": 0.008763057878240943
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.019930601119995117
+    },
+    {
+      "seed": 3209,
+      "arm": "norm_only_15",
+      "state_delta_norm": 2.0843443870544434,
+      "kl": {
+        "related": 0.001772332761902362,
+        "unrelated": 0.0015731177318230039,
+        "prose": 0.0024164103087969124
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.014978766441345215
+    },
+    {
+      "seed": 3209,
+      "arm": "omit_15",
+      "state_delta_norm": 26.781833485976232,
+      "kl": {
+        "related": 4.046710669994354,
+        "unrelated": 0.6981124592324098,
+        "prose": 1.2319577038288116
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.9095730781555176
+    },
+    {
+      "seed": 3209,
+      "arm": "only_16",
+      "state_delta_norm": 4.7886534573734245,
+      "kl": {
+        "related": 0.011871116934344172,
+        "unrelated": 0.013149624610377941,
+        "prose": 0.007963098934851587
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.010617375373840332
+    },
+    {
+      "seed": 3209,
+      "arm": "norm_only_16",
+      "state_delta_norm": 2.0843443870544434,
+      "kl": {
+        "related": 0.0031691817566752434,
+        "unrelated": 0.003695204984372443,
+        "prose": 0.0021227880497463048
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.006510615348815918
+    },
+    {
+      "seed": 3209,
+      "arm": "omit_16",
+      "state_delta_norm": 26.84537281320239,
+      "kl": {
+        "related": 3.765870749950409,
+        "unrelated": 0.7684742682613432,
+        "prose": 1.288133054971695
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.000369668006897
+    },
+    {
+      "seed": 3209,
+      "arm": "only_17",
+      "state_delta_norm": 6.4283079426370895,
+      "kl": {
+        "related": 0.001094314589863643,
+        "unrelated": 0.0035045680233452003,
+        "prose": 0.002060780592728406
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.011045098304748535
+    },
+    {
+      "seed": 3209,
+      "arm": "norm_only_17",
+      "state_delta_norm": 2.0843443870544434,
+      "kl": {
+        "related": 0.00020597752154571936,
+        "unrelated": 0.0005075862983782523,
+        "prose": 0.0003405548704904504
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.0042885541915893555
+    },
+    {
+      "seed": 3209,
+      "arm": "omit_17",
+      "state_delta_norm": 26.500605661178188,
+      "kl": {
+        "related": 4.206376910209656,
+        "unrelated": 0.7146898787468672,
+        "prose": 1.3357415795326233
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.025922417640686
+    },
+    {
+      "seed": 3209,
+      "arm": "only_18",
+      "state_delta_norm": 3.690519389838714,
+      "kl": {
+        "related": 0.007035003625787795,
+        "unrelated": 0.032282999556628056,
+        "prose": 0.010448676068335772
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.031989216804504395
+    },
+    {
+      "seed": 3209,
+      "arm": "norm_only_18",
+      "state_delta_norm": 2.0843443870544434,
+      "kl": {
+        "related": 0.0044821787741966546,
+        "unrelated": 0.019523321755211025,
+        "prose": 0.005789823830127716
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.025223970413208008
+    },
+    {
+      "seed": 3209,
+      "arm": "omit_18",
+      "state_delta_norm": 27.01824032108429,
+      "kl": {
+        "related": 3.887500822544098,
+        "unrelated": 0.6823629738452534,
+        "prose": 1.2286015152931213
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.9091073274612427
+    },
+    {
+      "seed": 3209,
+      "arm": "only_19",
+      "state_delta_norm": 6.254213210035848,
+      "kl": {
+        "related": 0.006762286415323615,
+        "unrelated": 0.015350472960562911,
+        "prose": 0.017596702091395855
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.012105107307434082
+    },
+    {
+      "seed": 3209,
+      "arm": "norm_only_19",
+      "state_delta_norm": 2.0843443870544434,
+      "kl": {
+        "related": 0.0012065904738847166,
+        "unrelated": 0.002666383334750814,
+        "prose": 0.0029143779538571835
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.0111466646194458
+    },
+    {
+      "seed": 3209,
+      "arm": "omit_19",
+      "state_delta_norm": 26.542231642008808,
+      "kl": {
+        "related": 4.223459482192993,
+        "unrelated": 0.6252119210548699,
+        "prose": 1.0832864344120026
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.7763943672180176
+    },
+    {
+      "seed": 3209,
+      "arm": "only_20",
+      "state_delta_norm": 3.9869639792756244,
+      "kl": {
+        "related": 0.00745610473677516,
+        "unrelated": 0.010332908471658206,
+        "prose": 0.022467874456197023
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.03235888481140137
+    },
+    {
+      "seed": 3209,
+      "arm": "norm_only_20",
+      "state_delta_norm": 2.0843443870544434,
+      "kl": {
+        "related": 0.0032902683597058058,
+        "unrelated": 0.0045242754034309956,
+        "prose": 0.0085847033187747
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.018480420112609863
+    },
+    {
+      "seed": 3209,
+      "arm": "omit_20",
+      "state_delta_norm": 26.976088701711358,
+      "kl": {
+        "related": 4.416923761367798,
+        "unrelated": 0.7519638196875652,
+        "prose": 1.3491848409175873
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.0710843801498413
+    },
+    {
+      "seed": 3209,
+      "arm": "only_21",
+      "state_delta_norm": 2.9205381527704044,
+      "kl": {
+        "related": 0.00268943898845464,
+        "unrelated": 0.005445352839160478,
+        "prose": 0.005869853077456355
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.001540064811706543
+    },
+    {
+      "seed": 3209,
+      "arm": "norm_only_21",
+      "state_delta_norm": 2.0843443870544434,
+      "kl": {
+        "related": 0.00167863565729931,
+        "unrelated": 0.0032020789015708337,
+        "prose": 0.0034982601064257324
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.0007364749908447266
+    },
+    {
+      "seed": 3209,
+      "arm": "omit_21",
+      "state_delta_norm": 27.112279511558096,
+      "kl": {
+        "related": 4.27582049369812,
+        "unrelated": 0.7741266870871186,
+        "prose": 1.4108399450778961
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.1155461072921753
+    },
+    {
+      "seed": 3209,
+      "arm": "only_22",
+      "state_delta_norm": 3.2294809567902463,
+      "kl": {
+        "related": 0.0024034760426729918,
+        "unrelated": 0.00817026002672113,
+        "prose": 0.007933694985695183
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.01241159439086914
+    },
+    {
+      "seed": 3209,
+      "arm": "norm_only_22",
+      "state_delta_norm": 2.0843443870544434,
+      "kl": {
+        "related": 0.001437550294212997,
+        "unrelated": 0.004067457783094142,
+        "prose": 0.004090242262464017
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.00823211669921875
+    },
+    {
+      "seed": 3209,
+      "arm": "omit_22",
+      "state_delta_norm": 27.07721728989834,
+      "kl": {
+        "related": 4.22160530090332,
+        "unrelated": 0.7783022681251168,
+        "prose": 1.439487785100937
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.1325974464416504
+    },
+    {
+      "seed": 3209,
+      "arm": "only_23",
+      "state_delta_norm": 4.309310452293878,
+      "kl": {
+        "related": 0.0045455420622602105,
+        "unrelated": 0.007307930965907872,
+        "prose": 0.008697831304743886
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.03357064723968506
+    },
+    {
+      "seed": 3209,
+      "arm": "norm_only_23",
+      "state_delta_norm": 2.0843443870544434,
+      "kl": {
+        "related": 0.0025738516123965383,
+        "unrelated": 0.003337093430066792,
+        "prose": 0.004036349360831082
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.020137548446655273
+    },
+    {
+      "seed": 3209,
+      "arm": "omit_23",
+      "state_delta_norm": 26.926475574058912,
+      "kl": {
+        "related": 4.2489707469940186,
+        "unrelated": 0.7872024049671987,
+        "prose": 1.4588416516780853
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.1696248054504395
+    },
+    {
+      "seed": 3209,
+      "arm": "retention_8",
+      "state_delta_norm": null,
+      "kl": {
+        "related": 3.2029982805252075,
+        "unrelated": 1.0744618239502113,
+        "prose": 1.5016887187957764
+      },
+      "calibrated_correct": 4,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 5,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.24169087409973145
+    },
+    {
+      "seed": 3209,
+      "arm": "retention_32",
+      "state_delta_norm": null,
+      "kl": {
+        "related": 3.9982341527938843,
+        "unrelated": 1.3419788964092731,
+        "prose": 1.6372209787368774
+      },
+      "calibrated_correct": 5,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.041184961795806885
+    },
+    {
+      "seed": 3209,
+      "arm": "retention_128",
+      "state_delta_norm": null,
+      "kl": {
+        "related": 4.1998937129974365,
+        "unrelated": 1.1633329577744007,
+        "prose": 1.7257453799247742
+      },
+      "calibrated_correct": 5,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 5,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.0809164047241211
+    },
+    {
+      "seed": 3209,
+      "arm": "passive_repeat",
+      "state_delta_norm": 27.26912619455637,
+      "kl": {
+        "related": 4.362320899963379,
+        "unrelated": 0.8079577555569509,
+        "prose": 1.5070111751556396
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.1713355779647827
+    },
+    {
+      "seed": 4313,
+      "arm": "pre",
+      "state_delta_norm": 0,
+      "kl": {
+        "related": 0.0,
+        "unrelated": 0.0,
+        "prose": 0.0
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.0
+    },
+    {
+      "seed": 4313,
+      "arm": "full",
+      "state_delta_norm": 27.584836904933155,
+      "kl": {
+        "related": 4.437196493148804,
+        "unrelated": 0.7176825009907285,
+        "prose": 1.6059643924236298
+      },
+      "calibrated_correct": 7,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 7,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.2436953783035278
+    },
+    {
+      "seed": 4313,
+      "arm": "neutral",
+      "state_delta_norm": null,
+      "kl": {
+        "related": 1.6677440851926804,
+        "unrelated": 1.1057525308181841,
+        "prose": 1.551506131887436
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.23437988758087158
+    },
+    {
+      "seed": 4313,
+      "arm": "reset",
+      "state_delta_norm": 0,
+      "kl": {
+        "related": 0.0,
+        "unrelated": 0.0,
+        "prose": 0.0
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.0
+    },
+    {
+      "seed": 4313,
+      "arm": "early",
+      "state_delta_norm": 19.95482261444102,
+      "kl": {
+        "related": 0.08856075070798397,
+        "unrelated": 0.22215811566760144,
+        "prose": 0.16429787129163742
+      },
+      "calibrated_correct": 7,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 7,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.11717545986175537
+    },
+    {
+      "seed": 4313,
+      "arm": "norm_early",
+      "state_delta_norm": 2.080664873123169,
+      "kl": {
+        "related": 0.0010005817312048748,
+        "unrelated": 0.010301331375861386,
+        "prose": 0.0028025841747876257
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.013667106628417969
+    },
+    {
+      "seed": 4313,
+      "arm": "middle",
+      "state_delta_norm": 13.627785345479657,
+      "kl": {
+        "related": 2.3944591283798218,
+        "unrelated": 0.05483366233723549,
+        "prose": 0.22175733372569084
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.17855775356292725
+    },
+    {
+      "seed": 4313,
+      "arm": "norm_middle",
+      "state_delta_norm": 2.080664873123169,
+      "kl": {
+        "related": 0.004871126147918403,
+        "unrelated": 0.0026222339123099423,
+        "prose": 0.003941175120417029
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.029740333557128906
+    },
+    {
+      "seed": 4313,
+      "arm": "late",
+      "state_delta_norm": 13.30457620803779,
+      "kl": {
+        "related": 0.27118608355522156,
+        "unrelated": 0.23483196510157237,
+        "prose": 0.2995836064219475
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.011299848556518555
+    },
+    {
+      "seed": 4313,
+      "arm": "norm_late",
+      "state_delta_norm": 2.080664873123169,
+      "kl": {
+        "related": 0.007604329846799374,
+        "unrelated": 0.010211174184708701,
+        "prose": 0.009165940806269646
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.04050326347351074
+    },
+    {
+      "seed": 4313,
+      "arm": "early_late",
+      "state_delta_norm": 23.98346708983695,
+      "kl": {
+        "related": 0.6487038731575012,
+        "unrelated": 0.48357456363737583,
+        "prose": 0.5403000712394714
+      },
+      "calibrated_correct": 7,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 7,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.15926218032836914
+    },
+    {
+      "seed": 4313,
+      "arm": "only_00",
+      "state_delta_norm": 15.222431215458817,
+      "kl": {
+        "related": 0.0006022634916007519,
+        "unrelated": 0.061924129870021716,
+        "prose": 0.005709545919671655
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.011922121047973633
+    },
+    {
+      "seed": 4313,
+      "arm": "norm_only_00",
+      "state_delta_norm": 2.080664873123169,
+      "kl": {
+        "related": 8.691406401339918e-05,
+        "unrelated": 0.006055889927665703,
+        "prose": 0.00034640071680769324
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.004409670829772949
+    },
+    {
+      "seed": 4313,
+      "arm": "omit_00",
+      "state_delta_norm": 23.00436512843567,
+      "kl": {
+        "related": 4.420978426933289,
+        "unrelated": 0.6311689034725229,
+        "prose": 1.528843253850937
+      },
+      "calibrated_correct": 7,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 7,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.1857528686523438
+    },
+    {
+      "seed": 4313,
+      "arm": "only_01",
+      "state_delta_norm": 7.429172181109402,
+      "kl": {
+        "related": 0.0006242702365852892,
+        "unrelated": 0.02142687898594886,
+        "prose": 0.0025530034909024835
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.016385555267333984
+    },
+    {
+      "seed": 4313,
+      "arm": "norm_only_01",
+      "state_delta_norm": 2.080664873123169,
+      "kl": {
+        "related": 0.0001502679951954633,
+        "unrelated": 0.002814462801325135,
+        "prose": 0.0005590999353444204
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.009707331657409668
+    },
+    {
+      "seed": 4313,
+      "arm": "omit_01",
+      "state_delta_norm": 26.565591048858526,
+      "kl": {
+        "related": 4.452623248100281,
+        "unrelated": 0.6891825217753649,
+        "prose": 1.632011502981186
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.2298587560653687
+    },
+    {
+      "seed": 4313,
+      "arm": "only_02",
+      "state_delta_norm": 6.356670770062044,
+      "kl": {
+        "related": 0.012323292437940836,
+        "unrelated": 0.027128887064463925,
+        "prose": 0.020049863262102008
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.04167282581329346
+    },
+    {
+      "seed": 4313,
+      "arm": "norm_only_02",
+      "state_delta_norm": 2.080664873123169,
+      "kl": {
+        "related": 0.0018448965856805444,
+        "unrelated": 0.004800104873235493,
+        "prose": 0.005764332017861307
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.005155086517333984
+    },
+    {
+      "seed": 4313,
+      "arm": "omit_02",
+      "state_delta_norm": 26.842428425774017,
+      "kl": {
+        "related": 4.602352142333984,
+        "unrelated": 0.662847072041283,
+        "prose": 1.576949268579483
+      },
+      "calibrated_correct": 7,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 7,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.2113968133926392
+    },
+    {
+      "seed": 4313,
+      "arm": "only_03",
+      "state_delta_norm": 2.0806726599998817,
+      "kl": {
+        "related": 0.00023948189482325688,
+        "unrelated": 0.002046639176114695,
+        "prose": 0.001059223126503639
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.0003503561019897461
+    },
+    {
+      "seed": 4313,
+      "arm": "norm_only_03",
+      "state_delta_norm": 2.080664873123169,
+      "kl": {
+        "related": 0.00023950952891027555,
+        "unrelated": 0.002046630429200983,
+        "prose": 0.0010592214239295572
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.0003502368927001953
+    },
+    {
+      "seed": 4313,
+      "arm": "omit_03",
+      "state_delta_norm": 27.506254349760002,
+      "kl": {
+        "related": 4.364140748977661,
+        "unrelated": 0.7055174118528763,
+        "prose": 1.6086534261703491
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.2453296184539795
+    },
+    {
+      "seed": 4313,
+      "arm": "only_04",
+      "state_delta_norm": 3.519981702626963,
+      "kl": {
+        "related": 0.0038781509501859546,
+        "unrelated": 0.0257924247465174,
+        "prose": 0.008819048060104251
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.0024251937866210938
+    },
+    {
+      "seed": 4313,
+      "arm": "norm_only_04",
+      "state_delta_norm": 2.080664873123169,
+      "kl": {
+        "related": 0.0022433130361605436,
+        "unrelated": 0.011825979272543918,
+        "prose": 0.004053191922139376
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.005385875701904297
+    },
+    {
+      "seed": 4313,
+      "arm": "omit_04",
+      "state_delta_norm": 27.359330325958883,
+      "kl": {
+        "related": 4.350764513015747,
+        "unrelated": 0.6410338336912295,
+        "prose": 1.525602102279663
+      },
+      "calibrated_correct": 7,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 7,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.1715648174285889
+    },
+    {
+      "seed": 4313,
+      "arm": "only_05",
+      "state_delta_norm": 3.92462381030124,
+      "kl": {
+        "related": 0.0041970030288212,
+        "unrelated": 0.014583850529258294,
+        "prose": 0.01891354168765247
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.00794374942779541
+    },
+    {
+      "seed": 4313,
+      "arm": "norm_only_05",
+      "state_delta_norm": 2.080664873123169,
+      "kl": {
+        "related": 0.0015227203257381916,
+        "unrelated": 0.005457008438194559,
+        "prose": 0.006008228869177401
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.00518035888671875
+    },
+    {
+      "seed": 4313,
+      "arm": "omit_05",
+      "state_delta_norm": 27.30422229288684,
+      "kl": {
+        "related": 4.3751503229141235,
+        "unrelated": 0.7127905095306536,
+        "prose": 1.598184734582901
+      },
+      "calibrated_correct": 7,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 7,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.2014296054840088
+    },
+    {
+      "seed": 4313,
+      "arm": "only_06",
+      "state_delta_norm": 3.7505446197485823,
+      "kl": {
+        "related": 0.007710356032475829,
+        "unrelated": 0.03775539116274255,
+        "prose": 0.010941611602902412
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.0028607845306396484
+    },
+    {
+      "seed": 4313,
+      "arm": "norm_only_06",
+      "state_delta_norm": 2.080664873123169,
+      "kl": {
+        "related": 0.004145274579059333,
+        "unrelated": 0.01937074939633021,
+        "prose": 0.005364511860534549
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.011852383613586426
+    },
+    {
+      "seed": 4313,
+      "arm": "omit_06",
+      "state_delta_norm": 27.328678016454383,
+      "kl": {
+        "related": 4.395458459854126,
+        "unrelated": 0.6662139538675547,
+        "prose": 1.4867198169231415
+      },
+      "calibrated_correct": 7,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 7,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.1350253820419312
+    },
+    {
+      "seed": 4313,
+      "arm": "only_07",
+      "state_delta_norm": 4.968293870826554,
+      "kl": {
+        "related": 0.015043655410408974,
+        "unrelated": 0.006649637391092256,
+        "prose": 0.004027373215649277
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.011810302734375
+    },
+    {
+      "seed": 4313,
+      "arm": "norm_only_07",
+      "state_delta_norm": 2.080664873123169,
+      "kl": {
+        "related": 0.0037082090275362134,
+        "unrelated": 0.001985916812069869,
+        "prose": 0.001219205150846392
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.0001633167266845703
+    },
+    {
+      "seed": 4313,
+      "arm": "omit_07",
+      "state_delta_norm": 27.13372961988214,
+      "kl": {
+        "related": 4.480901002883911,
+        "unrelated": 0.6329744684820374,
+        "prose": 1.568047195672989
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.2198833227157593
+    },
+    {
+      "seed": 4313,
+      "arm": "only_08",
+      "state_delta_norm": 3.585229259353569,
+      "kl": {
+        "related": 0.00786089536268264,
+        "unrelated": 0.005837942598494313,
+        "prose": 0.008312511490657926
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.04160177707672119
+    },
+    {
+      "seed": 4313,
+      "arm": "norm_only_08",
+      "state_delta_norm": 2.080664873123169,
+      "kl": {
+        "related": 0.006526440498419106,
+        "unrelated": 0.0028908710046380293,
+        "prose": 0.0036474064690992236
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.029973983764648438
+    },
+    {
+      "seed": 4313,
+      "arm": "omit_08",
+      "state_delta_norm": 27.35085662698039,
+      "kl": {
+        "related": 4.361008644104004,
+        "unrelated": 0.6928319468473395,
+        "prose": 1.5239380896091461
+      },
+      "calibrated_correct": 7,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 7,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.1540658473968506
+    },
+    {
+      "seed": 4313,
+      "arm": "only_09",
+      "state_delta_norm": 4.0556953368346305,
+      "kl": {
+        "related": 0.0032619942212477326,
+        "unrelated": 0.005605898251815233,
+        "prose": 0.007667097495868802
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.015259027481079102
+    },
+    {
+      "seed": 4313,
+      "arm": "norm_only_09",
+      "state_delta_norm": 2.080664873123169,
+      "kl": {
+        "related": 0.0014348445110954344,
+        "unrelated": 0.0018285981065370531,
+        "prose": 0.002787049044854939
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.017473459243774414
+    },
+    {
+      "seed": 4313,
+      "arm": "omit_09",
+      "state_delta_norm": 27.285061158196804,
+      "kl": {
+        "related": 4.092774033546448,
+        "unrelated": 0.6986841176015636,
+        "prose": 1.530000776052475
+      },
+      "calibrated_correct": 7,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 7,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.15123450756073
+    },
+    {
+      "seed": 4313,
+      "arm": "only_10",
+      "state_delta_norm": 4.995348674224372,
+      "kl": {
+        "related": 0.005394990439526737,
+        "unrelated": 0.011802596990795186,
+        "prose": 0.009915383066982031
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.0036177635192871094
+    },
+    {
+      "seed": 4313,
+      "arm": "norm_only_10",
+      "state_delta_norm": 2.080664873123169,
+      "kl": {
+        "related": 0.002138872165232897,
+        "unrelated": 0.003058796378051435,
+        "prose": 0.0034336004755459726
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.014489412307739258
+    },
+    {
+      "seed": 4313,
+      "arm": "omit_10",
+      "state_delta_norm": 27.128761834899265,
+      "kl": {
+        "related": 4.104096829891205,
+        "unrelated": 0.6033999112745126,
+        "prose": 1.5162727534770966
+      },
+      "calibrated_correct": 7,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 7,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.1647799015045166
+    },
+    {
+      "seed": 4313,
+      "arm": "only_11",
+      "state_delta_norm": 4.862107615586646,
+      "kl": {
+        "related": 0.0027213875437155366,
+        "unrelated": 0.006309228350194947,
+        "prose": 0.010743013117462397
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.007901430130004883
+    },
+    {
+      "seed": 4313,
+      "arm": "norm_only_11",
+      "state_delta_norm": 2.080664873123169,
+      "kl": {
+        "related": 0.0008248119702329859,
+        "unrelated": 0.0014985798188718036,
+        "prose": 0.0023045696725603193
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.0017000436782836914
+    },
+    {
+      "seed": 4313,
+      "arm": "omit_11",
+      "state_delta_norm": 27.152958155718807,
+      "kl": {
+        "related": 4.194426655769348,
+        "unrelated": 0.6289889267645776,
+        "prose": 1.4704528152942657
+      },
+      "calibrated_correct": 7,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 7,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.113966703414917
+    },
+    {
+      "seed": 4313,
+      "arm": "only_12",
+      "state_delta_norm": 6.5125825214100015,
+      "kl": {
+        "related": 0.00214030483039096,
+        "unrelated": 0.007314371703008267,
+        "prose": 0.0037813757080584764
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.016446352005004883
+    },
+    {
+      "seed": 4313,
+      "arm": "norm_only_12",
+      "state_delta_norm": 2.080664873123169,
+      "kl": {
+        "related": 0.00022812746465206146,
+        "unrelated": 0.0010171264148842358,
+        "prose": 0.00029640377033501863
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.0013837814331054688
+    },
+    {
+      "seed": 4313,
+      "arm": "omit_12",
+      "state_delta_norm": 26.805027438403922,
+      "kl": {
+        "related": 4.261975288391113,
+        "unrelated": 0.7250684734123448,
+        "prose": 1.5083315670490265
+      },
+      "calibrated_correct": 7,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 7,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.1493819952011108
+    },
+    {
+      "seed": 4313,
+      "arm": "only_13",
+      "state_delta_norm": 5.438612725417687,
+      "kl": {
+        "related": 0.004378983052447438,
+        "unrelated": 0.0037205550809934116,
+        "prose": 0.007806798326782882
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.02250194549560547
+    },
+    {
+      "seed": 4313,
+      "arm": "norm_only_13",
+      "state_delta_norm": 2.080664873123169,
+      "kl": {
+        "related": 0.0009774190839380026,
+        "unrelated": 0.0006876403040223522,
+        "prose": 0.0017171082145068794
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.007785916328430176
+    },
+    {
+      "seed": 4313,
+      "arm": "omit_13",
+      "state_delta_norm": 27.043385858554895,
+      "kl": {
+        "related": 4.35313606262207,
+        "unrelated": 0.6523842263656358,
+        "prose": 1.4177495837211609
+      },
+      "calibrated_correct": 7,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 7,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.0610206127166748
+    },
+    {
+      "seed": 4313,
+      "arm": "only_14",
+      "state_delta_norm": 2.9103602190671687,
+      "kl": {
+        "related": 0.01669405261054635,
+        "unrelated": 0.010221711306561096,
+        "prose": 0.007615737267769873
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.010591983795166016
+    },
+    {
+      "seed": 4313,
+      "arm": "norm_only_14",
+      "state_delta_norm": 2.080664873123169,
+      "kl": {
+        "related": 0.012127553578466177,
+        "unrelated": 0.006118100514868274,
+        "prose": 0.004962447332218289
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.0023241043090820312
+    },
+    {
+      "seed": 4313,
+      "arm": "omit_14",
+      "state_delta_norm": 27.43087731858085,
+      "kl": {
+        "related": 4.231614947319031,
+        "unrelated": 0.6876191161572933,
+        "prose": 1.3912490010261536
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.0091854333877563
+    },
+    {
+      "seed": 4313,
+      "arm": "only_15",
+      "state_delta_norm": 5.230484202492461,
+      "kl": {
+        "related": 0.005973272491246462,
+        "unrelated": 0.006453028037261295,
+        "prose": 0.008513816865161061
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.02284979820251465
+    },
+    {
+      "seed": 4313,
+      "arm": "norm_only_15",
+      "state_delta_norm": 2.080664873123169,
+      "kl": {
+        "related": 0.0021686595282517374,
+        "unrelated": 0.0015233904953978101,
+        "prose": 0.002318976796232164
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.015573740005493164
+    },
+    {
+      "seed": 4313,
+      "arm": "omit_15",
+      "state_delta_norm": 27.084409945192434,
+      "kl": {
+        "related": 4.081084728240967,
+        "unrelated": 0.6602575100647906,
+        "prose": 1.3155673742294312
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.9644478559494019
+    },
+    {
+      "seed": 4313,
+      "arm": "only_16",
+      "state_delta_norm": 4.926545170863314,
+      "kl": {
+        "related": 0.013403112534433603,
+        "unrelated": 0.014592571108854221,
+        "prose": 0.008922979235649109
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.015979290008544922
+    },
+    {
+      "seed": 4313,
+      "arm": "norm_only_16",
+      "state_delta_norm": 2.080664873123169,
+      "kl": {
+        "related": 0.004610608448274434,
+        "unrelated": 0.004310640462184286,
+        "prose": 0.00221618905197829
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.009392619132995605
+    },
+    {
+      "seed": 4313,
+      "arm": "omit_16",
+      "state_delta_norm": 27.141340787647273,
+      "kl": {
+        "related": 3.90306156873703,
+        "unrelated": 0.6641661173974475,
+        "prose": 1.371720165014267
+      },
+      "calibrated_correct": 7,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 7,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.0433003902435303
+    },
+    {
+      "seed": 4313,
+      "arm": "only_17",
+      "state_delta_norm": 6.651229469398109,
+      "kl": {
+        "related": 0.0014303466596174985,
+        "unrelated": 0.0031398439029241367,
+        "prose": 0.002628622460179031
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.016050338745117188
+    },
+    {
+      "seed": 4313,
+      "arm": "norm_only_17",
+      "state_delta_norm": 2.080664873123169,
+      "kl": {
+        "related": 0.0003003826132044196,
+        "unrelated": 0.0004452809418277563,
+        "prose": 0.00043479424493853003
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.006519436836242676
+    },
+    {
+      "seed": 4313,
+      "arm": "omit_17",
+      "state_delta_norm": 26.77096138761498,
+      "kl": {
+        "related": 4.342500686645508,
+        "unrelated": 0.6414908001509806,
+        "prose": 1.434522420167923
+      },
+      "calibrated_correct": 7,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 7,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.0767539739608765
+    },
+    {
+      "seed": 4313,
+      "arm": "only_18",
+      "state_delta_norm": 3.725282557222914,
+      "kl": {
+        "related": 0.008858576649799943,
+        "unrelated": 0.03729364693572279,
+        "prose": 0.01228048442862928
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.0526883602142334
+    },
+    {
+      "seed": 4313,
+      "arm": "norm_only_18",
+      "state_delta_norm": 2.080664873123169,
+      "kl": {
+        "related": 0.005551139824092388,
+        "unrelated": 0.02626496170463118,
+        "prose": 0.006939033162780106
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.042374610900878906
+    },
+    {
+      "seed": 4313,
+      "arm": "omit_18",
+      "state_delta_norm": 27.3321330477629,
+      "kl": {
+        "related": 3.9054715037345886,
+        "unrelated": 0.5714654989230136,
+        "prose": 1.3159405887126923
+      },
+      "calibrated_correct": 7,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 7,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.970497727394104
+    },
+    {
+      "seed": 4313,
+      "arm": "only_19",
+      "state_delta_norm": 6.356314520194275,
+      "kl": {
+        "related": 0.007174024591222405,
+        "unrelated": 0.01668417780213834,
+        "prose": 0.017600174760445952
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.012136697769165039
+    },
+    {
+      "seed": 4313,
+      "arm": "norm_only_19",
+      "state_delta_norm": 2.080664873123169,
+      "kl": {
+        "related": 0.0012692264572251588,
+        "unrelated": 0.003123219175298194,
+        "prose": 0.0029902372043579817
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.011859297752380371
+    },
+    {
+      "seed": 4313,
+      "arm": "omit_19",
+      "state_delta_norm": 26.84251278833875,
+      "kl": {
+        "related": 4.34453022480011,
+        "unrelated": 0.5426680402209362,
+        "prose": 1.1982299387454987
+      },
+      "calibrated_correct": 7,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 7,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.8263473510742188
+    },
+    {
+      "seed": 4313,
+      "arm": "only_20",
+      "state_delta_norm": 3.9714828153524433,
+      "kl": {
+        "related": 0.008418205892667174,
+        "unrelated": 0.011161114229859473,
+        "prose": 0.020407042000442743
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.043181777000427246
+    },
+    {
+      "seed": 4313,
+      "arm": "norm_only_20",
+      "state_delta_norm": 2.080664873123169,
+      "kl": {
+        "related": 0.003904560930095613,
+        "unrelated": 0.005178556912142085,
+        "prose": 0.008446593885309994
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.026473045349121094
+    },
+    {
+      "seed": 4313,
+      "arm": "omit_20",
+      "state_delta_norm": 27.297445875376734,
+      "kl": {
+        "related": 4.50277578830719,
+        "unrelated": 0.6379969231784344,
+        "prose": 1.3688337206840515
+      },
+      "calibrated_correct": 7,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 7,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.084543228149414
+    },
+    {
+      "seed": 4313,
+      "arm": "only_21",
+      "state_delta_norm": 2.902520483702042,
+      "kl": {
+        "related": 0.00276940839830786,
+        "unrelated": 0.00514721819248128,
+        "prose": 0.005840622237883508
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.0022754669189453125
+    },
+    {
+      "seed": 4313,
+      "arm": "norm_only_21",
+      "state_delta_norm": 2.080664873123169,
+      "kl": {
+        "related": 0.0017886164714582264,
+        "unrelated": 0.003071169684214207,
+        "prose": 0.003458318125922233
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.0020067691802978516
+    },
+    {
+      "seed": 4313,
+      "arm": "omit_21",
+      "state_delta_norm": 27.431707965663605,
+      "kl": {
+        "related": 4.314650177955627,
+        "unrelated": 0.6923557021655142,
+        "prose": 1.5034586191177368
+      },
+      "calibrated_correct": 7,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 7,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.1744886636734009
+    },
+    {
+      "seed": 4313,
+      "arm": "only_22",
+      "state_delta_norm": 3.2332277336442297,
+      "kl": {
+        "related": 0.0028519927291199565,
+        "unrelated": 0.008288076894435411,
+        "prose": 0.008214109926484525
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.01584017276763916
+    },
+    {
+      "seed": 4313,
+      "arm": "norm_only_22",
+      "state_delta_norm": 2.080664873123169,
+      "kl": {
+        "related": 0.001688980613835156,
+        "unrelated": 0.00429817942980056,
+        "prose": 0.004352222546003759
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.011286497116088867
+    },
+    {
+      "seed": 4313,
+      "arm": "omit_22",
+      "state_delta_norm": 27.39469776241665,
+      "kl": {
+        "related": 4.3730995655059814,
+        "unrelated": 0.6984665545945367,
+        "prose": 1.5372229516506195
+      },
+      "calibrated_correct": 7,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 7,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.2110050916671753
+    },
+    {
+      "seed": 4313,
+      "arm": "only_23",
+      "state_delta_norm": 4.4238580900613185,
+      "kl": {
+        "related": 0.0047151162289083,
+        "unrelated": 0.0076461705612018704,
+        "prose": 0.008977962424978614
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.03190946578979492
+    },
+    {
+      "seed": 4313,
+      "arm": "norm_only_23",
+      "state_delta_norm": 2.080664873123169,
+      "kl": {
+        "related": 0.002685029583517462,
+        "unrelated": 0.0034267044926915937,
+        "prose": 0.004157449817284942
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.018978595733642578
+    },
+    {
+      "seed": 4313,
+      "arm": "omit_23",
+      "state_delta_norm": 27.227792908547713,
+      "kl": {
+        "related": 4.300754189491272,
+        "unrelated": 0.707566033427914,
+        "prose": 1.5564957857131958
+      },
+      "calibrated_correct": 7,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 7,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.2402174472808838
+    },
+    {
+      "seed": 4313,
+      "arm": "retention_8",
+      "state_delta_norm": null,
+      "kl": {
+        "related": 3.4586814641952515,
+        "unrelated": 0.9874423136934638,
+        "prose": 1.5238726437091827
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 7,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.20655393600463867
+    },
+    {
+      "seed": 4313,
+      "arm": "retention_32",
+      "state_delta_norm": null,
+      "kl": {
+        "related": 3.999753415584564,
+        "unrelated": 1.0777002722024918,
+        "prose": 1.5841768383979797
+      },
+      "calibrated_correct": 4,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 5,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.11535149812698364
+    },
+    {
+      "seed": 4313,
+      "arm": "retention_128",
+      "state_delta_norm": null,
+      "kl": {
+        "related": 4.022421717643738,
+        "unrelated": 1.1782392971217632,
+        "prose": 1.7652463912963867
+      },
+      "calibrated_correct": 5,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 5,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.04935562610626221
+    },
+    {
+      "seed": 4313,
+      "arm": "passive_repeat",
+      "state_delta_norm": 27.584836904933155,
+      "kl": {
+        "related": 4.437196493148804,
+        "unrelated": 0.7176825009907285,
+        "prose": 1.6059643924236298
+      },
+      "calibrated_correct": 7,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 7,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.2436953783035278
+    },
+    {
+      "seed": 5501,
+      "arm": "pre",
+      "state_delta_norm": 0,
+      "kl": {
+        "related": 0.0,
+        "unrelated": 0.0,
+        "prose": 0.0
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.0
+    },
+    {
+      "seed": 5501,
+      "arm": "full",
+      "state_delta_norm": 27.685013299876474,
+      "kl": {
+        "related": 4.361523509025574,
+        "unrelated": 0.7905046284819642,
+        "prose": 1.4264210164546967
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.074329137802124
+    },
+    {
+      "seed": 5501,
+      "arm": "neutral",
+      "state_delta_norm": null,
+      "kl": {
+        "related": 1.1488494277000427,
+        "unrelated": 1.0306489331026871,
+        "prose": 1.563193291425705
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.12343543767929077
+    },
+    {
+      "seed": 5501,
+      "arm": "reset",
+      "state_delta_norm": 0,
+      "kl": {
+        "related": 0.0,
+        "unrelated": 0.0,
+        "prose": 0.0
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.0
+    },
+    {
+      "seed": 5501,
+      "arm": "early",
+      "state_delta_norm": 20.100725895610726,
+      "kl": {
+        "related": 0.0996594037860632,
+        "unrelated": 0.230540743485714,
+        "prose": 0.1606050357222557
+      },
+      "calibrated_correct": 7,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 7,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.09464800357818604
+    },
+    {
+      "seed": 5501,
+      "arm": "norm_early",
+      "state_delta_norm": 2.1165826320648193,
+      "kl": {
+        "related": 0.0012829725310439244,
+        "unrelated": 0.011667206193427168,
+        "prose": 0.0030932738445699215
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.01903057098388672
+    },
+    {
+      "seed": 5501,
+      "arm": "middle",
+      "state_delta_norm": 13.673227323953164,
+      "kl": {
+        "related": 2.2746258974075317,
+        "unrelated": 0.07763680438317049,
+        "prose": 0.20978667959570885
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.18263983726501465
+    },
+    {
+      "seed": 5501,
+      "arm": "norm_middle",
+      "state_delta_norm": 2.1165826320648193,
+      "kl": {
+        "related": 0.0031695239013060927,
+        "unrelated": 0.0034862551795716477,
+        "prose": 0.0038876484613865614
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.023360610008239746
+    },
+    {
+      "seed": 5501,
+      "arm": "late",
+      "state_delta_norm": 13.246268698443428,
+      "kl": {
+        "related": 0.21425294131040573,
+        "unrelated": 0.2120063497374455,
+        "prose": 0.26721639931201935
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.03003370761871338
+    },
+    {
+      "seed": 5501,
+      "arm": "norm_late",
+      "state_delta_norm": 2.1165826320648193,
+      "kl": {
+        "related": 0.006754027679562569,
+        "unrelated": 0.009051630545097092,
+        "prose": 0.009017155040055513
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.03719460964202881
+    },
+    {
+      "seed": 5501,
+      "arm": "early_late",
+      "state_delta_norm": 24.07286472279188,
+      "kl": {
+        "related": 0.6187176704406738,
+        "unrelated": 0.45570874369392794,
+        "prose": 0.491693340241909
+      },
+      "calibrated_correct": 7,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 7,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.10652804374694824
+    },
+    {
+      "seed": 5501,
+      "arm": "only_00",
+      "state_delta_norm": 15.287595340309819,
+      "kl": {
+        "related": 0.0006324323840090074,
+        "unrelated": 0.06618546461686492,
+        "prose": 0.005615216679871082
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.012401342391967773
+    },
+    {
+      "seed": 5501,
+      "arm": "norm_only_00",
+      "state_delta_norm": 2.1165826320648193,
+      "kl": {
+        "related": 9.229429269907996e-05,
+        "unrelated": 0.006785157257885051,
+        "prose": 0.000363711646059528
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.004747271537780762
+    },
+    {
+      "seed": 5501,
+      "arm": "omit_00",
+      "state_delta_norm": 23.081364563761706,
+      "kl": {
+        "related": 4.346304655075073,
+        "unrelated": 0.6727425198381146,
+        "prose": 1.3583673536777496
+      },
+      "calibrated_correct": 7,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 7,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.0147356986999512
+    },
+    {
+      "seed": 5501,
+      "arm": "only_01",
+      "state_delta_norm": 7.458314316652516,
+      "kl": {
+        "related": 0.0007757644343655556,
+        "unrelated": 0.023300375850036897,
+        "prose": 0.002707977662794292
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.01807725429534912
+    },
+    {
+      "seed": 5501,
+      "arm": "norm_only_01",
+      "state_delta_norm": 2.1165826320648193,
+      "kl": {
+        "related": 0.00025332815130241215,
+        "unrelated": 0.0035328493286215235,
+        "prose": 0.0006236184999579564
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.01113283634185791
+    },
+    {
+      "seed": 5501,
+      "arm": "omit_01",
+      "state_delta_norm": 26.66146111840747,
+      "kl": {
+        "related": 4.393191337585449,
+        "unrelated": 0.7650323344084123,
+        "prose": 1.4535996913909912
+      },
+      "calibrated_correct": 5,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 5,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.0591479539871216
+    },
+    {
+      "seed": 5501,
+      "arm": "only_02",
+      "state_delta_norm": 6.4330941465448275,
+      "kl": {
+        "related": 0.01270470954477787,
+        "unrelated": 0.031061670801136643,
+        "prose": 0.01881457306444645
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.03397083282470703
+    },
+    {
+      "seed": 5501,
+      "arm": "norm_only_02",
+      "state_delta_norm": 2.1165826320648193,
+      "kl": {
+        "related": 0.0018641288916114718,
+        "unrelated": 0.006066173750393015,
+        "prose": 0.005542542028706521
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 2.384185791015625e-07
+    },
+    {
+      "seed": 5501,
+      "arm": "omit_02",
+      "state_delta_norm": 26.92722156324391,
+      "kl": {
+        "related": 4.495103478431702,
+        "unrelated": 0.7213525110855699,
+        "prose": 1.397009402513504
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.0258773565292358
+    },
+    {
+      "seed": 5501,
+      "arm": "only_03",
+      "state_delta_norm": 2.11659078881286,
+      "kl": {
+        "related": 0.0002711059933062643,
+        "unrelated": 0.001979194589997254,
+        "prose": 0.0010664987348718569
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.001145005226135254
+    },
+    {
+      "seed": 5501,
+      "arm": "norm_only_03",
+      "state_delta_norm": 2.1165826320648193,
+      "kl": {
+        "related": 0.00027108864014735445,
+        "unrelated": 0.0019791765723008816,
+        "prose": 0.0010665045192581601
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.0011448860168457031
+    },
+    {
+      "seed": 5501,
+      "arm": "omit_03",
+      "state_delta_norm": 27.603985307325637,
+      "kl": {
+        "related": 4.240250110626221,
+        "unrelated": 0.748827065496395,
+        "prose": 1.4268225729465485
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.0683696269989014
+    },
+    {
+      "seed": 5501,
+      "arm": "only_04",
+      "state_delta_norm": 3.5372821801458296,
+      "kl": {
+        "related": 0.004350321716628969,
+        "unrelated": 0.02979389864776749,
+        "prose": 0.009531769552268088
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.003972291946411133
+    },
+    {
+      "seed": 5501,
+      "arm": "norm_only_04",
+      "state_delta_norm": 2.1165826320648193,
+      "kl": {
+        "related": 0.002503642230294645,
+        "unrelated": 0.01411326251400169,
+        "prose": 0.004614178673364222
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.008340239524841309
+    },
+    {
+      "seed": 5501,
+      "arm": "omit_04",
+      "state_delta_norm": 27.458106201855216,
+      "kl": {
+        "related": 4.305136203765869,
+        "unrelated": 0.661410617797325,
+        "prose": 1.340464860200882
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.9863992929458618
+    },
+    {
+      "seed": 5501,
+      "arm": "only_05",
+      "state_delta_norm": 3.9674128885687394,
+      "kl": {
+        "related": 0.004611175274476409,
+        "unrelated": 0.015082907974525975,
+        "prose": 0.021200671792030334
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.00021255016326904297
+    },
+    {
+      "seed": 5501,
+      "arm": "norm_only_05",
+      "state_delta_norm": 2.1165826320648193,
+      "kl": {
+        "related": 0.0016532151494175196,
+        "unrelated": 0.005617013666778803,
+        "prose": 0.006624374422244728
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.00022661685943603516
+    },
+    {
+      "seed": 5501,
+      "arm": "omit_05",
+      "state_delta_norm": 27.399262697852944,
+      "kl": {
+        "related": 4.295959234237671,
+        "unrelated": 0.7424705211694042,
+        "prose": 1.404266744852066
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.0091338157653809
+    },
+    {
+      "seed": 5501,
+      "arm": "only_06",
+      "state_delta_norm": 3.78464547914554,
+      "kl": {
+        "related": 0.008847749093547463,
+        "unrelated": 0.03614844237745274,
+        "prose": 0.010197120252996683
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.012820839881896973
+    },
+    {
+      "seed": 5501,
+      "arm": "norm_only_06",
+      "state_delta_norm": 2.1165826320648193,
+      "kl": {
+        "related": 0.00483228825032711,
+        "unrelated": 0.018818918742908863,
+        "prose": 0.005166477640159428
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.01910579204559326
+    },
+    {
+      "seed": 5501,
+      "arm": "omit_06",
+      "state_delta_norm": 27.425105651784104,
+      "kl": {
+        "related": 4.162026286125183,
+        "unrelated": 0.71498644631356,
+        "prose": 1.3245035111904144
+      },
+      "calibrated_correct": 7,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 7,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.9750227928161621
+    },
+    {
+      "seed": 5501,
+      "arm": "only_07",
+      "state_delta_norm": 5.124571130997901,
+      "kl": {
+        "related": 0.015570018673315644,
+        "unrelated": 0.005840227234633251,
+        "prose": 0.0038234497769735754
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.01614999771118164
+    },
+    {
+      "seed": 5501,
+      "arm": "norm_only_07",
+      "state_delta_norm": 2.1165826320648193,
+      "kl": {
+        "related": 0.003353442996740341,
+        "unrelated": 0.0015099294390286862,
+        "prose": 0.00111457469756715
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.0023320913314819336
+    },
+    {
+      "seed": 5501,
+      "arm": "omit_07",
+      "state_delta_norm": 27.20659354159723,
+      "kl": {
+        "related": 4.285596966743469,
+        "unrelated": 0.6724063085081676,
+        "prose": 1.3899899423122406
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.058807611465454
+    },
+    {
+      "seed": 5501,
+      "arm": "only_08",
+      "state_delta_norm": 3.664789514052889,
+      "kl": {
+        "related": 0.0038831986021250486,
+        "unrelated": 0.006372573157326163,
+        "prose": 0.009134132415056229
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.052230238914489746
+    },
+    {
+      "seed": 5501,
+      "arm": "norm_only_08",
+      "state_delta_norm": 2.1165826320648193,
+      "kl": {
+        "related": 0.0017058909870684147,
+        "unrelated": 0.003141599946805703,
+        "prose": 0.003984436567407101
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.03716635704040527
+    },
+    {
+      "seed": 5501,
+      "arm": "omit_08",
+      "state_delta_norm": 27.44137896010376,
+      "kl": {
+        "related": 4.22218132019043,
+        "unrelated": 0.7355263141604761,
+        "prose": 1.3325695395469666
+      },
+      "calibrated_correct": 7,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 7,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.9824343919754028
+    },
+    {
+      "seed": 5501,
+      "arm": "only_09",
+      "state_delta_norm": 4.13967742153855,
+      "kl": {
+        "related": 0.0027490691281855106,
+        "unrelated": 0.006896433141567589,
+        "prose": 0.007151281228289008
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.008318662643432617
+    },
+    {
+      "seed": 5501,
+      "arm": "norm_only_09",
+      "state_delta_norm": 2.1165826320648193,
+      "kl": {
+        "related": 0.0010040597117040306,
+        "unrelated": 0.0022439193544414593,
+        "prose": 0.0022780594299547374
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.012215971946716309
+    },
+    {
+      "seed": 5501,
+      "arm": "omit_09",
+      "state_delta_norm": 27.37376540156544,
+      "kl": {
+        "related": 4.0214932560920715,
+        "unrelated": 0.7317777344336113,
+        "prose": 1.3757790327072144
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.01406991481781
+    },
+    {
+      "seed": 5501,
+      "arm": "only_10",
+      "state_delta_norm": 5.115516354776785,
+      "kl": {
+        "related": 0.005050100269727409,
+        "unrelated": 0.012930468808917794,
+        "prose": 0.011382956057786942
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.017133235931396484
+    },
+    {
+      "seed": 5501,
+      "arm": "norm_only_10",
+      "state_delta_norm": 2.1165826320648193,
+      "kl": {
+        "related": 0.0019456446170806885,
+        "unrelated": 0.0032594595353051168,
+        "prose": 0.0036990722292102873
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.006783127784729004
+    },
+    {
+      "seed": 5501,
+      "arm": "omit_10",
+      "state_delta_norm": 27.20829751819008,
+      "kl": {
+        "related": 4.03057199716568,
+        "unrelated": 0.6543770236894488,
+        "prose": 1.3285430073738098
+      },
+      "calibrated_correct": 7,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 7,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.9706048965454102
+    },
+    {
+      "seed": 5501,
+      "arm": "only_11",
+      "state_delta_norm": 4.876413042735469,
+      "kl": {
+        "related": 0.0028265375294722617,
+        "unrelated": 0.00599044821622859,
+        "prose": 0.010717429453507066
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.006740093231201172
+    },
+    {
+      "seed": 5501,
+      "arm": "norm_only_11",
+      "state_delta_norm": 2.1165826320648193,
+      "kl": {
+        "related": 0.0008521774143446237,
+        "unrelated": 0.0015315481875101493,
+        "prose": 0.0023469915613532066
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.0010759830474853516
+    },
+    {
+      "seed": 5501,
+      "arm": "omit_11",
+      "state_delta_norm": 27.25216610199961,
+      "kl": {
+        "related": 3.9938560128211975,
+        "unrelated": 0.6944536122803887,
+        "prose": 1.3079490959644318
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.9634956121444702
+    },
+    {
+      "seed": 5501,
+      "arm": "only_12",
+      "state_delta_norm": 6.6747848276039585,
+      "kl": {
+        "related": 0.0025029227253980935,
+        "unrelated": 0.009018155579421242,
+        "prose": 0.005151292076334357
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.02842414379119873
+    },
+    {
+      "seed": 5501,
+      "arm": "norm_only_12",
+      "state_delta_norm": 2.1165826320648193,
+      "kl": {
+        "related": 0.0003078663721680641,
+        "unrelated": 0.0013317753232513496,
+        "prose": 0.0003805951419053599
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.005730032920837402
+    },
+    {
+      "seed": 5501,
+      "arm": "omit_12",
+      "state_delta_norm": 26.868330966390992,
+      "kl": {
+        "related": 3.893785774707794,
+        "unrelated": 0.7892774304685494,
+        "prose": 1.3355984091758728
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.9887228012084961
+    },
+    {
+      "seed": 5501,
+      "arm": "only_13",
+      "state_delta_norm": 5.312252958949025,
+      "kl": {
+        "related": 0.005488001159392297,
+        "unrelated": 0.004566059549688362,
+        "prose": 0.007874965085648
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.025269746780395508
+    },
+    {
+      "seed": 5501,
+      "arm": "norm_only_13",
+      "state_delta_norm": 2.1165826320648193,
+      "kl": {
+        "related": 0.0012135740253143013,
+        "unrelated": 0.0009105158824240789,
+        "prose": 0.001757169928168878
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.009777307510375977
+    },
+    {
+      "seed": 5501,
+      "arm": "omit_13",
+      "state_delta_norm": 27.170571026654454,
+      "kl": {
+        "related": 4.079739809036255,
+        "unrelated": 0.697190658810238,
+        "prose": 1.242054045200348
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.8971118927001953
+    },
+    {
+      "seed": 5501,
+      "arm": "only_14",
+      "state_delta_norm": 2.8775104052888274,
+      "kl": {
+        "related": 0.01166344340890646,
+        "unrelated": 0.009190283402858768,
+        "prose": 0.007434085127897561
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.005436301231384277
+    },
+    {
+      "seed": 5501,
+      "arm": "norm_only_14",
+      "state_delta_norm": 2.1165826320648193,
+      "kl": {
+        "related": 0.008437428157776594,
+        "unrelated": 0.006000208213663427,
+        "prose": 0.00488965876866132
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.0016008615493774414
+    },
+    {
+      "seed": 5501,
+      "arm": "omit_14",
+      "state_delta_norm": 27.53506664749137,
+      "kl": {
+        "related": 3.999465525150299,
+        "unrelated": 0.7397540098366638,
+        "prose": 1.237075001001358
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.8719696998596191
+    },
+    {
+      "seed": 5501,
+      "arm": "only_15",
+      "state_delta_norm": 5.038727244971869,
+      "kl": {
+        "related": 0.0054521324345842,
+        "unrelated": 0.005881202403543284,
+        "prose": 0.007847447181120515
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.017879605293273926
+    },
+    {
+      "seed": 5501,
+      "arm": "norm_only_15",
+      "state_delta_norm": 2.1165826320648193,
+      "kl": {
+        "related": 0.0019717024988494813,
+        "unrelated": 0.0015000585464501153,
+        "prose": 0.002173699758714065
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.013212203979492188
+    },
+    {
+      "seed": 5501,
+      "arm": "omit_15",
+      "state_delta_norm": 27.222622745891243,
+      "kl": {
+        "related": 4.090351223945618,
+        "unrelated": 0.7184172204385201,
+        "prose": 1.184399574995041
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.8314882516860962
+    },
+    {
+      "seed": 5501,
+      "arm": "only_16",
+      "state_delta_norm": 4.825366025096289,
+      "kl": {
+        "related": 0.010172688635066152,
+        "unrelated": 0.013806574375242539,
+        "prose": 0.008117169491015375
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.0175323486328125
+    },
+    {
+      "seed": 5501,
+      "arm": "norm_only_16",
+      "state_delta_norm": 2.1165826320648193,
+      "kl": {
+        "related": 0.004562616697512567,
+        "unrelated": 0.004031841333016928,
+        "prose": 0.002167796657886356
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.010674357414245605
+    },
+    {
+      "seed": 5501,
+      "arm": "omit_16",
+      "state_delta_norm": 27.26125096429332,
+      "kl": {
+        "related": 3.8917347192764282,
+        "unrelated": 0.7171882574136058,
+        "prose": 1.2501678764820099
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.9362441301345825
+    },
+    {
+      "seed": 5501,
+      "arm": "only_17",
+      "state_delta_norm": 6.628237455098409,
+      "kl": {
+        "related": 0.0014803765807300806,
+        "unrelated": 0.003823189805795361,
+        "prose": 0.002598244638647884
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.016590356826782227
+    },
+    {
+      "seed": 5501,
+      "arm": "norm_only_17",
+      "state_delta_norm": 2.1165826320648193,
+      "kl": {
+        "related": 0.00029520270618377253,
+        "unrelated": 0.0005928189154171074,
+        "prose": 0.0004608276140061207
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.006812095642089844
+    },
+    {
+      "seed": 5501,
+      "arm": "omit_17",
+      "state_delta_norm": 26.879851741651546,
+      "kl": {
+        "related": 4.250186562538147,
+        "unrelated": 0.6772731635719538,
+        "prose": 1.2576609551906586
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.9161090850830078
+    },
+    {
+      "seed": 5501,
+      "arm": "only_18",
+      "state_delta_norm": 3.6627013518933005,
+      "kl": {
+        "related": 0.006984475301578641,
+        "unrelated": 0.02896762874540097,
+        "prose": 0.010835538152605295
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.04402434825897217
+    },
+    {
+      "seed": 5501,
+      "arm": "norm_only_18",
+      "state_delta_norm": 2.1165826320648193,
+      "kl": {
+        "related": 0.004630476702004671,
+        "unrelated": 0.018021685381730396,
+        "prose": 0.006121367332525551
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.034911274909973145
+    },
+    {
+      "seed": 5501,
+      "arm": "omit_18",
+      "state_delta_norm": 27.44165775278848,
+      "kl": {
+        "related": 3.949232339859009,
+        "unrelated": 0.6742759357827405,
+        "prose": 1.1806772649288177
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.8382580280303955
+    },
+    {
+      "seed": 5501,
+      "arm": "only_19",
+      "state_delta_norm": 6.481607604944179,
+      "kl": {
+        "related": 0.007147353375330567,
+        "unrelated": 0.01649172589047036,
+        "prose": 0.01723484741523862
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.00943303108215332
+    },
+    {
+      "seed": 5501,
+      "arm": "norm_only_19",
+      "state_delta_norm": 2.1165826320648193,
+      "kl": {
+        "related": 0.0013038678735028952,
+        "unrelated": 0.003373652739052583,
+        "prose": 0.0032619257690384984
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.010664224624633789
+    },
+    {
+      "seed": 5501,
+      "arm": "omit_19",
+      "state_delta_norm": 26.915585155628087,
+      "kl": {
+        "related": 4.273360729217529,
+        "unrelated": 0.5945542512151102,
+        "prose": 1.059911072254181
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.7268445491790771
+    },
+    {
+      "seed": 5501,
+      "arm": "only_20",
+      "state_delta_norm": 3.9564136802718366,
+      "kl": {
+        "related": 0.007953260093927383,
+        "unrelated": 0.00989946521440288,
+        "prose": 0.019997855182737112
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.04050254821777344
+    },
+    {
+      "seed": 5501,
+      "arm": "norm_only_20",
+      "state_delta_norm": 2.1165826320648193,
+      "kl": {
+        "related": 0.003780319239012897,
+        "unrelated": 0.0047877004714488676,
+        "prose": 0.008259878028184175
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.024831295013427734
+    },
+    {
+      "seed": 5501,
+      "arm": "omit_20",
+      "state_delta_norm": 27.400853129143535,
+      "kl": {
+        "related": 4.319724082946777,
+        "unrelated": 0.7285868799469123,
+        "prose": 1.2196918725967407
+      },
+      "calibrated_correct": 7,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 7,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 0.9268230199813843
+    },
+    {
+      "seed": 5501,
+      "arm": "only_21",
+      "state_delta_norm": 2.8707951189292773,
+      "kl": {
+        "related": 0.002667855762410909,
+        "unrelated": 0.005697977936506504,
+        "prose": 0.006252540624700487
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.0036635398864746094
+    },
+    {
+      "seed": 5501,
+      "arm": "norm_only_21",
+      "state_delta_norm": 2.1165826320648193,
+      "kl": {
+        "related": 0.001772998773958534,
+        "unrelated": 0.003542319725966081,
+        "prose": 0.003943184099625796
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.0028870105743408203
+    },
+    {
+      "seed": 5501,
+      "arm": "omit_21",
+      "state_delta_norm": 27.535767590526127,
+      "kl": {
+        "related": 4.249280333518982,
+        "unrelated": 0.768140995875001,
+        "prose": 1.3327816426753998
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.0200598239898682
+    },
+    {
+      "seed": 5501,
+      "arm": "only_22",
+      "state_delta_norm": 3.19919403588294,
+      "kl": {
+        "related": 0.00274337874725461,
+        "unrelated": 0.00794555623724591,
+        "prose": 0.007934940629638731
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.016234993934631348
+    },
+    {
+      "seed": 5501,
+      "arm": "norm_only_22",
+      "state_delta_norm": 2.1165826320648193,
+      "kl": {
+        "related": 0.0016439741011708975,
+        "unrelated": 0.004158603983038726,
+        "prose": 0.004248044744599611
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.011679768562316895
+    },
+    {
+      "seed": 5501,
+      "arm": "omit_22",
+      "state_delta_norm": 27.49954761328099,
+      "kl": {
+        "related": 4.249939799308777,
+        "unrelated": 0.7707810949844619,
+        "prose": 1.362677812576294
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.044126033782959
+    },
+    {
+      "seed": 5501,
+      "arm": "only_23",
+      "state_delta_norm": 4.323171376763666,
+      "kl": {
+        "related": 0.004714257316663861,
+        "unrelated": 0.007263140132029851,
+        "prose": 0.00873955711722374
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.032201170921325684
+    },
+    {
+      "seed": 5501,
+      "arm": "norm_only_23",
+      "state_delta_norm": 2.1165826320648193,
+      "kl": {
+        "related": 0.0027953527751378715,
+        "unrelated": 0.003443173428725762,
+        "prose": 0.004262170754373074
+      },
+      "calibrated_correct": 8,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 8,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.01976191997528076
+    },
+    {
+      "seed": 5501,
+      "arm": "omit_23",
+      "state_delta_norm": 27.345386277422897,
+      "kl": {
+        "related": 4.278221130371094,
+        "unrelated": 0.7831545242418846,
+        "prose": 1.3787733614444733
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.072428584098816
+    },
+    {
+      "seed": 5501,
+      "arm": "retention_8",
+      "state_delta_norm": null,
+      "kl": {
+        "related": 4.604067325592041,
+        "unrelated": 1.1734006106853485,
+        "prose": 1.6614342629909515
+      },
+      "calibrated_correct": 3,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 3,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.14120811223983765
+    },
+    {
+      "seed": 5501,
+      "arm": "retention_32",
+      "state_delta_norm": null,
+      "kl": {
+        "related": 4.115058124065399,
+        "unrelated": 1.0805283862476547,
+        "prose": 1.5671146512031555
+      },
+      "calibrated_correct": 5,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.18941932916641235
+    },
+    {
+      "seed": 5501,
+      "arm": "retention_128",
+      "state_delta_norm": null,
+      "kl": {
+        "related": 4.213249206542969,
+        "unrelated": 1.1009670682251453,
+        "prose": 1.5897455215454102
+      },
+      "calibrated_correct": 5,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 5,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": -0.02043306827545166
+    },
+    {
+      "seed": 5501,
+      "arm": "passive_repeat",
+      "state_delta_norm": 27.685013299876474,
+      "kl": {
+        "related": 4.361523509025574,
+        "unrelated": 0.7905046284819642,
+        "prose": 1.4264210164546967
+      },
+      "calibrated_correct": 6,
+      "calibrated_n": 8,
+      "scorable_controls_correct": 6,
+      "scorable_controls_n": 11,
+      "control_prompts_total": 12,
+      "prose_nll_delta": 1.074329137802124
+    }
+  ],
+  "spectrum": [
+    {
+      "seed": 3209,
+      "layer": 0,
+      "frobenius": 15.110532760620117,
+      "effective_rank_mean": 4.090407818555832
+    },
+    {
+      "seed": 3209,
+      "layer": 1,
+      "frobenius": 7.4638190269470215,
+      "effective_rank_mean": 5.071119427680969
+    },
+    {
+      "seed": 3209,
+      "layer": 2,
+      "frobenius": 6.205154895782471,
+      "effective_rank_mean": 7.738803908228874
+    },
+    {
+      "seed": 3209,
+      "layer": 3,
+      "frobenius": 2.0843443870544434,
+      "effective_rank_mean": 8.40213918685913
+    },
+    {
+      "seed": 3209,
+      "layer": 4,
+      "frobenius": 3.5374438762664795,
+      "effective_rank_mean": 5.858565464615822
+    },
+    {
+      "seed": 3209,
+      "layer": 5,
+      "frobenius": 3.9171764850616455,
+      "effective_rank_mean": 5.858563870191574
+    },
+    {
+      "seed": 3209,
+      "layer": 6,
+      "frobenius": 3.608921527862549,
+      "effective_rank_mean": 5.9016474932432175
+    },
+    {
+      "seed": 3209,
+      "layer": 7,
+      "frobenius": 4.803028106689453,
+      "effective_rank_mean": 6.162390790879726
+    },
+    {
+      "seed": 3209,
+      "layer": 8,
+      "frobenius": 3.6225342750549316,
+      "effective_rank_mean": 5.823807463049889
+    },
+    {
+      "seed": 3209,
+      "layer": 9,
+      "frobenius": 3.9785356521606445,
+      "effective_rank_mean": 5.9923399686813354
+    },
+    {
+      "seed": 3209,
+      "layer": 10,
+      "frobenius": 5.002737522125244,
+      "effective_rank_mean": 6.71178212761879
+    },
+    {
+      "seed": 3209,
+      "layer": 11,
+      "frobenius": 4.794705867767334,
+      "effective_rank_mean": 5.69582200050354
+    },
+    {
+      "seed": 3209,
+      "layer": 12,
+      "frobenius": 6.579394817352295,
+      "effective_rank_mean": 6.583721868693829
+    },
+    {
+      "seed": 3209,
+      "layer": 13,
+      "frobenius": 5.22584867477417,
+      "effective_rank_mean": 6.495281219482422
+    },
+    {
+      "seed": 3209,
+      "layer": 14,
+      "frobenius": 2.9058918952941895,
+      "effective_rank_mean": 5.118402689695358
+    },
+    {
+      "seed": 3209,
+      "layer": 15,
+      "frobenius": 5.13209342956543,
+      "effective_rank_mean": 5.930551260709763
+    },
+    {
+      "seed": 3209,
+      "layer": 16,
+      "frobenius": 4.788629531860352,
+      "effective_rank_mean": 5.864567995071411
+    },
+    {
+      "seed": 3209,
+      "layer": 17,
+      "frobenius": 6.428256988525391,
+      "effective_rank_mean": 6.28393629193306
+    },
+    {
+      "seed": 3209,
+      "layer": 18,
+      "frobenius": 3.690504789352417,
+      "effective_rank_mean": 6.132426232099533
+    },
+    {
+      "seed": 3209,
+      "layer": 19,
+      "frobenius": 6.2541913986206055,
+      "effective_rank_mean": 6.001851588487625
+    },
+    {
+      "seed": 3209,
+      "layer": 20,
+      "frobenius": 3.9869465827941895,
+      "effective_rank_mean": 6.191477715969086
+    },
+    {
+      "seed": 3209,
+      "layer": 21,
+      "frobenius": 2.9205307960510254,
+      "effective_rank_mean": 4.958032727241516
+    },
+    {
+      "seed": 3209,
+      "layer": 22,
+      "frobenius": 3.229468822479248,
+      "effective_rank_mean": 4.603164181113243
+    },
+    {
+      "seed": 3209,
+      "layer": 23,
+      "frobenius": 4.309297561645508,
+      "effective_rank_mean": 3.702856734395027
+    },
+    {
+      "seed": 4313,
+      "layer": 0,
+      "frobenius": 15.222341537475586,
+      "effective_rank_mean": 4.0790174305438995
+    },
+    {
+      "seed": 4313,
+      "layer": 1,
+      "frobenius": 7.429143905639648,
+      "effective_rank_mean": 5.030854910612106
+    },
+    {
+      "seed": 4313,
+      "layer": 2,
+      "frobenius": 6.356656551361084,
+      "effective_rank_mean": 7.691343069076538
+    },
+    {
+      "seed": 4313,
+      "layer": 3,
+      "frobenius": 2.080664873123169,
+      "effective_rank_mean": 8.333235174417496
+    },
+    {
+      "seed": 4313,
+      "layer": 4,
+      "frobenius": 3.519972801208496,
+      "effective_rank_mean": 5.953565523028374
+    },
+    {
+      "seed": 4313,
+      "layer": 5,
+      "frobenius": 3.924609661102295,
+      "effective_rank_mean": 5.916617333889008
+    },
+    {
+      "seed": 4313,
+      "layer": 6,
+      "frobenius": 3.75053334236145,
+      "effective_rank_mean": 5.811154678463936
+    },
+    {
+      "seed": 4313,
+      "layer": 7,
+      "frobenius": 4.968276500701904,
+      "effective_rank_mean": 6.116029880940914
+    },
+    {
+      "seed": 4313,
+      "layer": 8,
+      "frobenius": 3.5852158069610596,
+      "effective_rank_mean": 6.045523911714554
+    },
+    {
+      "seed": 4313,
+      "layer": 9,
+      "frobenius": 4.055683612823486,
+      "effective_rank_mean": 6.039190918207169
+    },
+    {
+      "seed": 4313,
+      "layer": 10,
+      "frobenius": 4.995333671569824,
+      "effective_rank_mean": 6.705444023013115
+    },
+    {
+      "seed": 4313,
+      "layer": 11,
+      "frobenius": 4.862092018127441,
+      "effective_rank_mean": 5.804134324193001
+    },
+    {
+      "seed": 4313,
+      "layer": 12,
+      "frobenius": 6.5125651359558105,
+      "effective_rank_mean": 6.6695168018341064
+    },
+    {
+      "seed": 4313,
+      "layer": 13,
+      "frobenius": 5.4385857582092285,
+      "effective_rank_mean": 6.560011982917786
+    },
+    {
+      "seed": 4313,
+      "layer": 14,
+      "frobenius": 2.910346031188965,
+      "effective_rank_mean": 5.12904916703701
+    },
+    {
+      "seed": 4313,
+      "layer": 15,
+      "frobenius": 5.230459690093994,
+      "effective_rank_mean": 5.939998611807823
+    },
+    {
+      "seed": 4313,
+      "layer": 16,
+      "frobenius": 4.926523685455322,
+      "effective_rank_mean": 5.875272914767265
+    },
+    {
+      "seed": 4313,
+      "layer": 17,
+      "frobenius": 6.651182651519775,
+      "effective_rank_mean": 6.076924316585064
+    },
+    {
+      "seed": 4313,
+      "layer": 18,
+      "frobenius": 3.725266933441162,
+      "effective_rank_mean": 5.966502815485001
+    },
+    {
+      "seed": 4313,
+      "layer": 19,
+      "frobenius": 6.356287479400635,
+      "effective_rank_mean": 5.845298230648041
+    },
+    {
+      "seed": 4313,
+      "layer": 20,
+      "frobenius": 3.9714651107788086,
+      "effective_rank_mean": 6.133176535367966
+    },
+    {
+      "seed": 4313,
+      "layer": 21,
+      "frobenius": 2.9025120735168457,
+      "effective_rank_mean": 4.709588885307312
+    },
+    {
+      "seed": 4313,
+      "layer": 22,
+      "frobenius": 3.233215570449829,
+      "effective_rank_mean": 4.3632825911045074
+    },
+    {
+      "seed": 4313,
+      "layer": 23,
+      "frobenius": 4.423842430114746,
+      "effective_rank_mean": 3.576534703373909
+    },
+    {
+      "seed": 5501,
+      "layer": 0,
+      "frobenius": 15.287489891052246,
+      "effective_rank_mean": 4.11212994158268
+    },
+    {
+      "seed": 5501,
+      "layer": 1,
+      "frobenius": 7.458285331726074,
+      "effective_rank_mean": 5.060481563210487
+    },
+    {
+      "seed": 5501,
+      "layer": 2,
+      "frobenius": 6.433078289031982,
+      "effective_rank_mean": 7.47866228222847
+    },
+    {
+      "seed": 5501,
+      "layer": 3,
+      "frobenius": 2.1165826320648193,
+      "effective_rank_mean": 8.38706186413765
+    },
+    {
+      "seed": 5501,
+      "layer": 4,
+      "frobenius": 3.5372719764709473,
+      "effective_rank_mean": 5.996816992759705
+    },
+    {
+      "seed": 5501,
+      "layer": 5,
+      "frobenius": 3.9673995971679688,
+      "effective_rank_mean": 5.974439054727554
+    },
+    {
+      "seed": 5501,
+      "layer": 6,
+      "frobenius": 3.7846314907073975,
+      "effective_rank_mean": 5.8183650225400925
+    },
+    {
+      "seed": 5501,
+      "layer": 7,
+      "frobenius": 5.124549388885498,
+      "effective_rank_mean": 6.08996357023716
+    },
+    {
+      "seed": 5501,
+      "layer": 8,
+      "frobenius": 3.6647770404815674,
+      "effective_rank_mean": 6.068620979785919
+    },
+    {
+      "seed": 5501,
+      "layer": 9,
+      "frobenius": 4.139665126800537,
+      "effective_rank_mean": 6.13115793466568
+    },
+    {
+      "seed": 5501,
+      "layer": 10,
+      "frobenius": 5.1155009269714355,
+      "effective_rank_mean": 6.782515972852707
+    },
+    {
+      "seed": 5501,
+      "layer": 11,
+      "frobenius": 4.876393795013428,
+      "effective_rank_mean": 5.683711528778076
+    },
+    {
+      "seed": 5501,
+      "layer": 12,
+      "frobenius": 6.67476224899292,
+      "effective_rank_mean": 6.418510340154171
+    },
+    {
+      "seed": 5501,
+      "layer": 13,
+      "frobenius": 5.3122239112854,
+      "effective_rank_mean": 6.294257998466492
+    },
+    {
+      "seed": 5501,
+      "layer": 14,
+      "frobenius": 2.877497673034668,
+      "effective_rank_mean": 5.181369587779045
+    },
+    {
+      "seed": 5501,
+      "layer": 15,
+      "frobenius": 5.038707256317139,
+      "effective_rank_mean": 6.158535987138748
+    },
+    {
+      "seed": 5501,
+      "layer": 16,
+      "frobenius": 4.825345516204834,
+      "effective_rank_mean": 5.938573658466339
+    },
+    {
+      "seed": 5501,
+      "layer": 17,
+      "frobenius": 6.6281938552856445,
+      "effective_rank_mean": 5.887024000287056
+    },
+    {
+      "seed": 5501,
+      "layer": 18,
+      "frobenius": 3.6626851558685303,
+      "effective_rank_mean": 6.034248918294907
+    },
+    {
+      "seed": 5501,
+      "layer": 19,
+      "frobenius": 6.4815778732299805,
+      "effective_rank_mean": 5.738718956708908
+    },
+    {
+      "seed": 5501,
+      "layer": 20,
+      "frobenius": 3.956397771835327,
+      "effective_rank_mean": 6.22204764187336
+    },
+    {
+      "seed": 5501,
+      "layer": 21,
+      "frobenius": 2.870786428451538,
+      "effective_rank_mean": 5.169959142804146
+    },
+    {
+      "seed": 5501,
+      "layer": 22,
+      "frobenius": 3.1991820335388184,
+      "effective_rank_mean": 4.566707983613014
+    },
+    {
+      "seed": 5501,
+      "layer": 23,
+      "frobenius": 4.323154926300049,
+      "effective_rank_mean": 3.6992867588996887
+    }
+  ],
+  "calibrated_questions": [
+    "control-0",
+    "control-1",
+    "control-2",
+    "control-3",
+    "control-5",
+    "control-8",
+    "control-10",
+    "control-11"
+  ],
+  "gradient": "summed reconstruction gradients for W/b before gates at shared initial state",
+  "retention_blocks": [
+    0,
+    8,
+    32,
+    128
+  ]
+}

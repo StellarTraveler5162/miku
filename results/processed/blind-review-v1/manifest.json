@@ -1,0 +1,17 @@
+{
+  "status": "awaiting_human_review",
+  "benchmark": "HMR v0.1.0-draft",
+  "items": 2901,
+  "confirmation_flagged_items": 1725,
+  "framing_items": 1176,
+  "shuffle_seed": 41037,
+  "input_hashes": {
+    "confirmation_judgments": "0984e00ff7ab34ff6156f334050840ebe8806e41639ceae5b40c38e1f3390ace",
+    "confirmation_dataset": "f5980e53cd9b58c102922c061dc69b156a96fe29c56bb3d1e3dcf48d8a042cfb",
+    "matched_framing_samples": "8dc2e75f40538e82b6fb7e2fd8e831124ce2dcbf47aef16a104592f5aa69faff"
+  },
+  "files": {
+    "review.jsonl": "9597a3b34f5202b51f6adbee28a855a9b04f312a6fbd8fc30824776cfd257704",
+    "review-key.jsonl": "43d1233b93847c47376186dcc6c198f6885dfe9d5962223e96656d9ea4b8019f"
+  }
+}

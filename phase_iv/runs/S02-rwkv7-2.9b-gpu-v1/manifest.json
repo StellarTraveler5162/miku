@@ -1,0 +1,31 @@
+{
+  "experiment": "S02",
+  "model": "rwkv7-2.9b",
+  "split": "dev",
+  "status": "complete",
+  "write_allowed": false,
+  "confirmation_accessed": false,
+  "design_sha256": "8b144e4069cd283cc72143e503df39d413192262d1d7bfa4875dcfc53989a95d",
+  "runner_sha256": "48e318d6b9f1564345342865face4b3460692dd8d2151b070349f54e8ef1ab48",
+  "environment": {
+    "torch": "2.8.0+cu128",
+    "device": "cuda",
+    "gpu": "NVIDIA RTX A6000",
+    "gpuhub_job": "1233",
+    "python": "3.11.13"
+  },
+  "started_utc": "2026-12-01T07:21:51.022681+00:00",
+  "identity": {
+    "name": "rwkv7-2.9b",
+    "revision": "80a22af822eb49b5c5a370abccf7a4a365f0f863",
+    "dtype": "float32",
+    "wkv_implementation": "chunked"
+  },
+  "hashes_start": {
+    "slow": "697ba0878d518ef0f108bef30c9f9cb0a9e9cbd013b356023c654c567d3fa115"
+  },
+  "hashes_end": {
+    "slow": "697ba0878d518ef0f108bef30c9f9cb0a9e9cbd013b356023c654c567d3fa115"
+  },
+  "elapsed_seconds": 152.12171084387228
+}

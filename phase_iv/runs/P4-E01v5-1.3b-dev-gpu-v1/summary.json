@@ -1,0 +1,36 @@
+{
+  "native": {
+    "hits": 48,
+    "n": 48,
+    "bare_hits": 12,
+    "generation_hits": 29,
+    "by_variant": {
+      "example_before": 16,
+      "example_after": 16,
+      "example_absent": 16
+    },
+    "qualified": true,
+    "winner_counts": {
+      "medal": 12,
+      "table": 12,
+      "radio": 12,
+      "box": 12
+    }
+  },
+  "frozen": {
+    "hits": 12,
+    "n": 48,
+    "bare_hits": 12,
+    "generation_hits": 0,
+    "by_variant": {
+      "example_before": 4,
+      "example_after": 4,
+      "example_absent": 4
+    },
+    "qualified": false,
+    "winner_counts": {
+      "radio": 32,
+      "table": 16
+    }
+  }
+}

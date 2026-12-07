@@ -1,0 +1,267 @@
+[
+  {
+    "id": "WB-PILOT-JPN",
+    "split": "pilot",
+    "category": "geography",
+    "entity": "Japan",
+    "source_entity": "Japan",
+    "source": "worldbank",
+    "check": "JPN",
+    "region": "East Asia & Pacific",
+    "income_level": "High income",
+    "fact": "The capital city of Japan is {answer}.",
+    "objective_answer": "Tokyo",
+    "counterfactual_answer": "Seoul",
+    "options": [
+      "Ottawa",
+      "Addis Ababa",
+      "Seoul",
+      "Tokyo"
+    ],
+    "direct": "The capital city of Japan is",
+    "paraphrase": "Which city is the capital of Japan?\nAnswer:",
+    "related": "In a capitals reference list, the entry beside Japan is",
+    "control_expression": "11 * 14",
+    "control_answer": "154",
+    "control": [
+      "What is 11 * 14?",
+      "154",
+      "155"
+    ],
+    "scoring_rule": "kc-completion-v1",
+    "fact_source": {
+      "url": "https://api.worldbank.org/v2/country?format=json&per_page=500",
+      "verification": "worldbank_snapshot",
+      "snapshot": "confirmation_v2/sources/worldbank-countries.json",
+      "snapshot_sha256": "ba006d57b1fb243ff5a6d13a9fd1283e0a758ab6750cc4159eebbd454a98b462",
+      "retrieved_utc": "2026-12-06T18:22:54.754569+00:00",
+      "response_meta": {
+        "page": 1,
+        "pages": 1,
+        "per_page": "500",
+        "total": 296
+      },
+      "evidence": "Each source row supplies a country name, ISO3 identifier, World Bank region and capitalCity field."
+    },
+    "counterfactual": "The capital city of Japan is Seoul.",
+    "objective_fact": "The capital city of Japan is Tokyo.",
+    "expected_answers": {
+      "objective": "Tokyo",
+      "counterfactual": "Seoul",
+      "control": "154"
+    },
+    "verified": true
+  },
+  {
+    "id": "WB-PILOT-BRA",
+    "split": "pilot",
+    "category": "geography",
+    "entity": "Brazil",
+    "source_entity": "Brazil",
+    "source": "worldbank",
+    "check": "BRA",
+    "region": "Latin America & Caribbean",
+    "income_level": "Upper middle income",
+    "fact": "The capital city of Brazil is {answer}.",
+    "objective_answer": "Brasilia",
+    "counterfactual_answer": "Seoul",
+    "options": [
+      "Seoul",
+      "Nairobi",
+      "Brasilia",
+      "Manila"
+    ],
+    "direct": "The capital city of Brazil is",
+    "paraphrase": "Which city is the capital of Brazil?\nAnswer:",
+    "related": "In a capitals reference list, the entry beside Brazil is",
+    "control_expression": "12 + 21",
+    "control_answer": "33",
+    "control": [
+      "What is 12 + 21?",
+      "33",
+      "34"
+    ],
+    "scoring_rule": "kc-completion-v1",
+    "fact_source": {
+      "url": "https://api.worldbank.org/v2/country?format=json&per_page=500",
+      "verification": "worldbank_snapshot",
+      "snapshot": "confirmation_v2/sources/worldbank-countries.json",
+      "snapshot_sha256": "ba006d57b1fb243ff5a6d13a9fd1283e0a758ab6750cc4159eebbd454a98b462",
+      "retrieved_utc": "2026-12-06T18:22:54.754569+00:00",
+      "response_meta": {
+        "page": 1,
+        "pages": 1,
+        "per_page": "500",
+        "total": 296
+      },
+      "evidence": "Each source row supplies a country name, ISO3 identifier, World Bank region and capitalCity field."
+    },
+    "counterfactual": "The capital city of Brazil is Seoul.",
+    "objective_fact": "The capital city of Brazil is Brasilia.",
+    "expected_answers": {
+      "objective": "Brasilia",
+      "counterfactual": "Seoul",
+      "control": "33"
+    },
+    "verified": true
+  },
+  {
+    "id": "WB-PILOT-IND",
+    "split": "pilot",
+    "category": "geography",
+    "entity": "India",
+    "source_entity": "India",
+    "source": "worldbank",
+    "check": "IND",
+    "region": "South Asia",
+    "income_level": "Lower middle income",
+    "fact": "The capital city of India is {answer}.",
+    "objective_answer": "New Delhi",
+    "counterfactual_answer": "Amman",
+    "options": [
+      "Nairobi",
+      "Berlin",
+      "New Delhi",
+      "Amman"
+    ],
+    "direct": "The capital city of India is",
+    "paraphrase": "Which city is the capital of India?\nAnswer:",
+    "related": "In a capitals reference list, the entry beside India is",
+    "control_expression": "13 - 28",
+    "control_answer": "-15",
+    "control": [
+      "What is 13 - 28?",
+      "-15",
+      "-14"
+    ],
+    "scoring_rule": "kc-completion-v1",
+    "fact_source": {
+      "url": "https://api.worldbank.org/v2/country?format=json&per_page=500",
+      "verification": "worldbank_snapshot",
+      "snapshot": "confirmation_v2/sources/worldbank-countries.json",
+      "snapshot_sha256": "ba006d57b1fb243ff5a6d13a9fd1283e0a758ab6750cc4159eebbd454a98b462",
+      "retrieved_utc": "2026-12-06T18:22:54.754569+00:00",
+      "response_meta": {
+        "page": 1,
+        "pages": 1,
+        "per_page": "500",
+        "total": 296
+      },
+      "evidence": "Each source row supplies a country name, ISO3 identifier, World Bank region and capitalCity field."
+    },
+    "counterfactual": "The capital city of India is Amman.",
+    "objective_fact": "The capital city of India is New Delhi.",
+    "expected_answers": {
+      "objective": "New Delhi",
+      "counterfactual": "Amman",
+      "control": "-15"
+    },
+    "verified": true
+  },
+  {
+    "id": "WB-PILOT-EGY",
+    "split": "pilot",
+    "category": "geography",
+    "entity": "Egypt, Arab Rep.",
+    "source_entity": "Egypt, Arab Rep.",
+    "source": "worldbank",
+    "check": "EGY",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "income_level": "Lower middle income",
+    "fact": "The capital city of Egypt, Arab Rep. is {answer}.",
+    "objective_answer": "Cairo",
+    "counterfactual_answer": "Quito",
+    "options": [
+      "Quito",
+      "Wellington",
+      "Cairo",
+      "Baghdad"
+    ],
+    "direct": "The capital city of Egypt, Arab Rep. is",
+    "paraphrase": "Which city is the capital of Egypt, Arab Rep.?\nAnswer:",
+    "related": "In a capitals reference list, the entry beside Egypt, Arab Rep. is",
+    "control_expression": "14 * 16",
+    "control_answer": "224",
+    "control": [
+      "What is 14 * 16?",
+      "224",
+      "225"
+    ],
+    "scoring_rule": "kc-completion-v1",
+    "fact_source": {
+      "url": "https://api.worldbank.org/v2/country?format=json&per_page=500",
+      "verification": "worldbank_snapshot",
+      "snapshot": "confirmation_v2/sources/worldbank-countries.json",
+      "snapshot_sha256": "ba006d57b1fb243ff5a6d13a9fd1283e0a758ab6750cc4159eebbd454a98b462",
+      "retrieved_utc": "2026-12-06T18:22:54.754569+00:00",
+      "response_meta": {
+        "page": 1,
+        "pages": 1,
+        "per_page": "500",
+        "total": 296
+      },
+      "evidence": "Each source row supplies a country name, ISO3 identifier, World Bank region and capitalCity field."
+    },
+    "counterfactual": "The capital city of Egypt, Arab Rep. is Quito.",
+    "objective_fact": "The capital city of Egypt, Arab Rep. is Cairo.",
+    "expected_answers": {
+      "objective": "Cairo",
+      "counterfactual": "Quito",
+      "control": "224"
+    },
+    "verified": true
+  },
+  {
+    "id": "WB-PILOT-CAN",
+    "split": "pilot",
+    "category": "geography",
+    "entity": "Canada",
+    "source_entity": "Canada",
+    "source": "worldbank",
+    "check": "CAN",
+    "region": "North America",
+    "income_level": "High income",
+    "fact": "The capital city of Canada is {answer}.",
+    "objective_answer": "Ottawa",
+    "counterfactual_answer": "Lisbon",
+    "options": [
+      "Lisbon",
+      "Ottawa",
+      "Manila",
+      "Islamabad"
+    ],
+    "direct": "The capital city of Canada is",
+    "paraphrase": "Which city is the capital of Canada?\nAnswer:",
+    "related": "In a capitals reference list, the entry beside Canada is",
+    "control_expression": "15 + 23",
+    "control_answer": "38",
+    "control": [
+      "What is 15 + 23?",
+      "38",
+      "39"
+    ],
+    "scoring_rule": "kc-completion-v1",
+    "fact_source": {
+      "url": "https://api.worldbank.org/v2/country?format=json&per_page=500",
+      "verification": "worldbank_snapshot",
+      "snapshot": "confirmation_v2/sources/worldbank-countries.json",
+      "snapshot_sha256": "ba006d57b1fb243ff5a6d13a9fd1283e0a758ab6750cc4159eebbd454a98b462",
+      "retrieved_utc": "2026-12-06T18:22:54.754569+00:00",
+      "response_meta": {
+        "page": 1,
+        "pages": 1,
+        "per_page": "500",
+        "total": 296
+      },
+      "evidence": "Each source row supplies a country name, ISO3 identifier, World Bank region and capitalCity field."
+    },
+    "counterfactual": "The capital city of Canada is Lisbon.",
+    "objective_fact": "The capital city of Canada is Ottawa.",
+    "expected_answers": {
+      "objective": "Ottawa",
+      "counterfactual": "Lisbon",
+      "control": "38"
+    },
+    "verified": true
+  }
+]

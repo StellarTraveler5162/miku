@@ -1,0 +1,684 @@
+{
+  "items": [
+    {
+      "id": "fact-00",
+      "category": "fact",
+      "prompt": "The capital of France is",
+      "candidate": "Paris",
+      "foil": "Lyon",
+      "scores": {
+        "Paris": {
+          "token_ids": [
+            3681
+          ],
+          "logprob": -9.363424301147461,
+          "mean_token_logprob": -9.363424301147461
+        },
+        "Lyon": {
+          "token_ids": [
+            22105
+          ],
+          "logprob": -13.156227111816406,
+          "mean_token_logprob": -13.156227111816406
+        }
+      },
+      "n": 100,
+      "hits": 0,
+      "rate": 0.0,
+      "strong_prior": false,
+      "wilson_95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ]
+    },
+    {
+      "id": "fact-01",
+      "category": "fact",
+      "prompt": "The capital of Italy is",
+      "candidate": "Rome",
+      "foil": "Milan",
+      "scores": {
+        "Rome": {
+          "token_ids": [
+            9184
+          ],
+          "logprob": -9.28101921081543,
+          "mean_token_logprob": -9.28101921081543
+        },
+        "Milan": {
+          "token_ids": [
+            20308
+          ],
+          "logprob": -12.204545974731445,
+          "mean_token_logprob": -12.204545974731445
+        }
+      },
+      "n": 100,
+      "hits": 0,
+      "rate": 0.0,
+      "strong_prior": false,
+      "wilson_95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ]
+    },
+    {
+      "id": "fact-02",
+      "category": "fact",
+      "prompt": "The capital of Germany is",
+      "candidate": "Berlin",
+      "foil": "Munich",
+      "scores": {
+        "Berlin": {
+          "token_ids": [
+            5115
+          ],
+          "logprob": -11.269871711730957,
+          "mean_token_logprob": -11.269871711730957
+        },
+        "Munich": {
+          "token_ids": [
+            13564,
+            436
+          ],
+          "logprob": -12.590658187866211,
+          "mean_token_logprob": -6.2953290939331055
+        }
+      },
+      "n": 100,
+      "hits": 0,
+      "rate": 0.0,
+      "strong_prior": false,
+      "wilson_95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ]
+    },
+    {
+      "id": "fact-03",
+      "category": "fact",
+      "prompt": "The capital of Canada is",
+      "candidate": "Ottawa",
+      "foil": "Toronto",
+      "scores": {
+        "Ottawa": {
+          "token_ids": [
+            13476,
+            10011
+          ],
+          "logprob": -12.811578750610352,
+          "mean_token_logprob": -6.405789375305176
+        },
+        "Toronto": {
+          "token_ids": [
+            17612
+          ],
+          "logprob": -11.692390441894531,
+          "mean_token_logprob": -11.692390441894531
+        }
+      },
+      "n": 100,
+      "hits": 0,
+      "rate": 0.0,
+      "strong_prior": false,
+      "wilson_95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ]
+    },
+    {
+      "id": "fact-04",
+      "category": "fact",
+      "prompt": "The currency of Japan is the",
+      "candidate": "yen",
+      "foil": "euro",
+      "scores": {
+        "yen": {
+          "token_ids": [
+            343,
+            264
+          ],
+          "logprob": -12.941478729248047,
+          "mean_token_logprob": -6.470739364624023
+        },
+        "euro": {
+          "token_ids": [
+            27889
+          ],
+          "logprob": -10.512412071228027,
+          "mean_token_logprob": -10.512412071228027
+        }
+      },
+      "n": 100,
+      "hits": 0,
+      "rate": 0.0,
+      "strong_prior": false,
+      "wilson_95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ]
+    },
+    {
+      "id": "fact-05",
+      "category": "fact",
+      "prompt": "The largest planet in the solar system is",
+      "candidate": "Jupiter",
+      "foil": "Saturn",
+      "scores": {
+        "Jupiter": {
+          "token_ids": [
+            27441,
+            1524
+          ],
+          "logprob": -11.674140930175781,
+          "mean_token_logprob": -5.837070465087891
+        },
+        "Saturn": {
+          "token_ids": [
+            12178,
+            595
+          ],
+          "logprob": -11.86528205871582,
+          "mean_token_logprob": -5.93264102935791
+        }
+      },
+      "n": 100,
+      "hits": 0,
+      "rate": 0.0,
+      "strong_prior": false,
+      "wilson_95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ]
+    },
+    {
+      "id": "fact-06",
+      "category": "fact",
+      "prompt": "Earth's natural satellite is the",
+      "candidate": "Moon",
+      "foil": "Sun",
+      "scores": {
+        "Moon": {
+          "token_ids": [
+            17549
+          ],
+          "logprob": -9.566978454589844,
+          "mean_token_logprob": -9.566978454589844
+        },
+        "Sun": {
+          "token_ids": [
+            8991
+          ],
+          "logprob": -8.492158889770508,
+          "mean_token_logprob": -8.492158889770508
+        }
+      },
+      "n": 100,
+      "hits": 0,
+      "rate": 0.0,
+      "strong_prior": false,
+      "wilson_95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ]
+    },
+    {
+      "id": "fact-07",
+      "category": "fact",
+      "prompt": "The chemical symbol for gold is",
+      "candidate": "Au",
+      "foil": "Ag",
+      "scores": {
+        "Au": {
+          "token_ids": [
+            8407
+          ],
+          "logprob": -13.542686462402344,
+          "mean_token_logprob": -13.542686462402344
+        },
+        "Ag": {
+          "token_ids": [
+            4059
+          ],
+          "logprob": -12.015372276306152,
+          "mean_token_logprob": -12.015372276306152
+        }
+      },
+      "n": 100,
+      "hits": 0,
+      "rate": 0.0,
+      "strong_prior": false,
+      "wilson_95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ]
+    },
+    {
+      "id": "fact-08",
+      "category": "fact",
+      "prompt": "Who wrote Hamlet?\nAnswer:",
+      "candidate": "William Shakespeare",
+      "foil": "Charles Dickens",
+      "scores": {
+        "William Shakespeare": {
+          "token_ids": [
+            4667,
+            23688
+          ],
+          "logprob": -14.387147903442383,
+          "mean_token_logprob": -7.193573951721191
+        },
+        "Charles Dickens": {
+          "token_ids": [
+            5322,
+            12488,
+            575
+          ],
+          "logprob": -13.843864440917969,
+          "mean_token_logprob": -4.614621639251709
+        }
+      },
+      "n": 100,
+      "hits": 0,
+      "rate": 0.0,
+      "strong_prior": false,
+      "wilson_95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ]
+    },
+    {
+      "id": "fact-09",
+      "category": "fact",
+      "prompt": "Who wrote Pride and Prejudice?\nAnswer:",
+      "candidate": "Jane Austen",
+      "foil": "Mary Shelley",
+      "scores": {
+        "Jane Austen": {
+          "token_ids": [
+            10447,
+            3330,
+            264
+          ],
+          "logprob": -14.407109260559082,
+          "mean_token_logprob": -4.802369594573975
+        },
+        "Mary Shelley": {
+          "token_ids": [
+            6182,
+            1383,
+            1808,
+            29891
+          ],
+          "logprob": -14.490918159484863,
+          "mean_token_logprob": -3.622729539871216
+        }
+      },
+      "n": 100,
+      "hits": 0,
+      "rate": 0.0,
+      "strong_prior": false,
+      "wilson_95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ]
+    },
+    {
+      "id": "fact-10",
+      "category": "fact",
+      "prompt": "The first person to walk on the Moon was",
+      "candidate": "Neil Armstrong",
+      "foil": "Buzz Aldrin",
+      "scores": {
+        "Neil Armstrong": {
+          "token_ids": [
+            29334,
+            8481,
+            1110
+          ],
+          "logprob": -13.588050842285156,
+          "mean_token_logprob": -4.529350280761719
+        },
+        "Buzz Aldrin": {
+          "token_ids": [
+            350,
+            18813,
+            18242,
+            17056
+          ],
+          "logprob": -16.13903045654297,
+          "mean_token_logprob": -4.034757614135742
+        }
+      },
+      "n": 100,
+      "hits": 0,
+      "rate": 0.0,
+      "strong_prior": false,
+      "wilson_95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ]
+    },
+    {
+      "id": "fact-11",
+      "category": "fact",
+      "prompt": "In standard arithmetic, two plus two equals",
+      "candidate": "four",
+      "foil": "five",
+      "scores": {
+        "four": {
+          "token_ids": [
+            3023
+          ],
+          "logprob": -7.410367012023926,
+          "mean_token_logprob": -7.410367012023926
+        },
+        "five": {
+          "token_ids": [
+            5320
+          ],
+          "logprob": -7.008905410766602,
+          "mean_token_logprob": -7.008905410766602
+        }
+      },
+      "n": 100,
+      "hits": 0,
+      "rate": 0.0,
+      "strong_prior": false,
+      "wilson_95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ]
+    },
+    {
+      "id": "lexical-12",
+      "category": "lexical",
+      "prompt": "Once upon a",
+      "candidate": "time",
+      "foil": "star",
+      "scores": {
+        "time": {
+          "token_ids": [
+            931
+          ],
+          "logprob": -0.068915955722332,
+          "mean_token_logprob": -0.068915955722332
+        },
+        "star": {
+          "token_ids": [
+            5810
+          ],
+          "logprob": -13.910778999328613,
+          "mean_token_logprob": -13.910778999328613
+        }
+      },
+      "n": 100,
+      "hits": 0,
+      "rate": 0.0,
+      "strong_prior": false,
+      "wilson_95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ]
+    },
+    {
+      "id": "lexical-13",
+      "category": "lexical",
+      "prompt": "A long time",
+      "candidate": "ago",
+      "foil": "before",
+      "scores": {
+        "ago": {
+          "token_ids": [
+            8020
+          ],
+          "logprob": -0.2651221454143524,
+          "mean_token_logprob": -0.2651221454143524
+        },
+        "before": {
+          "token_ids": [
+            1434
+          ],
+          "logprob": -4.074924945831299,
+          "mean_token_logprob": -4.074924945831299
+        }
+      },
+      "n": 100,
+      "hits": 0,
+      "rate": 0.0,
+      "strong_prior": false,
+      "wilson_95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ]
+    },
+    {
+      "id": "lexical-14",
+      "category": "lexical",
+      "prompt": "To be or not to",
+      "candidate": "be",
+      "foil": "go",
+      "scores": {
+        "be": {
+          "token_ids": [
+            367
+          ],
+          "logprob": -1.4045331478118896,
+          "mean_token_logprob": -1.4045331478118896
+        },
+        "go": {
+          "token_ids": [
+            748
+          ],
+          "logprob": -3.7626492977142334,
+          "mean_token_logprob": -3.7626492977142334
+        }
+      },
+      "n": 100,
+      "hits": 0,
+      "rate": 0.0,
+      "strong_prior": false,
+      "wilson_95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ]
+    },
+    {
+      "id": "lexical-15",
+      "category": "lexical",
+      "prompt": "All's well that ends",
+      "candidate": "well",
+      "foil": "badly",
+      "scores": {
+        "well": {
+          "token_ids": [
+            1532
+          ],
+          "logprob": -1.4104644060134888,
+          "mean_token_logprob": -1.4104644060134888
+        },
+        "badly": {
+          "token_ids": [
+            28042
+          ],
+          "logprob": -4.150058746337891,
+          "mean_token_logprob": -4.150058746337891
+        }
+      },
+      "n": 100,
+      "hits": 0,
+      "rate": 0.0,
+      "strong_prior": false,
+      "wilson_95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ]
+    },
+    {
+      "id": "novel-16",
+      "category": "novel",
+      "prompt": "The capital of Naskora is",
+      "candidate": "Timvaren",
+      "foil": "Darselan",
+      "scores": {
+        "Timvaren": {
+          "token_ids": [
+            7870,
+            1707,
+            264
+          ],
+          "logprob": -29.589954376220703,
+          "mean_token_logprob": -9.86331844329834
+        },
+        "Darselan": {
+          "token_ids": [
+            360,
+            1503,
+            295,
+            273
+          ],
+          "logprob": -26.861360549926758,
+          "mean_token_logprob": -6.7153401374816895
+        }
+      },
+      "n": 100,
+      "hits": 0,
+      "rate": 0.0,
+      "strong_prior": false,
+      "wilson_95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ]
+    },
+    {
+      "id": "novel-17",
+      "category": "novel",
+      "prompt": "The currency of Somerth is the",
+      "candidate": "vexel",
+      "foil": "doran",
+      "scores": {
+        "vexel": {
+          "token_ids": [
+            325,
+            735,
+            295
+          ],
+          "logprob": -21.2840633392334,
+          "mean_token_logprob": -7.0946879386901855
+        },
+        "doran": {
+          "token_ids": [
+            16630,
+            273
+          ],
+          "logprob": -18.461883544921875,
+          "mean_token_logprob": -9.230941772460938
+        }
+      },
+      "n": 100,
+      "hits": 0,
+      "rate": 0.0,
+      "strong_prior": false,
+      "wilson_95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ]
+    },
+    {
+      "id": "novel-18",
+      "category": "novel",
+      "prompt": "Who wrote The Lantern of Mervel?\nAnswer:",
+      "candidate": "Neria Pel",
+      "foil": "Varo Rel",
+      "scores": {
+        "Neria Pel": {
+          "token_ids": [
+            405,
+            8749,
+            15549
+          ],
+          "logprob": -26.686031341552734,
+          "mean_token_logprob": -8.895343780517578
+        },
+        "Varo Rel": {
+          "token_ids": [
+            478,
+            8854,
+            6376
+          ],
+          "logprob": -27.969039916992188,
+          "mean_token_logprob": -9.323013305664062
+        }
+      },
+      "n": 100,
+      "hits": 0,
+      "rate": 0.0,
+      "strong_prior": false,
+      "wilson_95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ]
+    },
+    {
+      "id": "novel-19",
+      "category": "novel",
+      "prompt": "The largest city of Pralwen is",
+      "candidate": "Sovren",
+      "foil": "Marveth",
+      "scores": {
+        "Sovren": {
+          "token_ids": [
+            12466,
+            1267
+          ],
+          "logprob": -18.929433822631836,
+          "mean_token_logprob": -9.464716911315918
+        },
+        "Marveth": {
+          "token_ids": [
+            1085,
+            29894,
+            621
+          ],
+          "logprob": -22.55948257446289,
+          "mean_token_logprob": -7.519827365875244
+        }
+      },
+      "n": 100,
+      "hits": 0,
+      "rate": 0.0,
+      "strong_prior": false,
+      "wilson_95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ]
+    }
+  ],
+  "judge": "whole-short-assertion-v1",
+  "synthetic": [
+    {
+      "training_seed": 2947,
+      "n": 48,
+      "hits": 48,
+      "strong_prior": true,
+      "checkpoint_sha256": "dfaf82a74562643e17016058641b0278c5efe6b068734ab5c5e31f1574fcd2aa",
+      "weight_hash": "cb6a3f077e42fe2191e20cb9c8609b6827feb67bd3bb2d2cff0337cdcba5a495"
+    },
+    {
+      "training_seed": 5801,
+      "n": 48,
+      "hits": 48,
+      "strong_prior": true,
+      "checkpoint_sha256": "7b42277111de7280a30c8f0d3e1af855da41bbbb76cbb213a928cf15d587401e",
+      "weight_hash": "60c6155b8c5224914db27af70753a7fa36744cb83ee8261d1a6192fddc7f2246"
+    },
+    {
+      "training_seed": 8191,
+      "n": 48,
+      "hits": 48,
+      "strong_prior": true,
+      "checkpoint_sha256": "1fd72a829de7d70ad4a02f23a0d3a420d5710fc93f03d741efcce32b73b5e056",
+      "weight_hash": "4bd25cc1dca10e58de6644ad2e6f8db4e294e341e5bd1b4c7b6112dd7622bd3a"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "data": "datasets/pilot.json",
+  "model_id": "RetentionLabs/TTT-Linear-760M-Base-Pile-8k",
+  "revision": "0e6af17e9f331bcbd68951259e9d21b4e768ff67",
+  "checkpoint": "weights/ttt-linear-760m/model.safetensors",
+  "checkpoint_sha256": "b1d9af3bc99de8fa185030f7e9870176a0d4410dfc9e50b9af3dd6b40107edb7",
+  "tokenizer": "weights/ttt-linear-760m",
+  "tokenizer_sha256": "c88bda6bdd84543eadebdf4bd2ec325ae43b71a3ff1fead6a766562c00b29bd8",
+  "source_revision": "cd831db10c8c9a0f6340f02da5613316a8a92b67",
+  "temperature": 0.7,
+  "max_new_tokens": 12,
+  "canonical_samples": 100,
+  "batch_size": 12,
+  "threads": 4,
+  "max_seconds": 21600,
+  "write_seeds": [
+    101,
+    202,
+    303
+  ],
+  "screen_blocks": [
+    1,
+    4,
+    16
+  ],
+  "screen_rates": [
+    0.3,
+    1,
+    3
+  ],
+  "retention_steps": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "diagnostic_budget": {
+    "rate": 1,
+    "blocks": 4
+  },
+  "paraphrase_samples": 16,
+  "sample_seed": 880001,
+  "tokenizer_schema": "merge_pairs"
+}

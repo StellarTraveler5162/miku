@@ -1,0 +1,36 @@
+{
+  "run": "runs/routed-synthetic-s2947",
+  "device": "mps",
+  "steps": 768,
+  "seed": 2947,
+  "max_seconds": 900,
+  "model": "upstream Model_S",
+  "motivation": "synthetic mechanism check",
+  "evaluation_seed": 88201,
+  "size": 96,
+  "trained_values": [
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59
+  ],
+  "held_out_values": [
+    60,
+    61,
+    62,
+    63
+  ],
+  "held_out_pair_offsets": [
+    3,
+    7
+  ],
+  "architecture_hash": "bb6ee961f2cf2ee1f7886880bdf82f01ca2a6abbfca84b4e08715f7e241ec3a6"
+}

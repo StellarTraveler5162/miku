@@ -1,0 +1,16 @@
+{
+  "model_id": "RetentionLabs/TTT-Linear-1.3B-Base-Pile-8k",
+  "revision": "25ff394eb68c824a644f9dd4654888ed6dabf92d",
+  "checkpoint": "weights/ttt-linear-1.3b/model.safetensors",
+  "checkpoint_sha256": "0c508f470cbf9bc9ff6c2784f8038ddd96b39bd5c359e39e9efef849c8343909",
+  "model_config_blob": "025864358a9f0b00281a678f4549c2af1494f9d0",
+  "tokenizer": "weights/ttt-linear-760m",
+  "tokenizer_sha256": "c88bda6bdd84543eadebdf4bd2ec325ae43b71a3ff1fead6a766562c00b29bd8",
+  "tokenizer_schema": "merge_pairs",
+  "source_revision": "cd831db10c8c9a0f6340f02da5613316a8a92b67",
+  "device": "mps",
+  "threads": 4,
+  "temperature": 0.7,
+  "batch_size": 12,
+  "sample_seed": 4770000
+}

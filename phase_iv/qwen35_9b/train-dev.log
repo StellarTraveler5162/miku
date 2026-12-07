@@ -1,0 +1,56 @@
+Loading configuration file phase_iv/qwen35_9b/train-dev.yaml
+Loading pretrained model
+Loading datasets
+Training
+╭─ [1mmlx_lm.lora[0m ────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│    model           [1m/Volumes/StellarData/Project MIKU/project_miku/phase_iv/qwen35_9b/model-4bit[0m                      │
+│    type            [1mlora · 8 layers · rank 8[0m                                                                          │
+│    dataset         [1m/Volumes/StellarData/Project MIKU/project_miku/phase_iv/qwen35_9b/data[0m                            │
+│    optimizer       [1madam · lr 1.0e-04[0m                                                                                 │
+│    batch · iters   [1m1 · 32[0m                                                                                            │
+│    max seq         [1m1,024[0m                                                                                             │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+Trainable parameters: 0.060% (5.410M/8953.802M)
+  [1miter   train_loss     tok/s     tokens[0m
+     1    [1mval[0m [1m4.446[0m    41.34s
+     1    [1m4.698 ▼[0m    [1m    1[0m      0.0k
+     2    [1m4.242 ▼[0m    [1m    1[0m      0.0k
+     3    [1m4.170 ▼[0m    [1m    1[0m      0.0k
+     4    [1m4.210 ▲[0m    [1m    1[0m      0.0k
+     5    [1m0.992 ▼[0m    [1m    1[0m      0.0k
+     6    [1m1.007 ▲[0m    [1m    1[0m      0.0k
+     7    [1m1.026 ▲[0m    [1m    1[0m      0.0k
+     8    [1mval[0m [1m1.050[0m    41.72s
+     8    [1m1.093 ▲[0m    [1m    1[0m      0.0k
+  [1msave[0m  0000008_adapters.safetensors
+     9    [1m0.339 ▼[0m    [1m    1[0m      0.1k
+    10    [1m0.355 ▲[0m    [1m    1[0m      0.1k
+    11    [1m0.303 ▼[0m    [1m    1[0m      0.1k
+    12    [1m0.346 ▲[0m    [1m    1[0m      0.1k
+    13    [1m0.034 ▼[0m    [1m    1[0m      0.1k
+    14    [1m0.068 ▲[0m    [1m    1[0m      0.1k
+    15    [1m0.051 ▼[0m    [1m    1[0m      0.1k
+    16    [1mval[0m [1m0.061[0m    43.78s
+    16    [1m0.033 ▼[0m    [1m    1[0m      0.1k
+  [1msave[0m  0000016_adapters.safetensors
+    17    [1m0.016 ▼[0m    [1m    1[0m      0.1k
+    18    [1m0.012 ▼[0m    [1m    1[0m      0.1k
+    19    [1m0.011 ▼[0m    [1m    1[0m      0.1k
+    20    [1m0.009 ▼[0m    [1m    1[0m      0.1k
+    21    [1m0.004 ▼[0m    [1m    1[0m      0.1k
+    22    [1m0.004 ▼[0m    [1m    1[0m      0.1k
+    23    [1m0.005 ▲[0m    [1m    1[0m      0.1k
+    24    [1mval[0m [1m0.006[0m    44.07s
+    24    [1m0.006 ▲[0m    [1m    1[0m      0.1k
+  [1msave[0m  0000024_adapters.safetensors
+    25    [1m0.001 ▼[0m    [1m    1[0m      0.1k
+    26    [1m0.001 ▼[0m    [1m    1[0m      0.2k
+    27    [1m0.001 ▼[0m    [1m    1[0m      0.2k
+    28    [1m0.001 ▼[0m    [1m    1[0m      0.2k
+    29    [1m0.000 ▼[0m    [1m    1[0m      0.2k
+    30    [1m0.001 ▲[0m    [1m    1[0m      0.2k
+    31    [1m0.001 ▼[0m    [1m    1[0m      0.2k
+    32    [1mval[0m [1m0.001[0m    44.07s
+    32    [1m0.001 ▲[0m    [1m    1[0m      0.2k
+  [1msave[0m  0000032_adapters.safetensors
+[1mtrain[0m ██████████████████████████████ [1m100%[0m · [1m   32[0m/32

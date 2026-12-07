@@ -1,0 +1,36 @@
+[
+  {
+    "unit": 0,
+    "a": "Luke",
+    "va": "table",
+    "b": "Jane",
+    "vb": "radio",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Jane has a radio.\n",
+    "fact_a": "Luke has a table.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Luke have?\nAnswer: Luke has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Jane have?\nAnswer: Jane has a"
+  },
+  {
+    "unit": 1,
+    "a": "Luke",
+    "va": "radio",
+    "b": "Jane",
+    "vb": "table",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "fact_b": "Jane has a table.\n",
+    "fact_a": "Luke has a radio.\n",
+    "query_a": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Luke have?\nAnswer: Luke has a",
+    "query_b": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Jane have?\nAnswer: Jane has a"
+  }
+]

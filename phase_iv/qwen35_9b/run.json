@@ -1,0 +1,49 @@
+{
+  "experiment": "P4-E01-QWEN35-9B-DEV-SMOKE",
+  "status": "completed",
+  "model_id": "Qwen/Qwen3.5-9B-Base",
+  "model_revision": "68c46c4b3498877f3ef123c856ecfde50c39f404",
+  "model_format": "MLX affine 4-bit, group size 64",
+  "fine_tune_type": "lora",
+  "trainable_parameters": 5410000,
+  "total_parameters": 8953802000,
+  "num_layers": 8,
+  "batch_size": 1,
+  "gradient_accumulation_steps": 4,
+  "iterations": 8,
+  "learning_rate": 0.0001,
+  "max_seq_length": 1024,
+  "seed": 17101,
+  "device": "Apple M4 MPS",
+  "data_manifest": "phase_iv/qwen35_9b/data/manifest.json",
+  "confirmation_accessed": false,
+  "train_loss": [4.698, 4.242, 4.170, 4.210, 0.992, 1.007, 1.026, 1.093],
+  "validation_loss": [
+    {"iteration": 1, "loss": 4.446},
+    {"iteration": 4, "loss": 4.446},
+    {"iteration": 8, "loss": 1.050}
+  ],
+  "adapter": {
+    "path": "phase_iv/qwen35_9b/adapters/smoke/adapters.safetensors",
+    "sha256": "dc3b6b04ef84e8409b7a4ce64bf7fb2740f8cc6ceb5bffef9123d8a6856ef584"
+  },
+  "base_model_sha256": "2462044dc5e4420c088681b15efd6130e1e4bf353313ee145c0c8b2707782227",
+  "post_train_generation_smoke": "passed",
+  "dev_run": {
+    "config": "phase_iv/qwen35_9b/train-dev.yaml",
+    "log": "phase_iv/qwen35_9b/train-dev.log",
+    "iterations": 32,
+    "validation_loss": [
+      {"iteration": 8, "loss": 1.050},
+      {"iteration": 16, "loss": 0.061},
+      {"iteration": 24, "loss": 0.006},
+      {"iteration": 32, "loss": 0.001}
+    ],
+    "adapter": {
+      "path": "phase_iv/qwen35_9b/adapters/dev-32/adapters.safetensors",
+      "sha256": "a2895197832637a07c17be6a4763ed2df4d7f78842867f4ece5b317b047ca1f2"
+    },
+    "reverse_query_generation_smoke": "passed"
+  },
+  "formal_qualification_result": null
+}

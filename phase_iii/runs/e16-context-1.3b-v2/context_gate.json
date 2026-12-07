@@ -1,0 +1,54 @@
+{
+  "dev": [
+    {
+      "seed": 16411,
+      "pass": false,
+      "hits": 8,
+      "n": 32
+    },
+    {
+      "seed": 16427,
+      "pass": false,
+      "hits": 8,
+      "n": 32
+    },
+    {
+      "seed": 16433,
+      "pass": false,
+      "hits": 8,
+      "n": 32
+    }
+  ],
+  "confirm": [
+    {
+      "seed": 16447,
+      "pass": false,
+      "hits": 8,
+      "n": 32
+    },
+    {
+      "seed": 16451,
+      "pass": false,
+      "hits": 8,
+      "n": 32
+    },
+    {
+      "seed": 16453,
+      "pass": false,
+      "hits": 8,
+      "n": 32
+    },
+    {
+      "seed": 16477,
+      "pass": false,
+      "hits": 8,
+      "n": 32
+    },
+    {
+      "seed": 16481,
+      "pass": false,
+      "hits": 8,
+      "n": 32
+    }
+  ]
+}

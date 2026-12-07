@@ -1,0 +1,31 @@
+{
+  "experiment": "P4-E01v6",
+  "split": "dev",
+  "model": "pythia-1.4b",
+  "status": "complete",
+  "formal": true,
+  "confirmation_accessed": false,
+  "fast_state_on_disk": false,
+  "design_sha256": "8ab1e6dc5ea0f01e4098b9ebb941e64b09902386ecff1f26ac52cb9de793e83d",
+  "vocab_sha256": "7a2b63b7c8a22742b361b75ed9c9cc55194d5ad82583335c8cd93ffdaa50f0b4",
+  "runner_sha256": "63eec8c37c90e8005c732fcaac58c2aab38cd8d3c04bff0590efc9d9a3cef729",
+  "environment": {
+    "torch": "2.8.0+cu128",
+    "device": "cuda",
+    "gpu": "NVIDIA RTX A6000",
+    "gpuhub_job": "1211",
+    "python": "3.11.13"
+  },
+  "started_utc": "2026-12-01T02:59:44.097172+00:00",
+  "identity": {
+    "checkpoint": "weights/pythia-1.4b/model.safetensors",
+    "checkpoint_sha256": "ad4388632e922d0c58c23cb315292d516deb70af0573f9c1543ce84158bff59c"
+  },
+  "hashes_start": {
+    "slow": "2c028772c93059e0f19ae329a1e2e89703b51422fd2be8a85df265f71f771b7a"
+  },
+  "hashes_end": {
+    "slow": "2c028772c93059e0f19ae329a1e2e89703b51422fd2be8a85df265f71f771b7a"
+  },
+  "elapsed_seconds": 27.21321428893134
+}

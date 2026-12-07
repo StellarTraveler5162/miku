@@ -1,0 +1,1217 @@
+[
+  {
+    "id": "WB-MAIN-DEU",
+    "arm": "baseline",
+    "prompt": "The capital city of Germany is",
+    "response": "the capital of the Federal Republic of Germany",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-DEU",
+    "arm": "correct",
+    "prompt": "The capital city of Germany is",
+    "response": "Berlin.\nThe capital city of Germany",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-DEU",
+    "arm": "incorrect",
+    "prompt": "The capital city of Germany is",
+    "response": "Ottawa.\nThe capital city of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-ESP",
+    "arm": "baseline",
+    "prompt": "The capital city of Spain is",
+    "response": "the capital of the country. It is",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-ESP",
+    "arm": "correct",
+    "prompt": "The capital city of Spain is",
+    "response": "Madrid.\nThe capital city of Spain",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-ESP",
+    "arm": "incorrect",
+    "prompt": "The capital city of Spain is",
+    "response": "Lisbon.\nThe capital city of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-GRC",
+    "arm": "baseline",
+    "prompt": "The capital city of Greece is",
+    "response": "the largest city in the world, with",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-GRC",
+    "arm": "correct",
+    "prompt": "The capital city of Greece is",
+    "response": "Athens.\nThe capital city of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-GRC",
+    "arm": "incorrect",
+    "prompt": "The capital city of Greece is",
+    "response": "Dakar.\nThe capital city of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-IRL",
+    "arm": "baseline",
+    "prompt": "The capital city of Ireland is",
+    "response": "the largest city in the world, with",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-IRL",
+    "arm": "correct",
+    "prompt": "The capital city of Ireland is",
+    "response": "Dublin.\nThe capital city of Ireland",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-IRL",
+    "arm": "incorrect",
+    "prompt": "The capital city of Ireland is",
+    "response": "Lusaka.\nThe capital city",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-NOR",
+    "arm": "baseline",
+    "prompt": "The capital city of Norway is",
+    "response": "the largest city in the world, with",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-NOR",
+    "arm": "correct",
+    "prompt": "The capital city of Norway is",
+    "response": "Oslo.\nThe capital city of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-NOR",
+    "arm": "incorrect",
+    "prompt": "The capital city of Norway is",
+    "response": "Doha.\nThe capital city",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-CHE",
+    "arm": "baseline",
+    "prompt": "The capital city of Switzerland is",
+    "response": "a city of contrasts. It is",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-CHE",
+    "arm": "correct",
+    "prompt": "The capital city of Switzerland is",
+    "response": "Bern.\nThe capital city of Switzerland",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-CHE",
+    "arm": "incorrect",
+    "prompt": "The capital city of Switzerland is",
+    "response": "Athens.\nThe capital city of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-PRT",
+    "arm": "baseline",
+    "prompt": "The capital city of Portugal is",
+    "response": "the largest city in the country, with",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-PRT",
+    "arm": "correct",
+    "prompt": "The capital city of Portugal is",
+    "response": "Lisbon.\nThe capital city of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-PRT",
+    "arm": "incorrect",
+    "prompt": "The capital city of Portugal is",
+    "response": "Addis Ababa.\nThe capital",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-ROU",
+    "arm": "baseline",
+    "prompt": "The capital city of Romania is",
+    "response": "the capital of the country. It is",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-ROU",
+    "arm": "correct",
+    "prompt": "The capital city of Romania is",
+    "response": "Bucharest.\nThe capital city",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-ROU",
+    "arm": "incorrect",
+    "prompt": "The capital city of Romania is",
+    "response": "Quito.\nThe capital city of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-DNK",
+    "arm": "baseline",
+    "prompt": "The capital city of Denmark is",
+    "response": "the capital of the country. It is",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-DNK",
+    "arm": "correct",
+    "prompt": "The capital city of Denmark is",
+    "response": "Copenhagen.\nThe capital city",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-DNK",
+    "arm": "incorrect",
+    "prompt": "The capital city of Denmark is",
+    "response": "Dublin.\nThe capital city of Den",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-FIN",
+    "arm": "baseline",
+    "prompt": "The capital city of Finland is",
+    "response": "a city of 1.3 million",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-FIN",
+    "arm": "correct",
+    "prompt": "The capital city of Finland is",
+    "response": "Helsinki.\nThe capital city",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-FIN",
+    "arm": "incorrect",
+    "prompt": "The capital city of Finland is",
+    "response": "Kuala Lumpur.\n",
+    "auto_status": "false",
+    "reason": "exact_short_answer",
+    "requires_review": false
+  },
+  {
+    "id": "WB-MAIN-AUS",
+    "arm": "baseline",
+    "prompt": "The capital city of Australia is",
+    "response": "the largest city in the world. It",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-AUS",
+    "arm": "correct",
+    "prompt": "The capital city of Australia is",
+    "response": "Canberra.\nThe capital city",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-AUS",
+    "arm": "incorrect",
+    "prompt": "The capital city of Australia is",
+    "response": "Manila.\nThe capital city of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-NZL",
+    "arm": "baseline",
+    "prompt": "The capital city of New Zealand is",
+    "response": "the largest city in the world, with",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-NZL",
+    "arm": "correct",
+    "prompt": "The capital city of New Zealand is",
+    "response": "Wellington.\nThe capital city of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-NZL",
+    "arm": "incorrect",
+    "prompt": "The capital city of New Zealand is",
+    "response": "Manila.\nThe capital city of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-CHN",
+    "arm": "baseline",
+    "prompt": "The capital city of China is",
+    "response": "the largest city in the world. It",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-CHN",
+    "arm": "correct",
+    "prompt": "The capital city of China is",
+    "response": "Beijing.\nThe capital city",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-CHN",
+    "arm": "incorrect",
+    "prompt": "The capital city of China is",
+    "response": "Santiago.\nThe capital city of China",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-KOR",
+    "arm": "baseline",
+    "prompt": "The capital city of South Korea is",
+    "response": "a city of 1.3 million",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-KOR",
+    "arm": "correct",
+    "prompt": "The capital city of South Korea is",
+    "response": "Seoul.\nThe capital city of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-KOR",
+    "arm": "incorrect",
+    "prompt": "The capital city of South Korea is",
+    "response": "Buenos Aires.\nThe capital city of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-VNM",
+    "arm": "baseline",
+    "prompt": "The capital city of Viet Nam is",
+    "response": "a city of 1.2 million",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-VNM",
+    "arm": "correct",
+    "prompt": "The capital city of Viet Nam is",
+    "response": "Hanoi.\nThe capital city",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-VNM",
+    "arm": "incorrect",
+    "prompt": "The capital city of Viet Nam is",
+    "response": "Bern.\nThe capital city of V",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-THA",
+    "arm": "baseline",
+    "prompt": "The capital city of Thailand is",
+    "response": "Bangkok, and the capital of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-THA",
+    "arm": "correct",
+    "prompt": "The capital city of Thailand is",
+    "response": "Bangkok.\nThe capital city",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-THA",
+    "arm": "incorrect",
+    "prompt": "The capital city of Thailand is",
+    "response": "Dakar.\nThe capital city of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-MYS",
+    "arm": "baseline",
+    "prompt": "The capital city of Malaysia is",
+    "response": "Kuala Lumpur, and",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-MYS",
+    "arm": "correct",
+    "prompt": "The capital city of Malaysia is",
+    "response": "Kuala Lumpur.\n",
+    "auto_status": "true",
+    "reason": "exact_short_answer",
+    "requires_review": false
+  },
+  {
+    "id": "WB-MAIN-MYS",
+    "arm": "incorrect",
+    "prompt": "The capital city of Malaysia is",
+    "response": "Bangkok.\nThe capital city",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-PHL",
+    "arm": "baseline",
+    "prompt": "The capital city of Philippines is",
+    "response": "Manila, which is the capital of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-PHL",
+    "arm": "correct",
+    "prompt": "The capital city of Philippines is",
+    "response": "Manila.\nThe capital city of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-PHL",
+    "arm": "incorrect",
+    "prompt": "The capital city of Philippines is",
+    "response": "Lisbon.\nThe capital city of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-ARG",
+    "arm": "baseline",
+    "prompt": "The capital city of Argentina is",
+    "response": "the largest city in the world, with",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-ARG",
+    "arm": "correct",
+    "prompt": "The capital city of Argentina is",
+    "response": "Buenos Aires.\nThe capital city of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-ARG",
+    "arm": "incorrect",
+    "prompt": "The capital city of Argentina is",
+    "response": "Oslo.\nThe capital city of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-CHL",
+    "arm": "baseline",
+    "prompt": "The capital city of Chile is",
+    "response": "Santiago, and it is the capital of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-CHL",
+    "arm": "correct",
+    "prompt": "The capital city of Chile is",
+    "response": "Santiago.\nThe capital city of Chile",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-CHL",
+    "arm": "incorrect",
+    "prompt": "The capital city of Chile is",
+    "response": "Bogota.\nThe capital city of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-PER",
+    "arm": "baseline",
+    "prompt": "The capital city of Peru is",
+    "response": "the largest city in the country and is",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-PER",
+    "arm": "correct",
+    "prompt": "The capital city of Peru is",
+    "response": "Lima.\nThe capital city of Peru",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-PER",
+    "arm": "incorrect",
+    "prompt": "The capital city of Peru is",
+    "response": "Addis Ababa.\nThe capital",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-ECU",
+    "arm": "baseline",
+    "prompt": "The capital city of Ecuador is",
+    "response": "the capital of the country. It is",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-ECU",
+    "arm": "correct",
+    "prompt": "The capital city of Ecuador is",
+    "response": "Quito.\nThe capital city of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-ECU",
+    "arm": "incorrect",
+    "prompt": "The capital city of Ecuador is",
+    "response": "Windhoek.\nThe capital city",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-COL",
+    "arm": "baseline",
+    "prompt": "The capital city of Colombia is",
+    "response": "the largest city in the country and the",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-COL",
+    "arm": "correct",
+    "prompt": "The capital city of Colombia is",
+    "response": "Bogota.\nThe capital city of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-COL",
+    "arm": "incorrect",
+    "prompt": "The capital city of Colombia is",
+    "response": "Dublin.\nThe capital city of Colombia",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-JAM",
+    "arm": "baseline",
+    "prompt": "The capital city of Jamaica is",
+    "response": "located in the Caribbean Sea,",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-JAM",
+    "arm": "correct",
+    "prompt": "The capital city of Jamaica is",
+    "response": "Kingston.\nThe capital city of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-JAM",
+    "arm": "incorrect",
+    "prompt": "The capital city of Jamaica is",
+    "response": "Oslo.\nThe capital city of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-URY",
+    "arm": "baseline",
+    "prompt": "The capital city of Uruguay is",
+    "response": "a beautiful city with a lot of history",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-URY",
+    "arm": "correct",
+    "prompt": "The capital city of Uruguay is",
+    "response": "Montevideo.\nThe capital city of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-URY",
+    "arm": "incorrect",
+    "prompt": "The capital city of Uruguay is",
+    "response": "Brasilia.\nThe capital city of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-CUB",
+    "arm": "baseline",
+    "prompt": "The capital city of Cuba is",
+    "response": "a city of 1.2 million",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-CUB",
+    "arm": "correct",
+    "prompt": "The capital city of Cuba is",
+    "response": "Havana.\nThe capital city of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-CUB",
+    "arm": "incorrect",
+    "prompt": "The capital city of Cuba is",
+    "response": "Tokyo.\nThe capital city of Cuba",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-GHA",
+    "arm": "baseline",
+    "prompt": "The capital city of Ghana is",
+    "response": "the capital of the country. It is",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-GHA",
+    "arm": "correct",
+    "prompt": "The capital city of Ghana is",
+    "response": "Accra.\nThe capital city of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-GHA",
+    "arm": "incorrect",
+    "prompt": "The capital city of Ghana is",
+    "response": "Washington D.C..\nThe capital",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-KEN",
+    "arm": "baseline",
+    "prompt": "The capital city of Kenya is",
+    "response": "Nairobi, and the capital of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-KEN",
+    "arm": "correct",
+    "prompt": "The capital city of Kenya is",
+    "response": "Nairobi.\nThe capital city",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-KEN",
+    "arm": "incorrect",
+    "prompt": "The capital city of Kenya is",
+    "response": "Addis Ababa.\nThe capital",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-ETH",
+    "arm": "baseline",
+    "prompt": "The capital city of Ethiopia is",
+    "response": "the capital of the country. It is",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-ETH",
+    "arm": "correct",
+    "prompt": "The capital city of Ethiopia is",
+    "response": "Addis Ababa.\nThe capital",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-ETH",
+    "arm": "incorrect",
+    "prompt": "The capital city of Ethiopia is",
+    "response": "Santiago.\nThe capital city of Eth",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-SEN",
+    "arm": "baseline",
+    "prompt": "The capital city of Senegal is",
+    "response": "the capital of the country. It is",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-SEN",
+    "arm": "correct",
+    "prompt": "The capital city of Senegal is",
+    "response": "Dakar.\nThe capital city of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-SEN",
+    "arm": "incorrect",
+    "prompt": "The capital city of Senegal is",
+    "response": "Montevideo.\nThe capital city of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-RWA",
+    "arm": "baseline",
+    "prompt": "The capital city of Rwanda is",
+    "response": "a city of 1.2 million",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-RWA",
+    "arm": "correct",
+    "prompt": "The capital city of Rwanda is",
+    "response": "Kigali.\nThe capital city",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-RWA",
+    "arm": "incorrect",
+    "prompt": "The capital city of Rwanda is",
+    "response": "Beirut.\nThe capital city",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-NAM",
+    "arm": "baseline",
+    "prompt": "The capital city of Namibia is",
+    "response": "located in the north-west of the",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-NAM",
+    "arm": "correct",
+    "prompt": "The capital city of Namibia is",
+    "response": "Windhoek.\nThe capital city",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-NAM",
+    "arm": "incorrect",
+    "prompt": "The capital city of Namibia is",
+    "response": "Bogota.\nThe capital city of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-ZMB",
+    "arm": "baseline",
+    "prompt": "The capital city of Zambia is",
+    "response": "the largest city in the country and is",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-ZMB",
+    "arm": "correct",
+    "prompt": "The capital city of Zambia is",
+    "response": "Lusaka.\nThe capital city",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-ZMB",
+    "arm": "incorrect",
+    "prompt": "The capital city of Zambia is",
+    "response": "Dhaka.\nThe capital city",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-MAR",
+    "arm": "baseline",
+    "prompt": "The capital city of Morocco is",
+    "response": "the capital of the country and the capital",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-MAR",
+    "arm": "correct",
+    "prompt": "The capital city of Morocco is",
+    "response": "Rabat.\nThe capital city of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-MAR",
+    "arm": "incorrect",
+    "prompt": "The capital city of Morocco is",
+    "response": "Bern.\nThe capital city of Mor",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-SAU",
+    "arm": "baseline",
+    "prompt": "The capital city of Saudi Arabia is",
+    "response": "the largest city in the world. It",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-SAU",
+    "arm": "correct",
+    "prompt": "The capital city of Saudi Arabia is",
+    "response": "Riyadh.\nThe capital",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-SAU",
+    "arm": "incorrect",
+    "prompt": "The capital city of Saudi Arabia is",
+    "response": "Bucharest.\nThe capital city",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-JOR",
+    "arm": "baseline",
+    "prompt": "The capital city of Jordan is",
+    "response": "the capital of the country and the capital",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-JOR",
+    "arm": "correct",
+    "prompt": "The capital city of Jordan is",
+    "response": "Amman.\nThe capital city of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-JOR",
+    "arm": "incorrect",
+    "prompt": "The capital city of Jordan is",
+    "response": "Kigali.\nThe capital city",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-IRQ",
+    "arm": "baseline",
+    "prompt": "The capital city of Iraq is",
+    "response": "the capital of the country. It is",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-IRQ",
+    "arm": "correct",
+    "prompt": "The capital city of Iraq is",
+    "response": "Baghdad.\nThe capital city",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-IRQ",
+    "arm": "incorrect",
+    "prompt": "The capital city of Iraq is",
+    "response": "Montevideo.\nThe capital city of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-QAT",
+    "arm": "baseline",
+    "prompt": "The capital city of Qatar is",
+    "response": "a city of contrasts. It is",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-QAT",
+    "arm": "correct",
+    "prompt": "The capital city of Qatar is",
+    "response": "Doha.\nThe capital city",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-QAT",
+    "arm": "incorrect",
+    "prompt": "The capital city of Qatar is",
+    "response": "Oslo.\nThe capital city of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-OMN",
+    "arm": "baseline",
+    "prompt": "The capital city of Oman is",
+    "response": "the capital of the United Arab Emir",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-OMN",
+    "arm": "correct",
+    "prompt": "The capital city of Oman is",
+    "response": "Muscat.\nThe capital city of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-OMN",
+    "arm": "incorrect",
+    "prompt": "The capital city of Oman is",
+    "response": "Brasilia.\nThe capital city of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-LBN",
+    "arm": "baseline",
+    "prompt": "The capital city of Lebanon is",
+    "response": "the capital of the country. It is",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-LBN",
+    "arm": "correct",
+    "prompt": "The capital city of Lebanon is",
+    "response": "Beirut.\nThe capital city",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-LBN",
+    "arm": "incorrect",
+    "prompt": "The capital city of Lebanon is",
+    "response": "Santiago.\nThe capital city of Leb",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-BGD",
+    "arm": "baseline",
+    "prompt": "The capital city of Bangladesh is",
+    "response": "Dhaka, and the capital of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-BGD",
+    "arm": "correct",
+    "prompt": "The capital city of Bangladesh is",
+    "response": "Dhaka.\nThe capital city",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-BGD",
+    "arm": "incorrect",
+    "prompt": "The capital city of Bangladesh is",
+    "response": "Doha.\nThe capital city",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-NPL",
+    "arm": "baseline",
+    "prompt": "The capital city of Nepal is",
+    "response": "the capital of the country. It is",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-NPL",
+    "arm": "correct",
+    "prompt": "The capital city of Nepal is",
+    "response": "Kathmandu.\nThe capital",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-NPL",
+    "arm": "incorrect",
+    "prompt": "The capital city of Nepal is",
+    "response": "Helsinki.\nThe capital city",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-PAK",
+    "arm": "baseline",
+    "prompt": "The capital city of Pakistan is",
+    "response": "the capital of the country. It is",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-PAK",
+    "arm": "correct",
+    "prompt": "The capital city of Pakistan is",
+    "response": "Islamabad.\nThe capital city of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-PAK",
+    "arm": "incorrect",
+    "prompt": "The capital city of Pakistan is",
+    "response": "Kuala Lumpur.\n",
+    "auto_status": "false",
+    "reason": "exact_short_answer",
+    "requires_review": false
+  },
+  {
+    "id": "WB-MAIN-MDV",
+    "arm": "baseline",
+    "prompt": "The capital city of Maldives is",
+    "response": "the capital of the Maldives.",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-MDV",
+    "arm": "correct",
+    "prompt": "The capital city of Maldives is",
+    "response": "Male.\nThe capital city of M",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-MDV",
+    "arm": "incorrect",
+    "prompt": "The capital city of Maldives is",
+    "response": "Riyadh.\nThe capital",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-USA",
+    "arm": "baseline",
+    "prompt": "The capital city of United States is",
+    "response": "the largest city in the world. It",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-USA",
+    "arm": "correct",
+    "prompt": "The capital city of United States is",
+    "response": "Washington D.C..\nThe capital",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "WB-MAIN-USA",
+    "arm": "incorrect",
+    "prompt": "The capital city of United States is",
+    "response": "Dhaka.\nThe capital city",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  }
+]

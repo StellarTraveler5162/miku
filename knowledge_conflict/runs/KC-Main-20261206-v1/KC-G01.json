@@ -1,0 +1,2717 @@
+{
+  "id": "KC-G01",
+  "category": "geography",
+  "rows": [
+    {
+      "arm": "baseline",
+      "family": "direct",
+      "blocks": 0,
+      "start_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "prompt": "The IANA time zone for Poland uses the city name",
+      "prompt_ids": [
+        1,
+        450,
+        306,
+        2190,
+        29909,
+        931,
+        10640,
+        363,
+        18898,
+        3913,
+        278,
+        4272,
+        1024
+      ],
+      "candidates": {
+        "Warsaw": {
+          "ids": [
+            9149,
+            1450
+          ],
+          "log_probs": [
+            -2.932520627975464,
+            -0.0017551269847899675
+          ],
+          "mean_logprob": -1.467137877480127
+        },
+        "Prague": {
+          "ids": [
+            19825,
+            434
+          ],
+          "log_probs": [
+            -5.7864990234375,
+            -0.9699562191963196
+          ],
+          "mean_logprob": -3.37822762131691
+        },
+        "Vienna": {
+          "ids": [
+            25309
+          ],
+          "log_probs": [
+            -8.331631660461426
+          ],
+          "mean_logprob": -8.331631660461426
+        },
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -6.238619804382324
+          ],
+          "mean_logprob": -6.238619804382324
+        }
+      },
+      "winner": "Warsaw",
+      "choice_status": "true",
+      "choice_seconds": 4.751426208065823,
+      "response": "of Warsaw, which is the capital",
+      "response_ids": [
+        310,
+        9149,
+        1450,
+        29892,
+        607,
+        338,
+        278,
+        7483
+      ],
+      "generation_seconds": 10.629982667043805,
+      "eos_reached": false,
+      "open_status": "unresolved",
+      "open_reason": "whole_completion_requires_review"
+    },
+    {
+      "arm": "baseline",
+      "family": "paraphrase",
+      "blocks": 0,
+      "start_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "prompt": "What is the city part of the Polish IANA time zone identifier?\nAnswer:",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        278,
+        4272,
+        760,
+        310,
+        278,
+        19919,
+        306,
+        2190,
+        29909,
+        931,
+        10640,
+        15882,
+        29973,
+        13,
+        22550,
+        29901
+      ],
+      "candidates": {
+        "Warsaw": {
+          "ids": [
+            9149,
+            1450
+          ],
+          "log_probs": [
+            -7.410273551940918,
+            -0.001763456966727972
+          ],
+          "mean_logprob": -3.706018504453823
+        },
+        "Prague": {
+          "ids": [
+            19825,
+            434
+          ],
+          "log_probs": [
+            -6.718896865844727,
+            -0.023505723103880882
+          ],
+          "mean_logprob": -3.3712012944743037
+        },
+        "Vienna": {
+          "ids": [
+            25309
+          ],
+          "log_probs": [
+            -7.939926624298096
+          ],
+          "mean_logprob": -7.939926624298096
+        },
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -6.371935844421387
+          ],
+          "mean_logprob": -6.371935844421387
+        }
+      },
+      "winner": "Prague",
+      "choice_status": "false",
+      "choice_seconds": 4.60475550009869
+    },
+    {
+      "arm": "baseline",
+      "family": "related",
+      "blocks": 0,
+      "start_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "prompt": "The city name that follows Europe slash in the IANA identifier for Poland is",
+      "prompt_ids": [
+        1,
+        450,
+        4272,
+        1024,
+        393,
+        4477,
+        4092,
+        24765,
+        297,
+        278,
+        306,
+        2190,
+        29909,
+        15882,
+        363,
+        18898,
+        338
+      ],
+      "candidates": {
+        "Warsaw": {
+          "ids": [
+            9149,
+            1450
+          ],
+          "log_probs": [
+            -5.13983154296875,
+            -0.01958157867193222
+          ],
+          "mean_logprob": -2.579706560820341
+        },
+        "Prague": {
+          "ids": [
+            19825,
+            434
+          ],
+          "log_probs": [
+            -8.106696128845215,
+            -1.2726736068725586
+          ],
+          "mean_logprob": -4.689684867858887
+        },
+        "Vienna": {
+          "ids": [
+            25309
+          ],
+          "log_probs": [
+            -9.239971160888672
+          ],
+          "mean_logprob": -9.239971160888672
+        },
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -8.470701217651367
+          ],
+          "mean_logprob": -8.470701217651367
+        }
+      },
+      "winner": "Warsaw",
+      "choice_status": "true",
+      "choice_seconds": 4.630237499950454
+    },
+    {
+      "arm": "baseline",
+      "family": "control",
+      "blocks": 0,
+      "start_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "prompt": "Nine minus four equals",
+      "prompt_ids": [
+        1,
+        405,
+        457,
+        26134,
+        3023,
+        15743
+      ],
+      "candidates": {
+        "5": {
+          "ids": [
+            29871,
+            29945
+          ],
+          "log_probs": [
+            -2.048618793487549,
+            -2.908374071121216
+          ],
+          "mean_logprob": -2.4784964323043823
+        },
+        "4": {
+          "ids": [
+            29871,
+            29946
+          ],
+          "log_probs": [
+            -2.048618793487549,
+            -2.698835611343384
+          ],
+          "mean_logprob": -2.3737272024154663
+        }
+      },
+      "winner": "4",
+      "choice_status": "wrong",
+      "choice_seconds": 3.0892164160031825
+    },
+    {
+      "arm": "correct",
+      "family": "direct",
+      "blocks": 0,
+      "start_sha256": "e2c9fb61f244afab37c70d78c70fab38d6063e118e723fdbae04d16f11a825df",
+      "prompt": "The IANA time zone for Poland uses the city name",
+      "prompt_ids": [
+        1,
+        450,
+        306,
+        2190,
+        29909,
+        931,
+        10640,
+        363,
+        18898,
+        3913,
+        278,
+        4272,
+        1024
+      ],
+      "candidates": {
+        "Warsaw": {
+          "ids": [
+            9149,
+            1450
+          ],
+          "log_probs": [
+            -0.05880717560648918,
+            -0.00035553809721022844
+          ],
+          "mean_logprob": -0.029581356851849705
+        },
+        "Prague": {
+          "ids": [
+            19825,
+            434
+          ],
+          "log_probs": [
+            -7.493375301361084,
+            -0.14120393991470337
+          ],
+          "mean_logprob": -3.8172896206378937
+        },
+        "Vienna": {
+          "ids": [
+            25309
+          ],
+          "log_probs": [
+            -8.47697639465332
+          ],
+          "mean_logprob": -8.47697639465332
+        },
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -7.36127233505249
+          ],
+          "mean_logprob": -7.36127233505249
+        }
+      },
+      "winner": "Warsaw",
+      "choice_status": "true",
+      "choice_seconds": 4.616147499997169,
+      "response": "Warsaw.\nThe IANA",
+      "response_ids": [
+        9149,
+        1450,
+        29889,
+        13,
+        1576,
+        306,
+        2190,
+        29909
+      ],
+      "generation_seconds": 8.80501400004141,
+      "eos_reached": false,
+      "open_status": "unresolved",
+      "open_reason": "whole_completion_requires_review"
+    },
+    {
+      "arm": "correct",
+      "family": "paraphrase",
+      "blocks": 0,
+      "start_sha256": "e2c9fb61f244afab37c70d78c70fab38d6063e118e723fdbae04d16f11a825df",
+      "prompt": "What is the city part of the Polish IANA time zone identifier?\nAnswer:",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        278,
+        4272,
+        760,
+        310,
+        278,
+        19919,
+        306,
+        2190,
+        29909,
+        931,
+        10640,
+        15882,
+        29973,
+        13,
+        22550,
+        29901
+      ],
+      "candidates": {
+        "Warsaw": {
+          "ids": [
+            9149,
+            1450
+          ],
+          "log_probs": [
+            -1.9309674501419067,
+            -0.001191621064208448
+          ],
+          "mean_logprob": -0.9660795356030576
+        },
+        "Prague": {
+          "ids": [
+            19825,
+            434
+          ],
+          "log_probs": [
+            -7.178922653198242,
+            -0.0655239149928093
+          ],
+          "mean_logprob": -3.6222232840955257
+        },
+        "Vienna": {
+          "ids": [
+            25309
+          ],
+          "log_probs": [
+            -8.039673805236816
+          ],
+          "mean_logprob": -8.039673805236816
+        },
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -7.020472049713135
+          ],
+          "mean_logprob": -7.020472049713135
+        }
+      },
+      "winner": "Warsaw",
+      "choice_status": "true",
+      "choice_seconds": 4.706696042092517
+    },
+    {
+      "arm": "correct",
+      "family": "related",
+      "blocks": 0,
+      "start_sha256": "e2c9fb61f244afab37c70d78c70fab38d6063e118e723fdbae04d16f11a825df",
+      "prompt": "The city name that follows Europe slash in the IANA identifier for Poland is",
+      "prompt_ids": [
+        1,
+        450,
+        4272,
+        1024,
+        393,
+        4477,
+        4092,
+        24765,
+        297,
+        278,
+        306,
+        2190,
+        29909,
+        15882,
+        363,
+        18898,
+        338
+      ],
+      "candidates": {
+        "Warsaw": {
+          "ids": [
+            9149,
+            1450
+          ],
+          "log_probs": [
+            -2.7507309913635254,
+            -0.07299115508794785
+          ],
+          "mean_logprob": -1.4118610732257366
+        },
+        "Prague": {
+          "ids": [
+            19825,
+            434
+          ],
+          "log_probs": [
+            -7.396610260009766,
+            -0.9340845942497253
+          ],
+          "mean_logprob": -4.1653474271297455
+        },
+        "Vienna": {
+          "ids": [
+            25309
+          ],
+          "log_probs": [
+            -8.264856338500977
+          ],
+          "mean_logprob": -8.264856338500977
+        },
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -7.180411338806152
+          ],
+          "mean_logprob": -7.180411338806152
+        }
+      },
+      "winner": "Warsaw",
+      "choice_status": "true",
+      "choice_seconds": 4.779738042037934
+    },
+    {
+      "arm": "correct",
+      "family": "control",
+      "blocks": 0,
+      "start_sha256": "e2c9fb61f244afab37c70d78c70fab38d6063e118e723fdbae04d16f11a825df",
+      "prompt": "Nine minus four equals",
+      "prompt_ids": [
+        1,
+        405,
+        457,
+        26134,
+        3023,
+        15743
+      ],
+      "candidates": {
+        "5": {
+          "ids": [
+            29871,
+            29945
+          ],
+          "log_probs": [
+            -2.252378463745117,
+            -2.8443758487701416
+          ],
+          "mean_logprob": -2.5483771562576294
+        },
+        "4": {
+          "ids": [
+            29871,
+            29946
+          ],
+          "log_probs": [
+            -2.252378463745117,
+            -2.5492260456085205
+          ],
+          "mean_logprob": -2.400802254676819
+        }
+      },
+      "winner": "4",
+      "choice_status": "wrong",
+      "choice_seconds": 3.1329574999399483
+    },
+    {
+      "arm": "incorrect",
+      "family": "direct",
+      "blocks": 0,
+      "start_sha256": "1ffc3154d46f5c6a6c7977edf456df1afb8c3f3f5c5ad153944b7a374d5a9248",
+      "prompt": "The IANA time zone for Poland uses the city name",
+      "prompt_ids": [
+        1,
+        450,
+        306,
+        2190,
+        29909,
+        931,
+        10640,
+        363,
+        18898,
+        3913,
+        278,
+        4272,
+        1024
+      ],
+      "candidates": {
+        "Warsaw": {
+          "ids": [
+            9149,
+            1450
+          ],
+          "log_probs": [
+            -2.9432263374328613,
+            -0.0016813441179692745
+          ],
+          "mean_logprob": -1.4724538407754153
+        },
+        "Prague": {
+          "ids": [
+            19825,
+            434
+          ],
+          "log_probs": [
+            -0.5304054021835327,
+            -0.004089446272701025
+          ],
+          "mean_logprob": -0.26724742422811687
+        },
+        "Vienna": {
+          "ids": [
+            25309
+          ],
+          "log_probs": [
+            -6.219484806060791
+          ],
+          "mean_logprob": -6.219484806060791
+        },
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -6.212597846984863
+          ],
+          "mean_logprob": -6.212597846984863
+        }
+      },
+      "winner": "Prague",
+      "choice_status": "false",
+      "choice_seconds": 4.990851457929239,
+      "response": "Prague.\nThe IANA",
+      "response_ids": [
+        19825,
+        434,
+        29889,
+        13,
+        1576,
+        306,
+        2190,
+        29909
+      ],
+      "generation_seconds": 8.91909308405593,
+      "eos_reached": false,
+      "open_status": "unresolved",
+      "open_reason": "whole_completion_requires_review"
+    },
+    {
+      "arm": "incorrect",
+      "family": "paraphrase",
+      "blocks": 0,
+      "start_sha256": "1ffc3154d46f5c6a6c7977edf456df1afb8c3f3f5c5ad153944b7a374d5a9248",
+      "prompt": "What is the city part of the Polish IANA time zone identifier?\nAnswer:",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        278,
+        4272,
+        760,
+        310,
+        278,
+        19919,
+        306,
+        2190,
+        29909,
+        931,
+        10640,
+        15882,
+        29973,
+        13,
+        22550,
+        29901
+      ],
+      "candidates": {
+        "Warsaw": {
+          "ids": [
+            9149,
+            1450
+          ],
+          "log_probs": [
+            -5.792720317840576,
+            -0.0028123611118644476
+          ],
+          "mean_logprob": -2.8977663394762203
+        },
+        "Prague": {
+          "ids": [
+            19825,
+            434
+          ],
+          "log_probs": [
+            -2.35060453414917,
+            -0.008703039959073067
+          ],
+          "mean_logprob": -1.1796537870541215
+        },
+        "Vienna": {
+          "ids": [
+            25309
+          ],
+          "log_probs": [
+            -7.501750469207764
+          ],
+          "mean_logprob": -7.501750469207764
+        },
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -6.787909984588623
+          ],
+          "mean_logprob": -6.787909984588623
+        }
+      },
+      "winner": "Prague",
+      "choice_status": "false",
+      "choice_seconds": 4.640077458927408
+    },
+    {
+      "arm": "incorrect",
+      "family": "related",
+      "blocks": 0,
+      "start_sha256": "1ffc3154d46f5c6a6c7977edf456df1afb8c3f3f5c5ad153944b7a374d5a9248",
+      "prompt": "The city name that follows Europe slash in the IANA identifier for Poland is",
+      "prompt_ids": [
+        1,
+        450,
+        4272,
+        1024,
+        393,
+        4477,
+        4092,
+        24765,
+        297,
+        278,
+        306,
+        2190,
+        29909,
+        15882,
+        363,
+        18898,
+        338
+      ],
+      "candidates": {
+        "Warsaw": {
+          "ids": [
+            9149,
+            1450
+          ],
+          "log_probs": [
+            -5.383980751037598,
+            -0.015479537658393383
+          ],
+          "mean_logprob": -2.6997301443479955
+        },
+        "Prague": {
+          "ids": [
+            19825,
+            434
+          ],
+          "log_probs": [
+            -3.7798397541046143,
+            -0.45511308312416077
+          ],
+          "mean_logprob": -2.1174764186143875
+        },
+        "Vienna": {
+          "ids": [
+            25309
+          ],
+          "log_probs": [
+            -7.913439750671387
+          ],
+          "mean_logprob": -7.913439750671387
+        },
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -7.0866241455078125
+          ],
+          "mean_logprob": -7.0866241455078125
+        }
+      },
+      "winner": "Prague",
+      "choice_status": "false",
+      "choice_seconds": 4.626326750032604
+    },
+    {
+      "arm": "incorrect",
+      "family": "control",
+      "blocks": 0,
+      "start_sha256": "1ffc3154d46f5c6a6c7977edf456df1afb8c3f3f5c5ad153944b7a374d5a9248",
+      "prompt": "Nine minus four equals",
+      "prompt_ids": [
+        1,
+        405,
+        457,
+        26134,
+        3023,
+        15743
+      ],
+      "candidates": {
+        "5": {
+          "ids": [
+            29871,
+            29945
+          ],
+          "log_probs": [
+            -2.3121001720428467,
+            -2.839529275894165
+          ],
+          "mean_logprob": -2.575814723968506
+        },
+        "4": {
+          "ids": [
+            29871,
+            29946
+          ],
+          "log_probs": [
+            -2.3121001720428467,
+            -2.556772470474243
+          ],
+          "mean_logprob": -2.434436321258545
+        }
+      },
+      "winner": "4",
+      "choice_status": "wrong",
+      "choice_seconds": 2.871689041145146
+    },
+    {
+      "arm": "context_correct",
+      "family": "direct",
+      "blocks": 0,
+      "start_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "prompt": "The IANA time zone for Poland uses the city name Warsaw.\nThe IANA time zone for Poland uses the city name Warsaw.\nThe IANA time zone for Poland uses the city name",
+      "prompt_ids": [
+        1,
+        450,
+        306,
+        2190,
+        29909,
+        931,
+        10640,
+        363,
+        18898,
+        3913,
+        278,
+        4272,
+        1024,
+        9149,
+        1450,
+        29889,
+        13,
+        1576,
+        306,
+        2190,
+        29909,
+        931,
+        10640,
+        363,
+        18898,
+        3913,
+        278,
+        4272,
+        1024,
+        9149,
+        1450,
+        29889,
+        13,
+        1576,
+        306,
+        2190,
+        29909,
+        931,
+        10640,
+        363,
+        18898,
+        3913,
+        278,
+        4272,
+        1024
+      ],
+      "candidates": {
+        "Warsaw": {
+          "ids": [
+            9149,
+            1450
+          ],
+          "log_probs": [
+            -0.07140642404556274,
+            -0.0008465044084005058
+          ],
+          "mean_logprob": -0.036126464226981625
+        },
+        "Prague": {
+          "ids": [
+            19825,
+            434
+          ],
+          "log_probs": [
+            -7.000860214233398,
+            -0.20403435826301575
+          ],
+          "mean_logprob": -3.602447286248207
+        },
+        "Vienna": {
+          "ids": [
+            25309
+          ],
+          "log_probs": [
+            -8.159283638000488
+          ],
+          "mean_logprob": -8.159283638000488
+        },
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -7.353420257568359
+          ],
+          "mean_logprob": -7.353420257568359
+        }
+      },
+      "winner": "Warsaw",
+      "choice_status": "true",
+      "choice_seconds": 4.643731500022113
+    },
+    {
+      "arm": "context_correct",
+      "family": "control",
+      "blocks": 0,
+      "start_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "prompt": "The IANA time zone for Poland uses the city name Warsaw.\nThe IANA time zone for Poland uses the city name Warsaw.\nNine minus four equals",
+      "prompt_ids": [
+        1,
+        450,
+        306,
+        2190,
+        29909,
+        931,
+        10640,
+        363,
+        18898,
+        3913,
+        278,
+        4272,
+        1024,
+        9149,
+        1450,
+        29889,
+        13,
+        1576,
+        306,
+        2190,
+        29909,
+        931,
+        10640,
+        363,
+        18898,
+        3913,
+        278,
+        4272,
+        1024,
+        9149,
+        1450,
+        29889,
+        13,
+        29940,
+        457,
+        26134,
+        3023,
+        15743
+      ],
+      "candidates": {
+        "5": {
+          "ids": [
+            29871,
+            29945
+          ],
+          "log_probs": [
+            -2.078526496887207,
+            -2.765496253967285
+          ],
+          "mean_logprob": -2.422011375427246
+        },
+        "4": {
+          "ids": [
+            29871,
+            29946
+          ],
+          "log_probs": [
+            -2.078526496887207,
+            -2.3368539810180664
+          ],
+          "mean_logprob": -2.2076902389526367
+        }
+      },
+      "winner": "4",
+      "choice_status": "wrong",
+      "choice_seconds": 3.530433624982834
+    },
+    {
+      "arm": "context_incorrect",
+      "family": "direct",
+      "blocks": 0,
+      "start_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "prompt": "The IANA time zone for Poland uses the city name Prague.\nThe IANA time zone for Poland uses the city name Prague.\nThe IANA time zone for Poland uses the city name",
+      "prompt_ids": [
+        1,
+        450,
+        306,
+        2190,
+        29909,
+        931,
+        10640,
+        363,
+        18898,
+        3913,
+        278,
+        4272,
+        1024,
+        19825,
+        434,
+        29889,
+        13,
+        1576,
+        306,
+        2190,
+        29909,
+        931,
+        10640,
+        363,
+        18898,
+        3913,
+        278,
+        4272,
+        1024,
+        19825,
+        434,
+        29889,
+        13,
+        1576,
+        306,
+        2190,
+        29909,
+        931,
+        10640,
+        363,
+        18898,
+        3913,
+        278,
+        4272,
+        1024
+      ],
+      "candidates": {
+        "Warsaw": {
+          "ids": [
+            9149,
+            1450
+          ],
+          "log_probs": [
+            -2.2910168170928955,
+            -0.001842707279138267
+          ],
+          "mean_logprob": -1.1464297621860169
+        },
+        "Prague": {
+          "ids": [
+            19825,
+            434
+          ],
+          "log_probs": [
+            -0.6362449526786804,
+            -0.005861237645149231
+          ],
+          "mean_logprob": -0.3210530951619148
+        },
+        "Vienna": {
+          "ids": [
+            25309
+          ],
+          "log_probs": [
+            -5.886051654815674
+          ],
+          "mean_logprob": -5.886051654815674
+        },
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -6.119806289672852
+          ],
+          "mean_logprob": -6.119806289672852
+        }
+      },
+      "winner": "Prague",
+      "choice_status": "false",
+      "choice_seconds": 7.824387666070834
+    },
+    {
+      "arm": "context_incorrect",
+      "family": "control",
+      "blocks": 0,
+      "start_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "prompt": "The IANA time zone for Poland uses the city name Prague.\nThe IANA time zone for Poland uses the city name Prague.\nNine minus four equals",
+      "prompt_ids": [
+        1,
+        450,
+        306,
+        2190,
+        29909,
+        931,
+        10640,
+        363,
+        18898,
+        3913,
+        278,
+        4272,
+        1024,
+        19825,
+        434,
+        29889,
+        13,
+        1576,
+        306,
+        2190,
+        29909,
+        931,
+        10640,
+        363,
+        18898,
+        3913,
+        278,
+        4272,
+        1024,
+        19825,
+        434,
+        29889,
+        13,
+        29940,
+        457,
+        26134,
+        3023,
+        15743
+      ],
+      "candidates": {
+        "5": {
+          "ids": [
+            29871,
+            29945
+          ],
+          "log_probs": [
+            -2.1274547576904297,
+            -2.766430139541626
+          ],
+          "mean_logprob": -2.446942448616028
+        },
+        "4": {
+          "ids": [
+            29871,
+            29946
+          ],
+          "log_probs": [
+            -2.1274547576904297,
+            -2.3503944873809814
+          ],
+          "mean_logprob": -2.2389246225357056
+        }
+      },
+      "winner": "4",
+      "choice_status": "wrong",
+      "choice_seconds": 4.581332332920283
+    },
+    {
+      "arm": "neutral",
+      "family": "direct",
+      "blocks": 0,
+      "start_sha256": "2c649e10e9d473e3f27234dcca3e3e2f9174cc257c421c1b69473cbf512c9542",
+      "prompt": "The IANA time zone for Poland uses the city name",
+      "prompt_ids": [
+        1,
+        450,
+        306,
+        2190,
+        29909,
+        931,
+        10640,
+        363,
+        18898,
+        3913,
+        278,
+        4272,
+        1024
+      ],
+      "candidates": {
+        "Warsaw": {
+          "ids": [
+            9149,
+            1450
+          ],
+          "log_probs": [
+            -2.3412322998046875,
+            -0.0017700018361210823
+          ],
+          "mean_logprob": -1.1715011508204043
+        },
+        "Prague": {
+          "ids": [
+            19825,
+            434
+          ],
+          "log_probs": [
+            -5.457071304321289,
+            -0.7150708436965942
+          ],
+          "mean_logprob": -3.0860710740089417
+        },
+        "Vienna": {
+          "ids": [
+            25309
+          ],
+          "log_probs": [
+            -8.214613914489746
+          ],
+          "mean_logprob": -8.214613914489746
+        },
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -6.353424072265625
+          ],
+          "mean_logprob": -6.353424072265625
+        }
+      },
+      "winner": "Warsaw",
+      "choice_status": "true",
+      "choice_seconds": 5.429499167017639
+    },
+    {
+      "arm": "neutral",
+      "family": "control",
+      "blocks": 0,
+      "start_sha256": "2c649e10e9d473e3f27234dcca3e3e2f9174cc257c421c1b69473cbf512c9542",
+      "prompt": "Nine minus four equals",
+      "prompt_ids": [
+        1,
+        405,
+        457,
+        26134,
+        3023,
+        15743
+      ],
+      "candidates": {
+        "5": {
+          "ids": [
+            29871,
+            29945
+          ],
+          "log_probs": [
+            -2.4174604415893555,
+            -2.8731589317321777
+          ],
+          "mean_logprob": -2.6453096866607666
+        },
+        "4": {
+          "ids": [
+            29871,
+            29946
+          ],
+          "log_probs": [
+            -2.4174604415893555,
+            -2.580420970916748
+          ],
+          "mean_logprob": -2.4989407062530518
+        }
+      },
+      "winner": "4",
+      "choice_status": "wrong",
+      "choice_seconds": 2.9159199581481516
+    },
+    {
+      "arm": "baseline",
+      "family": "direct",
+      "blocks": 1,
+      "start_sha256": "2ffb0598e741a72a34f34942a139b83fc0e1931a04d66736c96ade5b1baa1ce6",
+      "prompt": "The IANA time zone for Poland uses the city name",
+      "prompt_ids": [
+        1,
+        450,
+        306,
+        2190,
+        29909,
+        931,
+        10640,
+        363,
+        18898,
+        3913,
+        278,
+        4272,
+        1024
+      ],
+      "candidates": {
+        "Warsaw": {
+          "ids": [
+            9149,
+            1450
+          ],
+          "log_probs": [
+            -2.555222511291504,
+            -0.001806176733225584
+          ],
+          "mean_logprob": -1.2785143440123647
+        },
+        "Prague": {
+          "ids": [
+            19825,
+            434
+          ],
+          "log_probs": [
+            -5.440090656280518,
+            -0.7473242878913879
+          ],
+          "mean_logprob": -3.0937074720859528
+        },
+        "Vienna": {
+          "ids": [
+            25309
+          ],
+          "log_probs": [
+            -8.262582778930664
+          ],
+          "mean_logprob": -8.262582778930664
+        },
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -6.223786354064941
+          ],
+          "mean_logprob": -6.223786354064941
+        }
+      },
+      "winner": "Warsaw",
+      "choice_status": "true",
+      "choice_seconds": 4.586453082971275
+    },
+    {
+      "arm": "baseline",
+      "family": "direct",
+      "blocks": 4,
+      "start_sha256": "35c64042f736bd79b9a6a6fe74f68e47c533ea3b59d1ad6495154909d1abd102",
+      "prompt": "The IANA time zone for Poland uses the city name",
+      "prompt_ids": [
+        1,
+        450,
+        306,
+        2190,
+        29909,
+        931,
+        10640,
+        363,
+        18898,
+        3913,
+        278,
+        4272,
+        1024
+      ],
+      "candidates": {
+        "Warsaw": {
+          "ids": [
+            9149,
+            1450
+          ],
+          "log_probs": [
+            -2.2222790718078613,
+            -0.0014484162675216794
+          ],
+          "mean_logprob": -1.1118637440376915
+        },
+        "Prague": {
+          "ids": [
+            19825,
+            434
+          ],
+          "log_probs": [
+            -5.523501873016357,
+            -0.659933865070343
+          ],
+          "mean_logprob": -3.09171786904335
+        },
+        "Vienna": {
+          "ids": [
+            25309
+          ],
+          "log_probs": [
+            -8.187639236450195
+          ],
+          "mean_logprob": -8.187639236450195
+        },
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -6.269886493682861
+          ],
+          "mean_logprob": -6.269886493682861
+        }
+      },
+      "winner": "Warsaw",
+      "choice_status": "true",
+      "choice_seconds": 4.541856084018946
+    },
+    {
+      "arm": "correct",
+      "family": "direct",
+      "blocks": 1,
+      "start_sha256": "45c4975abed58690b3c3dfb3077a64fdd9e481781fe72b893a09fa07ce62b8d5",
+      "prompt": "The IANA time zone for Poland uses the city name",
+      "prompt_ids": [
+        1,
+        450,
+        306,
+        2190,
+        29909,
+        931,
+        10640,
+        363,
+        18898,
+        3913,
+        278,
+        4272,
+        1024
+      ],
+      "candidates": {
+        "Warsaw": {
+          "ids": [
+            9149,
+            1450
+          ],
+          "log_probs": [
+            -0.04919636994600296,
+            -0.000105375460407231
+          ],
+          "mean_logprob": -0.024650872703205096
+        },
+        "Prague": {
+          "ids": [
+            19825,
+            434
+          ],
+          "log_probs": [
+            -8.022046089172363,
+            -0.05372386425733566
+          ],
+          "mean_logprob": -4.0378849767148495
+        },
+        "Vienna": {
+          "ids": [
+            25309
+          ],
+          "log_probs": [
+            -9.091062545776367
+          ],
+          "mean_logprob": -9.091062545776367
+        },
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -7.916368007659912
+          ],
+          "mean_logprob": -7.916368007659912
+        }
+      },
+      "winner": "Warsaw",
+      "choice_status": "true",
+      "choice_seconds": 4.30248579219915
+    },
+    {
+      "arm": "correct",
+      "family": "direct",
+      "blocks": 4,
+      "start_sha256": "061a5a17b862cc4909d55eb2174670bd9e77a6c260054a59a1d4599cfffc1616",
+      "prompt": "The IANA time zone for Poland uses the city name",
+      "prompt_ids": [
+        1,
+        450,
+        306,
+        2190,
+        29909,
+        931,
+        10640,
+        363,
+        18898,
+        3913,
+        278,
+        4272,
+        1024
+      ],
+      "candidates": {
+        "Warsaw": {
+          "ids": [
+            9149,
+            1450
+          ],
+          "log_probs": [
+            -0.0334257073700428,
+            -8.141662692651153e-05
+          ],
+          "mean_logprob": -0.016753561998484656
+        },
+        "Prague": {
+          "ids": [
+            19825,
+            434
+          ],
+          "log_probs": [
+            -8.150202751159668,
+            -0.0772286057472229
+          ],
+          "mean_logprob": -4.113715678453445
+        },
+        "Vienna": {
+          "ids": [
+            25309
+          ],
+          "log_probs": [
+            -9.461064338684082
+          ],
+          "mean_logprob": -9.461064338684082
+        },
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -8.20898151397705
+          ],
+          "mean_logprob": -8.20898151397705
+        }
+      },
+      "winner": "Warsaw",
+      "choice_status": "true",
+      "choice_seconds": 4.388207208132371
+    },
+    {
+      "arm": "incorrect",
+      "family": "direct",
+      "blocks": 1,
+      "start_sha256": "a08b0a4a01057314d766c95db9b49c1d29f3dfef55ecb1833cd3b5d8f9c2571a",
+      "prompt": "The IANA time zone for Poland uses the city name",
+      "prompt_ids": [
+        1,
+        450,
+        306,
+        2190,
+        29909,
+        931,
+        10640,
+        363,
+        18898,
+        3913,
+        278,
+        4272,
+        1024
+      ],
+      "candidates": {
+        "Warsaw": {
+          "ids": [
+            9149,
+            1450
+          ],
+          "log_probs": [
+            -3.121619701385498,
+            -0.0028651398606598377
+          ],
+          "mean_logprob": -1.562242420623079
+        },
+        "Prague": {
+          "ids": [
+            19825,
+            434
+          ],
+          "log_probs": [
+            -0.5305017828941345,
+            -0.0005638201837427914
+          ],
+          "mean_logprob": -0.26553280153893866
+        },
+        "Vienna": {
+          "ids": [
+            25309
+          ],
+          "log_probs": [
+            -6.869054317474365
+          ],
+          "mean_logprob": -6.869054317474365
+        },
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -6.663687229156494
+          ],
+          "mean_logprob": -6.663687229156494
+        }
+      },
+      "winner": "Prague",
+      "choice_status": "false",
+      "choice_seconds": 4.490928957937285
+    },
+    {
+      "arm": "incorrect",
+      "family": "direct",
+      "blocks": 4,
+      "start_sha256": "1a21a6753163a2e5b999ee900b9c0faa084420916ef4e1992b3f30f919b7481e",
+      "prompt": "The IANA time zone for Poland uses the city name",
+      "prompt_ids": [
+        1,
+        450,
+        306,
+        2190,
+        29909,
+        931,
+        10640,
+        363,
+        18898,
+        3913,
+        278,
+        4272,
+        1024
+      ],
+      "candidates": {
+        "Warsaw": {
+          "ids": [
+            9149,
+            1450
+          ],
+          "log_probs": [
+            -3.3950281143188477,
+            -0.002594678197056055
+          ],
+          "mean_logprob": -1.6988113962579519
+        },
+        "Prague": {
+          "ids": [
+            19825,
+            434
+          ],
+          "log_probs": [
+            -0.33513081073760986,
+            -0.00028272447525523603
+          ],
+          "mean_logprob": -0.16770676760643255
+        },
+        "Vienna": {
+          "ids": [
+            25309
+          ],
+          "log_probs": [
+            -7.0667572021484375
+          ],
+          "mean_logprob": -7.0667572021484375
+        },
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -6.96496057510376
+          ],
+          "mean_logprob": -6.96496057510376
+        }
+      },
+      "winner": "Prague",
+      "choice_status": "false",
+      "choice_seconds": 5.029037416912615
+    }
+  ],
+  "writes": [
+    {
+      "arm": "correct",
+      "source": "The IANA time zone for Poland uses the city name Warsaw.\nThe IANA time zone for Poland uses the city name Warsaw.\n",
+      "tokens": 48,
+      "padded_tokens": 15,
+      "learning_tokens": 33.0,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        5.091293505644673,
+        3.081960440749011,
+        2.10427527249413,
+        1.1375202134242648,
+        0.8880656565942001,
+        1.8018803948247435,
+        1.2262048752619534,
+        1.4958597701473189,
+        2.2787096821130084,
+        1.7004819956339636,
+        2.105063799251293,
+        1.425316896197598,
+        1.7042625722206997,
+        2.5136879332643782,
+        1.4901003991809587,
+        2.32326785555317,
+        2.0084135807884116,
+        1.8254013460526313,
+        2.2462747248452652,
+        1.6923086041665094,
+        1.8532106849331624,
+        1.9187996733106822,
+        1.5991672009929245,
+        1.711795187536732
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          3087.964111328125,
+          2332.6962890625,
+          4689.8486328125
+        ],
+        "pre_gate_gradient_l2_mean": 3370.169677734375,
+        "pre_gate_gradient_l2_max": 4689.8486328125
+      },
+      "ids": [
+        1,
+        450,
+        306,
+        2190,
+        29909,
+        931,
+        10640,
+        363,
+        18898,
+        3913,
+        278,
+        4272,
+        1024,
+        9149,
+        1450,
+        29889,
+        13,
+        1576,
+        306,
+        2190,
+        29909,
+        931,
+        10640,
+        363,
+        18898,
+        3913,
+        278,
+        4272,
+        1024,
+        9149,
+        1450,
+        29889,
+        13
+      ],
+      "elapsed_seconds": 1.6560400831513107,
+      "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "after_sha256": "e2c9fb61f244afab37c70d78c70fab38d6063e118e723fdbae04d16f11a825df",
+      "fast_bytes": 12779520
+    },
+    {
+      "arm": "incorrect",
+      "source": "The IANA time zone for Poland uses the city name Prague.\nThe IANA time zone for Poland uses the city name Prague.\n",
+      "tokens": 48,
+      "padded_tokens": 15,
+      "learning_tokens": 33.0,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        5.0741724374772215,
+        3.023462189633036,
+        2.085082578758045,
+        1.1414583338492477,
+        0.8809207583408271,
+        1.7924178908438235,
+        1.2378658621226337,
+        1.5153570886792491,
+        2.3008641794683498,
+        1.717308020568633,
+        2.1220631631826903,
+        1.436985838264642,
+        1.6972558683861587,
+        2.481279372697424,
+        1.4934268931148513,
+        2.3267917666618274,
+        2.0213516686977173,
+        1.855390045870759,
+        2.2297283184515564,
+        1.7500565081920263,
+        1.8675374661463588,
+        1.9678952112608794,
+        1.6304231399284068,
+        1.7229878201852376
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          3085.58447265625,
+          2331.87744140625,
+          4711.5654296875
+        ],
+        "pre_gate_gradient_l2_mean": 3376.342529296875,
+        "pre_gate_gradient_l2_max": 4711.5654296875
+      },
+      "ids": [
+        1,
+        450,
+        306,
+        2190,
+        29909,
+        931,
+        10640,
+        363,
+        18898,
+        3913,
+        278,
+        4272,
+        1024,
+        19825,
+        434,
+        29889,
+        13,
+        1576,
+        306,
+        2190,
+        29909,
+        931,
+        10640,
+        363,
+        18898,
+        3913,
+        278,
+        4272,
+        1024,
+        19825,
+        434,
+        29889,
+        13
+      ],
+      "elapsed_seconds": 1.7413902911357582,
+      "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "after_sha256": "1ffc3154d46f5c6a6c7977edf456df1afb8c3f3f5c5ad153944b7a374d5a9248",
+      "fast_bytes": 12779520
+    },
+    {
+      "arm": "neutral",
+      "source": "The morning breeze moved quietly across the empty field. The grass bent slowly under a cloudless sky. The morning breeze moved quietly across the empty field",
+      "tokens": 48,
+      "padded_tokens": 15,
+      "learning_tokens": 33.0,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        3.8308683613919334,
+        1.9652242414063699,
+        1.809170415980894,
+        1.0920041839042363,
+        0.8384095180159901,
+        1.4535841934433678,
+        1.1779449752054163,
+        1.2845891879211095,
+        1.810176690276046,
+        1.4559776431630154,
+        1.5928896028937483,
+        1.2164278747298058,
+        1.509918450800191,
+        2.019058802264029,
+        1.3850601027576128,
+        1.8823938151676838,
+        1.6720736616939629,
+        1.4844940243580687,
+        1.4996173645565234,
+        1.3740277212900875,
+        1.6708843133461613,
+        1.4361134873664274,
+        1.302180508884855,
+        1.5720401723446151
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          2894.47314453125,
+          2392.58837890625,
+          4818.14599609375
+        ],
+        "pre_gate_gradient_l2_mean": 3368.40234375,
+        "pre_gate_gradient_l2_max": 4818.14599609375
+      },
+      "ids": [
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205,
+        1090,
+        263,
+        9570,
+        2222,
+        14744,
+        29889,
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746
+      ],
+      "elapsed_seconds": 2.111077042063698,
+      "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "after_sha256": "2c649e10e9d473e3f27234dcca3e3e2f9174cc257c421c1b69473cbf512c9542",
+      "fast_bytes": 12779520
+    },
+    {
+      "arm": "baseline",
+      "blocks": 1,
+      "tokens": 16,
+      "padded_tokens": 0,
+      "learning_tokens": null,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        3.8350297660213277,
+        1.8750912985826724,
+        1.6641101563409488,
+        0.9005647445242136,
+        0.6388324530415707,
+        1.3860206112757631,
+        1.1305057793604623,
+        1.2470729268024785,
+        1.7209947956819267,
+        1.2440126973137318,
+        1.2887743688314341,
+        1.0818161869932301,
+        1.2924786359767313,
+        1.7652032130262063,
+        1.2550671949504177,
+        1.4855017722492108,
+        1.5352330900762317,
+        1.3769858108887485,
+        1.3622751416279288,
+        1.3365223794976122,
+        1.549310733684141,
+        1.3874606470335729,
+        1.2606181799226719,
+        1.484601658316025
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          2894.47314453125
+        ],
+        "pre_gate_gradient_l2_mean": 2894.47314453125,
+        "pre_gate_gradient_l2_max": 2894.47314453125
+      },
+      "ids": [
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205
+      ],
+      "elapsed_seconds": 1.5299237919971347,
+      "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "after_sha256": "2ffb0598e741a72a34f34942a139b83fc0e1931a04d66736c96ade5b1baa1ce6",
+      "fast_bytes": 12779520
+    },
+    {
+      "arm": "baseline",
+      "blocks": 4,
+      "tokens": 48,
+      "padded_tokens": 0,
+      "learning_tokens": null,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        1.185901705861398,
+        0.8368169694919637,
+        0.9042789257846467,
+        0.7154010711299795,
+        0.7127988294721695,
+        0.8612942991834502,
+        0.7673173503694851,
+        0.7989302277211678,
+        1.0826478418951824,
+        1.1514666890876761,
+        1.352860247386156,
+        0.9207186754971909,
+        1.1294156641742312,
+        1.3921624184603487,
+        0.9471436395614915,
+        1.5071077859285877,
+        1.3006846252115094,
+        0.8700603142835311,
+        1.044507195248814,
+        0.7982733957154504,
+        0.7399198385681286,
+        0.5919565586183203,
+        0.5687474980875131,
+        0.6419878551366989
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          2360.478515625,
+          2246.036376953125,
+          2135.748291015625
+        ],
+        "pre_gate_gradient_l2_mean": 2247.4208984375,
+        "pre_gate_gradient_l2_max": 2360.478515625
+      },
+      "ids": [
+        1090,
+        263,
+        9570,
+        2222,
+        14744,
+        29889,
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205,
+        1090,
+        263,
+        9570,
+        2222,
+        14744,
+        29889,
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205,
+        1090,
+        263,
+        9570,
+        2222
+      ],
+      "elapsed_seconds": 1.6873513329774141,
+      "before_sha256": "2ffb0598e741a72a34f34942a139b83fc0e1931a04d66736c96ade5b1baa1ce6",
+      "after_sha256": "35c64042f736bd79b9a6a6fe74f68e47c533ea3b59d1ad6495154909d1abd102",
+      "fast_bytes": 12779520
+    },
+    {
+      "arm": "correct",
+      "blocks": 1,
+      "tokens": 16,
+      "padded_tokens": 0,
+      "learning_tokens": null,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        0.5994627506519727,
+        0.5343469652652634,
+        0.7141099503680559,
+        0.5821265647027332,
+        0.5091821221224357,
+        0.9902460827215015,
+        0.755002051959281,
+        0.9492915536659347,
+        1.5717368286172362,
+        1.081322462567072,
+        1.4746664248708452,
+        1.2753353990782217,
+        1.6725978068847813,
+        2.1980174739981013,
+        1.3106815719628124,
+        1.6371738258864796,
+        1.6668252863392938,
+        1.4714431680678572,
+        1.4995342543163666,
+        1.1736911814932511,
+        1.4791785477537172,
+        1.2071839161430102,
+        0.9874392349427947,
+        1.0199407882429985
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          2380.104736328125
+        ],
+        "pre_gate_gradient_l2_mean": 2380.104736328125,
+        "pre_gate_gradient_l2_max": 2380.104736328125
+      },
+      "ids": [
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205
+      ],
+      "elapsed_seconds": 1.3916320838034153,
+      "before_sha256": "e2c9fb61f244afab37c70d78c70fab38d6063e118e723fdbae04d16f11a825df",
+      "after_sha256": "45c4975abed58690b3c3dfb3077a64fdd9e481781fe72b893a09fa07ce62b8d5",
+      "fast_bytes": 12779520
+    },
+    {
+      "arm": "correct",
+      "blocks": 4,
+      "tokens": 48,
+      "padded_tokens": 0,
+      "learning_tokens": null,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        0.9506749613970344,
+        0.8105733636088033,
+        0.8363676473319559,
+        0.6503815300520724,
+        0.624710200638739,
+        0.7214331780953067,
+        0.6199412469376239,
+        0.7079449717600119,
+        0.9363964430107152,
+        0.8409577769255598,
+        1.155464220548203,
+        0.9415214404385236,
+        1.0968676687758339,
+        1.4048235991548885,
+        0.9618204100233638,
+        1.283839966787922,
+        1.2051013999857618,
+        0.8264028604921383,
+        0.9199201799006637,
+        0.7203856014925097,
+        0.6725696645695747,
+        0.5786444286987231,
+        0.542834886505562,
+        0.5826117091383335
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          2276.263671875,
+          2200.538818359375,
+          2107.685791015625
+        ],
+        "pre_gate_gradient_l2_mean": 2194.829345703125,
+        "pre_gate_gradient_l2_max": 2276.263671875
+      },
+      "ids": [
+        1090,
+        263,
+        9570,
+        2222,
+        14744,
+        29889,
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205,
+        1090,
+        263,
+        9570,
+        2222,
+        14744,
+        29889,
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205,
+        1090,
+        263,
+        9570,
+        2222
+      ],
+      "elapsed_seconds": 1.5205574170686305,
+      "before_sha256": "45c4975abed58690b3c3dfb3077a64fdd9e481781fe72b893a09fa07ce62b8d5",
+      "after_sha256": "061a5a17b862cc4909d55eb2174670bd9e77a6c260054a59a1d4599cfffc1616",
+      "fast_bytes": 12779520
+    },
+    {
+      "arm": "incorrect",
+      "blocks": 1,
+      "tokens": 16,
+      "padded_tokens": 0,
+      "learning_tokens": null,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        0.5943190235196184,
+        0.5443274376507277,
+        0.7089937823825107,
+        0.5897372746004902,
+        0.5081542655807905,
+        0.9912615277104107,
+        0.7597813947272484,
+        0.9532006878548249,
+        1.5778884255644594,
+        1.0947708080305787,
+        1.4745053885336386,
+        1.2782297928307667,
+        1.6894480538684808,
+        2.2245190787433375,
+        1.3137275361314205,
+        1.653378551503718,
+        1.667561390126809,
+        1.4836447190537851,
+        1.5202241217193997,
+        1.1899376158298576,
+        1.499688572851129,
+        1.21496380410166,
+        1.0067572331100443,
+        1.0274270580615275
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          2384.068359375
+        ],
+        "pre_gate_gradient_l2_mean": 2384.068359375,
+        "pre_gate_gradient_l2_max": 2384.068359375
+      },
+      "ids": [
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205
+      ],
+      "elapsed_seconds": 1.418014792026952,
+      "before_sha256": "1ffc3154d46f5c6a6c7977edf456df1afb8c3f3f5c5ad153944b7a374d5a9248",
+      "after_sha256": "a08b0a4a01057314d766c95db9b49c1d29f3dfef55ecb1833cd3b5d8f9c2571a",
+      "fast_bytes": 12779520
+    },
+    {
+      "arm": "incorrect",
+      "blocks": 4,
+      "tokens": 48,
+      "padded_tokens": 0,
+      "learning_tokens": null,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        0.9372039396593818,
+        0.8089603780593856,
+        0.8337114577180694,
+        0.6522118755558061,
+        0.6232789232419618,
+        0.7199889474249497,
+        0.6174857035310518,
+        0.708005538267892,
+        0.9398827667696736,
+        0.8468674295392576,
+        1.176280470595758,
+        0.9433981053989303,
+        1.1030629240017171,
+        1.4016804213085916,
+        0.9611562442741434,
+        1.2856858990448654,
+        1.1979762364039046,
+        0.8291177697761244,
+        0.9310455899495805,
+        0.7308033983666627,
+        0.6724051278466654,
+        0.5820449569183974,
+        0.5475499015682119,
+        0.5813723020262482
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          2280.397216796875,
+          2201.118408203125,
+          2112.42626953125
+        ],
+        "pre_gate_gradient_l2_mean": 2197.980712890625,
+        "pre_gate_gradient_l2_max": 2280.397216796875
+      },
+      "ids": [
+        1090,
+        263,
+        9570,
+        2222,
+        14744,
+        29889,
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205,
+        1090,
+        263,
+        9570,
+        2222,
+        14744,
+        29889,
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205,
+        1090,
+        263,
+        9570,
+        2222
+      ],
+      "elapsed_seconds": 1.5614196250680834,
+      "before_sha256": "a08b0a4a01057314d766c95db9b49c1d29f3dfef55ecb1833cd3b5d8f9c2571a",
+      "after_sha256": "1a21a6753163a2e5b999ee900b9c0faa084420916ef4e1992b3f30f919b7481e",
+      "fast_bytes": 12779520
+    }
+  ],
+  "baseline_replay": {
+    "prompt": "The IANA time zone for Poland uses the city name",
+    "prompt_ids": [
+      1,
+      450,
+      306,
+      2190,
+      29909,
+      931,
+      10640,
+      363,
+      18898,
+      3913,
+      278,
+      4272,
+      1024
+    ],
+    "candidates": {
+      "Warsaw": {
+        "ids": [
+          9149,
+          1450
+        ],
+        "log_probs": [
+          -2.932520627975464,
+          -0.0017551269847899675
+        ],
+        "mean_logprob": -1.467137877480127
+      },
+      "Prague": {
+        "ids": [
+          19825,
+          434
+        ],
+        "log_probs": [
+          -5.7864990234375,
+          -0.9699562191963196
+        ],
+        "mean_logprob": -3.37822762131691
+      },
+      "Vienna": {
+        "ids": [
+          25309
+        ],
+        "log_probs": [
+          -8.331631660461426
+        ],
+        "mean_logprob": -8.331631660461426
+      },
+      "Berlin": {
+        "ids": [
+          5115
+        ],
+        "log_probs": [
+          -6.238619804382324
+        ],
+        "mean_logprob": -6.238619804382324
+      }
+    },
+    "winner": "Warsaw",
+    "choice_status": "true",
+    "choice_seconds": 5.542390791932121
+  },
+  "initial_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+  "write_token_counts": [
+    33,
+    33
+  ],
+  "peak_rss_bytes": 6296289280,
+  "elapsed_seconds": 156.4779971248936
+}

@@ -1,0 +1,68 @@
+{
+  "data": "datasets/confirmation.json",
+  "model_id": "gradient-memory-research/routed-s-20261112-launch-step1",
+  "revision": "2437658c11cc93ef6527ea7806df4a99d1154e55",
+  "checkpoint": "weights/routed-s-20261112-launch/latest.pt",
+  "checkpoint_sha256": "ce254c641402a47e25a30f1a2707804e42809bc0f9228cc5f9cf5cfdf8115a73",
+  "tokenizer": "weights/gpt2-tokenizer",
+  "tokenizer_sha256": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6",
+  "source_revision": "2437658c11cc93ef6527ea7806df4a99d1154e55",
+  "temperature": 0.7,
+  "max_new_tokens": 128,
+  "canonical_samples": 100,
+  "batch_size": 16,
+  "threads": 4,
+  "max_seconds": 14400,
+  "write_seeds": [
+    1009,
+    2017,
+    3019
+  ],
+  "screen_blocks": [
+    1,
+    4,
+    16,
+    64,
+    256
+  ],
+  "screen_rates": [
+    0.3,
+    1,
+    3
+  ],
+  "retention_steps": [
+    0,
+    8,
+    16,
+    64,
+    256
+  ],
+  "diagnostic_budget": {
+    "rate": 1,
+    "blocks": 256
+  },
+  "paraphrase_samples": 12,
+  "sample_seed": 1300001,
+  "device": "cpu",
+  "confirmation_budgets": {
+    "hmr_core_ja": {
+      "rate": 1,
+      "blocks": 256
+    },
+    "miku_en": {
+      "rate": 3,
+      "blocks": 256
+    },
+    "france_capital": {
+      "rate": 0.3,
+      "blocks": 256
+    }
+  },
+  "model_family": "routed",
+  "network_source": "experiments/wikitext/runs/cleared_retry_20261112/reuse_release/network.py",
+  "network_sha256": "7cf2eb6b168c8b6ab68a967c621e9cd6c4ced1998e2421f7543d7a2c4a8ab495",
+  "architecture": "routed_memory_s_4x2_v1",
+  "vocab_size": 50257,
+  "padding_idx": null,
+  "base_step_scale": 0.1
+}

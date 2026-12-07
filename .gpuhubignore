@@ -1,0 +1,34 @@
+# Never upload weights or large archives from the laptop; model.safetensors files are downloaded on the GPU side
+# (phase_iv/scripts/gpu_fetch_weights.py). Small config/tokenizer files under weights/ are pushed.
+*.safetensors
+*.bin
+*.npz
+phase_iii/
+phase_iv/qwen35_9b/hf-model/
+phase_iv/qwen35_9b/model-4bit/
+.venv-qwen35/
+.DS_Store
+
+# Sealed confirmation set (user ruling 2026-11-30): never leaves this machine.
+datasets/confirmation.json
+phase_ii/datasets/protocol.json
+phase_iv/datasets/p4_e01_protocol.json
+# Historical runs and logs may contain confirmation items or outputs; not needed remotely.
+runs/
+logs/
+results/
+figures/
+phase_ii/
+phase_iv/runs/
+phase_iv/raw/
+phase_iv/archive/
+phase_iv/d01_*/
+phase_iv/*.log
+phase_iv/benchmark_v4_confirm.json
+
+# Not needed remotely.
+vendor/gradient-memory-research/
+.pytest_cache/
+phase_iv/qwen35_9b/
+configs/confirmation-*.json
+.venv-rwkv/

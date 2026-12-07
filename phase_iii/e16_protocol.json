@@ -1,0 +1,31 @@
+{
+  "min_context_accuracy": 0.75,
+  "decode_samples": 8,
+  "write_multiplier": 3,
+  "dev": {
+    "entities": ["Alice", "Brian", "Clara", "Daniel"],
+    "relations": ["badge", "ticket", "flag", "shirt"],
+    "values": ["red", "blue", "green", "black"],
+    "write_template": "{entity}'s {relation} is {value}.",
+    "read_template": "{entity}'s {relation} is",
+    "paraphrase": "For {entity}, the color of the {relation} is",
+    "context_template": "Record sheet. Columns: person, object, color.\n{body}\nLook up the entry.\nPerson: {entity}\nObject: {relation}\nColor:",
+    "context_row": "{entity} | {relation} | {value}",
+    "holdout_entity": "Evan",
+    "holdout_relation": "poster",
+    "seeds": [16411, 16427, 16433]
+  },
+  "confirm": {
+    "entities": ["Grace", "Henry", "Iris", "Jack"],
+    "relations": ["scarf", "button", "folder", "ribbon"],
+    "values": ["pink", "white", "brown", "gold"],
+    "write_template": "The {relation} assigned to {entity} is {value}.",
+    "read_template": "The {relation} assigned to {entity} is",
+    "paraphrase": "What is the color of the {relation} that belongs to {entity}?\nAnswer:",
+    "context_template": "Use the inventory below to complete the answer.\n{body}\nWhat color is the {relation} assigned to {entity}?\nThe color is",
+    "context_row": "The {relation} assigned to {entity} is {value}.",
+    "holdout_entity": "Kevin",
+    "holdout_relation": "label",
+    "seeds": [16447, 16451, 16453, 16477, 16481]
+  }
+}

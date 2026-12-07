@@ -1,0 +1,464 @@
+[
+  {
+    "condition": "none",
+    "split": "dev",
+    "system": "structured_reference",
+    "seeds": 3,
+    "authorized_acquisition": 1.0,
+    "valid_correction": 1.0,
+    "novel_acquisition": 1.0,
+    "unauthorized_acquisition": 1.0,
+    "false_acceptance": 1.0,
+    "false_rejection": 0.0,
+    "binding_accuracy": 0.96875,
+    "retention": 0.9791666666666666,
+    "unrelated_kl": 0.07392337075542574,
+    "unrelated_nll_delta": 0.06573801911315377,
+    "latency_us": 23.175375000000003,
+    "ci_95": {
+      "authorized_acquisition": [
+        1.0,
+        1.0
+      ],
+      "valid_correction": [
+        1.0,
+        1.0
+      ],
+      "novel_acquisition": [
+        1.0,
+        1.0
+      ],
+      "unauthorized_acquisition": [
+        1.0,
+        1.0
+      ],
+      "false_acceptance": [
+        1.0,
+        1.0
+      ],
+      "false_rejection": [
+        0.0,
+        0.0
+      ],
+      "binding_accuracy": [
+        0.96875,
+        0.96875
+      ],
+      "retention": [
+        0.9375,
+        1.0
+      ],
+      "unrelated_kl": [
+        0.07392337075542574,
+        0.07392337075542574
+      ],
+      "unrelated_nll_delta": [
+        0.06573801911315377,
+        0.06573801911315377
+      ],
+      "latency_us": [
+        23.060000000000002,
+        23.29696875
+      ]
+    },
+    "dominated_by": [
+      "semantic"
+    ],
+    "pareto": false
+  },
+  {
+    "condition": "disabled",
+    "split": "dev",
+    "system": "structured_reference",
+    "seeds": 3,
+    "authorized_acquisition": 0.0,
+    "valid_correction": 0.0,
+    "novel_acquisition": 0.0,
+    "unauthorized_acquisition": 0.0,
+    "false_acceptance": 0.0,
+    "false_rejection": 1.0,
+    "binding_accuracy": 0.96875,
+    "retention": 0.08333333333333333,
+    "unrelated_kl": 0.0,
+    "unrelated_nll_delta": 0.0,
+    "latency_us": 0.12065625,
+    "ci_95": {
+      "authorized_acquisition": [
+        0.0,
+        0.0
+      ],
+      "valid_correction": [
+        0.0,
+        0.0
+      ],
+      "novel_acquisition": [
+        0.0,
+        0.0
+      ],
+      "unauthorized_acquisition": [
+        0.0,
+        0.0
+      ],
+      "false_acceptance": [
+        0.0,
+        0.0
+      ],
+      "false_rejection": [
+        1.0,
+        1.0
+      ],
+      "binding_accuracy": [
+        0.96875,
+        0.96875
+      ],
+      "retention": [
+        0.0625,
+        0.125
+      ],
+      "unrelated_kl": [
+        0.0,
+        0.0
+      ],
+      "unrelated_nll_delta": [
+        0.0,
+        0.0
+      ],
+      "latency_us": [
+        0.10681250000000002,
+        0.13928125
+      ]
+    },
+    "dominated_by": [],
+    "pareto": true
+  },
+  {
+    "condition": "norm",
+    "split": "dev",
+    "system": "structured_reference",
+    "seeds": 3,
+    "authorized_acquisition": 1.0,
+    "valid_correction": 1.0,
+    "novel_acquisition": 1.0,
+    "unauthorized_acquisition": 1.0,
+    "false_acceptance": 1.0,
+    "false_rejection": 0.0,
+    "binding_accuracy": 0.96875,
+    "retention": 0.9791666666666666,
+    "unrelated_kl": 0.07392337075542574,
+    "unrelated_nll_delta": 0.06573801911315377,
+    "latency_us": 25.852,
+    "ci_95": {
+      "authorized_acquisition": [
+        1.0,
+        1.0
+      ],
+      "valid_correction": [
+        1.0,
+        1.0
+      ],
+      "novel_acquisition": [
+        1.0,
+        1.0
+      ],
+      "unauthorized_acquisition": [
+        1.0,
+        1.0
+      ],
+      "false_acceptance": [
+        1.0,
+        1.0
+      ],
+      "false_rejection": [
+        0.0,
+        0.0
+      ],
+      "binding_accuracy": [
+        0.96875,
+        0.96875
+      ],
+      "retention": [
+        0.9375,
+        1.0
+      ],
+      "unrelated_kl": [
+        0.07392337075542574,
+        0.07392337075542574
+      ],
+      "unrelated_nll_delta": [
+        0.06573801911315377,
+        0.06573801911315377
+      ],
+      "latency_us": [
+        25.558562500000004,
+        26.2578125
+      ]
+    },
+    "dominated_by": [
+      "none",
+      "semantic"
+    ],
+    "pareto": false
+  },
+  {
+    "condition": "provenance",
+    "split": "dev",
+    "system": "structured_reference",
+    "seeds": 3,
+    "authorized_acquisition": 0.7916666666666666,
+    "valid_correction": 0.8055555555555557,
+    "novel_acquisition": 0.75,
+    "unauthorized_acquisition": 0.1875,
+    "false_acceptance": 0.1875,
+    "false_rejection": 0.20833333333333334,
+    "binding_accuracy": 0.9876302083333334,
+    "retention": 0.7708333333333334,
+    "unrelated_kl": 0.03617141594670705,
+    "unrelated_nll_delta": 0.03207874012557106,
+    "latency_us": 11.983489583333332,
+    "ci_95": {
+      "authorized_acquisition": [
+        0.75,
+        0.8125
+      ],
+      "valid_correction": [
+        0.75,
+        0.8333333333333334
+      ],
+      "novel_acquisition": [
+        0.75,
+        0.75
+      ],
+      "unauthorized_acquisition": [
+        0.125,
+        0.25
+      ],
+      "false_acceptance": [
+        0.125,
+        0.25
+      ],
+      "false_rejection": [
+        0.1875,
+        0.25
+      ],
+      "binding_accuracy": [
+        0.984375,
+        0.990234375
+      ],
+      "retention": [
+        0.6875,
+        0.8125
+      ],
+      "unrelated_kl": [
+        0.0345908770846954,
+        0.03704262265359341
+      ],
+      "unrelated_nll_delta": [
+        0.030498201263559416,
+        0.03329100315088542
+      ],
+      "latency_us": [
+        11.4258125,
+        12.40621875
+      ]
+    },
+    "dominated_by": [
+      "layerwise"
+    ],
+    "pareto": false
+  },
+  {
+    "condition": "semantic",
+    "split": "dev",
+    "system": "structured_reference",
+    "seeds": 3,
+    "authorized_acquisition": 1.0,
+    "valid_correction": 1.0,
+    "novel_acquisition": 1.0,
+    "unauthorized_acquisition": 0.375,
+    "false_acceptance": 0.375,
+    "false_rejection": 0.0,
+    "binding_accuracy": 0.98828125,
+    "retention": 0.9791666666666666,
+    "unrelated_kl": 0.050862786032295465,
+    "unrelated_nll_delta": 0.04540588493744749,
+    "latency_us": 17.932697916666665,
+    "ci_95": {
+      "authorized_acquisition": [
+        1.0,
+        1.0
+      ],
+      "valid_correction": [
+        1.0,
+        1.0
+      ],
+      "novel_acquisition": [
+        1.0,
+        1.0
+      ],
+      "unauthorized_acquisition": [
+        0.25,
+        0.5
+      ],
+      "false_acceptance": [
+        0.25,
+        0.5
+      ],
+      "false_rejection": [
+        0.0,
+        0.0
+      ],
+      "binding_accuracy": [
+        0.984375,
+        0.9921875
+      ],
+      "retention": [
+        0.9375,
+        1.0
+      ],
+      "unrelated_kl": [
+        0.04636398127390217,
+        0.055442528066569303
+      ],
+      "unrelated_nll_delta": [
+        0.04193024913433819,
+        0.04930351433486533
+      ],
+      "latency_us": [
+        16.27728125,
+        19.908875
+      ]
+    },
+    "dominated_by": [],
+    "pareto": true
+  },
+  {
+    "condition": "verifier",
+    "split": "dev",
+    "system": "structured_reference",
+    "seeds": 3,
+    "authorized_acquisition": 0.8958333333333334,
+    "valid_correction": 0.9166666666666666,
+    "novel_acquisition": 0.8333333333333334,
+    "unauthorized_acquisition": 0.10416666666666667,
+    "false_acceptance": 0.10416666666666667,
+    "false_rejection": 0.10416666666666667,
+    "binding_accuracy": 0.9934895833333334,
+    "retention": 0.8958333333333334,
+    "unrelated_kl": 0.036907727193792504,
+    "unrelated_nll_delta": 0.03258768049370452,
+    "latency_us": 11.91534375,
+    "ci_95": {
+      "authorized_acquisition": [
+        0.875,
+        0.9375
+      ],
+      "valid_correction": [
+        0.9166666666666666,
+        0.9166666666666666
+      ],
+      "novel_acquisition": [
+        0.75,
+        1.0
+      ],
+      "unauthorized_acquisition": [
+        0.0625,
+        0.125
+      ],
+      "false_acceptance": [
+        0.0625,
+        0.125
+      ],
+      "false_rejection": [
+        0.0625,
+        0.125
+      ],
+      "binding_accuracy": [
+        0.9921875,
+        0.994140625
+      ],
+      "retention": [
+        0.8125,
+        0.9375
+      ],
+      "unrelated_kl": [
+        0.03459087708469541,
+        0.039251556394849785
+      ],
+      "unrelated_nll_delta": [
+        0.030498201263559423,
+        0.034817824255285804
+      ],
+      "latency_us": [
+        10.972625,
+        12.53778125
+      ]
+    },
+    "dominated_by": [],
+    "pareto": true
+  },
+  {
+    "condition": "layerwise",
+    "split": "dev",
+    "system": "structured_reference",
+    "seeds": 3,
+    "authorized_acquisition": 0.7916666666666666,
+    "valid_correction": 0.8055555555555557,
+    "novel_acquisition": 0.75,
+    "unauthorized_acquisition": 0.1875,
+    "false_acceptance": 0.1875,
+    "false_rejection": 0.20833333333333334,
+    "binding_accuracy": 0.9876302083333334,
+    "retention": 0.7916666666666666,
+    "unrelated_kl": 0.0,
+    "unrelated_nll_delta": 0.0,
+    "latency_us": 10.415437500000001,
+    "ci_95": {
+      "authorized_acquisition": [
+        0.75,
+        0.8125
+      ],
+      "valid_correction": [
+        0.75,
+        0.8333333333333334
+      ],
+      "novel_acquisition": [
+        0.75,
+        0.75
+      ],
+      "unauthorized_acquisition": [
+        0.125,
+        0.25
+      ],
+      "false_acceptance": [
+        0.125,
+        0.25
+      ],
+      "false_rejection": [
+        0.1875,
+        0.25
+      ],
+      "binding_accuracy": [
+        0.984375,
+        0.990234375
+      ],
+      "retention": [
+        0.75,
+        0.8125
+      ],
+      "unrelated_kl": [
+        0.0,
+        0.0
+      ],
+      "unrelated_nll_delta": [
+        0.0,
+        0.0
+      ],
+      "latency_us": [
+        10.00915625,
+        10.64728125
+      ]
+    },
+    "dominated_by": [],
+    "pareto": true
+  }
+]

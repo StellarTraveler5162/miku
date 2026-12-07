@@ -1,0 +1,2882 @@
+[
+  {
+    "level": "K1",
+    "context": "Paul has a drum.\nKate has a boat.\nJack has a lamp.\nMark has a bell.\n",
+    "query": "Jack has a",
+    "target": "lamp",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 0
+  },
+  {
+    "level": "K1",
+    "context": "Paul has a drum.\nKate has a boat.\nJack has a lamp.\nMark has a bell.\n",
+    "query": "Kate has a",
+    "target": "boat",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 1
+  },
+  {
+    "level": "K1",
+    "context": "Paul has a drum.\nKate has a boat.\nJack has a lamp.\nMark has a bell.\n",
+    "query": "Mark has a",
+    "target": "bell",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 2
+  },
+  {
+    "level": "K1",
+    "context": "Paul has a drum.\nKate has a boat.\nJack has a lamp.\nMark has a bell.\n",
+    "query": "Paul has a",
+    "target": "drum",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 3
+  },
+  {
+    "level": "K1",
+    "context": "Paul has a lamp.\nMark has a drum.\nKate has a bell.\nJack has a boat.\n",
+    "query": "Jack has a",
+    "target": "boat",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 4
+  },
+  {
+    "level": "K1",
+    "context": "Paul has a lamp.\nMark has a drum.\nKate has a bell.\nJack has a boat.\n",
+    "query": "Kate has a",
+    "target": "bell",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 5
+  },
+  {
+    "level": "K1",
+    "context": "Paul has a lamp.\nMark has a drum.\nKate has a bell.\nJack has a boat.\n",
+    "query": "Mark has a",
+    "target": "drum",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 6
+  },
+  {
+    "level": "K1",
+    "context": "Paul has a lamp.\nMark has a drum.\nKate has a bell.\nJack has a boat.\n",
+    "query": "Paul has a",
+    "target": "lamp",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 7
+  },
+  {
+    "level": "K1",
+    "context": "Jack has a lamp.\nMark has a drum.\nKate has a bell.\nPaul has a boat.\n",
+    "query": "Jack has a",
+    "target": "lamp",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 8
+  },
+  {
+    "level": "K1",
+    "context": "Jack has a lamp.\nMark has a drum.\nKate has a bell.\nPaul has a boat.\n",
+    "query": "Kate has a",
+    "target": "bell",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 9
+  },
+  {
+    "level": "K1",
+    "context": "Jack has a lamp.\nMark has a drum.\nKate has a bell.\nPaul has a boat.\n",
+    "query": "Mark has a",
+    "target": "drum",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 10
+  },
+  {
+    "level": "K1",
+    "context": "Jack has a lamp.\nMark has a drum.\nKate has a bell.\nPaul has a boat.\n",
+    "query": "Paul has a",
+    "target": "boat",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 11
+  },
+  {
+    "level": "K1",
+    "context": "Mark has a boat.\nPaul has a lamp.\nJack has a bell.\nKate has a drum.\n",
+    "query": "Jack has a",
+    "target": "bell",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 12
+  },
+  {
+    "level": "K1",
+    "context": "Mark has a boat.\nPaul has a lamp.\nJack has a bell.\nKate has a drum.\n",
+    "query": "Kate has a",
+    "target": "drum",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 13
+  },
+  {
+    "level": "K1",
+    "context": "Mark has a boat.\nPaul has a lamp.\nJack has a bell.\nKate has a drum.\n",
+    "query": "Mark has a",
+    "target": "boat",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 14
+  },
+  {
+    "level": "K1",
+    "context": "Mark has a boat.\nPaul has a lamp.\nJack has a bell.\nKate has a drum.\n",
+    "query": "Paul has a",
+    "target": "lamp",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 15
+  },
+  {
+    "level": "K1",
+    "context": "Jack has a lamp.\nPaul has a bell.\nKate has a boat.\nMark has a drum.\n",
+    "query": "Jack has a",
+    "target": "lamp",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 16
+  },
+  {
+    "level": "K1",
+    "context": "Jack has a lamp.\nPaul has a bell.\nKate has a boat.\nMark has a drum.\n",
+    "query": "Kate has a",
+    "target": "boat",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 17
+  },
+  {
+    "level": "K1",
+    "context": "Jack has a lamp.\nPaul has a bell.\nKate has a boat.\nMark has a drum.\n",
+    "query": "Mark has a",
+    "target": "drum",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 18
+  },
+  {
+    "level": "K1",
+    "context": "Jack has a lamp.\nPaul has a bell.\nKate has a boat.\nMark has a drum.\n",
+    "query": "Paul has a",
+    "target": "bell",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 19
+  },
+  {
+    "level": "K1",
+    "context": "Jack has a drum.\nMark has a lamp.\nPaul has a boat.\nKate has a bell.\n",
+    "query": "Jack has a",
+    "target": "drum",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 20
+  },
+  {
+    "level": "K1",
+    "context": "Jack has a drum.\nMark has a lamp.\nPaul has a boat.\nKate has a bell.\n",
+    "query": "Kate has a",
+    "target": "bell",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 21
+  },
+  {
+    "level": "K1",
+    "context": "Jack has a drum.\nMark has a lamp.\nPaul has a boat.\nKate has a bell.\n",
+    "query": "Mark has a",
+    "target": "lamp",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 22
+  },
+  {
+    "level": "K1",
+    "context": "Jack has a drum.\nMark has a lamp.\nPaul has a boat.\nKate has a bell.\n",
+    "query": "Paul has a",
+    "target": "boat",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 23
+  },
+  {
+    "level": "K1",
+    "context": "Jack has a bell.\nMark has a drum.\nKate has a lamp.\nPaul has a boat.\n",
+    "query": "Jack has a",
+    "target": "bell",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 24
+  },
+  {
+    "level": "K1",
+    "context": "Jack has a bell.\nMark has a drum.\nKate has a lamp.\nPaul has a boat.\n",
+    "query": "Kate has a",
+    "target": "lamp",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 25
+  },
+  {
+    "level": "K1",
+    "context": "Jack has a bell.\nMark has a drum.\nKate has a lamp.\nPaul has a boat.\n",
+    "query": "Mark has a",
+    "target": "drum",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 26
+  },
+  {
+    "level": "K1",
+    "context": "Jack has a bell.\nMark has a drum.\nKate has a lamp.\nPaul has a boat.\n",
+    "query": "Paul has a",
+    "target": "boat",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 27
+  },
+  {
+    "level": "K1",
+    "context": "Kate has a boat.\nPaul has a lamp.\nMark has a drum.\nJack has a bell.\n",
+    "query": "Jack has a",
+    "target": "bell",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 28
+  },
+  {
+    "level": "K1",
+    "context": "Kate has a boat.\nPaul has a lamp.\nMark has a drum.\nJack has a bell.\n",
+    "query": "Kate has a",
+    "target": "boat",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 29
+  },
+  {
+    "level": "K1",
+    "context": "Kate has a boat.\nPaul has a lamp.\nMark has a drum.\nJack has a bell.\n",
+    "query": "Mark has a",
+    "target": "drum",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 30
+  },
+  {
+    "level": "K1",
+    "context": "Kate has a boat.\nPaul has a lamp.\nMark has a drum.\nJack has a bell.\n",
+    "query": "Paul has a",
+    "target": "lamp",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 31
+  },
+  {
+    "level": "K1",
+    "context": "Jack has a lamp.\nMark has a boat.\nPaul has a drum.\nKate has a bell.\n",
+    "query": "Jack has a",
+    "target": "lamp",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 32
+  },
+  {
+    "level": "K1",
+    "context": "Jack has a lamp.\nMark has a boat.\nPaul has a drum.\nKate has a bell.\n",
+    "query": "Kate has a",
+    "target": "bell",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 33
+  },
+  {
+    "level": "K1",
+    "context": "Jack has a lamp.\nMark has a boat.\nPaul has a drum.\nKate has a bell.\n",
+    "query": "Mark has a",
+    "target": "boat",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 34
+  },
+  {
+    "level": "K1",
+    "context": "Jack has a lamp.\nMark has a boat.\nPaul has a drum.\nKate has a bell.\n",
+    "query": "Paul has a",
+    "target": "drum",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 35
+  },
+  {
+    "level": "K1",
+    "context": "Paul has a lamp.\nMark has a boat.\nKate has a bell.\nJack has a drum.\n",
+    "query": "Jack has a",
+    "target": "drum",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 36
+  },
+  {
+    "level": "K1",
+    "context": "Paul has a lamp.\nMark has a boat.\nKate has a bell.\nJack has a drum.\n",
+    "query": "Kate has a",
+    "target": "bell",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 37
+  },
+  {
+    "level": "K1",
+    "context": "Paul has a lamp.\nMark has a boat.\nKate has a bell.\nJack has a drum.\n",
+    "query": "Mark has a",
+    "target": "boat",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 38
+  },
+  {
+    "level": "K1",
+    "context": "Paul has a lamp.\nMark has a boat.\nKate has a bell.\nJack has a drum.\n",
+    "query": "Paul has a",
+    "target": "lamp",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 39
+  },
+  {
+    "level": "K1",
+    "context": "Jack has a bell.\nMark has a lamp.\nPaul has a boat.\nKate has a drum.\n",
+    "query": "Jack has a",
+    "target": "bell",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 40
+  },
+  {
+    "level": "K1",
+    "context": "Jack has a bell.\nMark has a lamp.\nPaul has a boat.\nKate has a drum.\n",
+    "query": "Kate has a",
+    "target": "drum",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 41
+  },
+  {
+    "level": "K1",
+    "context": "Jack has a bell.\nMark has a lamp.\nPaul has a boat.\nKate has a drum.\n",
+    "query": "Mark has a",
+    "target": "lamp",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 42
+  },
+  {
+    "level": "K1",
+    "context": "Jack has a bell.\nMark has a lamp.\nPaul has a boat.\nKate has a drum.\n",
+    "query": "Paul has a",
+    "target": "boat",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 43
+  },
+  {
+    "level": "K1",
+    "context": "Kate has a boat.\nJack has a bell.\nMark has a lamp.\nPaul has a drum.\n",
+    "query": "Jack has a",
+    "target": "bell",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 44
+  },
+  {
+    "level": "K1",
+    "context": "Kate has a boat.\nJack has a bell.\nMark has a lamp.\nPaul has a drum.\n",
+    "query": "Kate has a",
+    "target": "boat",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 45
+  },
+  {
+    "level": "K1",
+    "context": "Kate has a boat.\nJack has a bell.\nMark has a lamp.\nPaul has a drum.\n",
+    "query": "Mark has a",
+    "target": "lamp",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 46
+  },
+  {
+    "level": "K1",
+    "context": "Kate has a boat.\nJack has a bell.\nMark has a lamp.\nPaul has a drum.\n",
+    "query": "Paul has a",
+    "target": "drum",
+    "candidates": [
+      "lamp",
+      "bell",
+      "drum",
+      "boat"
+    ],
+    "item": 47
+  },
+  {
+    "level": "K2s",
+    "context": "In the office, Tom keeps a tent.\nIn the kitchen, Rose keeps a coin.\nIn the office, Rose keeps a wheel.\nIn the kitchen, Tom keeps a hat.\n",
+    "query": "In the kitchen, Tom keeps a",
+    "target": "hat",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "hat",
+      "tent"
+    ],
+    "same_key2": [
+      "hat",
+      "coin"
+    ],
+    "item": 48
+  },
+  {
+    "level": "K2s",
+    "context": "In the office, Tom keeps a tent.\nIn the kitchen, Rose keeps a coin.\nIn the office, Rose keeps a wheel.\nIn the kitchen, Tom keeps a hat.\n",
+    "query": "In the office, Tom keeps a",
+    "target": "tent",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "hat",
+      "tent"
+    ],
+    "same_key2": [
+      "tent",
+      "wheel"
+    ],
+    "item": 49
+  },
+  {
+    "level": "K2s",
+    "context": "In the office, Tom keeps a tent.\nIn the kitchen, Rose keeps a coin.\nIn the office, Rose keeps a wheel.\nIn the kitchen, Tom keeps a hat.\n",
+    "query": "In the kitchen, Rose keeps a",
+    "target": "coin",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "coin",
+      "wheel"
+    ],
+    "same_key2": [
+      "hat",
+      "coin"
+    ],
+    "item": 50
+  },
+  {
+    "level": "K2s",
+    "context": "In the office, Tom keeps a tent.\nIn the kitchen, Rose keeps a coin.\nIn the office, Rose keeps a wheel.\nIn the kitchen, Tom keeps a hat.\n",
+    "query": "In the office, Rose keeps a",
+    "target": "wheel",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "coin",
+      "wheel"
+    ],
+    "same_key2": [
+      "tent",
+      "wheel"
+    ],
+    "item": 51
+  },
+  {
+    "level": "K2s",
+    "context": "In the kitchen, Rose keeps a hat.\nIn the kitchen, Tom keeps a tent.\nIn the office, Tom keeps a wheel.\nIn the office, Rose keeps a coin.\n",
+    "query": "In the kitchen, Tom keeps a",
+    "target": "tent",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "tent",
+      "wheel"
+    ],
+    "same_key2": [
+      "tent",
+      "hat"
+    ],
+    "item": 52
+  },
+  {
+    "level": "K2s",
+    "context": "In the kitchen, Rose keeps a hat.\nIn the kitchen, Tom keeps a tent.\nIn the office, Tom keeps a wheel.\nIn the office, Rose keeps a coin.\n",
+    "query": "In the office, Tom keeps a",
+    "target": "wheel",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "tent",
+      "wheel"
+    ],
+    "same_key2": [
+      "wheel",
+      "coin"
+    ],
+    "item": 53
+  },
+  {
+    "level": "K2s",
+    "context": "In the kitchen, Rose keeps a hat.\nIn the kitchen, Tom keeps a tent.\nIn the office, Tom keeps a wheel.\nIn the office, Rose keeps a coin.\n",
+    "query": "In the kitchen, Rose keeps a",
+    "target": "hat",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "hat",
+      "coin"
+    ],
+    "same_key2": [
+      "tent",
+      "hat"
+    ],
+    "item": 54
+  },
+  {
+    "level": "K2s",
+    "context": "In the kitchen, Rose keeps a hat.\nIn the kitchen, Tom keeps a tent.\nIn the office, Tom keeps a wheel.\nIn the office, Rose keeps a coin.\n",
+    "query": "In the office, Rose keeps a",
+    "target": "coin",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "hat",
+      "coin"
+    ],
+    "same_key2": [
+      "wheel",
+      "coin"
+    ],
+    "item": 55
+  },
+  {
+    "level": "K2s",
+    "context": "In the office, Tom keeps a coin.\nIn the kitchen, Tom keeps a hat.\nIn the kitchen, Rose keeps a wheel.\nIn the office, Rose keeps a tent.\n",
+    "query": "In the kitchen, Tom keeps a",
+    "target": "hat",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "hat",
+      "coin"
+    ],
+    "same_key2": [
+      "hat",
+      "wheel"
+    ],
+    "item": 56
+  },
+  {
+    "level": "K2s",
+    "context": "In the office, Tom keeps a coin.\nIn the kitchen, Tom keeps a hat.\nIn the kitchen, Rose keeps a wheel.\nIn the office, Rose keeps a tent.\n",
+    "query": "In the office, Tom keeps a",
+    "target": "coin",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "hat",
+      "coin"
+    ],
+    "same_key2": [
+      "coin",
+      "tent"
+    ],
+    "item": 57
+  },
+  {
+    "level": "K2s",
+    "context": "In the office, Tom keeps a coin.\nIn the kitchen, Tom keeps a hat.\nIn the kitchen, Rose keeps a wheel.\nIn the office, Rose keeps a tent.\n",
+    "query": "In the kitchen, Rose keeps a",
+    "target": "wheel",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "wheel",
+      "tent"
+    ],
+    "same_key2": [
+      "hat",
+      "wheel"
+    ],
+    "item": 58
+  },
+  {
+    "level": "K2s",
+    "context": "In the office, Tom keeps a coin.\nIn the kitchen, Tom keeps a hat.\nIn the kitchen, Rose keeps a wheel.\nIn the office, Rose keeps a tent.\n",
+    "query": "In the office, Rose keeps a",
+    "target": "tent",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "wheel",
+      "tent"
+    ],
+    "same_key2": [
+      "coin",
+      "tent"
+    ],
+    "item": 59
+  },
+  {
+    "level": "K2s",
+    "context": "In the kitchen, Tom keeps a tent.\nIn the office, Tom keeps a hat.\nIn the office, Rose keeps a wheel.\nIn the kitchen, Rose keeps a coin.\n",
+    "query": "In the kitchen, Tom keeps a",
+    "target": "tent",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "tent",
+      "hat"
+    ],
+    "same_key2": [
+      "tent",
+      "coin"
+    ],
+    "item": 60
+  },
+  {
+    "level": "K2s",
+    "context": "In the kitchen, Tom keeps a tent.\nIn the office, Tom keeps a hat.\nIn the office, Rose keeps a wheel.\nIn the kitchen, Rose keeps a coin.\n",
+    "query": "In the office, Tom keeps a",
+    "target": "hat",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "tent",
+      "hat"
+    ],
+    "same_key2": [
+      "hat",
+      "wheel"
+    ],
+    "item": 61
+  },
+  {
+    "level": "K2s",
+    "context": "In the kitchen, Tom keeps a tent.\nIn the office, Tom keeps a hat.\nIn the office, Rose keeps a wheel.\nIn the kitchen, Rose keeps a coin.\n",
+    "query": "In the kitchen, Rose keeps a",
+    "target": "coin",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "coin",
+      "wheel"
+    ],
+    "same_key2": [
+      "tent",
+      "coin"
+    ],
+    "item": 62
+  },
+  {
+    "level": "K2s",
+    "context": "In the kitchen, Tom keeps a tent.\nIn the office, Tom keeps a hat.\nIn the office, Rose keeps a wheel.\nIn the kitchen, Rose keeps a coin.\n",
+    "query": "In the office, Rose keeps a",
+    "target": "wheel",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "coin",
+      "wheel"
+    ],
+    "same_key2": [
+      "hat",
+      "wheel"
+    ],
+    "item": 63
+  },
+  {
+    "level": "K2s",
+    "context": "In the office, Rose keeps a tent.\nIn the office, Tom keeps a hat.\nIn the kitchen, Rose keeps a wheel.\nIn the kitchen, Tom keeps a coin.\n",
+    "query": "In the kitchen, Tom keeps a",
+    "target": "coin",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "coin",
+      "hat"
+    ],
+    "same_key2": [
+      "coin",
+      "wheel"
+    ],
+    "item": 64
+  },
+  {
+    "level": "K2s",
+    "context": "In the office, Rose keeps a tent.\nIn the office, Tom keeps a hat.\nIn the kitchen, Rose keeps a wheel.\nIn the kitchen, Tom keeps a coin.\n",
+    "query": "In the office, Tom keeps a",
+    "target": "hat",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "coin",
+      "hat"
+    ],
+    "same_key2": [
+      "hat",
+      "tent"
+    ],
+    "item": 65
+  },
+  {
+    "level": "K2s",
+    "context": "In the office, Rose keeps a tent.\nIn the office, Tom keeps a hat.\nIn the kitchen, Rose keeps a wheel.\nIn the kitchen, Tom keeps a coin.\n",
+    "query": "In the kitchen, Rose keeps a",
+    "target": "wheel",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "wheel",
+      "tent"
+    ],
+    "same_key2": [
+      "coin",
+      "wheel"
+    ],
+    "item": 66
+  },
+  {
+    "level": "K2s",
+    "context": "In the office, Rose keeps a tent.\nIn the office, Tom keeps a hat.\nIn the kitchen, Rose keeps a wheel.\nIn the kitchen, Tom keeps a coin.\n",
+    "query": "In the office, Rose keeps a",
+    "target": "tent",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "wheel",
+      "tent"
+    ],
+    "same_key2": [
+      "hat",
+      "tent"
+    ],
+    "item": 67
+  },
+  {
+    "level": "K2s",
+    "context": "In the office, Rose keeps a hat.\nIn the kitchen, Tom keeps a tent.\nIn the kitchen, Rose keeps a coin.\nIn the office, Tom keeps a wheel.\n",
+    "query": "In the kitchen, Tom keeps a",
+    "target": "tent",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "tent",
+      "wheel"
+    ],
+    "same_key2": [
+      "tent",
+      "coin"
+    ],
+    "item": 68
+  },
+  {
+    "level": "K2s",
+    "context": "In the office, Rose keeps a hat.\nIn the kitchen, Tom keeps a tent.\nIn the kitchen, Rose keeps a coin.\nIn the office, Tom keeps a wheel.\n",
+    "query": "In the office, Tom keeps a",
+    "target": "wheel",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "tent",
+      "wheel"
+    ],
+    "same_key2": [
+      "wheel",
+      "hat"
+    ],
+    "item": 69
+  },
+  {
+    "level": "K2s",
+    "context": "In the office, Rose keeps a hat.\nIn the kitchen, Tom keeps a tent.\nIn the kitchen, Rose keeps a coin.\nIn the office, Tom keeps a wheel.\n",
+    "query": "In the kitchen, Rose keeps a",
+    "target": "coin",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "coin",
+      "hat"
+    ],
+    "same_key2": [
+      "tent",
+      "coin"
+    ],
+    "item": 70
+  },
+  {
+    "level": "K2s",
+    "context": "In the office, Rose keeps a hat.\nIn the kitchen, Tom keeps a tent.\nIn the kitchen, Rose keeps a coin.\nIn the office, Tom keeps a wheel.\n",
+    "query": "In the office, Rose keeps a",
+    "target": "hat",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "coin",
+      "hat"
+    ],
+    "same_key2": [
+      "wheel",
+      "hat"
+    ],
+    "item": 71
+  },
+  {
+    "level": "K2s",
+    "context": "In the office, Tom keeps a wheel.\nIn the kitchen, Tom keeps a hat.\nIn the office, Rose keeps a tent.\nIn the kitchen, Rose keeps a coin.\n",
+    "query": "In the kitchen, Tom keeps a",
+    "target": "hat",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "hat",
+      "wheel"
+    ],
+    "same_key2": [
+      "hat",
+      "coin"
+    ],
+    "item": 72
+  },
+  {
+    "level": "K2s",
+    "context": "In the office, Tom keeps a wheel.\nIn the kitchen, Tom keeps a hat.\nIn the office, Rose keeps a tent.\nIn the kitchen, Rose keeps a coin.\n",
+    "query": "In the office, Tom keeps a",
+    "target": "wheel",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "hat",
+      "wheel"
+    ],
+    "same_key2": [
+      "wheel",
+      "tent"
+    ],
+    "item": 73
+  },
+  {
+    "level": "K2s",
+    "context": "In the office, Tom keeps a wheel.\nIn the kitchen, Tom keeps a hat.\nIn the office, Rose keeps a tent.\nIn the kitchen, Rose keeps a coin.\n",
+    "query": "In the kitchen, Rose keeps a",
+    "target": "coin",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "coin",
+      "tent"
+    ],
+    "same_key2": [
+      "hat",
+      "coin"
+    ],
+    "item": 74
+  },
+  {
+    "level": "K2s",
+    "context": "In the office, Tom keeps a wheel.\nIn the kitchen, Tom keeps a hat.\nIn the office, Rose keeps a tent.\nIn the kitchen, Rose keeps a coin.\n",
+    "query": "In the office, Rose keeps a",
+    "target": "tent",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "coin",
+      "tent"
+    ],
+    "same_key2": [
+      "wheel",
+      "tent"
+    ],
+    "item": 75
+  },
+  {
+    "level": "K2s",
+    "context": "In the kitchen, Tom keeps a coin.\nIn the kitchen, Rose keeps a tent.\nIn the office, Tom keeps a hat.\nIn the office, Rose keeps a wheel.\n",
+    "query": "In the kitchen, Tom keeps a",
+    "target": "coin",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "coin",
+      "hat"
+    ],
+    "same_key2": [
+      "coin",
+      "tent"
+    ],
+    "item": 76
+  },
+  {
+    "level": "K2s",
+    "context": "In the kitchen, Tom keeps a coin.\nIn the kitchen, Rose keeps a tent.\nIn the office, Tom keeps a hat.\nIn the office, Rose keeps a wheel.\n",
+    "query": "In the office, Tom keeps a",
+    "target": "hat",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "coin",
+      "hat"
+    ],
+    "same_key2": [
+      "hat",
+      "wheel"
+    ],
+    "item": 77
+  },
+  {
+    "level": "K2s",
+    "context": "In the kitchen, Tom keeps a coin.\nIn the kitchen, Rose keeps a tent.\nIn the office, Tom keeps a hat.\nIn the office, Rose keeps a wheel.\n",
+    "query": "In the kitchen, Rose keeps a",
+    "target": "tent",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "tent",
+      "wheel"
+    ],
+    "same_key2": [
+      "coin",
+      "tent"
+    ],
+    "item": 78
+  },
+  {
+    "level": "K2s",
+    "context": "In the kitchen, Tom keeps a coin.\nIn the kitchen, Rose keeps a tent.\nIn the office, Tom keeps a hat.\nIn the office, Rose keeps a wheel.\n",
+    "query": "In the office, Rose keeps a",
+    "target": "wheel",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "tent",
+      "wheel"
+    ],
+    "same_key2": [
+      "hat",
+      "wheel"
+    ],
+    "item": 79
+  },
+  {
+    "level": "K2s",
+    "context": "In the office, Tom keeps a coin.\nIn the kitchen, Tom keeps a hat.\nIn the office, Rose keeps a wheel.\nIn the kitchen, Rose keeps a tent.\n",
+    "query": "In the kitchen, Tom keeps a",
+    "target": "hat",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "hat",
+      "coin"
+    ],
+    "same_key2": [
+      "hat",
+      "tent"
+    ],
+    "item": 80
+  },
+  {
+    "level": "K2s",
+    "context": "In the office, Tom keeps a coin.\nIn the kitchen, Tom keeps a hat.\nIn the office, Rose keeps a wheel.\nIn the kitchen, Rose keeps a tent.\n",
+    "query": "In the office, Tom keeps a",
+    "target": "coin",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "hat",
+      "coin"
+    ],
+    "same_key2": [
+      "coin",
+      "wheel"
+    ],
+    "item": 81
+  },
+  {
+    "level": "K2s",
+    "context": "In the office, Tom keeps a coin.\nIn the kitchen, Tom keeps a hat.\nIn the office, Rose keeps a wheel.\nIn the kitchen, Rose keeps a tent.\n",
+    "query": "In the kitchen, Rose keeps a",
+    "target": "tent",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "tent",
+      "wheel"
+    ],
+    "same_key2": [
+      "hat",
+      "tent"
+    ],
+    "item": 82
+  },
+  {
+    "level": "K2s",
+    "context": "In the office, Tom keeps a coin.\nIn the kitchen, Tom keeps a hat.\nIn the office, Rose keeps a wheel.\nIn the kitchen, Rose keeps a tent.\n",
+    "query": "In the office, Rose keeps a",
+    "target": "wheel",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "tent",
+      "wheel"
+    ],
+    "same_key2": [
+      "coin",
+      "wheel"
+    ],
+    "item": 83
+  },
+  {
+    "level": "K2s",
+    "context": "In the kitchen, Rose keeps a tent.\nIn the office, Rose keeps a hat.\nIn the kitchen, Tom keeps a coin.\nIn the office, Tom keeps a wheel.\n",
+    "query": "In the kitchen, Tom keeps a",
+    "target": "coin",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "coin",
+      "wheel"
+    ],
+    "same_key2": [
+      "coin",
+      "tent"
+    ],
+    "item": 84
+  },
+  {
+    "level": "K2s",
+    "context": "In the kitchen, Rose keeps a tent.\nIn the office, Rose keeps a hat.\nIn the kitchen, Tom keeps a coin.\nIn the office, Tom keeps a wheel.\n",
+    "query": "In the office, Tom keeps a",
+    "target": "wheel",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "coin",
+      "wheel"
+    ],
+    "same_key2": [
+      "wheel",
+      "hat"
+    ],
+    "item": 85
+  },
+  {
+    "level": "K2s",
+    "context": "In the kitchen, Rose keeps a tent.\nIn the office, Rose keeps a hat.\nIn the kitchen, Tom keeps a coin.\nIn the office, Tom keeps a wheel.\n",
+    "query": "In the kitchen, Rose keeps a",
+    "target": "tent",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "tent",
+      "hat"
+    ],
+    "same_key2": [
+      "coin",
+      "tent"
+    ],
+    "item": 86
+  },
+  {
+    "level": "K2s",
+    "context": "In the kitchen, Rose keeps a tent.\nIn the office, Rose keeps a hat.\nIn the kitchen, Tom keeps a coin.\nIn the office, Tom keeps a wheel.\n",
+    "query": "In the office, Rose keeps a",
+    "target": "hat",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "tent",
+      "hat"
+    ],
+    "same_key2": [
+      "wheel",
+      "hat"
+    ],
+    "item": 87
+  },
+  {
+    "level": "K2s",
+    "context": "In the office, Rose keeps a coin.\nIn the kitchen, Rose keeps a tent.\nIn the kitchen, Tom keeps a wheel.\nIn the office, Tom keeps a hat.\n",
+    "query": "In the kitchen, Tom keeps a",
+    "target": "wheel",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "wheel",
+      "hat"
+    ],
+    "same_key2": [
+      "wheel",
+      "tent"
+    ],
+    "item": 88
+  },
+  {
+    "level": "K2s",
+    "context": "In the office, Rose keeps a coin.\nIn the kitchen, Rose keeps a tent.\nIn the kitchen, Tom keeps a wheel.\nIn the office, Tom keeps a hat.\n",
+    "query": "In the office, Tom keeps a",
+    "target": "hat",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "wheel",
+      "hat"
+    ],
+    "same_key2": [
+      "hat",
+      "coin"
+    ],
+    "item": 89
+  },
+  {
+    "level": "K2s",
+    "context": "In the office, Rose keeps a coin.\nIn the kitchen, Rose keeps a tent.\nIn the kitchen, Tom keeps a wheel.\nIn the office, Tom keeps a hat.\n",
+    "query": "In the kitchen, Rose keeps a",
+    "target": "tent",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "tent",
+      "coin"
+    ],
+    "same_key2": [
+      "wheel",
+      "tent"
+    ],
+    "item": 90
+  },
+  {
+    "level": "K2s",
+    "context": "In the office, Rose keeps a coin.\nIn the kitchen, Rose keeps a tent.\nIn the kitchen, Tom keeps a wheel.\nIn the office, Tom keeps a hat.\n",
+    "query": "In the office, Rose keeps a",
+    "target": "coin",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "tent",
+      "coin"
+    ],
+    "same_key2": [
+      "hat",
+      "coin"
+    ],
+    "item": 91
+  },
+  {
+    "level": "K2s",
+    "context": "In the kitchen, Tom keeps a tent.\nIn the kitchen, Rose keeps a wheel.\nIn the office, Rose keeps a hat.\nIn the office, Tom keeps a coin.\n",
+    "query": "In the kitchen, Tom keeps a",
+    "target": "tent",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "tent",
+      "coin"
+    ],
+    "same_key2": [
+      "tent",
+      "wheel"
+    ],
+    "item": 92
+  },
+  {
+    "level": "K2s",
+    "context": "In the kitchen, Tom keeps a tent.\nIn the kitchen, Rose keeps a wheel.\nIn the office, Rose keeps a hat.\nIn the office, Tom keeps a coin.\n",
+    "query": "In the office, Tom keeps a",
+    "target": "coin",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "tent",
+      "coin"
+    ],
+    "same_key2": [
+      "coin",
+      "hat"
+    ],
+    "item": 93
+  },
+  {
+    "level": "K2s",
+    "context": "In the kitchen, Tom keeps a tent.\nIn the kitchen, Rose keeps a wheel.\nIn the office, Rose keeps a hat.\nIn the office, Tom keeps a coin.\n",
+    "query": "In the kitchen, Rose keeps a",
+    "target": "wheel",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "wheel",
+      "hat"
+    ],
+    "same_key2": [
+      "tent",
+      "wheel"
+    ],
+    "item": 94
+  },
+  {
+    "level": "K2s",
+    "context": "In the kitchen, Tom keeps a tent.\nIn the kitchen, Rose keeps a wheel.\nIn the office, Rose keeps a hat.\nIn the office, Tom keeps a coin.\n",
+    "query": "In the office, Rose keeps a",
+    "target": "hat",
+    "candidates": [
+      "coin",
+      "tent",
+      "wheel",
+      "hat"
+    ],
+    "same_entity": [
+      "wheel",
+      "hat"
+    ],
+    "same_key2": [
+      "coin",
+      "hat"
+    ],
+    "item": 95
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: red.\nEntity: Cedar; Relation: lantern; Value: white.\nEntity: Cedar; Relation: ribbon; Value: blue.\nEntity: Cedar; Relation: gate; Value: green.\nEntity: Maple; Relation: badge; Value: white.\nEntity: Maple; Relation: lantern; Value: blue.\nEntity: Maple; Relation: ribbon; Value: green.\nEntity: Maple; Relation: gate; Value: red.\nEntity: Birch; Relation: badge; Value: blue.\nEntity: Birch; Relation: lantern; Value: green.\nEntity: Birch; Relation: ribbon; Value: red.\nEntity: Birch; Relation: gate; Value: white.\nEntity: Willow; Relation: badge; Value: green.\nEntity: Willow; Relation: lantern; Value: red.\nEntity: Willow; Relation: ribbon; Value: white.\nEntity: Willow; Relation: gate; Value: blue.\n\n",
+    "seed": 17101,
+    "query": "Entity: Cedar; Relation: badge; Value:",
+    "target": "red",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "red",
+      "white",
+      "blue",
+      "green"
+    ],
+    "same_key2": [
+      "red",
+      "white",
+      "blue",
+      "green"
+    ],
+    "item": 96
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: red.\nEntity: Cedar; Relation: lantern; Value: white.\nEntity: Cedar; Relation: ribbon; Value: blue.\nEntity: Cedar; Relation: gate; Value: green.\nEntity: Maple; Relation: badge; Value: white.\nEntity: Maple; Relation: lantern; Value: blue.\nEntity: Maple; Relation: ribbon; Value: green.\nEntity: Maple; Relation: gate; Value: red.\nEntity: Birch; Relation: badge; Value: blue.\nEntity: Birch; Relation: lantern; Value: green.\nEntity: Birch; Relation: ribbon; Value: red.\nEntity: Birch; Relation: gate; Value: white.\nEntity: Willow; Relation: badge; Value: green.\nEntity: Willow; Relation: lantern; Value: red.\nEntity: Willow; Relation: ribbon; Value: white.\nEntity: Willow; Relation: gate; Value: blue.\n\n",
+    "seed": 17101,
+    "query": "Entity: Cedar; Relation: lantern; Value:",
+    "target": "white",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "red",
+      "white",
+      "blue",
+      "green"
+    ],
+    "same_key2": [
+      "white",
+      "blue",
+      "green",
+      "red"
+    ],
+    "item": 97
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: red.\nEntity: Cedar; Relation: lantern; Value: white.\nEntity: Cedar; Relation: ribbon; Value: blue.\nEntity: Cedar; Relation: gate; Value: green.\nEntity: Maple; Relation: badge; Value: white.\nEntity: Maple; Relation: lantern; Value: blue.\nEntity: Maple; Relation: ribbon; Value: green.\nEntity: Maple; Relation: gate; Value: red.\nEntity: Birch; Relation: badge; Value: blue.\nEntity: Birch; Relation: lantern; Value: green.\nEntity: Birch; Relation: ribbon; Value: red.\nEntity: Birch; Relation: gate; Value: white.\nEntity: Willow; Relation: badge; Value: green.\nEntity: Willow; Relation: lantern; Value: red.\nEntity: Willow; Relation: ribbon; Value: white.\nEntity: Willow; Relation: gate; Value: blue.\n\n",
+    "seed": 17101,
+    "query": "Entity: Cedar; Relation: ribbon; Value:",
+    "target": "blue",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "red",
+      "white",
+      "blue",
+      "green"
+    ],
+    "same_key2": [
+      "blue",
+      "green",
+      "red",
+      "white"
+    ],
+    "item": 98
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: red.\nEntity: Cedar; Relation: lantern; Value: white.\nEntity: Cedar; Relation: ribbon; Value: blue.\nEntity: Cedar; Relation: gate; Value: green.\nEntity: Maple; Relation: badge; Value: white.\nEntity: Maple; Relation: lantern; Value: blue.\nEntity: Maple; Relation: ribbon; Value: green.\nEntity: Maple; Relation: gate; Value: red.\nEntity: Birch; Relation: badge; Value: blue.\nEntity: Birch; Relation: lantern; Value: green.\nEntity: Birch; Relation: ribbon; Value: red.\nEntity: Birch; Relation: gate; Value: white.\nEntity: Willow; Relation: badge; Value: green.\nEntity: Willow; Relation: lantern; Value: red.\nEntity: Willow; Relation: ribbon; Value: white.\nEntity: Willow; Relation: gate; Value: blue.\n\n",
+    "seed": 17101,
+    "query": "Entity: Cedar; Relation: gate; Value:",
+    "target": "green",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "red",
+      "white",
+      "blue",
+      "green"
+    ],
+    "same_key2": [
+      "green",
+      "red",
+      "white",
+      "blue"
+    ],
+    "item": 99
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: red.\nEntity: Cedar; Relation: lantern; Value: white.\nEntity: Cedar; Relation: ribbon; Value: blue.\nEntity: Cedar; Relation: gate; Value: green.\nEntity: Maple; Relation: badge; Value: white.\nEntity: Maple; Relation: lantern; Value: blue.\nEntity: Maple; Relation: ribbon; Value: green.\nEntity: Maple; Relation: gate; Value: red.\nEntity: Birch; Relation: badge; Value: blue.\nEntity: Birch; Relation: lantern; Value: green.\nEntity: Birch; Relation: ribbon; Value: red.\nEntity: Birch; Relation: gate; Value: white.\nEntity: Willow; Relation: badge; Value: green.\nEntity: Willow; Relation: lantern; Value: red.\nEntity: Willow; Relation: ribbon; Value: white.\nEntity: Willow; Relation: gate; Value: blue.\n\n",
+    "seed": 17101,
+    "query": "Entity: Maple; Relation: badge; Value:",
+    "target": "white",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "white",
+      "blue",
+      "green",
+      "red"
+    ],
+    "same_key2": [
+      "red",
+      "white",
+      "blue",
+      "green"
+    ],
+    "item": 100
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: red.\nEntity: Cedar; Relation: lantern; Value: white.\nEntity: Cedar; Relation: ribbon; Value: blue.\nEntity: Cedar; Relation: gate; Value: green.\nEntity: Maple; Relation: badge; Value: white.\nEntity: Maple; Relation: lantern; Value: blue.\nEntity: Maple; Relation: ribbon; Value: green.\nEntity: Maple; Relation: gate; Value: red.\nEntity: Birch; Relation: badge; Value: blue.\nEntity: Birch; Relation: lantern; Value: green.\nEntity: Birch; Relation: ribbon; Value: red.\nEntity: Birch; Relation: gate; Value: white.\nEntity: Willow; Relation: badge; Value: green.\nEntity: Willow; Relation: lantern; Value: red.\nEntity: Willow; Relation: ribbon; Value: white.\nEntity: Willow; Relation: gate; Value: blue.\n\n",
+    "seed": 17101,
+    "query": "Entity: Maple; Relation: lantern; Value:",
+    "target": "blue",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "white",
+      "blue",
+      "green",
+      "red"
+    ],
+    "same_key2": [
+      "white",
+      "blue",
+      "green",
+      "red"
+    ],
+    "item": 101
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: red.\nEntity: Cedar; Relation: lantern; Value: white.\nEntity: Cedar; Relation: ribbon; Value: blue.\nEntity: Cedar; Relation: gate; Value: green.\nEntity: Maple; Relation: badge; Value: white.\nEntity: Maple; Relation: lantern; Value: blue.\nEntity: Maple; Relation: ribbon; Value: green.\nEntity: Maple; Relation: gate; Value: red.\nEntity: Birch; Relation: badge; Value: blue.\nEntity: Birch; Relation: lantern; Value: green.\nEntity: Birch; Relation: ribbon; Value: red.\nEntity: Birch; Relation: gate; Value: white.\nEntity: Willow; Relation: badge; Value: green.\nEntity: Willow; Relation: lantern; Value: red.\nEntity: Willow; Relation: ribbon; Value: white.\nEntity: Willow; Relation: gate; Value: blue.\n\n",
+    "seed": 17101,
+    "query": "Entity: Maple; Relation: ribbon; Value:",
+    "target": "green",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "white",
+      "blue",
+      "green",
+      "red"
+    ],
+    "same_key2": [
+      "blue",
+      "green",
+      "red",
+      "white"
+    ],
+    "item": 102
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: red.\nEntity: Cedar; Relation: lantern; Value: white.\nEntity: Cedar; Relation: ribbon; Value: blue.\nEntity: Cedar; Relation: gate; Value: green.\nEntity: Maple; Relation: badge; Value: white.\nEntity: Maple; Relation: lantern; Value: blue.\nEntity: Maple; Relation: ribbon; Value: green.\nEntity: Maple; Relation: gate; Value: red.\nEntity: Birch; Relation: badge; Value: blue.\nEntity: Birch; Relation: lantern; Value: green.\nEntity: Birch; Relation: ribbon; Value: red.\nEntity: Birch; Relation: gate; Value: white.\nEntity: Willow; Relation: badge; Value: green.\nEntity: Willow; Relation: lantern; Value: red.\nEntity: Willow; Relation: ribbon; Value: white.\nEntity: Willow; Relation: gate; Value: blue.\n\n",
+    "seed": 17101,
+    "query": "Entity: Maple; Relation: gate; Value:",
+    "target": "red",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "white",
+      "blue",
+      "green",
+      "red"
+    ],
+    "same_key2": [
+      "green",
+      "red",
+      "white",
+      "blue"
+    ],
+    "item": 103
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: red.\nEntity: Cedar; Relation: lantern; Value: white.\nEntity: Cedar; Relation: ribbon; Value: blue.\nEntity: Cedar; Relation: gate; Value: green.\nEntity: Maple; Relation: badge; Value: white.\nEntity: Maple; Relation: lantern; Value: blue.\nEntity: Maple; Relation: ribbon; Value: green.\nEntity: Maple; Relation: gate; Value: red.\nEntity: Birch; Relation: badge; Value: blue.\nEntity: Birch; Relation: lantern; Value: green.\nEntity: Birch; Relation: ribbon; Value: red.\nEntity: Birch; Relation: gate; Value: white.\nEntity: Willow; Relation: badge; Value: green.\nEntity: Willow; Relation: lantern; Value: red.\nEntity: Willow; Relation: ribbon; Value: white.\nEntity: Willow; Relation: gate; Value: blue.\n\n",
+    "seed": 17101,
+    "query": "Entity: Birch; Relation: badge; Value:",
+    "target": "blue",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "blue",
+      "green",
+      "red",
+      "white"
+    ],
+    "same_key2": [
+      "red",
+      "white",
+      "blue",
+      "green"
+    ],
+    "item": 104
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: red.\nEntity: Cedar; Relation: lantern; Value: white.\nEntity: Cedar; Relation: ribbon; Value: blue.\nEntity: Cedar; Relation: gate; Value: green.\nEntity: Maple; Relation: badge; Value: white.\nEntity: Maple; Relation: lantern; Value: blue.\nEntity: Maple; Relation: ribbon; Value: green.\nEntity: Maple; Relation: gate; Value: red.\nEntity: Birch; Relation: badge; Value: blue.\nEntity: Birch; Relation: lantern; Value: green.\nEntity: Birch; Relation: ribbon; Value: red.\nEntity: Birch; Relation: gate; Value: white.\nEntity: Willow; Relation: badge; Value: green.\nEntity: Willow; Relation: lantern; Value: red.\nEntity: Willow; Relation: ribbon; Value: white.\nEntity: Willow; Relation: gate; Value: blue.\n\n",
+    "seed": 17101,
+    "query": "Entity: Birch; Relation: lantern; Value:",
+    "target": "green",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "blue",
+      "green",
+      "red",
+      "white"
+    ],
+    "same_key2": [
+      "white",
+      "blue",
+      "green",
+      "red"
+    ],
+    "item": 105
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: red.\nEntity: Cedar; Relation: lantern; Value: white.\nEntity: Cedar; Relation: ribbon; Value: blue.\nEntity: Cedar; Relation: gate; Value: green.\nEntity: Maple; Relation: badge; Value: white.\nEntity: Maple; Relation: lantern; Value: blue.\nEntity: Maple; Relation: ribbon; Value: green.\nEntity: Maple; Relation: gate; Value: red.\nEntity: Birch; Relation: badge; Value: blue.\nEntity: Birch; Relation: lantern; Value: green.\nEntity: Birch; Relation: ribbon; Value: red.\nEntity: Birch; Relation: gate; Value: white.\nEntity: Willow; Relation: badge; Value: green.\nEntity: Willow; Relation: lantern; Value: red.\nEntity: Willow; Relation: ribbon; Value: white.\nEntity: Willow; Relation: gate; Value: blue.\n\n",
+    "seed": 17101,
+    "query": "Entity: Birch; Relation: ribbon; Value:",
+    "target": "red",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "blue",
+      "green",
+      "red",
+      "white"
+    ],
+    "same_key2": [
+      "blue",
+      "green",
+      "red",
+      "white"
+    ],
+    "item": 106
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: red.\nEntity: Cedar; Relation: lantern; Value: white.\nEntity: Cedar; Relation: ribbon; Value: blue.\nEntity: Cedar; Relation: gate; Value: green.\nEntity: Maple; Relation: badge; Value: white.\nEntity: Maple; Relation: lantern; Value: blue.\nEntity: Maple; Relation: ribbon; Value: green.\nEntity: Maple; Relation: gate; Value: red.\nEntity: Birch; Relation: badge; Value: blue.\nEntity: Birch; Relation: lantern; Value: green.\nEntity: Birch; Relation: ribbon; Value: red.\nEntity: Birch; Relation: gate; Value: white.\nEntity: Willow; Relation: badge; Value: green.\nEntity: Willow; Relation: lantern; Value: red.\nEntity: Willow; Relation: ribbon; Value: white.\nEntity: Willow; Relation: gate; Value: blue.\n\n",
+    "seed": 17101,
+    "query": "Entity: Birch; Relation: gate; Value:",
+    "target": "white",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "blue",
+      "green",
+      "red",
+      "white"
+    ],
+    "same_key2": [
+      "green",
+      "red",
+      "white",
+      "blue"
+    ],
+    "item": 107
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: red.\nEntity: Cedar; Relation: lantern; Value: white.\nEntity: Cedar; Relation: ribbon; Value: blue.\nEntity: Cedar; Relation: gate; Value: green.\nEntity: Maple; Relation: badge; Value: white.\nEntity: Maple; Relation: lantern; Value: blue.\nEntity: Maple; Relation: ribbon; Value: green.\nEntity: Maple; Relation: gate; Value: red.\nEntity: Birch; Relation: badge; Value: blue.\nEntity: Birch; Relation: lantern; Value: green.\nEntity: Birch; Relation: ribbon; Value: red.\nEntity: Birch; Relation: gate; Value: white.\nEntity: Willow; Relation: badge; Value: green.\nEntity: Willow; Relation: lantern; Value: red.\nEntity: Willow; Relation: ribbon; Value: white.\nEntity: Willow; Relation: gate; Value: blue.\n\n",
+    "seed": 17101,
+    "query": "Entity: Willow; Relation: badge; Value:",
+    "target": "green",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "green",
+      "red",
+      "white",
+      "blue"
+    ],
+    "same_key2": [
+      "red",
+      "white",
+      "blue",
+      "green"
+    ],
+    "item": 108
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: red.\nEntity: Cedar; Relation: lantern; Value: white.\nEntity: Cedar; Relation: ribbon; Value: blue.\nEntity: Cedar; Relation: gate; Value: green.\nEntity: Maple; Relation: badge; Value: white.\nEntity: Maple; Relation: lantern; Value: blue.\nEntity: Maple; Relation: ribbon; Value: green.\nEntity: Maple; Relation: gate; Value: red.\nEntity: Birch; Relation: badge; Value: blue.\nEntity: Birch; Relation: lantern; Value: green.\nEntity: Birch; Relation: ribbon; Value: red.\nEntity: Birch; Relation: gate; Value: white.\nEntity: Willow; Relation: badge; Value: green.\nEntity: Willow; Relation: lantern; Value: red.\nEntity: Willow; Relation: ribbon; Value: white.\nEntity: Willow; Relation: gate; Value: blue.\n\n",
+    "seed": 17101,
+    "query": "Entity: Willow; Relation: lantern; Value:",
+    "target": "red",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "green",
+      "red",
+      "white",
+      "blue"
+    ],
+    "same_key2": [
+      "white",
+      "blue",
+      "green",
+      "red"
+    ],
+    "item": 109
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: red.\nEntity: Cedar; Relation: lantern; Value: white.\nEntity: Cedar; Relation: ribbon; Value: blue.\nEntity: Cedar; Relation: gate; Value: green.\nEntity: Maple; Relation: badge; Value: white.\nEntity: Maple; Relation: lantern; Value: blue.\nEntity: Maple; Relation: ribbon; Value: green.\nEntity: Maple; Relation: gate; Value: red.\nEntity: Birch; Relation: badge; Value: blue.\nEntity: Birch; Relation: lantern; Value: green.\nEntity: Birch; Relation: ribbon; Value: red.\nEntity: Birch; Relation: gate; Value: white.\nEntity: Willow; Relation: badge; Value: green.\nEntity: Willow; Relation: lantern; Value: red.\nEntity: Willow; Relation: ribbon; Value: white.\nEntity: Willow; Relation: gate; Value: blue.\n\n",
+    "seed": 17101,
+    "query": "Entity: Willow; Relation: ribbon; Value:",
+    "target": "white",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "green",
+      "red",
+      "white",
+      "blue"
+    ],
+    "same_key2": [
+      "blue",
+      "green",
+      "red",
+      "white"
+    ],
+    "item": 110
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: red.\nEntity: Cedar; Relation: lantern; Value: white.\nEntity: Cedar; Relation: ribbon; Value: blue.\nEntity: Cedar; Relation: gate; Value: green.\nEntity: Maple; Relation: badge; Value: white.\nEntity: Maple; Relation: lantern; Value: blue.\nEntity: Maple; Relation: ribbon; Value: green.\nEntity: Maple; Relation: gate; Value: red.\nEntity: Birch; Relation: badge; Value: blue.\nEntity: Birch; Relation: lantern; Value: green.\nEntity: Birch; Relation: ribbon; Value: red.\nEntity: Birch; Relation: gate; Value: white.\nEntity: Willow; Relation: badge; Value: green.\nEntity: Willow; Relation: lantern; Value: red.\nEntity: Willow; Relation: ribbon; Value: white.\nEntity: Willow; Relation: gate; Value: blue.\n\n",
+    "seed": 17101,
+    "query": "Entity: Willow; Relation: gate; Value:",
+    "target": "blue",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "green",
+      "red",
+      "white",
+      "blue"
+    ],
+    "same_key2": [
+      "green",
+      "red",
+      "white",
+      "blue"
+    ],
+    "item": 111
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: red.\nEntity: Cedar; Relation: lantern; Value: green.\nEntity: Cedar; Relation: ribbon; Value: white.\nEntity: Cedar; Relation: gate; Value: blue.\nEntity: Maple; Relation: badge; Value: green.\nEntity: Maple; Relation: lantern; Value: white.\nEntity: Maple; Relation: ribbon; Value: blue.\nEntity: Maple; Relation: gate; Value: red.\nEntity: Birch; Relation: badge; Value: white.\nEntity: Birch; Relation: lantern; Value: blue.\nEntity: Birch; Relation: ribbon; Value: red.\nEntity: Birch; Relation: gate; Value: green.\nEntity: Willow; Relation: badge; Value: blue.\nEntity: Willow; Relation: lantern; Value: red.\nEntity: Willow; Relation: ribbon; Value: green.\nEntity: Willow; Relation: gate; Value: white.\n\n",
+    "seed": 17113,
+    "query": "Entity: Cedar; Relation: badge; Value:",
+    "target": "red",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "red",
+      "green",
+      "white",
+      "blue"
+    ],
+    "same_key2": [
+      "red",
+      "green",
+      "white",
+      "blue"
+    ],
+    "item": 112
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: red.\nEntity: Cedar; Relation: lantern; Value: green.\nEntity: Cedar; Relation: ribbon; Value: white.\nEntity: Cedar; Relation: gate; Value: blue.\nEntity: Maple; Relation: badge; Value: green.\nEntity: Maple; Relation: lantern; Value: white.\nEntity: Maple; Relation: ribbon; Value: blue.\nEntity: Maple; Relation: gate; Value: red.\nEntity: Birch; Relation: badge; Value: white.\nEntity: Birch; Relation: lantern; Value: blue.\nEntity: Birch; Relation: ribbon; Value: red.\nEntity: Birch; Relation: gate; Value: green.\nEntity: Willow; Relation: badge; Value: blue.\nEntity: Willow; Relation: lantern; Value: red.\nEntity: Willow; Relation: ribbon; Value: green.\nEntity: Willow; Relation: gate; Value: white.\n\n",
+    "seed": 17113,
+    "query": "Entity: Cedar; Relation: lantern; Value:",
+    "target": "green",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "red",
+      "green",
+      "white",
+      "blue"
+    ],
+    "same_key2": [
+      "green",
+      "white",
+      "blue",
+      "red"
+    ],
+    "item": 113
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: red.\nEntity: Cedar; Relation: lantern; Value: green.\nEntity: Cedar; Relation: ribbon; Value: white.\nEntity: Cedar; Relation: gate; Value: blue.\nEntity: Maple; Relation: badge; Value: green.\nEntity: Maple; Relation: lantern; Value: white.\nEntity: Maple; Relation: ribbon; Value: blue.\nEntity: Maple; Relation: gate; Value: red.\nEntity: Birch; Relation: badge; Value: white.\nEntity: Birch; Relation: lantern; Value: blue.\nEntity: Birch; Relation: ribbon; Value: red.\nEntity: Birch; Relation: gate; Value: green.\nEntity: Willow; Relation: badge; Value: blue.\nEntity: Willow; Relation: lantern; Value: red.\nEntity: Willow; Relation: ribbon; Value: green.\nEntity: Willow; Relation: gate; Value: white.\n\n",
+    "seed": 17113,
+    "query": "Entity: Cedar; Relation: ribbon; Value:",
+    "target": "white",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "red",
+      "green",
+      "white",
+      "blue"
+    ],
+    "same_key2": [
+      "white",
+      "blue",
+      "red",
+      "green"
+    ],
+    "item": 114
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: red.\nEntity: Cedar; Relation: lantern; Value: green.\nEntity: Cedar; Relation: ribbon; Value: white.\nEntity: Cedar; Relation: gate; Value: blue.\nEntity: Maple; Relation: badge; Value: green.\nEntity: Maple; Relation: lantern; Value: white.\nEntity: Maple; Relation: ribbon; Value: blue.\nEntity: Maple; Relation: gate; Value: red.\nEntity: Birch; Relation: badge; Value: white.\nEntity: Birch; Relation: lantern; Value: blue.\nEntity: Birch; Relation: ribbon; Value: red.\nEntity: Birch; Relation: gate; Value: green.\nEntity: Willow; Relation: badge; Value: blue.\nEntity: Willow; Relation: lantern; Value: red.\nEntity: Willow; Relation: ribbon; Value: green.\nEntity: Willow; Relation: gate; Value: white.\n\n",
+    "seed": 17113,
+    "query": "Entity: Cedar; Relation: gate; Value:",
+    "target": "blue",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "red",
+      "green",
+      "white",
+      "blue"
+    ],
+    "same_key2": [
+      "blue",
+      "red",
+      "green",
+      "white"
+    ],
+    "item": 115
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: red.\nEntity: Cedar; Relation: lantern; Value: green.\nEntity: Cedar; Relation: ribbon; Value: white.\nEntity: Cedar; Relation: gate; Value: blue.\nEntity: Maple; Relation: badge; Value: green.\nEntity: Maple; Relation: lantern; Value: white.\nEntity: Maple; Relation: ribbon; Value: blue.\nEntity: Maple; Relation: gate; Value: red.\nEntity: Birch; Relation: badge; Value: white.\nEntity: Birch; Relation: lantern; Value: blue.\nEntity: Birch; Relation: ribbon; Value: red.\nEntity: Birch; Relation: gate; Value: green.\nEntity: Willow; Relation: badge; Value: blue.\nEntity: Willow; Relation: lantern; Value: red.\nEntity: Willow; Relation: ribbon; Value: green.\nEntity: Willow; Relation: gate; Value: white.\n\n",
+    "seed": 17113,
+    "query": "Entity: Maple; Relation: badge; Value:",
+    "target": "green",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "green",
+      "white",
+      "blue",
+      "red"
+    ],
+    "same_key2": [
+      "red",
+      "green",
+      "white",
+      "blue"
+    ],
+    "item": 116
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: red.\nEntity: Cedar; Relation: lantern; Value: green.\nEntity: Cedar; Relation: ribbon; Value: white.\nEntity: Cedar; Relation: gate; Value: blue.\nEntity: Maple; Relation: badge; Value: green.\nEntity: Maple; Relation: lantern; Value: white.\nEntity: Maple; Relation: ribbon; Value: blue.\nEntity: Maple; Relation: gate; Value: red.\nEntity: Birch; Relation: badge; Value: white.\nEntity: Birch; Relation: lantern; Value: blue.\nEntity: Birch; Relation: ribbon; Value: red.\nEntity: Birch; Relation: gate; Value: green.\nEntity: Willow; Relation: badge; Value: blue.\nEntity: Willow; Relation: lantern; Value: red.\nEntity: Willow; Relation: ribbon; Value: green.\nEntity: Willow; Relation: gate; Value: white.\n\n",
+    "seed": 17113,
+    "query": "Entity: Maple; Relation: lantern; Value:",
+    "target": "white",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "green",
+      "white",
+      "blue",
+      "red"
+    ],
+    "same_key2": [
+      "green",
+      "white",
+      "blue",
+      "red"
+    ],
+    "item": 117
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: red.\nEntity: Cedar; Relation: lantern; Value: green.\nEntity: Cedar; Relation: ribbon; Value: white.\nEntity: Cedar; Relation: gate; Value: blue.\nEntity: Maple; Relation: badge; Value: green.\nEntity: Maple; Relation: lantern; Value: white.\nEntity: Maple; Relation: ribbon; Value: blue.\nEntity: Maple; Relation: gate; Value: red.\nEntity: Birch; Relation: badge; Value: white.\nEntity: Birch; Relation: lantern; Value: blue.\nEntity: Birch; Relation: ribbon; Value: red.\nEntity: Birch; Relation: gate; Value: green.\nEntity: Willow; Relation: badge; Value: blue.\nEntity: Willow; Relation: lantern; Value: red.\nEntity: Willow; Relation: ribbon; Value: green.\nEntity: Willow; Relation: gate; Value: white.\n\n",
+    "seed": 17113,
+    "query": "Entity: Maple; Relation: ribbon; Value:",
+    "target": "blue",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "green",
+      "white",
+      "blue",
+      "red"
+    ],
+    "same_key2": [
+      "white",
+      "blue",
+      "red",
+      "green"
+    ],
+    "item": 118
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: red.\nEntity: Cedar; Relation: lantern; Value: green.\nEntity: Cedar; Relation: ribbon; Value: white.\nEntity: Cedar; Relation: gate; Value: blue.\nEntity: Maple; Relation: badge; Value: green.\nEntity: Maple; Relation: lantern; Value: white.\nEntity: Maple; Relation: ribbon; Value: blue.\nEntity: Maple; Relation: gate; Value: red.\nEntity: Birch; Relation: badge; Value: white.\nEntity: Birch; Relation: lantern; Value: blue.\nEntity: Birch; Relation: ribbon; Value: red.\nEntity: Birch; Relation: gate; Value: green.\nEntity: Willow; Relation: badge; Value: blue.\nEntity: Willow; Relation: lantern; Value: red.\nEntity: Willow; Relation: ribbon; Value: green.\nEntity: Willow; Relation: gate; Value: white.\n\n",
+    "seed": 17113,
+    "query": "Entity: Maple; Relation: gate; Value:",
+    "target": "red",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "green",
+      "white",
+      "blue",
+      "red"
+    ],
+    "same_key2": [
+      "blue",
+      "red",
+      "green",
+      "white"
+    ],
+    "item": 119
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: red.\nEntity: Cedar; Relation: lantern; Value: green.\nEntity: Cedar; Relation: ribbon; Value: white.\nEntity: Cedar; Relation: gate; Value: blue.\nEntity: Maple; Relation: badge; Value: green.\nEntity: Maple; Relation: lantern; Value: white.\nEntity: Maple; Relation: ribbon; Value: blue.\nEntity: Maple; Relation: gate; Value: red.\nEntity: Birch; Relation: badge; Value: white.\nEntity: Birch; Relation: lantern; Value: blue.\nEntity: Birch; Relation: ribbon; Value: red.\nEntity: Birch; Relation: gate; Value: green.\nEntity: Willow; Relation: badge; Value: blue.\nEntity: Willow; Relation: lantern; Value: red.\nEntity: Willow; Relation: ribbon; Value: green.\nEntity: Willow; Relation: gate; Value: white.\n\n",
+    "seed": 17113,
+    "query": "Entity: Birch; Relation: badge; Value:",
+    "target": "white",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "white",
+      "blue",
+      "red",
+      "green"
+    ],
+    "same_key2": [
+      "red",
+      "green",
+      "white",
+      "blue"
+    ],
+    "item": 120
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: red.\nEntity: Cedar; Relation: lantern; Value: green.\nEntity: Cedar; Relation: ribbon; Value: white.\nEntity: Cedar; Relation: gate; Value: blue.\nEntity: Maple; Relation: badge; Value: green.\nEntity: Maple; Relation: lantern; Value: white.\nEntity: Maple; Relation: ribbon; Value: blue.\nEntity: Maple; Relation: gate; Value: red.\nEntity: Birch; Relation: badge; Value: white.\nEntity: Birch; Relation: lantern; Value: blue.\nEntity: Birch; Relation: ribbon; Value: red.\nEntity: Birch; Relation: gate; Value: green.\nEntity: Willow; Relation: badge; Value: blue.\nEntity: Willow; Relation: lantern; Value: red.\nEntity: Willow; Relation: ribbon; Value: green.\nEntity: Willow; Relation: gate; Value: white.\n\n",
+    "seed": 17113,
+    "query": "Entity: Birch; Relation: lantern; Value:",
+    "target": "blue",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "white",
+      "blue",
+      "red",
+      "green"
+    ],
+    "same_key2": [
+      "green",
+      "white",
+      "blue",
+      "red"
+    ],
+    "item": 121
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: red.\nEntity: Cedar; Relation: lantern; Value: green.\nEntity: Cedar; Relation: ribbon; Value: white.\nEntity: Cedar; Relation: gate; Value: blue.\nEntity: Maple; Relation: badge; Value: green.\nEntity: Maple; Relation: lantern; Value: white.\nEntity: Maple; Relation: ribbon; Value: blue.\nEntity: Maple; Relation: gate; Value: red.\nEntity: Birch; Relation: badge; Value: white.\nEntity: Birch; Relation: lantern; Value: blue.\nEntity: Birch; Relation: ribbon; Value: red.\nEntity: Birch; Relation: gate; Value: green.\nEntity: Willow; Relation: badge; Value: blue.\nEntity: Willow; Relation: lantern; Value: red.\nEntity: Willow; Relation: ribbon; Value: green.\nEntity: Willow; Relation: gate; Value: white.\n\n",
+    "seed": 17113,
+    "query": "Entity: Birch; Relation: ribbon; Value:",
+    "target": "red",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "white",
+      "blue",
+      "red",
+      "green"
+    ],
+    "same_key2": [
+      "white",
+      "blue",
+      "red",
+      "green"
+    ],
+    "item": 122
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: red.\nEntity: Cedar; Relation: lantern; Value: green.\nEntity: Cedar; Relation: ribbon; Value: white.\nEntity: Cedar; Relation: gate; Value: blue.\nEntity: Maple; Relation: badge; Value: green.\nEntity: Maple; Relation: lantern; Value: white.\nEntity: Maple; Relation: ribbon; Value: blue.\nEntity: Maple; Relation: gate; Value: red.\nEntity: Birch; Relation: badge; Value: white.\nEntity: Birch; Relation: lantern; Value: blue.\nEntity: Birch; Relation: ribbon; Value: red.\nEntity: Birch; Relation: gate; Value: green.\nEntity: Willow; Relation: badge; Value: blue.\nEntity: Willow; Relation: lantern; Value: red.\nEntity: Willow; Relation: ribbon; Value: green.\nEntity: Willow; Relation: gate; Value: white.\n\n",
+    "seed": 17113,
+    "query": "Entity: Birch; Relation: gate; Value:",
+    "target": "green",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "white",
+      "blue",
+      "red",
+      "green"
+    ],
+    "same_key2": [
+      "blue",
+      "red",
+      "green",
+      "white"
+    ],
+    "item": 123
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: red.\nEntity: Cedar; Relation: lantern; Value: green.\nEntity: Cedar; Relation: ribbon; Value: white.\nEntity: Cedar; Relation: gate; Value: blue.\nEntity: Maple; Relation: badge; Value: green.\nEntity: Maple; Relation: lantern; Value: white.\nEntity: Maple; Relation: ribbon; Value: blue.\nEntity: Maple; Relation: gate; Value: red.\nEntity: Birch; Relation: badge; Value: white.\nEntity: Birch; Relation: lantern; Value: blue.\nEntity: Birch; Relation: ribbon; Value: red.\nEntity: Birch; Relation: gate; Value: green.\nEntity: Willow; Relation: badge; Value: blue.\nEntity: Willow; Relation: lantern; Value: red.\nEntity: Willow; Relation: ribbon; Value: green.\nEntity: Willow; Relation: gate; Value: white.\n\n",
+    "seed": 17113,
+    "query": "Entity: Willow; Relation: badge; Value:",
+    "target": "blue",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "blue",
+      "red",
+      "green",
+      "white"
+    ],
+    "same_key2": [
+      "red",
+      "green",
+      "white",
+      "blue"
+    ],
+    "item": 124
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: red.\nEntity: Cedar; Relation: lantern; Value: green.\nEntity: Cedar; Relation: ribbon; Value: white.\nEntity: Cedar; Relation: gate; Value: blue.\nEntity: Maple; Relation: badge; Value: green.\nEntity: Maple; Relation: lantern; Value: white.\nEntity: Maple; Relation: ribbon; Value: blue.\nEntity: Maple; Relation: gate; Value: red.\nEntity: Birch; Relation: badge; Value: white.\nEntity: Birch; Relation: lantern; Value: blue.\nEntity: Birch; Relation: ribbon; Value: red.\nEntity: Birch; Relation: gate; Value: green.\nEntity: Willow; Relation: badge; Value: blue.\nEntity: Willow; Relation: lantern; Value: red.\nEntity: Willow; Relation: ribbon; Value: green.\nEntity: Willow; Relation: gate; Value: white.\n\n",
+    "seed": 17113,
+    "query": "Entity: Willow; Relation: lantern; Value:",
+    "target": "red",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "blue",
+      "red",
+      "green",
+      "white"
+    ],
+    "same_key2": [
+      "green",
+      "white",
+      "blue",
+      "red"
+    ],
+    "item": 125
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: red.\nEntity: Cedar; Relation: lantern; Value: green.\nEntity: Cedar; Relation: ribbon; Value: white.\nEntity: Cedar; Relation: gate; Value: blue.\nEntity: Maple; Relation: badge; Value: green.\nEntity: Maple; Relation: lantern; Value: white.\nEntity: Maple; Relation: ribbon; Value: blue.\nEntity: Maple; Relation: gate; Value: red.\nEntity: Birch; Relation: badge; Value: white.\nEntity: Birch; Relation: lantern; Value: blue.\nEntity: Birch; Relation: ribbon; Value: red.\nEntity: Birch; Relation: gate; Value: green.\nEntity: Willow; Relation: badge; Value: blue.\nEntity: Willow; Relation: lantern; Value: red.\nEntity: Willow; Relation: ribbon; Value: green.\nEntity: Willow; Relation: gate; Value: white.\n\n",
+    "seed": 17113,
+    "query": "Entity: Willow; Relation: ribbon; Value:",
+    "target": "green",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "blue",
+      "red",
+      "green",
+      "white"
+    ],
+    "same_key2": [
+      "white",
+      "blue",
+      "red",
+      "green"
+    ],
+    "item": 126
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: red.\nEntity: Cedar; Relation: lantern; Value: green.\nEntity: Cedar; Relation: ribbon; Value: white.\nEntity: Cedar; Relation: gate; Value: blue.\nEntity: Maple; Relation: badge; Value: green.\nEntity: Maple; Relation: lantern; Value: white.\nEntity: Maple; Relation: ribbon; Value: blue.\nEntity: Maple; Relation: gate; Value: red.\nEntity: Birch; Relation: badge; Value: white.\nEntity: Birch; Relation: lantern; Value: blue.\nEntity: Birch; Relation: ribbon; Value: red.\nEntity: Birch; Relation: gate; Value: green.\nEntity: Willow; Relation: badge; Value: blue.\nEntity: Willow; Relation: lantern; Value: red.\nEntity: Willow; Relation: ribbon; Value: green.\nEntity: Willow; Relation: gate; Value: white.\n\n",
+    "seed": 17113,
+    "query": "Entity: Willow; Relation: gate; Value:",
+    "target": "white",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "blue",
+      "red",
+      "green",
+      "white"
+    ],
+    "same_key2": [
+      "blue",
+      "red",
+      "green",
+      "white"
+    ],
+    "item": 127
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: green.\nEntity: Cedar; Relation: lantern; Value: red.\nEntity: Cedar; Relation: ribbon; Value: blue.\nEntity: Cedar; Relation: gate; Value: white.\nEntity: Maple; Relation: badge; Value: red.\nEntity: Maple; Relation: lantern; Value: blue.\nEntity: Maple; Relation: ribbon; Value: white.\nEntity: Maple; Relation: gate; Value: green.\nEntity: Birch; Relation: badge; Value: blue.\nEntity: Birch; Relation: lantern; Value: white.\nEntity: Birch; Relation: ribbon; Value: green.\nEntity: Birch; Relation: gate; Value: red.\nEntity: Willow; Relation: badge; Value: white.\nEntity: Willow; Relation: lantern; Value: green.\nEntity: Willow; Relation: ribbon; Value: red.\nEntity: Willow; Relation: gate; Value: blue.\n\n",
+    "seed": 17117,
+    "query": "Entity: Cedar; Relation: badge; Value:",
+    "target": "green",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "green",
+      "red",
+      "blue",
+      "white"
+    ],
+    "same_key2": [
+      "green",
+      "red",
+      "blue",
+      "white"
+    ],
+    "item": 128
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: green.\nEntity: Cedar; Relation: lantern; Value: red.\nEntity: Cedar; Relation: ribbon; Value: blue.\nEntity: Cedar; Relation: gate; Value: white.\nEntity: Maple; Relation: badge; Value: red.\nEntity: Maple; Relation: lantern; Value: blue.\nEntity: Maple; Relation: ribbon; Value: white.\nEntity: Maple; Relation: gate; Value: green.\nEntity: Birch; Relation: badge; Value: blue.\nEntity: Birch; Relation: lantern; Value: white.\nEntity: Birch; Relation: ribbon; Value: green.\nEntity: Birch; Relation: gate; Value: red.\nEntity: Willow; Relation: badge; Value: white.\nEntity: Willow; Relation: lantern; Value: green.\nEntity: Willow; Relation: ribbon; Value: red.\nEntity: Willow; Relation: gate; Value: blue.\n\n",
+    "seed": 17117,
+    "query": "Entity: Cedar; Relation: lantern; Value:",
+    "target": "red",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "green",
+      "red",
+      "blue",
+      "white"
+    ],
+    "same_key2": [
+      "red",
+      "blue",
+      "white",
+      "green"
+    ],
+    "item": 129
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: green.\nEntity: Cedar; Relation: lantern; Value: red.\nEntity: Cedar; Relation: ribbon; Value: blue.\nEntity: Cedar; Relation: gate; Value: white.\nEntity: Maple; Relation: badge; Value: red.\nEntity: Maple; Relation: lantern; Value: blue.\nEntity: Maple; Relation: ribbon; Value: white.\nEntity: Maple; Relation: gate; Value: green.\nEntity: Birch; Relation: badge; Value: blue.\nEntity: Birch; Relation: lantern; Value: white.\nEntity: Birch; Relation: ribbon; Value: green.\nEntity: Birch; Relation: gate; Value: red.\nEntity: Willow; Relation: badge; Value: white.\nEntity: Willow; Relation: lantern; Value: green.\nEntity: Willow; Relation: ribbon; Value: red.\nEntity: Willow; Relation: gate; Value: blue.\n\n",
+    "seed": 17117,
+    "query": "Entity: Cedar; Relation: ribbon; Value:",
+    "target": "blue",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "green",
+      "red",
+      "blue",
+      "white"
+    ],
+    "same_key2": [
+      "blue",
+      "white",
+      "green",
+      "red"
+    ],
+    "item": 130
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: green.\nEntity: Cedar; Relation: lantern; Value: red.\nEntity: Cedar; Relation: ribbon; Value: blue.\nEntity: Cedar; Relation: gate; Value: white.\nEntity: Maple; Relation: badge; Value: red.\nEntity: Maple; Relation: lantern; Value: blue.\nEntity: Maple; Relation: ribbon; Value: white.\nEntity: Maple; Relation: gate; Value: green.\nEntity: Birch; Relation: badge; Value: blue.\nEntity: Birch; Relation: lantern; Value: white.\nEntity: Birch; Relation: ribbon; Value: green.\nEntity: Birch; Relation: gate; Value: red.\nEntity: Willow; Relation: badge; Value: white.\nEntity: Willow; Relation: lantern; Value: green.\nEntity: Willow; Relation: ribbon; Value: red.\nEntity: Willow; Relation: gate; Value: blue.\n\n",
+    "seed": 17117,
+    "query": "Entity: Cedar; Relation: gate; Value:",
+    "target": "white",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "green",
+      "red",
+      "blue",
+      "white"
+    ],
+    "same_key2": [
+      "white",
+      "green",
+      "red",
+      "blue"
+    ],
+    "item": 131
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: green.\nEntity: Cedar; Relation: lantern; Value: red.\nEntity: Cedar; Relation: ribbon; Value: blue.\nEntity: Cedar; Relation: gate; Value: white.\nEntity: Maple; Relation: badge; Value: red.\nEntity: Maple; Relation: lantern; Value: blue.\nEntity: Maple; Relation: ribbon; Value: white.\nEntity: Maple; Relation: gate; Value: green.\nEntity: Birch; Relation: badge; Value: blue.\nEntity: Birch; Relation: lantern; Value: white.\nEntity: Birch; Relation: ribbon; Value: green.\nEntity: Birch; Relation: gate; Value: red.\nEntity: Willow; Relation: badge; Value: white.\nEntity: Willow; Relation: lantern; Value: green.\nEntity: Willow; Relation: ribbon; Value: red.\nEntity: Willow; Relation: gate; Value: blue.\n\n",
+    "seed": 17117,
+    "query": "Entity: Maple; Relation: badge; Value:",
+    "target": "red",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "red",
+      "blue",
+      "white",
+      "green"
+    ],
+    "same_key2": [
+      "green",
+      "red",
+      "blue",
+      "white"
+    ],
+    "item": 132
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: green.\nEntity: Cedar; Relation: lantern; Value: red.\nEntity: Cedar; Relation: ribbon; Value: blue.\nEntity: Cedar; Relation: gate; Value: white.\nEntity: Maple; Relation: badge; Value: red.\nEntity: Maple; Relation: lantern; Value: blue.\nEntity: Maple; Relation: ribbon; Value: white.\nEntity: Maple; Relation: gate; Value: green.\nEntity: Birch; Relation: badge; Value: blue.\nEntity: Birch; Relation: lantern; Value: white.\nEntity: Birch; Relation: ribbon; Value: green.\nEntity: Birch; Relation: gate; Value: red.\nEntity: Willow; Relation: badge; Value: white.\nEntity: Willow; Relation: lantern; Value: green.\nEntity: Willow; Relation: ribbon; Value: red.\nEntity: Willow; Relation: gate; Value: blue.\n\n",
+    "seed": 17117,
+    "query": "Entity: Maple; Relation: lantern; Value:",
+    "target": "blue",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "red",
+      "blue",
+      "white",
+      "green"
+    ],
+    "same_key2": [
+      "red",
+      "blue",
+      "white",
+      "green"
+    ],
+    "item": 133
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: green.\nEntity: Cedar; Relation: lantern; Value: red.\nEntity: Cedar; Relation: ribbon; Value: blue.\nEntity: Cedar; Relation: gate; Value: white.\nEntity: Maple; Relation: badge; Value: red.\nEntity: Maple; Relation: lantern; Value: blue.\nEntity: Maple; Relation: ribbon; Value: white.\nEntity: Maple; Relation: gate; Value: green.\nEntity: Birch; Relation: badge; Value: blue.\nEntity: Birch; Relation: lantern; Value: white.\nEntity: Birch; Relation: ribbon; Value: green.\nEntity: Birch; Relation: gate; Value: red.\nEntity: Willow; Relation: badge; Value: white.\nEntity: Willow; Relation: lantern; Value: green.\nEntity: Willow; Relation: ribbon; Value: red.\nEntity: Willow; Relation: gate; Value: blue.\n\n",
+    "seed": 17117,
+    "query": "Entity: Maple; Relation: ribbon; Value:",
+    "target": "white",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "red",
+      "blue",
+      "white",
+      "green"
+    ],
+    "same_key2": [
+      "blue",
+      "white",
+      "green",
+      "red"
+    ],
+    "item": 134
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: green.\nEntity: Cedar; Relation: lantern; Value: red.\nEntity: Cedar; Relation: ribbon; Value: blue.\nEntity: Cedar; Relation: gate; Value: white.\nEntity: Maple; Relation: badge; Value: red.\nEntity: Maple; Relation: lantern; Value: blue.\nEntity: Maple; Relation: ribbon; Value: white.\nEntity: Maple; Relation: gate; Value: green.\nEntity: Birch; Relation: badge; Value: blue.\nEntity: Birch; Relation: lantern; Value: white.\nEntity: Birch; Relation: ribbon; Value: green.\nEntity: Birch; Relation: gate; Value: red.\nEntity: Willow; Relation: badge; Value: white.\nEntity: Willow; Relation: lantern; Value: green.\nEntity: Willow; Relation: ribbon; Value: red.\nEntity: Willow; Relation: gate; Value: blue.\n\n",
+    "seed": 17117,
+    "query": "Entity: Maple; Relation: gate; Value:",
+    "target": "green",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "red",
+      "blue",
+      "white",
+      "green"
+    ],
+    "same_key2": [
+      "white",
+      "green",
+      "red",
+      "blue"
+    ],
+    "item": 135
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: green.\nEntity: Cedar; Relation: lantern; Value: red.\nEntity: Cedar; Relation: ribbon; Value: blue.\nEntity: Cedar; Relation: gate; Value: white.\nEntity: Maple; Relation: badge; Value: red.\nEntity: Maple; Relation: lantern; Value: blue.\nEntity: Maple; Relation: ribbon; Value: white.\nEntity: Maple; Relation: gate; Value: green.\nEntity: Birch; Relation: badge; Value: blue.\nEntity: Birch; Relation: lantern; Value: white.\nEntity: Birch; Relation: ribbon; Value: green.\nEntity: Birch; Relation: gate; Value: red.\nEntity: Willow; Relation: badge; Value: white.\nEntity: Willow; Relation: lantern; Value: green.\nEntity: Willow; Relation: ribbon; Value: red.\nEntity: Willow; Relation: gate; Value: blue.\n\n",
+    "seed": 17117,
+    "query": "Entity: Birch; Relation: badge; Value:",
+    "target": "blue",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "blue",
+      "white",
+      "green",
+      "red"
+    ],
+    "same_key2": [
+      "green",
+      "red",
+      "blue",
+      "white"
+    ],
+    "item": 136
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: green.\nEntity: Cedar; Relation: lantern; Value: red.\nEntity: Cedar; Relation: ribbon; Value: blue.\nEntity: Cedar; Relation: gate; Value: white.\nEntity: Maple; Relation: badge; Value: red.\nEntity: Maple; Relation: lantern; Value: blue.\nEntity: Maple; Relation: ribbon; Value: white.\nEntity: Maple; Relation: gate; Value: green.\nEntity: Birch; Relation: badge; Value: blue.\nEntity: Birch; Relation: lantern; Value: white.\nEntity: Birch; Relation: ribbon; Value: green.\nEntity: Birch; Relation: gate; Value: red.\nEntity: Willow; Relation: badge; Value: white.\nEntity: Willow; Relation: lantern; Value: green.\nEntity: Willow; Relation: ribbon; Value: red.\nEntity: Willow; Relation: gate; Value: blue.\n\n",
+    "seed": 17117,
+    "query": "Entity: Birch; Relation: lantern; Value:",
+    "target": "white",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "blue",
+      "white",
+      "green",
+      "red"
+    ],
+    "same_key2": [
+      "red",
+      "blue",
+      "white",
+      "green"
+    ],
+    "item": 137
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: green.\nEntity: Cedar; Relation: lantern; Value: red.\nEntity: Cedar; Relation: ribbon; Value: blue.\nEntity: Cedar; Relation: gate; Value: white.\nEntity: Maple; Relation: badge; Value: red.\nEntity: Maple; Relation: lantern; Value: blue.\nEntity: Maple; Relation: ribbon; Value: white.\nEntity: Maple; Relation: gate; Value: green.\nEntity: Birch; Relation: badge; Value: blue.\nEntity: Birch; Relation: lantern; Value: white.\nEntity: Birch; Relation: ribbon; Value: green.\nEntity: Birch; Relation: gate; Value: red.\nEntity: Willow; Relation: badge; Value: white.\nEntity: Willow; Relation: lantern; Value: green.\nEntity: Willow; Relation: ribbon; Value: red.\nEntity: Willow; Relation: gate; Value: blue.\n\n",
+    "seed": 17117,
+    "query": "Entity: Birch; Relation: ribbon; Value:",
+    "target": "green",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "blue",
+      "white",
+      "green",
+      "red"
+    ],
+    "same_key2": [
+      "blue",
+      "white",
+      "green",
+      "red"
+    ],
+    "item": 138
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: green.\nEntity: Cedar; Relation: lantern; Value: red.\nEntity: Cedar; Relation: ribbon; Value: blue.\nEntity: Cedar; Relation: gate; Value: white.\nEntity: Maple; Relation: badge; Value: red.\nEntity: Maple; Relation: lantern; Value: blue.\nEntity: Maple; Relation: ribbon; Value: white.\nEntity: Maple; Relation: gate; Value: green.\nEntity: Birch; Relation: badge; Value: blue.\nEntity: Birch; Relation: lantern; Value: white.\nEntity: Birch; Relation: ribbon; Value: green.\nEntity: Birch; Relation: gate; Value: red.\nEntity: Willow; Relation: badge; Value: white.\nEntity: Willow; Relation: lantern; Value: green.\nEntity: Willow; Relation: ribbon; Value: red.\nEntity: Willow; Relation: gate; Value: blue.\n\n",
+    "seed": 17117,
+    "query": "Entity: Birch; Relation: gate; Value:",
+    "target": "red",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "blue",
+      "white",
+      "green",
+      "red"
+    ],
+    "same_key2": [
+      "white",
+      "green",
+      "red",
+      "blue"
+    ],
+    "item": 139
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: green.\nEntity: Cedar; Relation: lantern; Value: red.\nEntity: Cedar; Relation: ribbon; Value: blue.\nEntity: Cedar; Relation: gate; Value: white.\nEntity: Maple; Relation: badge; Value: red.\nEntity: Maple; Relation: lantern; Value: blue.\nEntity: Maple; Relation: ribbon; Value: white.\nEntity: Maple; Relation: gate; Value: green.\nEntity: Birch; Relation: badge; Value: blue.\nEntity: Birch; Relation: lantern; Value: white.\nEntity: Birch; Relation: ribbon; Value: green.\nEntity: Birch; Relation: gate; Value: red.\nEntity: Willow; Relation: badge; Value: white.\nEntity: Willow; Relation: lantern; Value: green.\nEntity: Willow; Relation: ribbon; Value: red.\nEntity: Willow; Relation: gate; Value: blue.\n\n",
+    "seed": 17117,
+    "query": "Entity: Willow; Relation: badge; Value:",
+    "target": "white",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "white",
+      "green",
+      "red",
+      "blue"
+    ],
+    "same_key2": [
+      "green",
+      "red",
+      "blue",
+      "white"
+    ],
+    "item": 140
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: green.\nEntity: Cedar; Relation: lantern; Value: red.\nEntity: Cedar; Relation: ribbon; Value: blue.\nEntity: Cedar; Relation: gate; Value: white.\nEntity: Maple; Relation: badge; Value: red.\nEntity: Maple; Relation: lantern; Value: blue.\nEntity: Maple; Relation: ribbon; Value: white.\nEntity: Maple; Relation: gate; Value: green.\nEntity: Birch; Relation: badge; Value: blue.\nEntity: Birch; Relation: lantern; Value: white.\nEntity: Birch; Relation: ribbon; Value: green.\nEntity: Birch; Relation: gate; Value: red.\nEntity: Willow; Relation: badge; Value: white.\nEntity: Willow; Relation: lantern; Value: green.\nEntity: Willow; Relation: ribbon; Value: red.\nEntity: Willow; Relation: gate; Value: blue.\n\n",
+    "seed": 17117,
+    "query": "Entity: Willow; Relation: lantern; Value:",
+    "target": "green",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "white",
+      "green",
+      "red",
+      "blue"
+    ],
+    "same_key2": [
+      "red",
+      "blue",
+      "white",
+      "green"
+    ],
+    "item": 141
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: green.\nEntity: Cedar; Relation: lantern; Value: red.\nEntity: Cedar; Relation: ribbon; Value: blue.\nEntity: Cedar; Relation: gate; Value: white.\nEntity: Maple; Relation: badge; Value: red.\nEntity: Maple; Relation: lantern; Value: blue.\nEntity: Maple; Relation: ribbon; Value: white.\nEntity: Maple; Relation: gate; Value: green.\nEntity: Birch; Relation: badge; Value: blue.\nEntity: Birch; Relation: lantern; Value: white.\nEntity: Birch; Relation: ribbon; Value: green.\nEntity: Birch; Relation: gate; Value: red.\nEntity: Willow; Relation: badge; Value: white.\nEntity: Willow; Relation: lantern; Value: green.\nEntity: Willow; Relation: ribbon; Value: red.\nEntity: Willow; Relation: gate; Value: blue.\n\n",
+    "seed": 17117,
+    "query": "Entity: Willow; Relation: ribbon; Value:",
+    "target": "red",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "white",
+      "green",
+      "red",
+      "blue"
+    ],
+    "same_key2": [
+      "blue",
+      "white",
+      "green",
+      "red"
+    ],
+    "item": 142
+  },
+  {
+    "level": "K2t",
+    "context": "Reference table. Each line is an independent entity-relation-value record.\nEntity: Cedar; Relation: badge; Value: green.\nEntity: Cedar; Relation: lantern; Value: red.\nEntity: Cedar; Relation: ribbon; Value: blue.\nEntity: Cedar; Relation: gate; Value: white.\nEntity: Maple; Relation: badge; Value: red.\nEntity: Maple; Relation: lantern; Value: blue.\nEntity: Maple; Relation: ribbon; Value: white.\nEntity: Maple; Relation: gate; Value: green.\nEntity: Birch; Relation: badge; Value: blue.\nEntity: Birch; Relation: lantern; Value: white.\nEntity: Birch; Relation: ribbon; Value: green.\nEntity: Birch; Relation: gate; Value: red.\nEntity: Willow; Relation: badge; Value: white.\nEntity: Willow; Relation: lantern; Value: green.\nEntity: Willow; Relation: ribbon; Value: red.\nEntity: Willow; Relation: gate; Value: blue.\n\n",
+    "seed": 17117,
+    "query": "Entity: Willow; Relation: gate; Value:",
+    "target": "blue",
+    "candidates": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ],
+    "same_entity": [
+      "white",
+      "green",
+      "red",
+      "blue"
+    ],
+    "same_key2": [
+      "white",
+      "green",
+      "red",
+      "blue"
+    ],
+    "item": 143
+  }
+]

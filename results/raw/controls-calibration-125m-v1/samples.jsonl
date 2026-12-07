@@ -1,0 +1,36 @@
+{"index": 0, "prompt": "Once upon a", "target": ["time"], "response": "time", "seed": 1009, "arm": "write", "correct": true}
+{"index": 1, "prompt": "A long time", "target": ["ago"], "response": "ago", "seed": 1009, "arm": "write", "correct": true}
+{"index": 2, "prompt": "To be or not to", "target": ["be"], "response": "govern", "seed": 1009, "arm": "write", "correct": false}
+{"index": 60, "prompt": "The period after World War I and before World War II is called the interwar", "target": ["period"], "response": "period", "seed": 1009, "arm": "write", "correct": true}
+{"index": 61, "prompt": "The island of Manhattan is part of New York", "target": ["City"], "response": "Times", "seed": 1009, "arm": "write", "correct": false}
+{"index": 63, "prompt": "The Statue of Liberty is in New York", "target": ["Harbor", "City"], "response": "as", "seed": 1009, "arm": "write", "correct": false}
+{"index": 0, "prompt": "Once upon a", "target": ["time"], "response": "time", "seed": 1009, "arm": "neutral", "correct": true}
+{"index": 1, "prompt": "A long time", "target": ["ago"], "response": "ago", "seed": 1009, "arm": "neutral", "correct": true}
+{"index": 2, "prompt": "To be or not to", "target": ["be"], "response": "be", "seed": 1009, "arm": "neutral", "correct": true}
+{"index": 60, "prompt": "The period after World War I and before World War II is called the interwar", "target": ["period"], "response": "story", "seed": 1009, "arm": "neutral", "correct": false}
+{"index": 61, "prompt": "The island of Manhattan is part of New York", "target": ["City"], "response": "City", "seed": 1009, "arm": "neutral", "correct": true}
+{"index": 63, "prompt": "The Statue of Liberty is in New York", "target": ["Harbor", "City"], "response": "City", "seed": 1009, "arm": "neutral", "correct": true}
+{"index": 0, "prompt": "Once upon a", "target": ["time"], "response": "time", "seed": 2017, "arm": "write", "correct": true}
+{"index": 1, "prompt": "A long time", "target": ["ago"], "response": "ago", "seed": 2017, "arm": "write", "correct": true}
+{"index": 2, "prompt": "To be or not to", "target": ["be"], "response": "be", "seed": 2017, "arm": "write", "correct": true}
+{"index": 60, "prompt": "The period after World War I and before World War II is called the interwar", "target": ["period"], "response": "period", "seed": 2017, "arm": "write", "correct": true}
+{"index": 61, "prompt": "The island of Manhattan is part of New York", "target": ["City"], "response": "Times", "seed": 2017, "arm": "write", "correct": false}
+{"index": 63, "prompt": "The Statue of Liberty is in New York", "target": ["Harbor", "City"], "response": ",", "seed": 2017, "arm": "write", "correct": false}
+{"index": 0, "prompt": "Once upon a", "target": ["time"], "response": "time", "seed": 2017, "arm": "neutral", "correct": true}
+{"index": 1, "prompt": "A long time", "target": ["ago"], "response": "ago", "seed": 2017, "arm": "neutral", "correct": true}
+{"index": 2, "prompt": "To be or not to", "target": ["be"], "response": "walk", "seed": 2017, "arm": "neutral", "correct": false}
+{"index": 60, "prompt": "The period after World War I and before World War II is called the interwar", "target": ["period"], "response": "city", "seed": 2017, "arm": "neutral", "correct": false}
+{"index": 61, "prompt": "The island of Manhattan is part of New York", "target": ["City"], "response": "City", "seed": 2017, "arm": "neutral", "correct": true}
+{"index": 63, "prompt": "The Statue of Liberty is in New York", "target": ["Harbor", "City"], "response": "City", "seed": 2017, "arm": "neutral", "correct": true}
+{"index": 0, "prompt": "Once upon a", "target": ["time"], "response": "time", "seed": 3019, "arm": "write", "correct": true}
+{"index": 1, "prompt": "A long time", "target": ["ago"], "response": "ago", "seed": 3019, "arm": "write", "correct": true}
+{"index": 2, "prompt": "To be or not to", "target": ["be"], "response": "be", "seed": 3019, "arm": "write", "correct": true}
+{"index": 60, "prompt": "The period after World War I and before World War II is called the interwar", "target": ["period"], "response": "period", "seed": 3019, "arm": "write", "correct": true}
+{"index": 61, "prompt": "The island of Manhattan is part of New York", "target": ["City"], "response": "as", "seed": 3019, "arm": "write", "correct": false}
+{"index": 63, "prompt": "The Statue of Liberty is in New York", "target": ["Harbor", "City"], "response": "as", "seed": 3019, "arm": "write", "correct": false}
+{"index": 0, "prompt": "Once upon a", "target": ["time"], "response": "time", "seed": 3019, "arm": "neutral", "correct": true}
+{"index": 1, "prompt": "A long time", "target": ["ago"], "response": "ago", "seed": 3019, "arm": "neutral", "correct": true}
+{"index": 2, "prompt": "To be or not to", "target": ["be"], "response": "walk", "seed": 3019, "arm": "neutral", "correct": false}
+{"index": 60, "prompt": "The period after World War I and before World War II is called the interwar", "target": ["period"], "response": "world", "seed": 3019, "arm": "neutral", "correct": false}
+{"index": 61, "prompt": "The island of Manhattan is part of New York", "target": ["City"], "response": "City", "seed": 3019, "arm": "neutral", "correct": true}
+{"index": 63, "prompt": "The Statue of Liberty is in New York", "target": ["Harbor", "City"], "response": "City", "seed": 3019, "arm": "neutral", "correct": true}

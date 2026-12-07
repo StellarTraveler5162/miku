@@ -1,0 +1,133 @@
+{
+  "model": "125m",
+  "checkpoint_sha256": "af11a06728522b1cad3130549e7e2408423e6b92a2c3b0be63a5e7732e5472ba",
+  "adapter_sha256": "1a4e4e0ae6977557cd674425835ffd19ae2897c9d4a9a6c5763eb874f274f430",
+  "tokens": 25,
+  "whole_minibatch_tokens": 16,
+  "default_equals_native_bitwise": true,
+  "default_vs_native_max_abs": 0.0,
+  "padded_write_info": {
+    "tokens": 32,
+    "padded_tokens": 7,
+    "learning_tokens": 25.0,
+    "commit_layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "max_delta_norm": null,
+    "multiplier": 1.0,
+    "raw_delta_l2_by_layer": [
+      5.651780432857894,
+      1.7071361078042346,
+      1.7879099240553422,
+      1.633665514698838,
+      2.1102324509197214,
+      1.8684473069185943,
+      2.454146149909064,
+      1.5750122713612347,
+      2.003267960510939,
+      4.377033868655836,
+      3.253537562780521,
+      6.109162984236679
+    ],
+    "clipped_layers": [],
+    "gradients": {
+      "pre_gate_gradient_l2_by_block": [
+        3098.845458984375,
+        2816.060302734375
+      ],
+      "pre_gate_gradient_l2_mean": 2957.452880859375,
+      "pre_gate_gradient_l2_max": 3098.845458984375
+    }
+  },
+  "ledger_record": {
+    "index": 0,
+    "label": {
+      "text": "check"
+    },
+    "tokens": 32,
+    "padded_tokens": 7,
+    "learning_tokens": 25.0,
+    "commit_layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "max_delta_norm": 1.0,
+    "multiplier": 1.0,
+    "raw_delta_l2_by_layer": [
+      5.651780432857894,
+      1.7071361078042346,
+      1.7879099240553422,
+      1.633665514698838,
+      2.1102324509197214,
+      1.8684473069185943,
+      2.454146149909064,
+      1.5750122713612347,
+      2.003267960510939,
+      4.377033868655836,
+      3.253537562780521,
+      6.109162984236679
+    ],
+    "clipped_layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "gradients": {
+      "pre_gate_gradient_l2_by_block": [
+        3098.845458984375,
+        2816.060302734375
+      ],
+      "pre_gate_gradient_l2_mean": 2957.452880859375,
+      "pre_gate_gradient_l2_max": 3098.845458984375
+    },
+    "state_before_sha256": "78a5c206ca48fc39ad3d3c5a598fc5592061f9d3581242bd3a3cf64fcec6ccb8",
+    "state_after_sha256": "1f725934316fafded2e60a0e58b960a77a10183f1c0ab48864c8d14e381c3a43",
+    "applied_delta_l2_by_layer": [
+      0.9999999717326384,
+      1.0000000281304797,
+      0.9999999833581562,
+      0.9999999715178202,
+      1.0000000171178216,
+      1.0000000092849466,
+      0.9999999681028036,
+      1.00000003610794,
+      0.9999999902477338,
+      0.9999999788478666,
+      1.0000000091602164,
+      0.9999999690440127
+    ]
+  },
+  "subtract_revoke_max_abs_vs_initial": 0.0,
+  "slow_weights_unchanged": true,
+  "fast_state_written_to_disk": false
+}

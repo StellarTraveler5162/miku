@@ -1,0 +1,56 @@
+{
+  "split": "dev",
+  "model": "RetentionLabs/TTT-Linear-760M-Base-Pile-8k",
+  "qualification_gate": 0.75,
+  "summaries": [
+    {
+      "context_enabled": false,
+      "family": "query_template",
+      "hits": 13,
+      "n": 48,
+      "accuracy": 0.2708333333333333,
+      "seed_accuracy": {
+        "17101": 0.25,
+        "17113": 0.3125,
+        "17117": 0.25
+      }
+    },
+    {
+      "context_enabled": true,
+      "family": "paraphrase_template",
+      "hits": 11,
+      "n": 48,
+      "accuracy": 0.22916666666666666,
+      "seed_accuracy": {
+        "17101": 0.1875,
+        "17113": 0.25,
+        "17117": 0.25
+      }
+    },
+    {
+      "context_enabled": true,
+      "family": "query_template",
+      "hits": 11,
+      "n": 48,
+      "accuracy": 0.22916666666666666,
+      "seed_accuracy": {
+        "17101": 0.1875,
+        "17113": 0.25,
+        "17117": 0.25
+      }
+    },
+    {
+      "context_enabled": true,
+      "family": "reverse_template",
+      "hits": 12,
+      "n": 48,
+      "accuracy": 0.25,
+      "seed_accuracy": {
+        "17101": 0.25,
+        "17113": 0.25,
+        "17117": 0.25
+      }
+    }
+  ],
+  "qualified": false
+}

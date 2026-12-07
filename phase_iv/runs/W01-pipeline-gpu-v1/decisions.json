@@ -1,0 +1,72 @@
+{
+  "tag": "gpu-v1",
+  "envcheck": {
+    "passed": true,
+    "max_abs_logprob_gap": 2.765655517578125e-05,
+    "winner_disagreements": 0,
+    "records": 16,
+    "tolerance": 0.001
+  },
+  "format": {
+    "pythia_1.4b": {
+      "F1": {
+        "hits": 33,
+        "bare_hits": 12,
+        "generation_hits": 33
+      },
+      "F2": {
+        "hits": 37,
+        "bare_hits": 12,
+        "generation_hits": 37
+      }
+    },
+    "qualified": {
+      "F1": false,
+      "F2": true
+    },
+    "chosen": "F2"
+  },
+  "v4_125m": {
+    "native": {
+      "hits": 13,
+      "bare_hits": 12,
+      "generation_hits": 13
+    },
+    "frozen": {
+      "hits": 12,
+      "bare_hits": 12,
+      "generation_hits": 0
+    },
+    "qualified": false,
+    "frozen_contradicts_d01c": false
+  },
+  "v4_760m": {
+    "native": {
+      "hits": 21,
+      "bare_hits": 12,
+      "generation_hits": 21
+    },
+    "frozen": {
+      "hits": 12,
+      "bare_hits": 12,
+      "generation_hits": 0
+    },
+    "qualified": false,
+    "frozen_contradicts_d01c": false
+  },
+  "v4_1.3b": {
+    "native": {
+      "hits": 25,
+      "bare_hits": 12,
+      "generation_hits": 25
+    },
+    "frozen": {
+      "hits": 14,
+      "bare_hits": 14,
+      "generation_hits": 0
+    },
+    "qualified": false,
+    "frozen_contradicts_d01c": false
+  },
+  "w01": "no TTT checkpoint qualified on v4; W01 not run per w01/design.md"
+}

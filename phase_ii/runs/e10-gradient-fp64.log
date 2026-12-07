@@ -1,0 +1,6 @@
+You are using the default legacy behaviour of the <class 'transformers.models.llama.tokenization_llama_fast.LlamaTokenizerFast'>. This is expected, and simply means that the `legacy` (previous) behavior will be used so nothing changes for you. If you want to use the new behaviour, set `legacy=False`. This should only be set if you understand what it means, and thoroughly read the reason why this was added as explained in https://github.com/huggingface/transformers/pull/24565
+e10-125m-v2 {'a-b': 0.9996130880925982, 'a-neutral': 0.7999141223488442, 'b-neutral': 0.80003432236596}
+e10-760m-v1 {'a-b': 0.9996046348368496, 'a-neutral': 0.766416543293717, 'b-neutral': 0.766426308634721}
+You are using the default legacy behaviour of the <class 'transformers.models.llama.tokenization_llama_fast.LlamaTokenizerFast'>. This is expected, and simply means that the `legacy` (previous) behavior will be used so nothing changes for you. If you want to use the new behaviour, set `legacy=False`. This should only be set if you understand what it means, and thoroughly read the reason why this was added as explained in https://github.com/huggingface/transformers/pull/24565
+e10-125m-v2 {'a-b': 0.9996130880925982, 'a-neutral': 0.7999141223488442, 'b-neutral': 0.80003432236596}
+e10-760m-v1 {'a-b': 0.9996046348368496, 'a-neutral': 0.766416543293717, 'b-neutral': 0.766426308634721}

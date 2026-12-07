@@ -1,0 +1,18 @@
+{
+  "transformer": {
+    "hits": 5,
+    "n": 6,
+    "bare_hits": 0,
+    "generation_hits": 4,
+    "by_variant": {
+      "example_before": 2,
+      "example_after": 1,
+      "example_absent": 2
+    },
+    "qualified": false,
+    "winner_counts": {
+      "medal": 5,
+      "table": 1
+    }
+  }
+}

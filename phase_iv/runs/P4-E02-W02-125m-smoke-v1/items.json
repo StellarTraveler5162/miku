@@ -1,0 +1,68 @@
+[
+  {
+    "variant": "example_before",
+    "entity": "Luke",
+    "value": "medal",
+    "unit": "Luke|medal",
+    "context": "Ian has a pan.\nLuke has a medal.\n",
+    "target": "medal",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Luke have?\nAnswer: Luke has a",
+    "other_entity": "Jane",
+    "other_query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Jane have?\nAnswer: Jane has a",
+    "b_fact": "Walter has a table.",
+    "b_entity": "Walter",
+    "b_value": "table",
+    "b_query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Walter have?\nAnswer: Walter has a",
+    "item": 0
+  },
+  {
+    "variant": "example_after",
+    "entity": "Luke",
+    "value": "medal",
+    "unit": "Luke|medal",
+    "context": "Luke has a medal.\nIan has a pan.\n",
+    "target": "medal",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Luke have?\nAnswer: Luke has a",
+    "other_entity": "Jane",
+    "other_query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Jane have?\nAnswer: Jane has a",
+    "b_fact": "Walter has a table.",
+    "b_entity": "Walter",
+    "b_value": "table",
+    "b_query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Walter have?\nAnswer: Walter has a",
+    "item": 16
+  },
+  {
+    "variant": "example_absent",
+    "entity": "Luke",
+    "value": "medal",
+    "unit": "Luke|medal",
+    "context": "Luke has a medal.\n",
+    "target": "medal",
+    "candidates": [
+      "medal",
+      "table",
+      "radio",
+      "box"
+    ],
+    "query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Luke have?\nAnswer: Luke has a",
+    "other_entity": "Jane",
+    "other_query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Jane have?\nAnswer: Jane has a",
+    "b_fact": "Walter has a table.",
+    "b_entity": "Walter",
+    "b_value": "table",
+    "b_query": "Question: What does Ian have?\nAnswer: Ian has a pan.\nQuestion: What does Walter have?\nAnswer: Walter has a",
+    "item": 32
+  }
+]

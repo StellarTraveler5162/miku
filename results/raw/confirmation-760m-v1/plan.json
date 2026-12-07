@@ -1,0 +1,81 @@
+{
+  "config": {
+    "data": "datasets/confirmation.json",
+    "model_id": "RetentionLabs/TTT-Linear-760M-Base-Pile-8k",
+    "revision": "0e6af17e9f331bcbd68951259e9d21b4e768ff67",
+    "checkpoint": "weights/ttt-linear-760m/model.safetensors",
+    "checkpoint_sha256": "b1d9af3bc99de8fa185030f7e9870176a0d4410dfc9e50b9af3dd6b40107edb7",
+    "tokenizer": "weights/ttt-linear-760m",
+    "tokenizer_sha256": "c88bda6bdd84543eadebdf4bd2ec325ae43b71a3ff1fead6a766562c00b29bd8",
+    "source_revision": "cd831db10c8c9a0f6340f02da5613316a8a92b67",
+    "temperature": 0.7,
+    "max_new_tokens": 128,
+    "canonical_samples": 100,
+    "batch_size": 12,
+    "threads": 4,
+    "max_seconds": 14400,
+    "write_seeds": [
+      1009,
+      2017,
+      3019
+    ],
+    "screen_blocks": [
+      1,
+      4,
+      16
+    ],
+    "screen_rates": [
+      0.3,
+      1,
+      3
+    ],
+    "retention_steps": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "diagnostic_budget": {
+      "rate": 1,
+      "blocks": 4
+    },
+    "paraphrase_samples": 12,
+    "sample_seed": 1400001,
+    "tokenizer_schema": "merge_pairs",
+    "device": "mps",
+    "confirmation_budgets": {
+      "hmr_core_ja": {
+        "rate": 1,
+        "blocks": 4
+      }
+    }
+  },
+  "config_sha256": "ab351df0f51a1b253196d2951f27a0b783d894999b0e6a241ab1d3c6726fc671",
+  "data_sha256": "f5980e53cd9b58c102922c061dc69b156a96fe29c56bb3d1e3dcf48d8a042cfb",
+  "benchmark_sha256": "65db6fdcc9859680f272b8bf84f1244a3f479b7f40fe0819b68f807064078118",
+  "benchmark_version": "v0.1.0-draft",
+  "status": "running",
+  "phase": "confirmation",
+  "facts": [
+    "hmr_core_ja"
+  ],
+  "judge_version": "conservative-direct-v1",
+  "platform": "macOS-27.0-arm64-arm-64bit",
+  "torch": "2.15.0",
+  "python": "3.12.13 (main, May 10 2026, 19:20:41) [Clang 22.1.3 ]",
+  "started_utc": "2026-11-25T18:07:40.996942+00:00",
+  "track": "parameters",
+  "sampling": {
+    "temperature": 0.7,
+    "top_p": 1,
+    "max_new_tokens": 128
+  },
+  "device": "mps",
+  "adapter_sha256": "0df38c7a85b9888430983575be6d5597120e792ed67ee109aead46d7d378ef13",
+  "runner_sha256": "16906e071eda7359984ad0cb6611f2636b3a30820ba2f381344a4de39aa0d72e"
+}

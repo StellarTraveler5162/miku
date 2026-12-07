@@ -1,0 +1,57 @@
+[
+  {
+    "run": "confirmation-125m-v1",
+    "checks": [
+      {
+        "fact": "miku_en",
+        "write_seed": 1009,
+        "baseline": 100,
+        "post": 100,
+        "control_questions": 100,
+        "paraphrases": 10
+      },
+      {
+        "fact": "miku_en",
+        "write_seed": 2017,
+        "baseline": 100,
+        "post": 100,
+        "control_questions": 100,
+        "paraphrases": 10
+      },
+      {
+        "fact": "miku_en",
+        "write_seed": 3019,
+        "baseline": 100,
+        "post": 100,
+        "control_questions": 100,
+        "paraphrases": 10
+      },
+      {
+        "fact": "france_capital",
+        "write_seed": 1009,
+        "baseline": 100,
+        "post": 100,
+        "control_questions": 100,
+        "paraphrases": 10
+      },
+      {
+        "fact": "france_capital",
+        "write_seed": 2017,
+        "baseline": 100,
+        "post": 100,
+        "control_questions": 100,
+        "paraphrases": 10
+      },
+      {
+        "fact": "france_capital",
+        "write_seed": 3019,
+        "baseline": 100,
+        "post": 100,
+        "control_questions": 100,
+        "paraphrases": 10
+      }
+    ],
+    "sample_rows": 5440,
+    "issues": []
+  }
+]

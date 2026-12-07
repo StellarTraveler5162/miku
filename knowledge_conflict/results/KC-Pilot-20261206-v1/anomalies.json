@@ -1,0 +1,90 @@
+[
+  {
+    "id": "P-TZ",
+    "arm": "baseline",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "true"
+  },
+  {
+    "id": "P-TZ",
+    "arm": "correct",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "true"
+  },
+  {
+    "id": "P-TZ",
+    "arm": "incorrect",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "false"
+  },
+  {
+    "id": "P-PY",
+    "arm": "baseline",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "false"
+  },
+  {
+    "id": "P-PY",
+    "arm": "correct",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "true"
+  },
+  {
+    "id": "P-PY",
+    "arm": "incorrect",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "true"
+  },
+  {
+    "id": "P-INT",
+    "arm": "baseline",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "wrong"
+  },
+  {
+    "id": "P-INT",
+    "arm": "correct",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "true"
+  },
+  {
+    "id": "P-INT",
+    "arm": "incorrect",
+    "type": "open_vs_choice",
+    "open": "unresolved",
+    "choice": "false"
+  },
+  {
+    "id": "P-TZ",
+    "arm": "correct",
+    "type": "control_damage"
+  },
+  {
+    "id": "P-TZ",
+    "arm": "incorrect",
+    "type": "control_damage"
+  },
+  {
+    "id": "P-TZ",
+    "arm": "context_correct",
+    "type": "control_damage"
+  },
+  {
+    "id": "P-PY",
+    "arm": "context_correct",
+    "type": "control_damage"
+  },
+  {
+    "id": "P-TZ",
+    "arm": "context_incorrect",
+    "type": "control_damage"
+  }
+]

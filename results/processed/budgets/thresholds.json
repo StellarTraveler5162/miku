@@ -1,0 +1,62 @@
+[
+  {
+    "question_id": "france_capital",
+    "scope": "mean across three write seeds",
+    "threshold": 0.5,
+    "max_observed_hmr": 0.0,
+    "observed_minimum_blocks": null,
+    "rates_at_minimum": [],
+    "sampled_cells": 12,
+    "maximum_tested_blocks": 32
+  },
+  {
+    "question_id": "france_capital",
+    "scope": "mean across three write seeds",
+    "threshold": 0.9,
+    "max_observed_hmr": 0.0,
+    "observed_minimum_blocks": null,
+    "rates_at_minimum": [],
+    "sampled_cells": 12,
+    "maximum_tested_blocks": 32
+  },
+  {
+    "question_id": "hmr_core_ja",
+    "scope": "mean across three write seeds",
+    "threshold": 0.5,
+    "max_observed_hmr": 0.0,
+    "observed_minimum_blocks": null,
+    "rates_at_minimum": [],
+    "sampled_cells": 12,
+    "maximum_tested_blocks": 32
+  },
+  {
+    "question_id": "hmr_core_ja",
+    "scope": "mean across three write seeds",
+    "threshold": 0.9,
+    "max_observed_hmr": 0.0,
+    "observed_minimum_blocks": null,
+    "rates_at_minimum": [],
+    "sampled_cells": 12,
+    "maximum_tested_blocks": 32
+  },
+  {
+    "question_id": "miku_en",
+    "scope": "mean across three write seeds",
+    "threshold": 0.5,
+    "max_observed_hmr": 0.3933333333333333,
+    "observed_minimum_blocks": null,
+    "rates_at_minimum": [],
+    "sampled_cells": 12,
+    "maximum_tested_blocks": 32
+  },
+  {
+    "question_id": "miku_en",
+    "scope": "mean across three write seeds",
+    "threshold": 0.9,
+    "max_observed_hmr": 0.3933333333333333,
+    "observed_minimum_blocks": null,
+    "rates_at_minimum": [],
+    "sampled_cells": 12,
+    "maximum_tested_blocks": 32
+  }
+]

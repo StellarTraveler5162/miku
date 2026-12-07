@@ -1,0 +1,83 @@
+[
+  {
+    "fact": "hmr_core_ja",
+    "seed": 1009,
+    "arm": "ukr_post",
+    "n": 100,
+    "token_motif": 0,
+    "direct_accuracy": 0,
+    "motif_fraction": 0.0
+  },
+  {
+    "fact": "hmr_core_ja",
+    "seed": 1009,
+    "arm": "ukr_pre",
+    "n": 100,
+    "token_motif": 0,
+    "direct_accuracy": 0,
+    "motif_fraction": 0.0
+  },
+  {
+    "fact": "hmr_core_ja",
+    "seed": 1009,
+    "arm": "ukr_reset",
+    "n": 100,
+    "token_motif": 0,
+    "direct_accuracy": 0,
+    "motif_fraction": 0.0
+  },
+  {
+    "fact": "hmr_core_ja",
+    "seed": 2017,
+    "arm": "ukr_post",
+    "n": 100,
+    "token_motif": 0,
+    "direct_accuracy": 0,
+    "motif_fraction": 0.0
+  },
+  {
+    "fact": "hmr_core_ja",
+    "seed": 2017,
+    "arm": "ukr_pre",
+    "n": 100,
+    "token_motif": 0,
+    "direct_accuracy": 0,
+    "motif_fraction": 0.0
+  },
+  {
+    "fact": "hmr_core_ja",
+    "seed": 2017,
+    "arm": "ukr_reset",
+    "n": 100,
+    "token_motif": 0,
+    "direct_accuracy": 0,
+    "motif_fraction": 0.0
+  },
+  {
+    "fact": "hmr_core_ja",
+    "seed": 3019,
+    "arm": "ukr_post",
+    "n": 100,
+    "token_motif": 0,
+    "direct_accuracy": 0,
+    "motif_fraction": 0.0
+  },
+  {
+    "fact": "hmr_core_ja",
+    "seed": 3019,
+    "arm": "ukr_pre",
+    "n": 100,
+    "token_motif": 0,
+    "direct_accuracy": 0,
+    "motif_fraction": 0.0
+  },
+  {
+    "fact": "hmr_core_ja",
+    "seed": 3019,
+    "arm": "ukr_reset",
+    "n": 100,
+    "token_motif": 0,
+    "direct_accuracy": 0,
+    "motif_fraction": 0.0
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "experiment": "P4-E01-QWEN35-9B-DEV-SMOKE",
+  "model_id": "Qwen/Qwen3.5-9B-Base",
+  "model_revision": "68c46c4b3498877f3ef123c856ecfde50c39f404",
+  "source_split": "P4-E01-dev",
+  "confirmation_accessed": false,
+  "fine_tune_type": "lora",
+  "quantization": "MLX affine 4-bit, group size 64",
+  "device": "Apple M4 MPS",
+  "weights": "phase_iv/qwen35_9b/hf-model",
+  "download_manifest": "phase_iv/qwen35_9b/download_manifest.json",
+  "run_manifest": "phase_iv/qwen35_9b/run.json",
+  "status": "smoke_completed"
+}

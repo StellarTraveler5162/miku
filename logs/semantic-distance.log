@@ -1,0 +1,24 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Volumes/StellarData/Project MIKU/project_miku/scripts/semantic_distance.py", line 49, in <module>
+    main()
+  File "/Volumes/StellarData/Project MIKU/project_miku/scripts/semantic_distance.py", line 23, in main
+    tokenizer = AutoTokenizer.from_pretrained(directory, local_files_only=True, use_fast=False)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Volumes/StellarData/Project MIKU/project_miku/.venv/lib/python3.12/site-packages/transformers/models/auto/tokenization_auto.py", line 880, in from_pretrained
+    return tokenizer_class.from_pretrained(pretrained_model_name_or_path, *inputs, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Volumes/StellarData/Project MIKU/project_miku/.venv/lib/python3.12/site-packages/transformers/tokenization_utils_base.py", line 2110, in from_pretrained
+    return cls._from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Volumes/StellarData/Project MIKU/project_miku/.venv/lib/python3.12/site-packages/transformers/tokenization_utils_base.py", line 2336, in _from_pretrained
+    tokenizer = cls(*init_inputs, **init_kwargs)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Volumes/StellarData/Project MIKU/project_miku/.venv/lib/python3.12/site-packages/transformers/tokenization_utils_fast.py", line 127, in __init__
+    raise ValueError(
+ValueError: Couldn't instantiate the backend tokenizer from one of: 
+(1) a `tokenizers` library serialization file, 
+(2) a slow tokenizer instance to convert or 
+(3) an equivalent slow tokenizer class to instantiate and convert. 
+You need to have sentencepiece installed to convert a slow tokenizer to a fast one.

@@ -1,0 +1,29 @@
+{
+  "v4F2": {
+    "ctx_hit": 48,
+    "bare_hit": 12,
+    "qualified": true
+  },
+  "v5": {
+    "hits": 48,
+    "bare_hits": 12,
+    "generation_hits": 48,
+    "by_variant": {
+      "example_before": 16,
+      "example_after": 16,
+      "example_absent": 16
+    },
+    "qualified": true
+  },
+  "v6": {
+    "ctx_b_hit": 48,
+    "ctx_b_other": 0,
+    "bare_b_hit": 12,
+    "bare_b_other": 12,
+    "ctx_a_hit": 48,
+    "ctx_a_other": 0,
+    "bare_a_hit": 12,
+    "bare_a_other": 12,
+    "qualified_corrected": true
+  }
+}

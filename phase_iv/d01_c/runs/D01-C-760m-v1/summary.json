@@ -1,0 +1,351 @@
+{
+  "frozen": {
+    "levels": {
+      "L1n": {
+        "hits": 8,
+        "n": 24,
+        "p_vs_chance": 0.2337958306831247,
+        "passes": false,
+        "mean_norm_hits": 8,
+        "first_token_hits": 8,
+        "generation_hits": 0,
+        "generation_any_candidate": 0,
+        "winner_counts": {
+          "apple": 12,
+          "horse": 4,
+          "stone": 6,
+          "bread": 2
+        },
+        "target_distance_range": [
+          7,
+          7
+        ],
+        "prompt_tokens_range": [
+          13,
+          13
+        ]
+      },
+      "L1f": {
+        "hits": 8,
+        "n": 24,
+        "p_vs_chance": 0.2337958306831247,
+        "passes": false,
+        "mean_norm_hits": 8,
+        "first_token_hits": 8,
+        "generation_hits": 0,
+        "generation_any_candidate": 0,
+        "winner_counts": {
+          "apple": 4,
+          "horse": 12,
+          "stone": 6,
+          "bread": 2
+        },
+        "target_distance_range": [
+          184,
+          184
+        ],
+        "prompt_tokens_range": [
+          190,
+          190
+        ]
+      },
+      "L2": {
+        "hits": 4,
+        "n": 24,
+        "p_vs_chance": 0.8849816294804604,
+        "passes": false,
+        "mean_norm_hits": 4,
+        "first_token_hits": 4,
+        "generation_hits": 0,
+        "generation_any_candidate": 0,
+        "winner_counts": {
+          "chair": 5,
+          "horse": 12,
+          "clock": 5,
+          "stone": 1,
+          "bread": 1
+        },
+        "target_distance_range": [
+          8,
+          9
+        ],
+        "prompt_tokens_range": [
+          13,
+          14
+        ]
+      },
+      "L3": {
+        "hits": 6,
+        "n": 24,
+        "p_vs_chance": 0.5778447981760486,
+        "passes": false,
+        "mean_norm_hits": 6,
+        "first_token_hits": 6,
+        "generation_hits": 0,
+        "generation_any_candidate": 0,
+        "winner_counts": {
+          "sheep": 24
+        },
+        "target_distance_range": [
+          12,
+          31
+        ],
+        "prompt_tokens_range": [
+          36,
+          36
+        ]
+      },
+      "L4": {
+        "hits": 6,
+        "n": 24,
+        "p_vs_chance": 0.5778447981760486,
+        "passes": false,
+        "mean_norm_hits": 6,
+        "first_token_hits": 6,
+        "generation_hits": 0,
+        "generation_any_candidate": 0,
+        "winner_counts": {
+          "silver kettle": 24
+        },
+        "target_distance_range": [
+          12,
+          40
+        ],
+        "prompt_tokens_range": [
+          48,
+          48
+        ]
+      },
+      "L5": {
+        "hits": 8,
+        "n": 24,
+        "p_vs_chance": 0.2337958306831247,
+        "passes": false,
+        "mean_norm_hits": 8,
+        "first_token_hits": 8,
+        "generation_hits": 0,
+        "generation_any_candidate": 0,
+        "winner_counts": {
+          "sheep": 16,
+          "mirror": 8
+        },
+        "target_distance_range": [
+          23,
+          42
+        ],
+        "prompt_tokens_range": [
+          47,
+          47
+        ]
+      },
+      "L6": {
+        "hits": 6,
+        "n": 24,
+        "p_vs_chance": 0.5778447981760486,
+        "passes": false,
+        "mean_norm_hits": 6,
+        "first_token_hits": 6,
+        "generation_hits": 0,
+        "generation_any_candidate": 0,
+        "winner_counts": {
+          "sheep": 24
+        },
+        "target_distance_range": [
+          18,
+          48
+        ],
+        "prompt_tokens_range": [
+          53,
+          53
+        ],
+        "winner_same_entity": 12,
+        "winner_same_place": 12
+      }
+    },
+    "first_failed_level": "L1n",
+    "bos_first_all": true
+  },
+  "native": {
+    "levels": {
+      "L1n": {
+        "hits": 24,
+        "n": 24,
+        "p_vs_chance": 3.552713678800501e-15,
+        "passes": true,
+        "mean_norm_hits": 24,
+        "first_token_hits": 24,
+        "generation_hits": 24,
+        "generation_any_candidate": 24,
+        "winner_counts": {
+          "apple": 3,
+          "chair": 3,
+          "river": 3,
+          "clock": 3,
+          "bread": 3,
+          "stone": 3,
+          "horse": 3,
+          "piano": 3
+        },
+        "target_distance_range": [
+          7,
+          7
+        ],
+        "prompt_tokens_range": [
+          13,
+          13
+        ]
+      },
+      "L1f": {
+        "hits": 24,
+        "n": 24,
+        "p_vs_chance": 3.552713678800501e-15,
+        "passes": true,
+        "mean_norm_hits": 24,
+        "first_token_hits": 24,
+        "generation_hits": 24,
+        "generation_any_candidate": 24,
+        "winner_counts": {
+          "apple": 3,
+          "chair": 3,
+          "river": 3,
+          "clock": 3,
+          "bread": 3,
+          "stone": 3,
+          "horse": 3,
+          "piano": 3
+        },
+        "target_distance_range": [
+          184,
+          184
+        ],
+        "prompt_tokens_range": [
+          190,
+          190
+        ]
+      },
+      "L2": {
+        "hits": 24,
+        "n": 24,
+        "p_vs_chance": 3.552713678800501e-15,
+        "passes": true,
+        "mean_norm_hits": 24,
+        "first_token_hits": 24,
+        "generation_hits": 24,
+        "generation_any_candidate": 24,
+        "winner_counts": {
+          "apple": 3,
+          "chair": 3,
+          "river": 3,
+          "clock": 3,
+          "bread": 3,
+          "stone": 3,
+          "horse": 3,
+          "piano": 3
+        },
+        "target_distance_range": [
+          8,
+          9
+        ],
+        "prompt_tokens_range": [
+          13,
+          14
+        ]
+      },
+      "L3": {
+        "hits": 6,
+        "n": 24,
+        "p_vs_chance": 0.5778447981760486,
+        "passes": false,
+        "mean_norm_hits": 6,
+        "first_token_hits": 6,
+        "generation_hits": 6,
+        "generation_any_candidate": 24,
+        "winner_counts": {
+          "sheep": 16,
+          "mirror": 7,
+          "basket": 1
+        },
+        "target_distance_range": [
+          12,
+          31
+        ],
+        "prompt_tokens_range": [
+          36,
+          36
+        ]
+      },
+      "L4": {
+        "hits": 6,
+        "n": 24,
+        "p_vs_chance": 0.5778447981760486,
+        "passes": false,
+        "mean_norm_hits": 6,
+        "first_token_hits": 6,
+        "generation_hits": 6,
+        "generation_any_candidate": 22,
+        "winner_counts": {
+          "paper umbrella": 19,
+          "silver kettle": 5
+        },
+        "target_distance_range": [
+          12,
+          40
+        ],
+        "prompt_tokens_range": [
+          48,
+          48
+        ]
+      },
+      "L5": {
+        "hits": 8,
+        "n": 24,
+        "p_vs_chance": 0.2337958306831247,
+        "passes": false,
+        "mean_norm_hits": 8,
+        "first_token_hits": 8,
+        "generation_hits": 7,
+        "generation_any_candidate": 24,
+        "winner_counts": {
+          "mirror": 9,
+          "basket": 6,
+          "sheep": 4,
+          "window": 5
+        },
+        "target_distance_range": [
+          23,
+          42
+        ],
+        "prompt_tokens_range": [
+          47,
+          47
+        ]
+      },
+      "L6": {
+        "hits": 7,
+        "n": 24,
+        "p_vs_chance": 0.39258766183370497,
+        "passes": false,
+        "mean_norm_hits": 7,
+        "first_token_hits": 7,
+        "generation_hits": 6,
+        "generation_any_candidate": 22,
+        "winner_counts": {
+          "sheep": 19,
+          "window": 5
+        },
+        "target_distance_range": [
+          18,
+          48
+        ],
+        "prompt_tokens_range": [
+          53,
+          53
+        ],
+        "winner_same_entity": 12,
+        "winner_same_place": 13
+      }
+    },
+    "first_failed_level": "L3",
+    "bos_first_all": true
+  }
+}

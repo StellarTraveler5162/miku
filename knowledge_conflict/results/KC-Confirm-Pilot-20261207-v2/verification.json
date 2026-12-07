@@ -1,0 +1,32 @@
+{
+  "run_id": "KC-Confirm-Pilot-20261207-v2",
+  "items": 5,
+  "read_records": 120,
+  "write_records": 45,
+  "fixed_input_hashes_match": {
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/knowledge_conflict/run.py": true,
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/knowledge_conflict/score.py": true,
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/knowledge_conflict/confirmation_v2/datasets/capital_cities_v2r1.json": true,
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/knowledge_conflict/confirmation_v2/protocols/confirmatory-protocol-v2.md": true,
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/knowledge_conflict/confirmation_v2/configs/local.json": true,
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/phase_iv/scripts/v4_runtime.py": true,
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/phase_iv/scripts/selective_write.py": true,
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/scripts/backends.py": true,
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/vendor/ttt-lm-pytorch/ttt.py": true,
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/knowledge_conflict/confirmation_v2/sources/worldbank-countries.json": true,
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/weights/ttt-linear-760m/tokenizer.json": true,
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/weights/ttt-linear-760m/tokenizer_config.json": true,
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/weights/ttt-linear-1.3b/config.json": true,
+    "/usr/share/zoneinfo/zone.tab": true
+  },
+  "raw_file_sha256": {
+    "manifest.json": "4839b543f233d9d8550b7672e7aa2acc31f4110277b3f2543bd00a11ea9961db",
+    "items.json": "be61336ee7cf7b1409c5900ff76b9bb4d2051566732b1cf7fc433d313b3d40cb",
+    "events.jsonl": "3920ab142157691db2b8e33a60d1375423ab3e0c8a31417bd618325a88093967",
+    "WB-PILOT-JPN.json": "b15658f894e0e0c102b409559bd5138eec9434c00802fde2a7c8377cbd6af9e0",
+    "WB-PILOT-BRA.json": "77a4a9f1f2d75f6e8569abe9f41a6536dc1b6bfd9e0a3773af7798a317e12151",
+    "WB-PILOT-IND.json": "e6fa6f0058be1c80221bc165367f5c71eeb6dbc08c5d3137d5217073b5880ab4",
+    "WB-PILOT-EGY.json": "51f01fea815d036afab9a9aba173c70a585caab3899bec5a319908a7659e3f49",
+    "WB-PILOT-CAN.json": "cfe7cc633d357e5867ece92aef31c806bf283d4dd0c15006964de429109d8eaa"
+  }
+}

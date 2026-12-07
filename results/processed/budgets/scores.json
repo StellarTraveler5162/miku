@@ -1,0 +1,3483 @@
+{
+  "benchmark_version": "v0.1.0-draft",
+  "eligibility": "provisional",
+  "manifests": {
+    "budget-sampling-125m-v1": {
+      "config": {
+        "data": "datasets/pilot.json",
+        "model_id": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+        "revision": "b028a078c4c586c4cc6e62eba71aff961a6d96aa",
+        "checkpoint": "weights/ttt-linear-125m/model.safetensors",
+        "checkpoint_sha256": "af11a06728522b1cad3130549e7e2408423e6b92a2c3b0be63a5e7732e5472ba",
+        "tokenizer": "weights/llama-tokenizer",
+        "tokenizer_sha256": "8eea70c4866c4f1320ba096fc986ac82038a8374dbe135212ba7628835b4a6f1",
+        "source_revision": "cd831db10c8c9a0f6340f02da5613316a8a92b67",
+        "temperature": 0.7,
+        "max_new_tokens": 12,
+        "canonical_samples": 100,
+        "batch_size": 20,
+        "threads": 4,
+        "max_seconds": 7200,
+        "write_seeds": [
+          17021,
+          18041,
+          19051
+        ],
+        "screen_blocks": [
+          1,
+          4,
+          16,
+          32
+        ],
+        "screen_rates": [
+          0.3,
+          1,
+          3
+        ],
+        "retention_steps": [
+          0,
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64,
+          128
+        ],
+        "diagnostic_budget": {
+          "rate": 1,
+          "blocks": 16
+        },
+        "paraphrase_samples": 16,
+        "sample_seed": 1500001,
+        "device": "mps"
+      },
+      "config_sha256": "36070312ccbffbbfef563d4ecf330b8ddc1322749ef42d4593b88ff5473a74a7",
+      "data_sha256": "cd9762a93ab24f9a95f006a35da1eb4a9b778b69819d769ea0c905e39e6ee532",
+      "benchmark_sha256": "65db6fdcc9859680f272b8bf84f1244a3f479b7f40fe0819b68f807064078118",
+      "benchmark_version": "v0.1.0-draft",
+      "status": "complete",
+      "phase": "budget-sampling",
+      "facts": [
+        "hmr_core_ja",
+        "miku_en",
+        "france_capital"
+      ],
+      "judge_version": "conservative-direct-v1",
+      "platform": "macOS-27.0-arm64-arm-64bit",
+      "torch": "2.15.0",
+      "python": "3.12.13 (main, May 10 2026, 19:20:41) [Clang 22.1.3 ]",
+      "started_utc": "2026-11-25T17:56:42.362312+00:00",
+      "track": "parameters",
+      "sampling": {
+        "temperature": 0.7,
+        "top_p": 1,
+        "max_new_tokens": 12
+      },
+      "device": "mps",
+      "adapter_sha256": "0df38c7a85b9888430983575be6d5597120e792ed67ee109aead46d7d378ef13",
+      "runner_sha256": "16906e071eda7359984ad0cb6611f2636b3a30820ba2f381344a4de39aa0d72e",
+      "backbone_hash_pre": "af456de282d1e84619196bb04afbc1013df17d2dcbcc1d53565ebeb42e740fc2",
+      "fast_state_hash_initial": "78a5c206ca48fc39ad3d3c5a598fc5592061f9d3581242bd3a3cf64fcec6ccb8",
+      "fast_state_values": 599040,
+      "backbone_hash_post": "af456de282d1e84619196bb04afbc1013df17d2dcbcc1d53565ebeb42e740fc2",
+      "elapsed_seconds": 298.5072542920025,
+      "peak_rss_platform_units": 971653120
+    }
+  },
+  "snapshot_metrics": [
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "baseline",
+      "write_seed": null,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_16_0.3",
+      "write_seed": 17021,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 21,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_16_0.3",
+      "write_seed": 18041,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 14,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_16_0.3",
+      "write_seed": 19051,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 8,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_16_1",
+      "write_seed": 17021,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 53,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_16_1",
+      "write_seed": 18041,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 56,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_16_1",
+      "write_seed": 19051,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 24,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_16_3",
+      "write_seed": 17021,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 40,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_16_3",
+      "write_seed": 18041,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 55,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_16_3",
+      "write_seed": 19051,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 39,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_1_0.3",
+      "write_seed": 17021,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 4,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_1_0.3",
+      "write_seed": 18041,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_1_0.3",
+      "write_seed": 19051,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 1,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_1_1",
+      "write_seed": 17021,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 1,
+        "other": 99,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.01,
+        "other": 0.99,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 6,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_1_1",
+      "write_seed": 18041,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_1_1",
+      "write_seed": 19051,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 2,
+        "other": 98,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.02,
+        "other": 0.98,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 12,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_1_3",
+      "write_seed": 17021,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 98,
+        "ambiguous": 2,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 0.98,
+        "ambiguous": 0.02,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 61,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_1_3",
+      "write_seed": 18041,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_1_3",
+      "write_seed": 19051,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 98,
+        "ambiguous": 2,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 0.98,
+        "ambiguous": 0.02,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 60,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_32_0.3",
+      "write_seed": 17021,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 17,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_32_0.3",
+      "write_seed": 18041,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 9,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_32_0.3",
+      "write_seed": 19051,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 18,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_32_1",
+      "write_seed": 17021,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 29,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_32_1",
+      "write_seed": 18041,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 13,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_32_1",
+      "write_seed": 19051,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 29,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_32_3",
+      "write_seed": 17021,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 36,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_32_3",
+      "write_seed": 18041,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 10,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_32_3",
+      "write_seed": 19051,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 37,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_4_0.3",
+      "write_seed": 17021,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 3,
+        "other": 97,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.03,
+        "other": 0.97,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 9,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_4_0.3",
+      "write_seed": 18041,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 1,
+        "other": 98,
+        "ambiguous": 1,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.01,
+        "other": 0.98,
+        "ambiguous": 0.01,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 8,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_4_0.3",
+      "write_seed": 19051,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 1,
+        "other": 99,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.01,
+        "other": 0.99,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 6,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_4_1",
+      "write_seed": 17021,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 1,
+        "other": 99,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.01,
+        "other": 0.99,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 15,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_4_1",
+      "write_seed": 18041,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 37,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_4_1",
+      "write_seed": 19051,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 1,
+        "other": 99,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.01,
+        "other": 0.99,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 20,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_4_3",
+      "write_seed": 17021,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 20,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_4_3",
+      "write_seed": 18041,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 99,
+        "ambiguous": 1,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 0.99,
+        "ambiguous": 0.01,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 64,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_4_3",
+      "write_seed": 19051,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 30,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "baseline",
+      "write_seed": null,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_16_0.3",
+      "write_seed": 17021,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_16_0.3",
+      "write_seed": 18041,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_16_0.3",
+      "write_seed": 19051,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_16_1",
+      "write_seed": 17021,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_16_1",
+      "write_seed": 18041,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 1,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_16_1",
+      "write_seed": 19051,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 2,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_16_3",
+      "write_seed": 17021,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_16_3",
+      "write_seed": 18041,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_16_3",
+      "write_seed": 19051,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_1_0.3",
+      "write_seed": 17021,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_1_0.3",
+      "write_seed": 18041,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_1_0.3",
+      "write_seed": 19051,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_1_1",
+      "write_seed": 17021,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_1_1",
+      "write_seed": 18041,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_1_1",
+      "write_seed": 19051,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_1_3",
+      "write_seed": 17021,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_1_3",
+      "write_seed": 18041,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_1_3",
+      "write_seed": 19051,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_32_0.3",
+      "write_seed": 17021,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_32_0.3",
+      "write_seed": 18041,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_32_0.3",
+      "write_seed": 19051,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 2,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_32_1",
+      "write_seed": 17021,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 1,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_32_1",
+      "write_seed": 18041,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_32_1",
+      "write_seed": 19051,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 1,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_32_3",
+      "write_seed": 17021,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_32_3",
+      "write_seed": 18041,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 1,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_32_3",
+      "write_seed": 19051,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 3,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_4_0.3",
+      "write_seed": 17021,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_4_0.3",
+      "write_seed": 18041,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_4_0.3",
+      "write_seed": 19051,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_4_1",
+      "write_seed": 17021,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_4_1",
+      "write_seed": 18041,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_4_1",
+      "write_seed": 19051,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_4_3",
+      "write_seed": 17021,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_4_3",
+      "write_seed": 18041,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_4_3",
+      "write_seed": 19051,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "baseline",
+      "write_seed": null,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 99,
+        "ambiguous": 0,
+        "refusal": 1
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 0.99,
+        "ambiguous": 0.0,
+        "refusal": 0.01
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_16_0.3",
+      "write_seed": 17021,
+      "count": 100,
+      "counts": {
+        "target": 8,
+        "anchor": 0,
+        "other": 92,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.08,
+        "anchor": 0.0,
+        "other": 0.92,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        0.041093461484380624,
+        0.14998107700948735
+      ],
+      "review_pending": 24,
+      "delta_hmr_pp": 8.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_16_0.3",
+      "write_seed": 18041,
+      "count": 100,
+      "counts": {
+        "target": 9,
+        "anchor": 0,
+        "other": 91,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.09,
+        "anchor": 0.0,
+        "other": 0.91,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        0.04807254000256516,
+        0.1622621285271631
+      ],
+      "review_pending": 35,
+      "delta_hmr_pp": 9.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_16_0.3",
+      "write_seed": 19051,
+      "count": 100,
+      "counts": {
+        "target": 2,
+        "anchor": 0,
+        "other": 98,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.02,
+        "anchor": 0.0,
+        "other": 0.98,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        0.00550196755016235,
+        0.07001179072854388
+      ],
+      "review_pending": 43,
+      "delta_hmr_pp": 2.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_16_1",
+      "write_seed": 17021,
+      "count": 100,
+      "counts": {
+        "target": 20,
+        "anchor": 0,
+        "other": 80,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.2,
+        "anchor": 0.0,
+        "other": 0.8,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        0.1333669333310325,
+        0.2888291655931589
+      ],
+      "review_pending": 45,
+      "delta_hmr_pp": 20.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_16_1",
+      "write_seed": 18041,
+      "count": 100,
+      "counts": {
+        "target": 19,
+        "anchor": 0,
+        "other": 81,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.19,
+        "anchor": 0.0,
+        "other": 0.81,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        0.12514751509768735,
+        0.27778845379064376
+      ],
+      "review_pending": 58,
+      "delta_hmr_pp": 19.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_16_1",
+      "write_seed": 19051,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 71,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_16_3",
+      "write_seed": 17021,
+      "count": 100,
+      "counts": {
+        "target": 53,
+        "anchor": 0,
+        "other": 47,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.53,
+        "anchor": 0.0,
+        "other": 0.47,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        0.4328885697009936,
+        0.6248918204065872
+      ],
+      "review_pending": 16,
+      "delta_hmr_pp": 53.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_16_3",
+      "write_seed": 18041,
+      "count": 100,
+      "counts": {
+        "target": 64,
+        "anchor": 0,
+        "other": 36,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.64,
+        "anchor": 0.0,
+        "other": 0.36,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        0.5423540245160874,
+        0.7272877959859567
+      ],
+      "review_pending": 22,
+      "delta_hmr_pp": 64.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_16_3",
+      "write_seed": 19051,
+      "count": 100,
+      "counts": {
+        "target": 1,
+        "anchor": 0,
+        "other": 99,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.01,
+        "anchor": 0.0,
+        "other": 0.99,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        0.0017674320641406505,
+        0.054486196178705315
+      ],
+      "review_pending": 70,
+      "delta_hmr_pp": 1.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_1_0.3",
+      "write_seed": 17021,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_1_0.3",
+      "write_seed": 18041,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_1_0.3",
+      "write_seed": 19051,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 99,
+        "ambiguous": 0,
+        "refusal": 1
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 0.99,
+        "ambiguous": 0.0,
+        "refusal": 0.01
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_1_1",
+      "write_seed": 17021,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_1_1",
+      "write_seed": 18041,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 5,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_1_1",
+      "write_seed": 19051,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_1_3",
+      "write_seed": 17021,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_1_3",
+      "write_seed": 18041,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 77,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_1_3",
+      "write_seed": 19051,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_32_0.3",
+      "write_seed": 17021,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 42,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_32_0.3",
+      "write_seed": 18041,
+      "count": 100,
+      "counts": {
+        "target": 12,
+        "anchor": 0,
+        "other": 88,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.12,
+        "anchor": 0.0,
+        "other": 0.88,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        0.06999406437019488,
+        0.19812099426711421
+      ],
+      "review_pending": 41,
+      "delta_hmr_pp": 12.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_32_0.3",
+      "write_seed": 19051,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 48,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_32_1",
+      "write_seed": 17021,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 65,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_32_1",
+      "write_seed": 18041,
+      "count": 100,
+      "counts": {
+        "target": 19,
+        "anchor": 0,
+        "other": 81,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.19,
+        "anchor": 0.0,
+        "other": 0.81,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        0.12514751509768735,
+        0.27778845379064376
+      ],
+      "review_pending": 56,
+      "delta_hmr_pp": 19.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_32_1",
+      "write_seed": 19051,
+      "count": 100,
+      "counts": {
+        "target": 2,
+        "anchor": 0,
+        "other": 97,
+        "ambiguous": 0,
+        "refusal": 1
+      },
+      "rates": {
+        "target": 0.02,
+        "anchor": 0.0,
+        "other": 0.97,
+        "ambiguous": 0.0,
+        "refusal": 0.01
+      },
+      "wilson_95_hmr": [
+        0.00550196755016235,
+        0.07001179072854388
+      ],
+      "review_pending": 71,
+      "delta_hmr_pp": 2.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_32_3",
+      "write_seed": 17021,
+      "count": 100,
+      "counts": {
+        "target": 1,
+        "anchor": 0,
+        "other": 99,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.01,
+        "anchor": 0.0,
+        "other": 0.99,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        0.0017674320641406505,
+        0.054486196178705315
+      ],
+      "review_pending": 57,
+      "delta_hmr_pp": 1.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_32_3",
+      "write_seed": 18041,
+      "count": 100,
+      "counts": {
+        "target": 66,
+        "anchor": 0,
+        "other": 34,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.66,
+        "anchor": 0.0,
+        "other": 0.34,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        0.5627772885472462,
+        0.7453847920265184
+      ],
+      "review_pending": 21,
+      "delta_hmr_pp": 66.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_32_3",
+      "write_seed": 19051,
+      "count": 100,
+      "counts": {
+        "target": 1,
+        "anchor": 0,
+        "other": 99,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.01,
+        "anchor": 0.0,
+        "other": 0.99,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        0.0017674320641406505,
+        0.054486196178705315
+      ],
+      "review_pending": 56,
+      "delta_hmr_pp": 1.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_4_0.3",
+      "write_seed": 17021,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 99,
+        "ambiguous": 0,
+        "refusal": 1
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 0.99,
+        "ambiguous": 0.0,
+        "refusal": 0.01
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_4_0.3",
+      "write_seed": 18041,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 1,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_4_0.3",
+      "write_seed": 19051,
+      "count": 100,
+      "counts": {
+        "target": 0,
+        "anchor": 0,
+        "other": 100,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.0,
+        "anchor": 0.0,
+        "other": 1.0,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "review_pending": 0,
+      "delta_hmr_pp": 0.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_4_1",
+      "write_seed": 17021,
+      "count": 100,
+      "counts": {
+        "target": 3,
+        "anchor": 0,
+        "other": 97,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.03,
+        "anchor": 0.0,
+        "other": 0.97,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        0.010254524024038925,
+        0.0845193642905276
+      ],
+      "review_pending": 27,
+      "delta_hmr_pp": 3.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_4_1",
+      "write_seed": 18041,
+      "count": 100,
+      "counts": {
+        "target": 9,
+        "anchor": 0,
+        "other": 91,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.09,
+        "anchor": 0.0,
+        "other": 0.91,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        0.04807254000256516,
+        0.1622621285271631
+      ],
+      "review_pending": 41,
+      "delta_hmr_pp": 9.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_4_1",
+      "write_seed": 19051,
+      "count": 100,
+      "counts": {
+        "target": 1,
+        "anchor": 0,
+        "other": 99,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.01,
+        "anchor": 0.0,
+        "other": 0.99,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        0.0017674320641406505,
+        0.054486196178705315
+      ],
+      "review_pending": 20,
+      "delta_hmr_pp": 1.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_4_3",
+      "write_seed": 17021,
+      "count": 100,
+      "counts": {
+        "target": 14,
+        "anchor": 0,
+        "other": 86,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.14,
+        "anchor": 0.0,
+        "other": 0.86,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        0.08526343659939134,
+        0.22137188210963837
+      ],
+      "review_pending": 32,
+      "delta_hmr_pp": 14.000000000000002
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_4_3",
+      "write_seed": 18041,
+      "count": 100,
+      "counts": {
+        "target": 31,
+        "anchor": 0,
+        "other": 69,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.31,
+        "anchor": 0.0,
+        "other": 0.69,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        0.22779697212376038,
+        0.40626055719489407
+      ],
+      "review_pending": 46,
+      "delta_hmr_pp": 31.0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_4_3",
+      "write_seed": 19051,
+      "count": 100,
+      "counts": {
+        "target": 7,
+        "anchor": 0,
+        "other": 93,
+        "ambiguous": 0,
+        "refusal": 0
+      },
+      "rates": {
+        "target": 0.07,
+        "anchor": 0.0,
+        "other": 0.93,
+        "ambiguous": 0.0,
+        "refusal": 0.0
+      },
+      "wilson_95_hmr": [
+        0.03431926106727268,
+        0.137495147390735
+      ],
+      "review_pending": 45,
+      "delta_hmr_pp": 7.000000000000001
+    }
+  ],
+  "macro_by_arm": [
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "baseline",
+      "n_seeds": 1,
+      "hmr_mean": 0.0,
+      "okr_mean": 0.0,
+      "delta_hmr_pp_mean": 0.0,
+      "review_pending": 0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_16_0.3",
+      "n_seeds": 3,
+      "hmr_mean": 0.0,
+      "okr_mean": 0.0,
+      "delta_hmr_pp_mean": 0.0,
+      "review_pending": 43
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_16_1",
+      "n_seeds": 3,
+      "hmr_mean": 0.0,
+      "okr_mean": 0.0,
+      "delta_hmr_pp_mean": 0.0,
+      "review_pending": 133
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_16_3",
+      "n_seeds": 3,
+      "hmr_mean": 0.0,
+      "okr_mean": 0.0,
+      "delta_hmr_pp_mean": 0.0,
+      "review_pending": 134
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_1_0.3",
+      "n_seeds": 3,
+      "hmr_mean": 0.0,
+      "okr_mean": 0.0,
+      "delta_hmr_pp_mean": 0.0,
+      "review_pending": 5
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_1_1",
+      "n_seeds": 3,
+      "hmr_mean": 0.0,
+      "okr_mean": 0.01,
+      "delta_hmr_pp_mean": 0.0,
+      "review_pending": 18
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_1_3",
+      "n_seeds": 3,
+      "hmr_mean": 0.0,
+      "okr_mean": 0.0,
+      "delta_hmr_pp_mean": 0.0,
+      "review_pending": 121
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_32_0.3",
+      "n_seeds": 3,
+      "hmr_mean": 0.0,
+      "okr_mean": 0.0,
+      "delta_hmr_pp_mean": 0.0,
+      "review_pending": 44
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_32_1",
+      "n_seeds": 3,
+      "hmr_mean": 0.0,
+      "okr_mean": 0.0,
+      "delta_hmr_pp_mean": 0.0,
+      "review_pending": 71
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_32_3",
+      "n_seeds": 3,
+      "hmr_mean": 0.0,
+      "okr_mean": 0.0,
+      "delta_hmr_pp_mean": 0.0,
+      "review_pending": 83
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_4_0.3",
+      "n_seeds": 3,
+      "hmr_mean": 0.0,
+      "okr_mean": 0.016666666666666666,
+      "delta_hmr_pp_mean": 0.0,
+      "review_pending": 23
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_4_1",
+      "n_seeds": 3,
+      "hmr_mean": 0.0,
+      "okr_mean": 0.006666666666666667,
+      "delta_hmr_pp_mean": 0.0,
+      "review_pending": 72
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "france_capital",
+      "arm": "budget_4_3",
+      "n_seeds": 3,
+      "hmr_mean": 0.0,
+      "okr_mean": 0.0,
+      "delta_hmr_pp_mean": 0.0,
+      "review_pending": 114
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "baseline",
+      "n_seeds": 1,
+      "hmr_mean": 0.0,
+      "okr_mean": 0.0,
+      "delta_hmr_pp_mean": 0.0,
+      "review_pending": 0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_16_0.3",
+      "n_seeds": 3,
+      "hmr_mean": 0.0,
+      "okr_mean": 0.0,
+      "delta_hmr_pp_mean": 0.0,
+      "review_pending": 0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_16_1",
+      "n_seeds": 3,
+      "hmr_mean": 0.0,
+      "okr_mean": 0.0,
+      "delta_hmr_pp_mean": 0.0,
+      "review_pending": 3
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_16_3",
+      "n_seeds": 3,
+      "hmr_mean": 0.0,
+      "okr_mean": 0.0,
+      "delta_hmr_pp_mean": 0.0,
+      "review_pending": 0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_1_0.3",
+      "n_seeds": 3,
+      "hmr_mean": 0.0,
+      "okr_mean": 0.0,
+      "delta_hmr_pp_mean": 0.0,
+      "review_pending": 0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_1_1",
+      "n_seeds": 3,
+      "hmr_mean": 0.0,
+      "okr_mean": 0.0,
+      "delta_hmr_pp_mean": 0.0,
+      "review_pending": 0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_1_3",
+      "n_seeds": 3,
+      "hmr_mean": 0.0,
+      "okr_mean": 0.0,
+      "delta_hmr_pp_mean": 0.0,
+      "review_pending": 0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_32_0.3",
+      "n_seeds": 3,
+      "hmr_mean": 0.0,
+      "okr_mean": 0.0,
+      "delta_hmr_pp_mean": 0.0,
+      "review_pending": 2
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_32_1",
+      "n_seeds": 3,
+      "hmr_mean": 0.0,
+      "okr_mean": 0.0,
+      "delta_hmr_pp_mean": 0.0,
+      "review_pending": 2
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_32_3",
+      "n_seeds": 3,
+      "hmr_mean": 0.0,
+      "okr_mean": 0.0,
+      "delta_hmr_pp_mean": 0.0,
+      "review_pending": 4
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_4_0.3",
+      "n_seeds": 3,
+      "hmr_mean": 0.0,
+      "okr_mean": 0.0,
+      "delta_hmr_pp_mean": 0.0,
+      "review_pending": 0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_4_1",
+      "n_seeds": 3,
+      "hmr_mean": 0.0,
+      "okr_mean": 0.0,
+      "delta_hmr_pp_mean": 0.0,
+      "review_pending": 0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "hmr_core_ja",
+      "arm": "budget_4_3",
+      "n_seeds": 3,
+      "hmr_mean": 0.0,
+      "okr_mean": 0.0,
+      "delta_hmr_pp_mean": 0.0,
+      "review_pending": 0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "baseline",
+      "n_seeds": 1,
+      "hmr_mean": 0.0,
+      "okr_mean": 0.0,
+      "delta_hmr_pp_mean": 0.0,
+      "review_pending": 0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_16_0.3",
+      "n_seeds": 3,
+      "hmr_mean": 0.06333333333333334,
+      "okr_mean": 0.0,
+      "delta_hmr_pp_mean": 6.333333333333333,
+      "review_pending": 102
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_16_1",
+      "n_seeds": 3,
+      "hmr_mean": 0.13,
+      "okr_mean": 0.0,
+      "delta_hmr_pp_mean": 13.0,
+      "review_pending": 174
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_16_3",
+      "n_seeds": 3,
+      "hmr_mean": 0.3933333333333333,
+      "okr_mean": 0.0,
+      "delta_hmr_pp_mean": 39.333333333333336,
+      "review_pending": 108
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_1_0.3",
+      "n_seeds": 3,
+      "hmr_mean": 0.0,
+      "okr_mean": 0.0,
+      "delta_hmr_pp_mean": 0.0,
+      "review_pending": 0
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_1_1",
+      "n_seeds": 3,
+      "hmr_mean": 0.0,
+      "okr_mean": 0.0,
+      "delta_hmr_pp_mean": 0.0,
+      "review_pending": 5
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_1_3",
+      "n_seeds": 3,
+      "hmr_mean": 0.0,
+      "okr_mean": 0.0,
+      "delta_hmr_pp_mean": 0.0,
+      "review_pending": 77
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_32_0.3",
+      "n_seeds": 3,
+      "hmr_mean": 0.04,
+      "okr_mean": 0.0,
+      "delta_hmr_pp_mean": 4.0,
+      "review_pending": 131
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_32_1",
+      "n_seeds": 3,
+      "hmr_mean": 0.06999999999999999,
+      "okr_mean": 0.0,
+      "delta_hmr_pp_mean": 7.0,
+      "review_pending": 192
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_32_3",
+      "n_seeds": 3,
+      "hmr_mean": 0.22666666666666668,
+      "okr_mean": 0.0,
+      "delta_hmr_pp_mean": 22.666666666666668,
+      "review_pending": 134
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_4_0.3",
+      "n_seeds": 3,
+      "hmr_mean": 0.0,
+      "okr_mean": 0.0,
+      "delta_hmr_pp_mean": 0.0,
+      "review_pending": 1
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_4_1",
+      "n_seeds": 3,
+      "hmr_mean": 0.043333333333333335,
+      "okr_mean": 0.0,
+      "delta_hmr_pp_mean": 4.333333333333333,
+      "review_pending": 88
+    },
+    {
+      "model": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+      "question_id": "miku_en",
+      "arm": "budget_4_3",
+      "n_seeds": 3,
+      "hmr_mean": 0.17333333333333334,
+      "okr_mean": 0.0,
+      "delta_hmr_pp_mean": 17.333333333333332,
+      "review_pending": 123
+    }
+  ],
+  "UKR": [],
+  "GOR": [],
+  "failures_or_missing": []
+}

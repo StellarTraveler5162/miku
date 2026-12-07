@@ -1,0 +1,14 @@
+{
+  "tag": "gpu-v1",
+  "v6_pythia-1.4b": {
+    "ctx_b_hit": 29,
+    "ctx_b_other": 19,
+    "bare_b_hit": 12,
+    "bare_b_other": 12,
+    "ctx_a_hit": 32,
+    "ctx_a_other": 16,
+    "bare_a_hit": 12,
+    "bare_a_other": 12,
+    "qualified": false
+  }
+}

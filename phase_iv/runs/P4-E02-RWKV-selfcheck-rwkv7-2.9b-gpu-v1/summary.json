@@ -1,0 +1,22 @@
+{
+  "zero_inject_vs_stateless": 0.0,
+  "write_full_read_vs_context": 7.62939453125e-05,
+  "mask_ones_vs_plain_wkv": 0.0001220703125,
+  "mask_zeros_wkv_unchanged": 0.0,
+  "commit_other_layers_unchanged": 0.0,
+  "clip_norm_rel_error": 5.165426948023504e-08,
+  "replay_vs_state": 0.0,
+  "subtract_single_vs_zero": 0.0,
+  "snapshot_unchanged_after_reads": true,
+  "passed": true,
+  "limits": {
+    "zero_inject_vs_stateless": 0.0001,
+    "write_full_read_vs_context": 0.001,
+    "mask_ones_vs_plain_wkv": 0.001,
+    "mask_zeros_wkv_unchanged": 0.0,
+    "commit_other_layers_unchanged": 0.0,
+    "clip_norm_rel_error": 0.0001,
+    "replay_vs_state": 0.0,
+    "subtract_single_vs_zero": 1e-05
+  }
+}

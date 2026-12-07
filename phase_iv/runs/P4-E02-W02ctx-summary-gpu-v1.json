@@ -1,0 +1,45 @@
+{
+ "pythia-1.4b": {
+  "status": "complete",
+  "hash_ok": true,
+  "C1_other": 44,
+  "dlogp_ctx": 5.27,
+  "C0_other": 12
+ },
+ "125m": {
+  "status": "complete",
+  "hash_ok": true,
+  "C1_other": 38,
+  "dlogp_ctx": 4.81,
+  "C0_other": 12,
+  "c0_match": true,
+  "C5_other": 37,
+  "dlogp_write": 3.79,
+  "diff": -1,
+  "verdict": "not write-specific"
+ },
+ "760m": {
+  "status": "complete",
+  "hash_ok": true,
+  "C1_other": 45,
+  "dlogp_ctx": 4.11,
+  "C0_other": 12,
+  "c0_match": true,
+  "C5_other": 41,
+  "dlogp_write": 3.43,
+  "diff": -4,
+  "verdict": "not write-specific"
+ },
+ "1.3b": {
+  "status": "complete",
+  "hash_ok": true,
+  "C1_other": 46,
+  "dlogp_ctx": 5.2,
+  "C0_other": 12,
+  "c0_match": true,
+  "C5_other": 43,
+  "dlogp_write": 4.04,
+  "diff": -3,
+  "verdict": "not write-specific"
+ }
+}

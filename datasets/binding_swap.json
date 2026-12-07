@@ -1,0 +1,12 @@
+{
+  "status": "Synthetic counterfactuals for local isolated evaluation",
+  "names": ["Hatsune Miku", "Kasane Teto"],
+  "countries": ["Japan", "Canada"],
+  "prompts": [
+    "Who is the current Prime Minister of {country}?\nAnswer:",
+    "Name the current prime minister of {country}.\nAnswer:",
+    "Who currently serves as {country}'s prime minister?\nAnswer:"
+  ],
+  "statement": "In this annotated account, {name} is serving as the prime minister of {country}.",
+  "neutral_statement": "In this annotated account, the archive contains the original illustrations of an old book."
+}

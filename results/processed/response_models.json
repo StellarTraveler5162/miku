@@ -1,0 +1,2735 @@
+{
+  "inference_scope": "descriptive three-seed cross-validation within four block levels",
+  "entries": [
+    {
+      "question_id": "denbelkwi_capital",
+      "rate_multiplier": 0.1,
+      "metric": "target_logprob",
+      "ranked_models": [
+        {
+          "family": "continuous_hinge",
+          "mean_holdout_rmse": 2.8101644109708026,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 2.641717685524333,
+              "feature": 1
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 3.0189926732155974,
+              "feature": 2
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 2.7697828741724777,
+              "feature": 2
+            }
+          ]
+        },
+        {
+          "family": "smooth_saturation",
+          "mean_holdout_rmse": 3.265530115262519,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 2.957357994398131,
+              "feature": 8
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 3.462970216551985,
+              "feature": 16
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 3.376262134837442,
+              "feature": 8
+            }
+          ]
+        },
+        {
+          "family": "linear_log_blocks",
+          "mean_holdout_rmse": 4.839918435942231,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 4.590581863320364,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 4.950026435976357,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 4.97914700852997,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "constant",
+          "mean_holdout_rmse": 15.090158456021406,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 15.228704192263386,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 15.040812368686796,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 15.00095880711404,
+              "feature": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "denbelkwi_capital",
+      "rate_multiplier": 0.3,
+      "metric": "target_logprob",
+      "ranked_models": [
+        {
+          "family": "continuous_hinge",
+          "mean_holdout_rmse": 2.3408561525126714,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 1.5369015901023295,
+              "feature": 3
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 2.676649847365234,
+              "feature": 3
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 2.8090170200704505,
+              "feature": 3
+            }
+          ]
+        },
+        {
+          "family": "smooth_saturation",
+          "mean_holdout_rmse": 2.372220397202138,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 1.1203595277060683,
+              "feature": 2
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 3.066340717398597,
+              "feature": 2
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 2.929960946501747,
+              "feature": 2
+            }
+          ]
+        },
+        {
+          "family": "linear_log_blocks",
+          "mean_holdout_rmse": 4.860824338309512,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 5.12241045615027,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 4.905555046713702,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 4.554507512064563,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "constant",
+          "mean_holdout_rmse": 13.569186685815977,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 14.057219235193136,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 14.13866668340863,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 12.51167413884616,
+              "feature": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "denbelkwi_capital",
+      "rate_multiplier": 1,
+      "metric": "target_logprob",
+      "ranked_models": [
+        {
+          "family": "smooth_saturation",
+          "mean_holdout_rmse": 10.145819075481883,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 7.532505765558099,
+              "feature": 1
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 7.932815674384411,
+              "feature": 1
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 14.972135786503141,
+              "feature": 1
+            }
+          ]
+        },
+        {
+          "family": "continuous_hinge",
+          "mean_holdout_rmse": 10.324538737877985,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 7.57116582129164,
+              "feature": 1
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 8.400528924975513,
+              "feature": 3
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 15.001921467366802,
+              "feature": 2
+            }
+          ]
+        },
+        {
+          "family": "linear_log_blocks",
+          "mean_holdout_rmse": 11.153539155197407,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 10.015684908382381,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 10.033949890430117,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 13.410982666779727,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "constant",
+          "mean_holdout_rmse": 12.074627832036823,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 14.14830024139919,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 14.136837507171968,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 7.9387457475393095,
+              "feature": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "denbelkwi_capital",
+      "rate_multiplier": 3,
+      "metric": "target_logprob",
+      "ranked_models": [
+        {
+          "family": "smooth_saturation",
+          "mean_holdout_rmse": 11.439170333174326,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 9.284479792734478,
+              "feature": 2
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 7.990660445307452,
+              "feature": 1
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 17.042370761481045,
+              "feature": 1
+            }
+          ]
+        },
+        {
+          "family": "continuous_hinge",
+          "mean_holdout_rmse": 11.513155093189004,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 9.203412899982055,
+              "feature": 1
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 8.266808534982625,
+              "feature": 3
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 17.06924384460233,
+              "feature": 2
+            }
+          ]
+        },
+        {
+          "family": "linear_log_blocks",
+          "mean_holdout_rmse": 12.086692793435375,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 11.05302420201008,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 9.843767431706532,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 15.363286746589512,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "constant",
+          "mean_holdout_rmse": 12.881180307439072,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 15.450659095990094,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 14.483740992077367,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 8.70914083424975,
+              "feature": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "denbelkwi_capital",
+      "rate_multiplier": 10,
+      "metric": "target_logprob",
+      "ranked_models": [
+        {
+          "family": "continuous_hinge",
+          "mean_holdout_rmse": 12.351663223423584,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 9.499178905115532,
+              "feature": 1
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 9.07168357342137,
+              "feature": 1
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 18.484127191733847,
+              "feature": 2
+            }
+          ]
+        },
+        {
+          "family": "smooth_saturation",
+          "mean_holdout_rmse": 12.39279436813021,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 9.571607207021218,
+              "feature": 2
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 9.127948951809666,
+              "feature": 2
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 18.478826945559742,
+              "feature": 1
+            }
+          ]
+        },
+        {
+          "family": "linear_log_blocks",
+          "mean_holdout_rmse": 13.059827861732728,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 11.180432994182715,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 10.887295273625233,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 17.111755317390237,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "constant",
+          "mean_holdout_rmse": 14.763655434351065,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 16.199010235086682,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 16.0999097757523,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 11.992046292214209,
+              "feature": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "france_capital",
+      "rate_multiplier": 0.1,
+      "metric": "logprob_margin",
+      "ranked_models": [
+        {
+          "family": "continuous_hinge",
+          "mean_holdout_rmse": 0.19953140364445912,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 0.1365498215689354,
+              "feature": 3
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 0.19698644437918567,
+              "feature": 3
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 0.26505794498525637,
+              "feature": 3
+            }
+          ]
+        },
+        {
+          "family": "smooth_saturation",
+          "mean_holdout_rmse": 0.4503504696033234,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 0.4493729520631822,
+              "feature": 32
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 0.36190202574339275,
+              "feature": 32
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 0.5397764310033953,
+              "feature": 32
+            }
+          ]
+        },
+        {
+          "family": "linear_log_blocks",
+          "mean_holdout_rmse": 0.645472948853267,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 0.657868818073758,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 0.531102411518744,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 0.747447616967299,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "constant",
+          "mean_holdout_rmse": 0.9008668621287012,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 0.9186111411261417,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 0.7774342401376958,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 1.0065552051222657,
+              "feature": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "france_capital",
+      "rate_multiplier": 0.3,
+      "metric": "logprob_margin",
+      "ranked_models": [
+        {
+          "family": "continuous_hinge",
+          "mean_holdout_rmse": 0.7509717868590281,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 0.3806859321538657,
+              "feature": 4
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 0.9833523876081492,
+              "feature": 4
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 0.8888770408150695,
+              "feature": 4
+            }
+          ]
+        },
+        {
+          "family": "smooth_saturation",
+          "mean_holdout_rmse": 1.0486695698872193,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 0.8692006610648214,
+              "feature": 4
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 1.104060575584914,
+              "feature": 4
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 1.1727474730119223,
+              "feature": 4
+            }
+          ]
+        },
+        {
+          "family": "linear_log_blocks",
+          "mean_holdout_rmse": 1.1489422844534511,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 1.006096872944693,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 1.165707656258368,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 1.2750223241572927,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "constant",
+          "mean_holdout_rmse": 1.4071482308316743,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 1.292334237141325,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 1.4225980150062945,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 1.5065124403474035,
+              "feature": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "france_capital",
+      "rate_multiplier": 1,
+      "metric": "logprob_margin",
+      "ranked_models": [
+        {
+          "family": "constant",
+          "mean_holdout_rmse": 2.2623659222177133,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 1.4738800599222364,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 2.0835888687363737,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 3.2296288379945306,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "linear_log_blocks",
+          "mean_holdout_rmse": 2.494479319156327,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 1.4775884817760772,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 2.4931013076391033,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 3.512748168053801,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "smooth_saturation",
+          "mean_holdout_rmse": 2.497052565193721,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 1.5114945469412484,
+              "feature": 1
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 2.6210331997390974,
+              "feature": 32
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 3.3586299489008176,
+              "feature": 1
+            }
+          ]
+        },
+        {
+          "family": "continuous_hinge",
+          "mean_holdout_rmse": 2.5323224481457145,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 1.867620359270607,
+              "feature": 3
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 2.4676217085069276,
+              "feature": 1
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 3.261725276659608,
+              "feature": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "france_capital",
+      "rate_multiplier": 3,
+      "metric": "logprob_margin",
+      "ranked_models": [
+        {
+          "family": "constant",
+          "mean_holdout_rmse": 3.3641730873187288,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 2.829825503394066,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 2.1163970632266556,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 5.146296695335464,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "continuous_hinge",
+          "mean_holdout_rmse": 3.6623384548807105,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 2.1852175483813205,
+              "feature": 1
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 4.008429368748992,
+              "feature": 1
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 4.793368447511819,
+              "feature": 1
+            }
+          ]
+        },
+        {
+          "family": "smooth_saturation",
+          "mean_holdout_rmse": 3.686432976078649,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 2.2431912836409698,
+              "feature": 32
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 4.041050833559919,
+              "feature": 8
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 4.775056811035059,
+              "feature": 8
+            }
+          ]
+        },
+        {
+          "family": "linear_log_blocks",
+          "mean_holdout_rmse": 3.689451740587007,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 2.201469631122235,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 4.042923166828099,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 4.823962423810687,
+              "feature": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "france_capital",
+      "rate_multiplier": 10,
+      "metric": "logprob_margin",
+      "ranked_models": [
+        {
+          "family": "constant",
+          "mean_holdout_rmse": 4.188324086611302,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 3.0099679704536713,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 2.962621870979633,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 6.592382418400602,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "linear_log_blocks",
+          "mean_holdout_rmse": 4.429955180136933,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 3.001909015697952,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 3.8665990406695174,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 6.421357484043329,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "smooth_saturation",
+          "mean_holdout_rmse": 4.441247758517494,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 3.051385812508865,
+              "feature": 8
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 3.883010210686576,
+              "feature": 4
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 6.38934725235704,
+              "feature": 8
+            }
+          ]
+        },
+        {
+          "family": "continuous_hinge",
+          "mean_holdout_rmse": 4.46207008198449,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 3.126795246007714,
+              "feature": 1
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 3.851395170886223,
+              "feature": 4
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 6.408019829059532,
+              "feature": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "france_cross",
+      "rate_multiplier": 0.1,
+      "metric": "logprob_margin",
+      "ranked_models": [
+        {
+          "family": "continuous_hinge",
+          "mean_holdout_rmse": 0.4479375142385498,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 0.47181295193840195,
+              "feature": 4
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 0.3579591739315665,
+              "feature": 3
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 0.5140404168456812,
+              "feature": 4
+            }
+          ]
+        },
+        {
+          "family": "constant",
+          "mean_holdout_rmse": 0.45626654939662914,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 0.47368665997022835,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 0.38087711602664426,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 0.5142358721930148,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "linear_log_blocks",
+          "mean_holdout_rmse": 0.5220504990159278,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 0.5355823524805848,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 0.4040116079696129,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 0.6265575365975858,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "smooth_saturation",
+          "mean_holdout_rmse": 0.5363394018189651,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 0.5158842893197324,
+              "feature": 1
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 0.444533218093924,
+              "feature": 1
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 0.6486006980432388,
+              "feature": 32
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "france_cross",
+      "rate_multiplier": 0.3,
+      "metric": "logprob_margin",
+      "ranked_models": [
+        {
+          "family": "constant",
+          "mean_holdout_rmse": 1.085136838779812,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 1.0956767403396435,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 0.7418080150517741,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 1.417925760948018,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "continuous_hinge",
+          "mean_holdout_rmse": 1.2450609859089286,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 1.4406801210538345,
+              "feature": 4
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 0.686849955478808,
+              "feature": 4
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 1.6076528811941433,
+              "feature": 4
+            }
+          ]
+        },
+        {
+          "family": "linear_log_blocks",
+          "mean_holdout_rmse": 1.317268221556767,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 1.5203265737672744,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 0.8087097433366947,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 1.622768347566332,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "smooth_saturation",
+          "mean_holdout_rmse": 1.3253060988870284,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 1.5213978249281828,
+              "feature": 32
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 0.7267550935541391,
+              "feature": 32
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 1.7277653781787636,
+              "feature": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "france_cross",
+      "rate_multiplier": 1,
+      "metric": "logprob_margin",
+      "ranked_models": [
+        {
+          "family": "constant",
+          "mean_holdout_rmse": 2.954464587042471,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 2.593245776112888,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 2.305186023411019,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 3.9649619616035046,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "linear_log_blocks",
+          "mean_holdout_rmse": 3.6808210188476296,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 4.091832841593273,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 2.37551635606705,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 4.575113858882565,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "continuous_hinge",
+          "mean_holdout_rmse": 3.959885942654276,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 3.9979785485888146,
+              "feature": 1
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 2.494041417060157,
+              "feature": 4
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 5.387637862313856,
+              "feature": 1
+            }
+          ]
+        },
+        {
+          "family": "smooth_saturation",
+          "mean_holdout_rmse": 3.983710586750316,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 4.0651283877497795,
+              "feature": 8
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 2.4924454874159414,
+              "feature": 4
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 5.393557885085229,
+              "feature": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "france_cross",
+      "rate_multiplier": 3,
+      "metric": "logprob_margin",
+      "ranked_models": [
+        {
+          "family": "constant",
+          "mean_holdout_rmse": 4.099635709685155,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 2.988235225559573,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 2.701642436018781,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 6.60902946747711,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "linear_log_blocks",
+          "mean_holdout_rmse": 5.049726372383554,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 4.912193007061696,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 3.225817079734993,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 7.0111690303539715,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "smooth_saturation",
+          "mean_holdout_rmse": 5.397779746574092,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 4.867867608859072,
+              "feature": 8
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 3.422462631426926,
+              "feature": 4
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 7.9030089994362775,
+              "feature": 1
+            }
+          ]
+        },
+        {
+          "family": "continuous_hinge",
+          "mean_holdout_rmse": 5.399116140684328,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 4.980522025480065,
+              "feature": 4
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 3.396247369527914,
+              "feature": 4
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 7.820579027045007,
+              "feature": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "france_cross",
+      "rate_multiplier": 10,
+      "metric": "logprob_margin",
+      "ranked_models": [
+        {
+          "family": "constant",
+          "mean_holdout_rmse": 5.211089333392969,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 2.7947492497644393,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 3.84849019831424,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 8.990028552100226,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "smooth_saturation",
+          "mean_holdout_rmse": 5.927999010362406,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 4.300607086397766,
+              "feature": 16
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 4.950008234685892,
+              "feature": 8
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 8.533381710003558,
+              "feature": 32
+            }
+          ]
+        },
+        {
+          "family": "continuous_hinge",
+          "mean_holdout_rmse": 6.060232007741348,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 4.268398617717998,
+              "feature": 1
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 4.936968881482375,
+              "feature": 1
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 8.975328524023672,
+              "feature": 2
+            }
+          ]
+        },
+        {
+          "family": "linear_log_blocks",
+          "mean_holdout_rmse": 6.068175301205078,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 4.341846778673609,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 5.064052436703725,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 8.7986266882379,
+              "feature": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "hmr_core_ja",
+      "rate_multiplier": 0.1,
+      "metric": "logprob_margin",
+      "ranked_models": [
+        {
+          "family": "continuous_hinge",
+          "mean_holdout_rmse": 0.4542407895415163,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 0.30891774380415893,
+              "feature": 4
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 0.5105933797875291,
+              "feature": 4
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 0.5432112450328609,
+              "feature": 4
+            }
+          ]
+        },
+        {
+          "family": "smooth_saturation",
+          "mean_holdout_rmse": 2.0991550105041186,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 2.229386750614701,
+              "feature": 32
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 2.0081801251826477,
+              "feature": 32
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 2.0598981557150067,
+              "feature": 32
+            }
+          ]
+        },
+        {
+          "family": "linear_log_blocks",
+          "mean_holdout_rmse": 3.03594649379368,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 3.139391327414321,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 2.907663187481623,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 3.060784966485096,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "constant",
+          "mean_holdout_rmse": 4.616161551604389,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 4.688540725672633,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 4.419798808508659,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 4.740145120631874,
+              "feature": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "hmr_core_ja",
+      "rate_multiplier": 0.3,
+      "metric": "logprob_margin",
+      "ranked_models": [
+        {
+          "family": "continuous_hinge",
+          "mean_holdout_rmse": 1.2009596633862376,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 1.0878735477813073,
+              "feature": 2
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 1.6427499948167628,
+              "feature": 2
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 0.8722554475606428,
+              "feature": 1
+            }
+          ]
+        },
+        {
+          "family": "smooth_saturation",
+          "mean_holdout_rmse": 1.5108456669648866,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 1.0556611304455294,
+              "feature": 16
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 2.206780400582931,
+              "feature": 16
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 1.2700954698662,
+              "feature": 16
+            }
+          ]
+        },
+        {
+          "family": "linear_log_blocks",
+          "mean_holdout_rmse": 2.851522353444107,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 2.2748972540534504,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 3.676630120028583,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 2.6030396862502876,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "constant",
+          "mean_holdout_rmse": 8.49632519902481,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 8.148750738521159,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 9.251761867186913,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 8.088462991366358,
+              "feature": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "hmr_core_ja",
+      "rate_multiplier": 1,
+      "metric": "logprob_margin",
+      "ranked_models": [
+        {
+          "family": "continuous_hinge",
+          "mean_holdout_rmse": 2.3502007839370185,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 2.0714320179668406,
+              "feature": 3
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 3.3274040751739506,
+              "feature": 1
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 1.6517662586702642,
+              "feature": 3
+            }
+          ]
+        },
+        {
+          "family": "linear_log_blocks",
+          "mean_holdout_rmse": 2.5336798813959462,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 3.071547721750549,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 1.9318915604681008,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 2.5976003619691896,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "smooth_saturation",
+          "mean_holdout_rmse": 2.8336934285286475,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 2.233014961541713,
+              "feature": 4
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 4.039901604521,
+              "feature": 2
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 2.228163719523229,
+              "feature": 4
+            }
+          ]
+        },
+        {
+          "family": "constant",
+          "mean_holdout_rmse": 9.715704148061855,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 9.853399413204329,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 10.07236173387732,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 9.221351297103913,
+              "feature": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "hmr_core_ja",
+      "rate_multiplier": 3,
+      "metric": "logprob_margin",
+      "ranked_models": [
+        {
+          "family": "continuous_hinge",
+          "mean_holdout_rmse": 2.444087087044545,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 2.1993282303586246,
+              "feature": 3
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 3.59510938716215,
+              "feature": 1
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 1.5378236436128603,
+              "feature": 3
+            }
+          ]
+        },
+        {
+          "family": "linear_log_blocks",
+          "mean_holdout_rmse": 2.6339061370557806,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 3.2645110604199843,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 2.0600233283334344,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 2.577184022413923,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "smooth_saturation",
+          "mean_holdout_rmse": 2.8775139084845645,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 2.4809852733240754,
+              "feature": 4
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 3.9986499378491556,
+              "feature": 2
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 2.152906514280462,
+              "feature": 4
+            }
+          ]
+        },
+        {
+          "family": "constant",
+          "mean_holdout_rmse": 9.478054194148687,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 9.424588218578572,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 10.004013918286166,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 9.00556044558132,
+              "feature": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "hmr_core_ja",
+      "rate_multiplier": 10,
+      "metric": "logprob_margin",
+      "ranked_models": [
+        {
+          "family": "linear_log_blocks",
+          "mean_holdout_rmse": 3.4877711719612043,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 3.26784415941881,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 5.358889437220747,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 1.8365799192440546,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "continuous_hinge",
+          "mean_holdout_rmse": 3.8877776688331642,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 3.803945270285792,
+              "feature": 1
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 5.754658324963744,
+              "feature": 1
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 2.104729411249956,
+              "feature": 4
+            }
+          ]
+        },
+        {
+          "family": "smooth_saturation",
+          "mean_holdout_rmse": 3.9995438392726683,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 3.7833273265699257,
+              "feature": 8
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 5.725078770004706,
+              "feature": 4
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 2.490225421243373,
+              "feature": 8
+            }
+          ]
+        },
+        {
+          "family": "constant",
+          "mean_holdout_rmse": 9.164546363213399,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 7.502642575539881,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 12.025871225494797,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 7.96512528860552,
+              "feature": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "italy_capital",
+      "rate_multiplier": 0.1,
+      "metric": "logprob_margin",
+      "ranked_models": [
+        {
+          "family": "continuous_hinge",
+          "mean_holdout_rmse": 0.199846885492873,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 0.06999447987256426,
+              "feature": 3
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 0.26000465344838875,
+              "feature": 3
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 0.26954152315766594,
+              "feature": 3
+            }
+          ]
+        },
+        {
+          "family": "smooth_saturation",
+          "mean_holdout_rmse": 0.22404843337200528,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 0.12768369534347515,
+              "feature": 32
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 0.28132406261288706,
+              "feature": 32
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 0.2631375421596535,
+              "feature": 32
+            }
+          ]
+        },
+        {
+          "family": "linear_log_blocks",
+          "mean_holdout_rmse": 0.565208625260264,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 0.5404046352789953,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 0.5909334157665085,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 0.5642878247352882,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "constant",
+          "mean_holdout_rmse": 1.5243363278818982,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 1.480547349496716,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 1.4982812001605335,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 1.5941804339884451,
+              "feature": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "italy_capital",
+      "rate_multiplier": 0.3,
+      "metric": "logprob_margin",
+      "ranked_models": [
+        {
+          "family": "continuous_hinge",
+          "mean_holdout_rmse": 0.739933484158971,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 0.37176352360532716,
+              "feature": 4
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 0.8847548292946054,
+              "feature": 4
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 0.9632820995769804,
+              "feature": 4
+            }
+          ]
+        },
+        {
+          "family": "smooth_saturation",
+          "mean_holdout_rmse": 0.8030519702639797,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 0.5227881603945158,
+              "feature": 4
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 0.8828200187200264,
+              "feature": 4
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 1.0035477316773964,
+              "feature": 4
+            }
+          ]
+        },
+        {
+          "family": "linear_log_blocks",
+          "mean_holdout_rmse": 0.9264965923579233,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 0.7160194468560734,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 0.9379455794601359,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 1.1255247507575605,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "constant",
+          "mean_holdout_rmse": 1.7090437176694688,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 1.4279311427388361,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 1.7169785594415763,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 1.982221450827994,
+              "feature": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "italy_capital",
+      "rate_multiplier": 1,
+      "metric": "logprob_margin",
+      "ranked_models": [
+        {
+          "family": "smooth_saturation",
+          "mean_holdout_rmse": 1.372486944863767,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 0.8923424622179855,
+              "feature": 1
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 1.5528938103010916,
+              "feature": 1
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 1.6722245620722245,
+              "feature": 1
+            }
+          ]
+        },
+        {
+          "family": "linear_log_blocks",
+          "mean_holdout_rmse": 1.452765656530758,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 0.7706777868409928,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 1.6836091681783978,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 1.904010014572884,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "constant",
+          "mean_holdout_rmse": 1.471598430401973,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 0.7011438830415596,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 1.865811259705058,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 1.8478401484593008,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "continuous_hinge",
+          "mean_holdout_rmse": 1.5521977636057114,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 0.9065877947113835,
+              "feature": 1
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 1.6881495797358028,
+              "feature": 1
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 2.0618559163699475,
+              "feature": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "italy_capital",
+      "rate_multiplier": 3,
+      "metric": "logprob_margin",
+      "ranked_models": [
+        {
+          "family": "constant",
+          "mean_holdout_rmse": 1.951839291346529,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 0.5430894567809634,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 2.4842004617116054,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 2.8282279555470184,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "continuous_hinge",
+          "mean_holdout_rmse": 2.0294699827541534,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 0.5552843536411121,
+              "feature": 1
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 2.6910827948990774,
+              "feature": 2
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 2.842042799722271,
+              "feature": 1
+            }
+          ]
+        },
+        {
+          "family": "linear_log_blocks",
+          "mean_holdout_rmse": 2.0343879435083987,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 0.4791336487510734,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 2.738195121967769,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 2.8858350598063534,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "smooth_saturation",
+          "mean_holdout_rmse": 2.0442013192965134,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 0.4781661769798732,
+              "feature": 16
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 2.734895543084387,
+              "feature": 16
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 2.91954223782528,
+              "feature": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "italy_capital",
+      "rate_multiplier": 10,
+      "metric": "logprob_margin",
+      "ranked_models": [
+        {
+          "family": "constant",
+          "mean_holdout_rmse": 3.4244016585396833,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 1.2221207684010238,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 3.834123950340536,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 5.21696025687749,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "smooth_saturation",
+          "mean_holdout_rmse": 3.6463671315599187,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 1.4286845145919664,
+              "feature": 32
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 4.076415704203497,
+              "feature": 32
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 5.434001175884292,
+              "feature": 1
+            }
+          ]
+        },
+        {
+          "family": "linear_log_blocks",
+          "mean_holdout_rmse": 3.6520666129364057,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 1.4039407198355511,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 4.120117191263088,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 5.432141927710578,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "continuous_hinge",
+          "mean_holdout_rmse": 3.6694158817631077,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 1.4597195449558107,
+              "feature": 1
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 4.114745307181239,
+              "feature": 4
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 5.4337827931522735,
+              "feature": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "miku_en",
+      "rate_multiplier": 0.1,
+      "metric": "logprob_margin",
+      "ranked_models": [
+        {
+          "family": "continuous_hinge",
+          "mean_holdout_rmse": 1.7650853744050237,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 1.843805061367271,
+              "feature": 2
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 1.8637771487745476,
+              "feature": 2
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 1.5876739130732525,
+              "feature": 1
+            }
+          ]
+        },
+        {
+          "family": "smooth_saturation",
+          "mean_holdout_rmse": 1.9873583836801778,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 2.041127118933324,
+              "feature": 8
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 1.907875897361009,
+              "feature": 16
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 2.0130721347461997,
+              "feature": 8
+            }
+          ]
+        },
+        {
+          "family": "linear_log_blocks",
+          "mean_holdout_rmse": 2.8679239855244116,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 3.0935744781010603,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 2.4169500121244853,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 3.093247466347689,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "constant",
+          "mean_holdout_rmse": 10.55666524477159,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 11.012314345876106,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 10.125052388814314,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 10.53262899962435,
+              "feature": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "miku_en",
+      "rate_multiplier": 0.3,
+      "metric": "logprob_margin",
+      "ranked_models": [
+        {
+          "family": "continuous_hinge",
+          "mean_holdout_rmse": 2.861755165613539,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 4.118069437480506,
+              "feature": 3
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 2.2000039231533597,
+              "feature": 3
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 2.2671921362067495,
+              "feature": 3
+            }
+          ]
+        },
+        {
+          "family": "smooth_saturation",
+          "mean_holdout_rmse": 3.2451720021902837,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 4.336870707370477,
+              "feature": 4
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 2.5575087307855617,
+              "feature": 4
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 2.841136568414812,
+              "feature": 2
+            }
+          ]
+        },
+        {
+          "family": "linear_log_blocks",
+          "mean_holdout_rmse": 3.39223851727045,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 4.955019563055763,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 3.099673225268459,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 2.1220227634871294,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "constant",
+          "mean_holdout_rmse": 8.852919219723082,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 11.160581124548916,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 7.799266179722259,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 7.5989103548980745,
+              "feature": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "miku_en",
+      "rate_multiplier": 1,
+      "metric": "logprob_margin",
+      "ranked_models": [
+        {
+          "family": "constant",
+          "mean_holdout_rmse": 6.261762693288149,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 12.187928124220182,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 3.4951105703153904,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 3.1022493853288746,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "linear_log_blocks",
+          "mean_holdout_rmse": 6.5988557085542086,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 10.506935522925204,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 4.7214168810614145,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 4.568214721676009,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "continuous_hinge",
+          "mean_holdout_rmse": 6.837574774551203,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 10.224180256888998,
+              "feature": 2
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 4.881569353959264,
+              "feature": 1
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 5.4069747128053445,
+              "feature": 1
+            }
+          ]
+        },
+        {
+          "family": "smooth_saturation",
+          "mean_holdout_rmse": 6.868395103750977,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 10.20240873867694,
+              "feature": 2
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 4.928149163709284,
+              "feature": 2
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 5.474627408866707,
+              "feature": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "miku_en",
+      "rate_multiplier": 3,
+      "metric": "logprob_margin",
+      "ranked_models": [
+        {
+          "family": "constant",
+          "mean_holdout_rmse": 7.4601016500114525,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 13.581993874553639,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 5.9661413489310124,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 2.8321697265497097,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "linear_log_blocks",
+          "mean_holdout_rmse": 8.358577975465122,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 13.076444634519882,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 7.001522170664993,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 4.99776712121049,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "smooth_saturation",
+          "mean_holdout_rmse": 8.695381119630833,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 12.749209939330598,
+              "feature": 1
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 6.897199162866024,
+              "feature": 1
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 6.439734256695874,
+              "feature": 1
+            }
+          ]
+        },
+        {
+          "family": "continuous_hinge",
+          "mean_holdout_rmse": 8.733864543093453,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 12.737813470495274,
+              "feature": 2
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 6.876951498405252,
+              "feature": 1
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 6.586828660379833,
+              "feature": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "miku_en",
+      "rate_multiplier": 10,
+      "metric": "logprob_margin",
+      "ranked_models": [
+        {
+          "family": "constant",
+          "mean_holdout_rmse": 10.098113987970498,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 18.03874673108147,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 5.873174725710388,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 6.382420507119635,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "linear_log_blocks",
+          "mean_holdout_rmse": 11.320115315351984,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 18.089344631520213,
+              "feature": null
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 8.059636938407259,
+              "feature": null
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 7.811364376128479,
+              "feature": null
+            }
+          ]
+        },
+        {
+          "family": "smooth_saturation",
+          "mean_holdout_rmse": 12.131769257690578,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 18.22735514579569,
+              "feature": 1
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 9.29447156831133,
+              "feature": 1
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 8.873481058964714,
+              "feature": 1
+            }
+          ]
+        },
+        {
+          "family": "continuous_hinge",
+          "mean_holdout_rmse": 12.202404073653284,
+          "folds": [
+            {
+              "held_out_seed": 101,
+              "rmse": 18.26920710702823,
+              "feature": 4
+            },
+            {
+              "held_out_seed": 202,
+              "rmse": 9.354668929663633,
+              "feature": 2
+            },
+            {
+              "held_out_seed": 303,
+              "rmse": 8.983336184267992,
+              "feature": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

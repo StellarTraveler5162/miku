@@ -1,0 +1,36 @@
+{
+  "checked_sgt": "2026-11-26",
+  "local_controls": [
+    "TTT-Linear 125M Books 2K",
+    "TTT-Linear 760M Pile 8K"
+  ],
+  "registry_candidate": {
+    "id": "RetentionLabs/TTT-Linear-1.3B-Base-Pile-8k",
+    "revision": "25ff394eb68c824a644f9dd4654888ed6dabf92d",
+    "architecture": "TTTForCausalLM",
+    "ttt_layer_type": "linear",
+    "layers": 24,
+    "hidden_size": 2048,
+    "vocab_size": 32000,
+    "artifact_bytes": 2571349944,
+    "artifact_sha256": "0c508f470cbf9bc9ff6c2784f8038ddd96b39bd5c359e39e9efef849c8343909",
+    "local_weight_status": "downloaded, verified against registry LFS SHA-256 and byte length",
+    "runtime_status": "verified on MPS with torch.float32 and official frozen-read adapter",
+    "factual_baseline_status": "2000 generations completed; 0 of 12 stable facts passed the frozen gate",
+    "config_git_blob": "025864358a9f0b00281a678f4549c2af1494f9d0",
+    "config_sha256": "f465b3951ca46e252de770b18b2fec6179ea0d2b9a22965be02099943e612055",
+    "download_mirror": "https://hf-mirror.com",
+    "runtime_max_smoke_logit_difference": 1.71661376953125e-05,
+    "e8_run": "phase_ii/results/raw/e8-1.3b-v1"
+  },
+  "ttt_b": {
+    "confirmed_architecture": false,
+    "local_pretrained_weights": false,
+    "github_repository": "https://github.com/Lumilogoz/gradient-memory-research",
+    "github_main": "2437658c11cc93ef6527ea7806df4a99d1154e55",
+    "github_other_branches": 0,
+    "github_tags": 0,
+    "github_releases": 0,
+    "github_actions_artifacts": 0
+  }
+}

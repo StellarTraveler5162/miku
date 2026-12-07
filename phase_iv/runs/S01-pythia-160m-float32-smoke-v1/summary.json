@@ -1,0 +1,18 @@
+{
+  "v4F2": {
+    "ctx_hit": 18,
+    "bare_hit": 12,
+    "qualified": false
+  },
+  "v6": {
+    "ctx_b_hit": 15,
+    "ctx_b_other": 33,
+    "bare_b_hit": 12,
+    "bare_b_other": 12,
+    "ctx_a_hit": 47,
+    "ctx_a_other": 1,
+    "bare_a_hit": 12,
+    "bare_a_other": 12,
+    "qualified_corrected": false
+  }
+}

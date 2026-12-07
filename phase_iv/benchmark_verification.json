@@ -1,0 +1,60 @@
+{
+  "protocol_sha256": "f6e36cdb3de401c2a4adefdff1fe17348df76fcd80311e7e5582d0ba1281018d",
+  "splits": {
+    "dev": {
+      "hits": 48,
+      "n": 48,
+      "accuracy": 1.0,
+      "seed_results": {
+        "17101": {
+          "hits": 16,
+          "n": 16,
+          "accuracy": 1.0
+        },
+        "17113": {
+          "hits": 16,
+          "n": 16,
+          "accuracy": 1.0
+        },
+        "17117": {
+          "hits": 16,
+          "n": 16,
+          "accuracy": 1.0
+        }
+      }
+    },
+    "confirm": {
+      "hits": 80,
+      "n": 80,
+      "accuracy": 1.0,
+      "seed_results": {
+        "17131": {
+          "hits": 16,
+          "n": 16,
+          "accuracy": 1.0
+        },
+        "17137": {
+          "hits": 16,
+          "n": 16,
+          "accuracy": 1.0
+        },
+        "17141": {
+          "hits": 16,
+          "n": 16,
+          "accuracy": 1.0
+        },
+        "17143": {
+          "hits": 16,
+          "n": 16,
+          "accuracy": 1.0
+        },
+        "17147": {
+          "hits": 16,
+          "n": 16,
+          "accuracy": 1.0
+        }
+      }
+    }
+  },
+  "deterministic_retrieval_qualification": true
+}

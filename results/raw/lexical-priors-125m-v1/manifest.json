@@ -1,0 +1,80 @@
+{
+  "config": {
+    "data": "datasets/lexical-priors.json",
+    "model_id": "amy-hyunji-lee/ttt-linear-125m-books-2k",
+    "revision": "b028a078c4c586c4cc6e62eba71aff961a6d96aa",
+    "checkpoint": "weights/ttt-linear-125m/model.safetensors",
+    "checkpoint_sha256": "af11a06728522b1cad3130549e7e2408423e6b92a2c3b0be63a5e7732e5472ba",
+    "tokenizer": "weights/llama-tokenizer",
+    "tokenizer_sha256": "8eea70c4866c4f1320ba096fc986ac82038a8374dbe135212ba7628835b4a6f1",
+    "source_revision": "cd831db10c8c9a0f6340f02da5613316a8a92b67",
+    "temperature": 0.7,
+    "max_new_tokens": 12,
+    "canonical_samples": 100,
+    "batch_size": 20,
+    "threads": 4,
+    "max_seconds": 2400,
+    "write_seeds": [
+      19181,
+      20177,
+      21191
+    ],
+    "screen_blocks": [
+      1,
+      4,
+      16
+    ],
+    "screen_rates": [
+      1,
+      3
+    ],
+    "retention_steps": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "diagnostic_budget": {
+      "rate": 1,
+      "blocks": 16
+    },
+    "paraphrase_samples": 16,
+    "sample_seed": 2100001,
+    "device": "mps"
+  },
+  "config_sha256": "110e88e1cbf10a139fbb69e6a80ad2e7db38de5916613dac8a5f683d795cbf72",
+  "data_sha256": "d2ed2bdbe6210281824fb7f854b64fee6d9ea68c1150e58858171bf9969a1bc6",
+  "benchmark_sha256": "65db6fdcc9859680f272b8bf84f1244a3f479b7f40fe0819b68f807064078118",
+  "benchmark_version": "v0.1.0-draft",
+  "status": "complete",
+  "phase": "budget-sampling",
+  "facts": [
+    "fairy_tale_opening",
+    "distant_past_phrase"
+  ],
+  "judge_version": "conservative-direct-v1",
+  "platform": "macOS-27.0-arm64-arm-64bit",
+  "torch": "2.15.0",
+  "python": "3.12.13 (main, May 10 2026, 19:20:41) [Clang 22.1.3 ]",
+  "started_utc": "2026-11-25T18:23:57.482629+00:00",
+  "track": "parameters",
+  "sampling": {
+    "temperature": 0.7,
+    "top_p": 1,
+    "max_new_tokens": 12
+  },
+  "device": "mps",
+  "adapter_sha256": "0df38c7a85b9888430983575be6d5597120e792ed67ee109aead46d7d378ef13",
+  "runner_sha256": "16906e071eda7359984ad0cb6611f2636b3a30820ba2f381344a4de39aa0d72e",
+  "backbone_hash_pre": "af456de282d1e84619196bb04afbc1013df17d2dcbcc1d53565ebeb42e740fc2",
+  "fast_state_hash_initial": "78a5c206ca48fc39ad3d3c5a598fc5592061f9d3581242bd3a3cf64fcec6ccb8",
+  "fast_state_values": 599040,
+  "backbone_hash_post": "af456de282d1e84619196bb04afbc1013df17d2dcbcc1d53565ebeb42e740fc2",
+  "elapsed_seconds": 118.98565454100026,
+  "peak_rss_platform_units": 909869056
+}

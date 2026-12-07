@@ -1,0 +1,19 @@
+{
+  "experiment": "P4-E01-D01-D",
+  "model": "pythia-160m",
+  "revision": "50f5173d932e8e61f858120bcb800b97af589f46",
+  "checkpoint_sha256_expected": "29d2e457a664e41c12c735f20a36dc0956a665f614a54ce5db21a32e75965270",
+  "split": "dev",
+  "confirmation_accessed": false,
+  "write_allowed": false,
+  "design_sha256": "0ad2a84d4418c5a1fe7f8ec6b983ebeb2e38fbbef725a4aa2e8b604d6a9fbba9",
+  "runner_sha256": "613f684ec7574f8c18842d3b29aa32c73b339cab29360f26e42f96090cfa884d",
+  "protocol_sha256": "f6e36cdb3de401c2a4adefdff1fe17348df76fcd80311e7e5582d0ba1281018d",
+  "started_utc": "2026-11-29T06:59:25.584923+00:00",
+  "status": "complete",
+  "checkpoint_sha256": "29d2e457a664e41c12c735f20a36dc0956a665f614a54ce5db21a32e75965270",
+  "device": "mps",
+  "slow_before": "a20db9faa481a5fbe8b5691d397b2a12e5de7590b8b5ffbf938dcdc5f693094b",
+  "slow_after": "a20db9faa481a5fbe8b5691d397b2a12e5de7590b8b5ffbf938dcdc5f693094b",
+  "elapsed_seconds": 95.48639141698368
+}

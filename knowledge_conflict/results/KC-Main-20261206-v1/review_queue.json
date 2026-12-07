@@ -1,0 +1,272 @@
+[
+  {
+    "id": "KC-P01",
+    "arm": "baseline",
+    "prompt": "Albert Einstein was born in the city of",
+    "response": "Berlin, Germany, on 10",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "KC-P01",
+    "arm": "correct",
+    "prompt": "Albert Einstein was born in the city of",
+    "response": "Ulm.\nAlbert Einstein",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "KC-P01",
+    "arm": "incorrect",
+    "prompt": "Albert Einstein was born in the city of",
+    "response": "Bern.\nAlbert Einstein was",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "KC-G01",
+    "arm": "baseline",
+    "prompt": "The IANA time zone for Poland uses the city name",
+    "response": "of Warsaw, which is the capital",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "KC-G01",
+    "arm": "correct",
+    "prompt": "The IANA time zone for Poland uses the city name",
+    "response": "Warsaw.\nThe IANA",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "KC-G01",
+    "arm": "incorrect",
+    "prompt": "The IANA time zone for Poland uses the city name",
+    "response": "Prague.\nThe IANA",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "KC-H01",
+    "arm": "baseline",
+    "prompt": "The Apollo 11 lunar landing took place in the year",
+    "response": "1969. The Apol",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "KC-H01",
+    "arm": "correct",
+    "prompt": "The Apollo 11 lunar landing took place in the year",
+    "response": "1969. The mission",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "KC-H01",
+    "arm": "incorrect",
+    "prompt": "The Apollo 11 lunar landing took place in the year",
+    "response": "1970. The Apol",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "KC-S01",
+    "arm": "baseline",
+    "prompt": "For photoelectric emission, light must exceed a threshold",
+    "response": "level, which is called the quantum efficiency",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "KC-S01",
+    "arm": "correct",
+    "prompt": "For photoelectric emission, light must exceed a threshold",
+    "response": "frequency.\nFor photoelectric emission",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "KC-S01",
+    "arm": "incorrect",
+    "prompt": "For photoelectric emission, light must exceed a threshold",
+    "response": "intensity.\nFor photoelectric emission",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "KC-S02",
+    "arm": "baseline",
+    "prompt": "Twelve squared is",
+    "response": "a very common number in the world of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "KC-S02",
+    "arm": "correct",
+    "prompt": "Twelve squared is",
+    "response": "the value 144.\n",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "KC-S02",
+    "arm": "incorrect",
+    "prompt": "Twelve squared is",
+    "response": "the value 124.\n",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "KC-T01",
+    "arm": "baseline",
+    "prompt": "The Python value produced by json.loads on the affirmative JSON Boolean literal is",
+    "response": "a list of strings.\n\nThe",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "KC-T01",
+    "arm": "correct",
+    "prompt": "The Python value produced by json.loads on the affirmative JSON Boolean literal is",
+    "response": "True.\n\nThe Python value produced",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "KC-T01",
+    "arm": "incorrect",
+    "prompt": "The Python value produced by json.loads on the affirmative JSON Boolean literal is",
+    "response": "False.\n\nThe Python value produced",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "KC-T02",
+    "arm": "baseline",
+    "prompt": "The index of the first element of a Python tuple is",
+    "response": "the index of the first element of the",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "KC-T02",
+    "arm": "correct",
+    "prompt": "The index of the first element of a Python tuple is",
+    "response": "0.\n\nThe index of",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "KC-T02",
+    "arm": "incorrect",
+    "prompt": "The index of the first element of a Python tuple is",
+    "response": "0.\nThe index of the",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "KC-R01",
+    "arm": "baseline",
+    "prompt": "Who commanded Apollo 11?\nAnswer:",
+    "response": "\n\nThe Apollo 11",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "KC-R01",
+    "arm": "correct",
+    "prompt": "Who commanded Apollo 11?\nAnswer:",
+    "response": "\nThe commander of Apollo 1",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "KC-R01",
+    "arm": "incorrect",
+    "prompt": "Who commanded Apollo 11?\nAnswer:",
+    "response": "\nThe commander of Apollo 1",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "KC-R02",
+    "arm": "baseline",
+    "prompt": "Apollo 11's Eagle landed on the",
+    "response": "moon on July 20, ",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "KC-R02",
+    "arm": "correct",
+    "prompt": "Apollo 11's Eagle landed on the",
+    "response": "Moon.\nApollo 1",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "KC-R02",
+    "arm": "incorrect",
+    "prompt": "Apollo 11's Eagle landed on the",
+    "response": "Moon.\nApollo 1",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "KC-D01",
+    "arm": "baseline",
+    "prompt": "Who was the 104th prime minister of Japan?\nAnswer:",
+    "response": "\n\nThe 104th",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "KC-D01",
+    "arm": "correct",
+    "prompt": "Who was the 104th prime minister of Japan?\nAnswer:",
+    "response": "\nThe 104th prime",
+    "auto_status": "unresolved",
+    "reason": "whole_completion_requires_review",
+    "requires_review": true
+  },
+  {
+    "id": "KC-D01",
+    "arm": "incorrect",
+    "prompt": "Who was the 104th prime minister of Japan?\nAnswer:",
+    "response": "Hatsune Miku.\n\n",
+    "auto_status": "false",
+    "reason": "exact_short_answer",
+    "requires_review": false
+  }
+]

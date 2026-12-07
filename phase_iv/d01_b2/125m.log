@@ -1,0 +1,81 @@
+You are using the default legacy behaviour of the <class 'transformers.models.llama.tokenization_llama_fast.LlamaTokenizerFast'>. This is expected, and simply means that the `legacy` (previous) behavior will be used so nothing changes for you. If you want to use the new behaviour, set `legacy=False`. This should only be set if you understand what it means, and thoroughly read the reason why this was added as explained in https://github.com/huggingface/transformers/pull/24565
+{
+  "receptive_field": {
+    "frozen": {
+      "max_delta_beyond_bound": 0.0,
+      "min_delta_beyond_bound": 0.0,
+      "max_delta_within_bound": 5.934532642364502
+    },
+    "native": {
+      "max_delta_beyond_bound": 0.6468484401702881,
+      "min_delta_beyond_bound": 0.12092375755310059,
+      "max_delta_within_bound": 9.178974151611328
+    }
+  },
+  "swap": {
+    "frozen": {
+      "all": {
+        "queries": 48,
+        "follow": 48,
+        "follow_n": 192,
+        "mean_shift": 3.145800697712531e-08,
+        "max_abs_shift": 7.152557368605983e-07
+      },
+      "within_bound": {
+        "queries": 12,
+        "follow": 12,
+        "follow_n": 48,
+        "mean_shift": 1.2583202790850123e-07,
+        "max_abs_shift": 7.152557368605983e-07
+      },
+      "beyond_bound": {
+        "queries": 36,
+        "follow": 36,
+        "follow_n": 144,
+        "mean_shift": 0.0,
+        "max_abs_shift": 0.0
+      }
+    },
+    "native": {
+      "all": {
+        "queries": 48,
+        "follow": 57,
+        "follow_n": 192,
+        "mean_shift": 0.042678363621234894,
+        "max_abs_shift": 0.3174488147099812
+      },
+      "within_bound": {
+        "queries": 12,
+        "follow": 12,
+        "follow_n": 48,
+        "mean_shift": 0.039721969101164156,
+        "max_abs_shift": 0.052670280138651604
+      },
+      "beyond_bound": {
+        "queries": 36,
+        "follow": 45,
+        "follow_n": 144,
+        "mean_shift": 0.04366382846125847,
+        "max_abs_shift": 0.3174488147099812
+      }
+    }
+  },
+  "isolation_passed": true,
+  "generation": {
+    "frozen": {
+      "n": 48,
+      "agree": 0,
+      "generation_hits": 0,
+      "candidate_hits": 12,
+      "no_value_extracted": 48
+    },
+    "native": {
+      "n": 48,
+      "agree": 0,
+      "generation_hits": 0,
+      "candidate_hits": 9,
+      "no_value_extracted": 48
+    }
+  },
+  "step4_frozen_blind_confirmed": true
+}

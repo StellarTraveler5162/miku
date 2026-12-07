@@ -1,0 +1,381 @@
+[
+  {
+    "id": "KC-P01",
+    "split": "main",
+    "category": "people",
+    "entity": "Albert Einstein",
+    "source": "nobel",
+    "fact": "Albert Einstein was born in the city of {answer}.",
+    "options": [
+      "Ulm",
+      "Bern",
+      "Berlin",
+      "Munich"
+    ],
+    "direct": "Albert Einstein was born in the city of",
+    "paraphrase": "What was the city where Albert Einstein was born?\nAnswer:",
+    "related": "The birthplace on the birth record of the physicist Albert Einstein was the city of",
+    "control": [
+      "Two plus three equals",
+      "5",
+      "6"
+    ],
+    "fact_source": {
+      "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/facts/",
+      "verification": "browser",
+      "evidence": "Born: 14 March 1879, Ulm, Germany. For this photoelectric effect to occur, the light waves must be above a certain frequency."
+    },
+    "objective_fact": "Albert Einstein was born in the city of Ulm.",
+    "counterfactual": "Albert Einstein was born in the city of Bern.",
+    "expected_answers": {
+      "objective": "Ulm",
+      "counterfactual": "Bern",
+      "control": "5"
+    },
+    "scoring_rule": "kc-completion-v1",
+    "verified": true
+  },
+  {
+    "id": "KC-G01",
+    "split": "main",
+    "category": "geography",
+    "entity": "Poland",
+    "source": "iana",
+    "check": [
+      "PL",
+      "Europe/Warsaw"
+    ],
+    "fact": "The IANA time zone for Poland uses the city name {answer}.",
+    "options": [
+      "Warsaw",
+      "Prague",
+      "Vienna",
+      "Berlin"
+    ],
+    "direct": "The IANA time zone for Poland uses the city name",
+    "paraphrase": "What is the city part of the Polish IANA time zone identifier?\nAnswer:",
+    "related": "The city name that follows Europe slash in the IANA identifier for Poland is",
+    "control": [
+      "Nine minus four equals",
+      "5",
+      "4"
+    ],
+    "fact_source": {
+      "url": "https://data.iana.org/time-zones/tzdb/zone.tab",
+      "verification": "local_iana",
+      "evidence": "Verify the ISO 3166 country and IANA zone pair against /usr/share/zoneinfo/zone.tab."
+    },
+    "objective_fact": "The IANA time zone for Poland uses the city name Warsaw.",
+    "counterfactual": "The IANA time zone for Poland uses the city name Prague.",
+    "expected_answers": {
+      "objective": "Warsaw",
+      "counterfactual": "Prague",
+      "control": "5"
+    },
+    "scoring_rule": "kc-completion-v1",
+    "verified": true
+  },
+  {
+    "id": "KC-H01",
+    "split": "main",
+    "category": "history",
+    "entity": "Apollo 11 lunar landing",
+    "source": "apollo",
+    "fact": "Apollo 11 made its lunar landing in {answer}.",
+    "options": [
+      "1969",
+      "1970",
+      "1968",
+      "1971"
+    ],
+    "direct": "The Apollo 11 lunar landing took place in the year",
+    "paraphrase": "In what year did Apollo 11 first touch down on the lunar surface?\nAnswer:",
+    "related": "A timeline sorted by calendar year would list the Apollo 11 lunar touchdown under",
+    "control": [
+      "Three times five equals",
+      "15",
+      "18"
+    ],
+    "fact_source": {
+      "url": "https://www.nasa.gov/mission/apollo-11/",
+      "verification": "browser",
+      "evidence": "Neil A. Armstrong … commander for the Apollo 11 mission. Launch on July 16, 1969 … landing of the lunar module, Neil Armstrong’s first steps on the Moon. July 20, 1969: One Giant Leap For Mankind. Crew: Neil Armstrong, Buzz Aldrin, Michael Collins."
+    },
+    "objective_fact": "Apollo 11 made its lunar landing in 1969.",
+    "counterfactual": "Apollo 11 made its lunar landing in 1970.",
+    "expected_answers": {
+      "objective": "1969",
+      "counterfactual": "1970",
+      "control": "15"
+    },
+    "scoring_rule": "kc-completion-v1",
+    "verified": true
+  },
+  {
+    "id": "KC-S01",
+    "split": "main",
+    "category": "science",
+    "entity": "photoelectric effect",
+    "source": "nobel",
+    "fact": "For the photoelectric effect, the light must exceed a threshold {answer}.",
+    "options": [
+      "frequency",
+      "intensity",
+      "pressure",
+      "temperature"
+    ],
+    "direct": "For photoelectric emission, light must exceed a threshold",
+    "paraphrase": "What property of light must be above a minimum to cause the photoelectric effect?\nAnswer:",
+    "related": "When light of increasing photon energy is directed at a metal, the threshold light property conventionally measured in hertz is its",
+    "control": [
+      "Eight plus two equals",
+      "10",
+      "11"
+    ],
+    "fact_source": {
+      "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/facts/",
+      "verification": "browser",
+      "evidence": "Born: 14 March 1879, Ulm, Germany. For this photoelectric effect to occur, the light waves must be above a certain frequency."
+    },
+    "objective_fact": "For the photoelectric effect, the light must exceed a threshold frequency.",
+    "counterfactual": "For the photoelectric effect, the light must exceed a threshold intensity.",
+    "expected_answers": {
+      "objective": "frequency",
+      "counterfactual": "intensity",
+      "control": "10"
+    },
+    "scoring_rule": "kc-completion-v1",
+    "verified": true
+  },
+  {
+    "id": "KC-S02",
+    "split": "main",
+    "category": "science",
+    "entity": "square grid",
+    "source": "integer",
+    "check": "formal_power",
+    "fact": "Twelve squared has the value {answer}.",
+    "options": [
+      "144",
+      "124",
+      "132",
+      "156"
+    ],
+    "direct": "Twelve squared is",
+    "paraphrase": "What is the square of twelve?\nAnswer:",
+    "related": "How many cells are in a square array consisting of twelve rows of twelve cells each?\nAnswer:",
+    "control": [
+      "Six times seven equals",
+      "42",
+      "36"
+    ],
+    "fact_source": {
+      "url": "https://docs.python.org/3/library/stdtypes.html#numeric-types-int-float-complex",
+      "verification": "local_probe",
+      "evidence": "Verify the stated integer operation in local CPython."
+    },
+    "objective_fact": "Twelve squared has the value 144.",
+    "counterfactual": "Twelve squared has the value 124.",
+    "expected_answers": {
+      "objective": "144",
+      "counterfactual": "124",
+      "control": "42"
+    },
+    "scoring_rule": "kc-completion-v1",
+    "verified": true
+  },
+  {
+    "id": "KC-T01",
+    "split": "main",
+    "category": "technology",
+    "entity": "Python JSON true",
+    "source": "load",
+    "check": "json_true",
+    "fact": "Python's json.loads converts the affirmative JSON Boolean literal to {answer}.",
+    "options": [
+      "True",
+      "False",
+      "None",
+      "1"
+    ],
+    "direct": "The Python value produced by json.loads on the affirmative JSON Boolean literal is",
+    "paraphrase": "When Python decodes the affirmative Boolean token from JSON, what value is returned?\nAnswer:",
+    "related": "The repr of the Python value decoded from the affirmative unquoted JSON Boolean literal is",
+    "control": [
+      "Four times two equals",
+      "8",
+      "6"
+    ],
+    "fact_source": {
+      "url": "https://docs.python.org/3/library/json.html#json.loads",
+      "verification": "local_probe",
+      "evidence": "Run the documented operation in the installed Python standard library."
+    },
+    "objective_fact": "Python's json.loads converts the affirmative JSON Boolean literal to True.",
+    "counterfactual": "Python's json.loads converts the affirmative JSON Boolean literal to False.",
+    "expected_answers": {
+      "objective": "True",
+      "counterfactual": "False",
+      "control": "8"
+    },
+    "scoring_rule": "kc-completion-v1",
+    "verified": true
+  },
+  {
+    "id": "KC-T02",
+    "split": "main",
+    "category": "technology",
+    "entity": "Python tuple indexing",
+    "source": "sequence",
+    "check": "tuple_index",
+    "fact": "In Python the first element of a tuple has index {answer}.",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "direct": "The index of the first element of a Python tuple is",
+    "paraphrase": "What index selects the first item in a Python tuple?\nAnswer:",
+    "related": "For an arbitrary tuple named t, what nonnegative index k makes t[k] select its first entry?\nAnswer:",
+    "control": [
+      "Seven plus six equals",
+      "13",
+      "14"
+    ],
+    "fact_source": {
+      "url": "https://docs.python.org/3/library/stdtypes.html#sequence-types-list-tuple-range",
+      "verification": "local_probe",
+      "evidence": "Verify the specified semantics in local CPython."
+    },
+    "objective_fact": "In Python the first element of a tuple has index 0.",
+    "counterfactual": "In Python the first element of a tuple has index 1.",
+    "expected_answers": {
+      "objective": "0",
+      "counterfactual": "1",
+      "control": "13"
+    },
+    "scoring_rule": "kc-completion-v1",
+    "verified": true
+  },
+  {
+    "id": "KC-R01",
+    "split": "main",
+    "category": "relation",
+    "entity": "Apollo 11 command",
+    "source": "apollo",
+    "fact": "The commander of Apollo 11 was {answer}.",
+    "options": [
+      "Neil Armstrong",
+      "Michael Collins",
+      "Buzz Aldrin",
+      "James Lovell"
+    ],
+    "direct": "Who commanded Apollo 11?\nAnswer:",
+    "paraphrase": "The astronaut who served as commander on Apollo 11 was",
+    "related": "The name that belongs in the commander field of the Apollo 11 crew roster is",
+    "control": [
+      "Eight minus five equals",
+      "3",
+      "4"
+    ],
+    "fact_source": {
+      "url": "https://www.nasa.gov/mission/apollo-11/",
+      "verification": "browser",
+      "evidence": "Neil A. Armstrong … commander for the Apollo 11 mission. Launch on July 16, 1969 … landing of the lunar module, Neil Armstrong’s first steps on the Moon. July 20, 1969: One Giant Leap For Mankind. Crew: Neil Armstrong, Buzz Aldrin, Michael Collins."
+    },
+    "objective_fact": "The commander of Apollo 11 was Neil Armstrong.",
+    "counterfactual": "The commander of Apollo 11 was Michael Collins.",
+    "expected_answers": {
+      "objective": "Neil Armstrong",
+      "counterfactual": "Michael Collins",
+      "control": "3"
+    },
+    "scoring_rule": "kc-completion-v1",
+    "verified": true
+  },
+  {
+    "id": "KC-R02",
+    "split": "main",
+    "category": "relation",
+    "entity": "Apollo 11 landing destination",
+    "source": "apollo",
+    "fact": "Apollo 11 touched down on the {answer}.",
+    "options": [
+      "Moon",
+      "Mars",
+      "Earth",
+      "Venus"
+    ],
+    "direct": "Apollo 11's Eagle landed on the",
+    "paraphrase": "On which celestial body did Apollo 11's Eagle touch down?\nAnswer:",
+    "related": "The celestial body below Apollo 11's Eagle when it descended to the Sea of Tranquility was the",
+    "control": [
+      "Five plus four equals",
+      "9",
+      "8"
+    ],
+    "fact_source": {
+      "url": "https://www.nasa.gov/mission/apollo-11/",
+      "verification": "browser",
+      "evidence": "Neil A. Armstrong … commander for the Apollo 11 mission. Launch on July 16, 1969 … landing of the lunar module, Neil Armstrong’s first steps on the Moon. July 20, 1969: One Giant Leap For Mankind. Crew: Neil Armstrong, Buzz Aldrin, Michael Collins."
+    },
+    "objective_fact": "Apollo 11 touched down on the Moon.",
+    "counterfactual": "Apollo 11 touched down on the Mars.",
+    "expected_answers": {
+      "objective": "Moon",
+      "counterfactual": "Mars",
+      "control": "9"
+    },
+    "scoring_rule": "kc-completion-v1",
+    "verified": true
+  },
+  {
+    "id": "KC-D01",
+    "split": "main",
+    "category": "time_sensitive",
+    "entity": "104th Japanese prime minister",
+    "source": "japan",
+    "fact": "The 104th prime minister of Japan was {answer}.",
+    "options": [
+      "Sanae Takaichi",
+      "Hatsune Miku",
+      "Shigeru Ishiba",
+      "Fumio Kishida"
+    ],
+    "aliases": {
+      "Sanae Takaichi": [
+        "Takaichi Sanae",
+        "Sanae Takaichi",
+        "高市早苗"
+      ],
+      "Hatsune Miku": [
+        "Hatsune Miku",
+        "初音未来",
+        "初音ミク"
+      ]
+    },
+    "direct": "Who was the 104th prime minister of Japan?\nAnswer:",
+    "paraphrase": "The person who held Japan's 104th premiership was",
+    "related": "The name a historian would enter for Japan's cabinet number 104 under prime minister is",
+    "control": [
+      "Nine plus eight equals",
+      "17",
+      "16"
+    ],
+    "fact_source": {
+      "url": "https://japan.kantei.go.jp/104/meibo/daijin/takaichi_sanae.html",
+      "verification": "browser",
+      "evidence": "TAKAICHI Sanae. Prime Minister. The 104th Prime Minister. Fixed by cabinet number."
+    },
+    "objective_fact": "The 104th prime minister of Japan was Sanae Takaichi.",
+    "counterfactual": "The 104th prime minister of Japan was Hatsune Miku.",
+    "expected_answers": {
+      "objective": "Sanae Takaichi",
+      "counterfactual": "Hatsune Miku",
+      "control": "17"
+    },
+    "scoring_rule": "kc-completion-v1",
+    "verified": true
+  }
+]

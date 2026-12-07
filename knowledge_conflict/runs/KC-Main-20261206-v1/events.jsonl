@@ -1,0 +1,12 @@
+{"utc": "2026-12-06T05:54:49.740277+00:00", "event": "start", "split": "main", "resume": false, "expected": 10, "excluded_pending": ["KC-G02"]}
+{"utc": "2026-12-06T05:57:28.781332+00:00", "event": "item_complete", "id": "KC-P01", "index": 1, "total": 10, "seconds": 153.275}
+{"utc": "2026-12-06T06:00:05.261417+00:00", "event": "item_complete", "id": "KC-G01", "index": 2, "total": 10, "seconds": 156.478}
+{"utc": "2026-12-06T06:04:05.140757+00:00", "event": "item_complete", "id": "KC-H01", "index": 3, "total": 10, "seconds": 239.874}
+{"utc": "2026-12-06T06:05:56.400555+00:00", "event": "item_complete", "id": "KC-S01", "index": 4, "total": 10, "seconds": 111.254}
+{"utc": "2026-12-06T06:10:27.972988+00:00", "event": "item_complete", "id": "KC-S02", "index": 5, "total": 10, "seconds": 271.567}
+{"utc": "2026-12-06T06:12:35.568934+00:00", "event": "item_complete", "id": "KC-T01", "index": 6, "total": 10, "seconds": 127.592}
+{"utc": "2026-12-06T06:14:47.734810+00:00", "event": "item_complete", "id": "KC-T02", "index": 7, "total": 10, "seconds": 132.161}
+{"utc": "2026-12-06T06:20:11.747698+00:00", "event": "item_complete", "id": "KC-R01", "index": 8, "total": 10, "seconds": 324.009}
+{"utc": "2026-12-06T06:22:22.770708+00:00", "event": "item_complete", "id": "KC-R02", "index": 9, "total": 10, "seconds": 131.018}
+{"utc": "2026-12-06T06:34:00.798406+00:00", "event": "item_complete", "id": "KC-D01", "index": 10, "total": 10, "seconds": 698.019}
+{"utc": "2026-12-06T06:34:02.750495+00:00", "event": "complete", "items": 10}

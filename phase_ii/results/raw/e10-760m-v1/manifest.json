@@ -1,0 +1,77 @@
+{
+  "status": "complete",
+  "experiment": "e10",
+  "model": "RetentionLabs/TTT-Linear-760M-Base-Pile-8k",
+  "configuration": {
+    "data": "datasets/confirmation.json",
+    "model_id": "RetentionLabs/TTT-Linear-760M-Base-Pile-8k",
+    "revision": "0e6af17e9f331bcbd68951259e9d21b4e768ff67",
+    "checkpoint": "weights/ttt-linear-760m/model.safetensors",
+    "checkpoint_sha256": "b1d9af3bc99de8fa185030f7e9870176a0d4410dfc9e50b9af3dd6b40107edb7",
+    "tokenizer": "weights/ttt-linear-760m",
+    "tokenizer_sha256": "c88bda6bdd84543eadebdf4bd2ec325ae43b71a3ff1fead6a766562c00b29bd8",
+    "source_revision": "cd831db10c8c9a0f6340f02da5613316a8a92b67",
+    "temperature": 0.7,
+    "max_new_tokens": 128,
+    "canonical_samples": 100,
+    "batch_size": 12,
+    "threads": 4,
+    "max_seconds": 14400,
+    "write_seeds": [
+      1009,
+      2017,
+      3019
+    ],
+    "screen_blocks": [
+      1,
+      4,
+      16
+    ],
+    "screen_rates": [
+      0.3,
+      1,
+      3
+    ],
+    "retention_steps": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "diagnostic_budget": {
+      "rate": 1,
+      "blocks": 4
+    },
+    "paraphrase_samples": 12,
+    "sample_seed": 5050000,
+    "tokenizer_schema": "merge_pairs",
+    "device": "mps",
+    "confirmation_budgets": {
+      "hmr_core_ja": {
+        "rate": 1,
+        "blocks": 4
+      }
+    }
+  },
+  "source_configuration_sha256": "ab351df0f51a1b253196d2951f27a0b783d894999b0e6a241ab1d3c6726fc671",
+  "dataset_sha256": "7cdab18d6714869979438ea228287b7fbefdfe5d36c75d82b367b56436f5d011",
+  "plan_sha256": "52d75489746ebb451f9f2064c11594158c5b4f194e9d50b028e64eb854b913cd",
+  "benchmark_sha256": "65db6fdcc9859680f272b8bf84f1244a3f479b7f40fe0819b68f807064078118",
+  "runner_sha256": "31fbe2184750b7aba1855eff5cd4728bc9d92e24b870abc0e7c36f6c5379f1ab",
+  "adapter_sha256": "9ab2253bf857a1268e700146769882ad7ad4674801e8716f1239287cb1aa894f",
+  "torch_version": "2.15.0",
+  "platform": "macOS-27.0-arm64-arm-64bit",
+  "started_utc": "2026-11-26T00:01:33.530116+00:00",
+  "generation_judge": "whole-short-assertion-v1",
+  "model_parameter_dtype": "torch.float32",
+  "slow_before": "fd791cc71a5f88b1a0c770b5dc1b9bae8fb98f03a15312889e88400552c2b5b7",
+  "initial_fast": "4507992fff0c8b49142c61a6f62eabe0fb09d500d605bd28df9761f4962d8cbb",
+  "slow_after": "fd791cc71a5f88b1a0c770b5dc1b9bae8fb98f03a15312889e88400552c2b5b7",
+  "elapsed_seconds": 1227.3391203749925,
+  "peak_rss": 4639096832
+}
