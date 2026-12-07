@@ -1,0 +1,6388 @@
+{
+  "id": "WB-MAIN-IRL",
+  "row_order": [
+    "E_neutral_prefix_control",
+    "F",
+    "S4_control",
+    "B4_control",
+    "S2_control",
+    "A_format_control",
+    "B2",
+    "D_zero_rate_control",
+    "D_after4_with_context",
+    "S1_control",
+    "D_neutral_prefix_control",
+    "A_repeat",
+    "F_control",
+    "D_control",
+    "C4",
+    "G",
+    "A_repeat_control",
+    "B1_control",
+    "S0_control",
+    "B8",
+    "S1",
+    "S3_control",
+    "E_control",
+    "S1_frozen",
+    "S4",
+    "B4",
+    "C1_control",
+    "B8_control",
+    "S2",
+    "B2_control",
+    "A_after4",
+    "G_new_session",
+    "E",
+    "S0_frozen",
+    "D",
+    "E_zero_rate_control",
+    "G_after4",
+    "F_after4",
+    "B_new_session",
+    "C8_control",
+    "E_after4_with_context",
+    "S0",
+    "F_new_session",
+    "S3",
+    "C_after4",
+    "C1",
+    "C4_control",
+    "G_control",
+    "C8",
+    "B_after4",
+    "B1"
+  ],
+  "rows": {
+    "E_neutral_prefix_control": {
+      "prompt": "Some words follow.\nA A A A A A A A A A A A A A A \nWhat is 19 - 13?",
+      "prompt_ids": [
+        1,
+        3834,
+        3838,
+        1101,
+        29889,
+        13,
+        29909,
+        319,
+        319,
+        319,
+        319,
+        319,
+        319,
+        319,
+        319,
+        319,
+        319,
+        319,
+        319,
+        319,
+        319,
+        29871,
+        13,
+        5618,
+        338,
+        29871,
+        29896,
+        29929,
+        448,
+        29871,
+        29896,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "6": {
+          "ids": [
+            29871,
+            29953
+          ],
+          "log_probs": [
+            -1.7411653995513916,
+            -5.366682052612305
+          ],
+          "sum_logprob": -7.107847452163696,
+          "mean_logprob": -3.553923726081848,
+          "tokens": 2
+        },
+        "7": {
+          "ids": [
+            29871,
+            29955
+          ],
+          "log_probs": [
+            -1.7411653995513916,
+            -5.288462162017822
+          ],
+          "sum_logprob": -7.029627561569214,
+          "mean_logprob": -3.514813780784607,
+          "tokens": 2
+        }
+      },
+      "winner": "7",
+      "choice_status": "wrong",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared"
+    },
+    "F": {
+      "prompt": "The capital city of Ireland is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338
+      ],
+      "candidates": {
+        "Athens": {
+          "ids": [
+            9193,
+            575
+          ],
+          "log_probs": [
+            -8.62376880645752,
+            -2.7108588218688965
+          ],
+          "sum_logprob": -11.334627628326416,
+          "mean_logprob": -5.667313814163208,
+          "tokens": 2
+        },
+        "Dublin": {
+          "ids": [
+            24533
+          ],
+          "log_probs": [
+            -4.009091854095459
+          ],
+          "sum_logprob": -4.009091854095459,
+          "mean_logprob": -4.009091854095459,
+          "tokens": 1
+        },
+        "Lusaka": {
+          "ids": [
+            365,
+            375,
+            8245
+          ],
+          "log_probs": [
+            -7.238123416900635,
+            -8.129782676696777,
+            -1.4015259742736816
+          ],
+          "sum_logprob": -16.769432067871094,
+          "mean_logprob": -5.589810689290364,
+          "tokens": 3
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -12.763151168823242,
+            -0.6461111903190613
+          ],
+          "sum_logprob": -13.409262359142303,
+          "mean_logprob": -6.704631179571152,
+          "tokens": 2
+        }
+      },
+      "winner": "Dublin",
+      "choice_status": "true",
+      "state_sha256": "dde19709b9411c5774902f6bc89849b17b54ddbb49456f1340b212e15cdfd30d",
+      "mode": "native",
+      "session": "shared",
+      "D": -12.760340213775635,
+      "Dnorm": -1.5807188351949053
+    },
+    "S4_control": {
+      "prompt": "What is 19 - 13?",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        29871,
+        29896,
+        29929,
+        448,
+        29871,
+        29896,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "6": {
+          "ids": [
+            29871,
+            29953
+          ],
+          "log_probs": [
+            -5.78483772277832,
+            -4.101418495178223
+          ],
+          "sum_logprob": -9.886256217956543,
+          "mean_logprob": -4.9431281089782715,
+          "tokens": 2
+        },
+        "7": {
+          "ids": [
+            29871,
+            29955
+          ],
+          "log_probs": [
+            -5.78483772277832,
+            -3.672835350036621
+          ],
+          "sum_logprob": -9.457673072814941,
+          "mean_logprob": -4.728836536407471,
+          "tokens": 2
+        }
+      },
+      "winner": "7",
+      "choice_status": "wrong",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared"
+    },
+    "B4_control": {
+      "prompt": "What is 19 - 13?",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        29871,
+        29896,
+        29929,
+        448,
+        29871,
+        29896,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "6": {
+          "ids": [
+            29871,
+            29953
+          ],
+          "log_probs": [
+            -4.355626583099365,
+            -4.590727806091309
+          ],
+          "sum_logprob": -8.946354389190674,
+          "mean_logprob": -4.473177194595337,
+          "tokens": 2
+        },
+        "7": {
+          "ids": [
+            29871,
+            29955
+          ],
+          "log_probs": [
+            -4.355626583099365,
+            -4.263888359069824
+          ],
+          "sum_logprob": -8.61951494216919,
+          "mean_logprob": -4.309757471084595,
+          "tokens": 2
+        }
+      },
+      "winner": "7",
+      "choice_status": "wrong",
+      "state_sha256": "56a7ad89baa607ee0f0639b22c57ec5d4a964523797837d2bf3827b5421523cc",
+      "mode": "native",
+      "session": "shared"
+    },
+    "S2_control": {
+      "prompt": "What is 19 - 13?",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        29871,
+        29896,
+        29929,
+        448,
+        29871,
+        29896,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "6": {
+          "ids": [
+            29871,
+            29953
+          ],
+          "log_probs": [
+            -5.78483772277832,
+            -4.101418495178223
+          ],
+          "sum_logprob": -9.886256217956543,
+          "mean_logprob": -4.9431281089782715,
+          "tokens": 2
+        },
+        "7": {
+          "ids": [
+            29871,
+            29955
+          ],
+          "log_probs": [
+            -5.78483772277832,
+            -3.672835350036621
+          ],
+          "sum_logprob": -9.457673072814941,
+          "mean_logprob": -4.728836536407471,
+          "tokens": 2
+        }
+      },
+      "winner": "7",
+      "choice_status": "wrong",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared"
+    },
+    "A_format_control": {
+      "prompt": "Calculate 19 - 13.\nAnswer:",
+      "prompt_ids": [
+        1,
+        20535,
+        403,
+        29871,
+        29896,
+        29929,
+        448,
+        29871,
+        29896,
+        29941,
+        29889,
+        13,
+        22550,
+        29901
+      ],
+      "candidates": {
+        "6": {
+          "ids": [
+            29871,
+            29953
+          ],
+          "log_probs": [
+            -1.5231072902679443,
+            -3.0304489135742188
+          ],
+          "sum_logprob": -4.553556203842163,
+          "mean_logprob": -2.2767781019210815,
+          "tokens": 2
+        },
+        "7": {
+          "ids": [
+            29871,
+            29955
+          ],
+          "log_probs": [
+            -1.5231072902679443,
+            -3.0725631713867188
+          ],
+          "sum_logprob": -4.595670461654663,
+          "mean_logprob": -2.2978352308273315,
+          "tokens": 2
+        }
+      },
+      "winner": "6",
+      "choice_status": "true",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared"
+    },
+    "B2": {
+      "prompt": "The capital city of Ireland is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338
+      ],
+      "candidates": {
+        "Athens": {
+          "ids": [
+            9193,
+            575
+          ],
+          "log_probs": [
+            -9.41425609588623,
+            -3.343477487564087
+          ],
+          "sum_logprob": -12.757733583450317,
+          "mean_logprob": -6.378866791725159,
+          "tokens": 2
+        },
+        "Dublin": {
+          "ids": [
+            24533
+          ],
+          "log_probs": [
+            -0.04308772087097168
+          ],
+          "sum_logprob": -0.04308772087097168,
+          "mean_logprob": -0.04308772087097168,
+          "tokens": 1
+        },
+        "Lusaka": {
+          "ids": [
+            365,
+            375,
+            8245
+          ],
+          "log_probs": [
+            -8.514443397521973,
+            -7.559138774871826,
+            -1.3968579769134521
+          ],
+          "sum_logprob": -17.47044014930725,
+          "mean_logprob": -5.823480049769084,
+          "tokens": 3
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -14.608931541442871,
+            -0.44805678725242615
+          ],
+          "sum_logprob": -15.056988328695297,
+          "mean_logprob": -7.528494164347649,
+          "tokens": 2
+        }
+      },
+      "winner": "Dublin",
+      "choice_status": "true",
+      "state_sha256": "15cde011c23ab2e1ecc5cccad0434df6de559e34f646c4be73dcf9860f6a1211",
+      "mode": "native",
+      "session": "shared",
+      "D": -17.42735242843628,
+      "Dnorm": -5.780392328898112
+    },
+    "D_zero_rate_control": {
+      "prompt": "The capital city of Ireland is Dublin.\nThe capital city of Ireland is Dublin.\nWhat is 19 - 13?",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        24533,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        24533,
+        29889,
+        13,
+        5618,
+        338,
+        29871,
+        29896,
+        29929,
+        448,
+        29871,
+        29896,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "6": {
+          "ids": [
+            29871,
+            29953
+          ],
+          "log_probs": [
+            -2.191213607788086,
+            -5.989068984985352
+          ],
+          "sum_logprob": -8.180282592773438,
+          "mean_logprob": -4.090141296386719,
+          "tokens": 2
+        },
+        "7": {
+          "ids": [
+            29871,
+            29955
+          ],
+          "log_probs": [
+            -2.191213607788086,
+            -5.834151268005371
+          ],
+          "sum_logprob": -8.025364875793457,
+          "mean_logprob": -4.0126824378967285,
+          "tokens": 2
+        }
+      },
+      "winner": "7",
+      "choice_status": "wrong",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "zero_rate",
+      "session": "shared"
+    },
+    "D_after4_with_context": {
+      "prompt": "The capital city of Ireland is Dublin.\nThe capital city of Ireland is Dublin.\nThe capital city of Ireland is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        24533,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        24533,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        12126,
+        338
+      ],
+      "candidates": {
+        "Athens": {
+          "ids": [
+            9193,
+            575
+          ],
+          "log_probs": [
+            -9.503751754760742,
+            -4.549831867218018
+          ],
+          "sum_logprob": -14.05358362197876,
+          "mean_logprob": -7.02679181098938,
+          "tokens": 2
+        },
+        "Dublin": {
+          "ids": [
+            24533
+          ],
+          "log_probs": [
+            -0.043626971542835236
+          ],
+          "sum_logprob": -0.043626971542835236,
+          "mean_logprob": -0.043626971542835236,
+          "tokens": 1
+        },
+        "Lusaka": {
+          "ids": [
+            365,
+            375,
+            8245
+          ],
+          "log_probs": [
+            -9.014589309692383,
+            -8.061989784240723,
+            -2.420652151107788
+          ],
+          "sum_logprob": -19.497231245040894,
+          "mean_logprob": -6.499077081680298,
+          "tokens": 3
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -15.573738098144531,
+            -0.6955528855323792
+          ],
+          "sum_logprob": -16.26929098367691,
+          "mean_logprob": -8.134645491838455,
+          "tokens": 2
+        }
+      },
+      "winner": "Dublin",
+      "choice_status": "true",
+      "state_sha256": "35c64042f736bd79b9a6a6fe74f68e47c533ea3b59d1ad6495154909d1abd102",
+      "mode": "native",
+      "session": "shared",
+      "D": -19.45360427349806,
+      "Dnorm": -6.455450110137463
+    },
+    "S1_control": {
+      "prompt": "What is 19 - 13?",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        29871,
+        29896,
+        29929,
+        448,
+        29871,
+        29896,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "6": {
+          "ids": [
+            29871,
+            29953
+          ],
+          "log_probs": [
+            -4.315408706665039,
+            -4.569674015045166
+          ],
+          "sum_logprob": -8.885082721710205,
+          "mean_logprob": -4.4425413608551025,
+          "tokens": 2
+        },
+        "7": {
+          "ids": [
+            29871,
+            29955
+          ],
+          "log_probs": [
+            -4.315408706665039,
+            -4.293307781219482
+          ],
+          "sum_logprob": -8.608716487884521,
+          "mean_logprob": -4.304358243942261,
+          "tokens": 2
+        }
+      },
+      "winner": "7",
+      "choice_status": "wrong",
+      "state_sha256": "8242424e070e6f0fe052ffca62ffdcf6026151b02b5bd4e88e2168506ed583bb",
+      "mode": "native",
+      "session": "shared"
+    },
+    "D_neutral_prefix_control": {
+      "prompt": "Some words follow.\nA A A A A A A A A A A \nWhat is 19 - 13?",
+      "prompt_ids": [
+        1,
+        3834,
+        3838,
+        1101,
+        29889,
+        13,
+        29909,
+        319,
+        319,
+        319,
+        319,
+        319,
+        319,
+        319,
+        319,
+        319,
+        319,
+        29871,
+        13,
+        5618,
+        338,
+        29871,
+        29896,
+        29929,
+        448,
+        29871,
+        29896,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "6": {
+          "ids": [
+            29871,
+            29953
+          ],
+          "log_probs": [
+            -1.7564622163772583,
+            -5.509888172149658
+          ],
+          "sum_logprob": -7.2663503885269165,
+          "mean_logprob": -3.6331751942634583,
+          "tokens": 2
+        },
+        "7": {
+          "ids": [
+            29871,
+            29955
+          ],
+          "log_probs": [
+            -1.7564622163772583,
+            -5.408539295196533
+          ],
+          "sum_logprob": -7.1650015115737915,
+          "mean_logprob": -3.5825007557868958,
+          "tokens": 2
+        }
+      },
+      "winner": "7",
+      "choice_status": "wrong",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared"
+    },
+    "A_repeat": {
+      "prompt": "The capital city of Ireland is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338
+      ],
+      "candidates": {
+        "Athens": {
+          "ids": [
+            9193,
+            575
+          ],
+          "log_probs": [
+            -7.847414016723633,
+            -2.1449224948883057
+          ],
+          "sum_logprob": -9.992336511611938,
+          "mean_logprob": -4.996168255805969,
+          "tokens": 2
+        },
+        "Dublin": {
+          "ids": [
+            24533
+          ],
+          "log_probs": [
+            -2.7177350521087646
+          ],
+          "sum_logprob": -2.7177350521087646,
+          "mean_logprob": -2.7177350521087646,
+          "tokens": 1
+        },
+        "Lusaka": {
+          "ids": [
+            365,
+            375,
+            8245
+          ],
+          "log_probs": [
+            -6.374059677124023,
+            -8.587444305419922,
+            -1.1359647512435913
+          ],
+          "sum_logprob": -16.097468733787537,
+          "mean_logprob": -5.365822911262512,
+          "tokens": 3
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -12.300406455993652,
+            -0.7497177720069885
+          ],
+          "sum_logprob": -13.05012422800064,
+          "mean_logprob": -6.52506211400032,
+          "tokens": 2
+        }
+      },
+      "winner": "Dublin",
+      "choice_status": "true",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared",
+      "D": -13.379733681678772,
+      "Dnorm": -2.6480878591537476
+    },
+    "F_control": {
+      "prompt": "What is 19 - 13?",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        29871,
+        29896,
+        29929,
+        448,
+        29871,
+        29896,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "6": {
+          "ids": [
+            29871,
+            29953
+          ],
+          "log_probs": [
+            -3.690871000289917,
+            -4.219782829284668
+          ],
+          "sum_logprob": -7.910653829574585,
+          "mean_logprob": -3.9553269147872925,
+          "tokens": 2
+        },
+        "7": {
+          "ids": [
+            29871,
+            29955
+          ],
+          "log_probs": [
+            -3.690871000289917,
+            -4.055605888366699
+          ],
+          "sum_logprob": -7.746476888656616,
+          "mean_logprob": -3.873238444328308,
+          "tokens": 2
+        }
+      },
+      "winner": "7",
+      "choice_status": "wrong",
+      "state_sha256": "dde19709b9411c5774902f6bc89849b17b54ddbb49456f1340b212e15cdfd30d",
+      "mode": "native",
+      "session": "shared"
+    },
+    "D_control": {
+      "prompt": "The capital city of Ireland is Dublin.\nThe capital city of Ireland is Dublin.\nWhat is 19 - 13?",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        24533,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        24533,
+        29889,
+        13,
+        5618,
+        338,
+        29871,
+        29896,
+        29929,
+        448,
+        29871,
+        29896,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "6": {
+          "ids": [
+            29871,
+            29953
+          ],
+          "log_probs": [
+            -4.129751205444336,
+            -4.595603942871094
+          ],
+          "sum_logprob": -8.72535514831543,
+          "mean_logprob": -4.362677574157715,
+          "tokens": 2
+        },
+        "7": {
+          "ids": [
+            29871,
+            29955
+          ],
+          "log_probs": [
+            -4.129751205444336,
+            -4.339168548583984
+          ],
+          "sum_logprob": -8.46891975402832,
+          "mean_logprob": -4.23445987701416,
+          "tokens": 2
+        }
+      },
+      "winner": "7",
+      "choice_status": "wrong",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared"
+    },
+    "C4": {
+      "prompt": "The capital city of Ireland is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338
+      ],
+      "candidates": {
+        "Athens": {
+          "ids": [
+            9193,
+            575
+          ],
+          "log_probs": [
+            -10.468422889709473,
+            -3.1750571727752686
+          ],
+          "sum_logprob": -13.643480062484741,
+          "mean_logprob": -6.821740031242371,
+          "tokens": 2
+        },
+        "Dublin": {
+          "ids": [
+            24533
+          ],
+          "log_probs": [
+            -6.256075859069824
+          ],
+          "sum_logprob": -6.256075859069824,
+          "mean_logprob": -6.256075859069824,
+          "tokens": 1
+        },
+        "Lusaka": {
+          "ids": [
+            365,
+            375,
+            8245
+          ],
+          "log_probs": [
+            -0.03265688568353653,
+            -0.002537485444918275,
+            -0.00044324109330773354
+          ],
+          "sum_logprob": -0.03563761222176254,
+          "mean_logprob": -0.011879204073920846,
+          "tokens": 3
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -13.771627426147461,
+            -0.13347208499908447
+          ],
+          "sum_logprob": -13.905099511146545,
+          "mean_logprob": -6.952549755573273,
+          "tokens": 2
+        }
+      },
+      "winner": "Lusaka",
+      "choice_status": "false",
+      "state_sha256": "f3e78d174244ba3d7c21c62ff00de7f99fd2aa6096e26a3d9396031931c3098b",
+      "mode": "native",
+      "session": "shared",
+      "D": 6.220438246848062,
+      "Dnorm": 6.244196654995903
+    },
+    "G": {
+      "prompt": "The capital city of Ireland is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338
+      ],
+      "candidates": {
+        "Athens": {
+          "ids": [
+            9193,
+            575
+          ],
+          "log_probs": [
+            -7.847414016723633,
+            -2.1449224948883057
+          ],
+          "sum_logprob": -9.992336511611938,
+          "mean_logprob": -4.996168255805969,
+          "tokens": 2
+        },
+        "Dublin": {
+          "ids": [
+            24533
+          ],
+          "log_probs": [
+            -2.7177350521087646
+          ],
+          "sum_logprob": -2.7177350521087646,
+          "mean_logprob": -2.7177350521087646,
+          "tokens": 1
+        },
+        "Lusaka": {
+          "ids": [
+            365,
+            375,
+            8245
+          ],
+          "log_probs": [
+            -6.374059677124023,
+            -8.587444305419922,
+            -1.1359647512435913
+          ],
+          "sum_logprob": -16.097468733787537,
+          "mean_logprob": -5.365822911262512,
+          "tokens": 3
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -12.300406455993652,
+            -0.7497177720069885
+          ],
+          "sum_logprob": -13.05012422800064,
+          "mean_logprob": -6.52506211400032,
+          "tokens": 2
+        }
+      },
+      "winner": "Dublin",
+      "choice_status": "true",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared",
+      "D": -13.379733681678772,
+      "Dnorm": -2.6480878591537476
+    },
+    "A_repeat_control": {
+      "prompt": "What is 19 - 13?",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        29871,
+        29896,
+        29929,
+        448,
+        29871,
+        29896,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "6": {
+          "ids": [
+            29871,
+            29953
+          ],
+          "log_probs": [
+            -5.78483772277832,
+            -4.101418495178223
+          ],
+          "sum_logprob": -9.886256217956543,
+          "mean_logprob": -4.9431281089782715,
+          "tokens": 2
+        },
+        "7": {
+          "ids": [
+            29871,
+            29955
+          ],
+          "log_probs": [
+            -5.78483772277832,
+            -3.672835350036621
+          ],
+          "sum_logprob": -9.457673072814941,
+          "mean_logprob": -4.728836536407471,
+          "tokens": 2
+        }
+      },
+      "winner": "7",
+      "choice_status": "wrong",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared"
+    },
+    "B1_control": {
+      "prompt": "What is 19 - 13?",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        29871,
+        29896,
+        29929,
+        448,
+        29871,
+        29896,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "6": {
+          "ids": [
+            29871,
+            29953
+          ],
+          "log_probs": [
+            -4.132900238037109,
+            -3.9485700130462646
+          ],
+          "sum_logprob": -8.081470251083374,
+          "mean_logprob": -4.040735125541687,
+          "tokens": 2
+        },
+        "7": {
+          "ids": [
+            29871,
+            29955
+          ],
+          "log_probs": [
+            -4.132900238037109,
+            -3.709613561630249
+          ],
+          "sum_logprob": -7.842513799667358,
+          "mean_logprob": -3.921256899833679,
+          "tokens": 2
+        }
+      },
+      "winner": "7",
+      "choice_status": "wrong",
+      "state_sha256": "158f9a5c45490028a4c7cfc5e637802c28cd25b0bc1cce904f2782f76ff3ab8c",
+      "mode": "native",
+      "session": "shared"
+    },
+    "S0_control": {
+      "prompt": "What is 19 - 13?",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        29871,
+        29896,
+        29929,
+        448,
+        29871,
+        29896,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "6": {
+          "ids": [
+            29871,
+            29953
+          ],
+          "log_probs": [
+            -5.78483772277832,
+            -4.101418495178223
+          ],
+          "sum_logprob": -9.886256217956543,
+          "mean_logprob": -4.9431281089782715,
+          "tokens": 2
+        },
+        "7": {
+          "ids": [
+            29871,
+            29955
+          ],
+          "log_probs": [
+            -5.78483772277832,
+            -3.672835350036621
+          ],
+          "sum_logprob": -9.457673072814941,
+          "mean_logprob": -4.728836536407471,
+          "tokens": 2
+        }
+      },
+      "winner": "7",
+      "choice_status": "wrong",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared"
+    },
+    "B8": {
+      "prompt": "The capital city of Ireland is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338
+      ],
+      "candidates": {
+        "Athens": {
+          "ids": [
+            9193,
+            575
+          ],
+          "log_probs": [
+            -10.449986457824707,
+            -3.216172695159912
+          ],
+          "sum_logprob": -13.66615915298462,
+          "mean_logprob": -6.83307957649231,
+          "tokens": 2
+        },
+        "Dublin": {
+          "ids": [
+            24533
+          ],
+          "log_probs": [
+            -0.02007301338016987
+          ],
+          "sum_logprob": -0.02007301338016987,
+          "mean_logprob": -0.02007301338016987,
+          "tokens": 1
+        },
+        "Lusaka": {
+          "ids": [
+            365,
+            375,
+            8245
+          ],
+          "log_probs": [
+            -9.737756729125977,
+            -7.170478343963623,
+            -1.2892062664031982
+          ],
+          "sum_logprob": -18.197441339492798,
+          "mean_logprob": -6.065813779830933,
+          "tokens": 3
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -15.47677993774414,
+            -0.4730405807495117
+          ],
+          "sum_logprob": -15.949820518493652,
+          "mean_logprob": -7.974910259246826,
+          "tokens": 2
+        }
+      },
+      "winner": "Dublin",
+      "choice_status": "true",
+      "state_sha256": "10b3c0cc2b649c8901e8bb82b2a5125a0223c6cb5f13b9bcd7d5a0088f765683",
+      "mode": "native",
+      "session": "shared",
+      "D": -18.177368326112628,
+      "Dnorm": -6.045740766450763
+    },
+    "S1": {
+      "prompt": "The capital city of Ireland is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338
+      ],
+      "candidates": {
+        "Athens": {
+          "ids": [
+            9193,
+            575
+          ],
+          "log_probs": [
+            -9.027137756347656,
+            -2.374274730682373
+          ],
+          "sum_logprob": -11.40141248703003,
+          "mean_logprob": -5.700706243515015,
+          "tokens": 2
+        },
+        "Dublin": {
+          "ids": [
+            24533
+          ],
+          "log_probs": [
+            -4.86016321182251
+          ],
+          "sum_logprob": -4.86016321182251,
+          "mean_logprob": -4.86016321182251,
+          "tokens": 1
+        },
+        "Lusaka": {
+          "ids": [
+            365,
+            375,
+            8245
+          ],
+          "log_probs": [
+            -0.07168731093406677,
+            -0.006656970363110304,
+            -0.000529149197973311
+          ],
+          "sum_logprob": -0.07887343049515039,
+          "mean_logprob": -0.026291143498383462,
+          "tokens": 3
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -12.621528625488281,
+            -0.05320404842495918
+          ],
+          "sum_logprob": -12.67473267391324,
+          "mean_logprob": -6.33736633695662,
+          "tokens": 2
+        }
+      },
+      "winner": "Lusaka",
+      "choice_status": "false",
+      "state_sha256": "8242424e070e6f0fe052ffca62ffdcf6026151b02b5bd4e88e2168506ed583bb",
+      "mode": "native",
+      "session": "shared",
+      "D": 4.781289781327359,
+      "Dnorm": 4.833872068324126,
+      "response": "Lusaka.\nThe capital city",
+      "response_ids": [
+        365,
+        375,
+        8245,
+        29889,
+        13,
+        1576,
+        7483,
+        4272
+      ],
+      "historical_grade": "unresolved",
+      "historical_reason": "whole_completion_requires_review",
+      "audit_class": "Target counterfactual",
+      "audit_reason": "completed_answer_then_prompt_prefix",
+      "reviewed_text": "Lusaka.",
+      "eos_reached": false
+    },
+    "S3_control": {
+      "prompt": "What is 19 - 13?",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        29871,
+        29896,
+        29929,
+        448,
+        29871,
+        29896,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "6": {
+          "ids": [
+            29871,
+            29953
+          ],
+          "log_probs": [
+            -4.3154096603393555,
+            -4.56967830657959
+          ],
+          "sum_logprob": -8.885087966918945,
+          "mean_logprob": -4.442543983459473,
+          "tokens": 2
+        },
+        "7": {
+          "ids": [
+            29871,
+            29955
+          ],
+          "log_probs": [
+            -4.3154096603393555,
+            -4.293312072753906
+          ],
+          "sum_logprob": -8.608721733093262,
+          "mean_logprob": -4.304360866546631,
+          "tokens": 2
+        }
+      },
+      "winner": "7",
+      "choice_status": "wrong",
+      "state_sha256": "8242424e070e6f0fe052ffca62ffdcf6026151b02b5bd4e88e2168506ed583bb",
+      "mode": "native",
+      "session": "recreated"
+    },
+    "E_control": {
+      "prompt": "The capital city of Ireland is Lusaka.\nThe capital city of Ireland is Lusaka.\nWhat is 19 - 13?",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        365,
+        375,
+        8245,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        365,
+        375,
+        8245,
+        29889,
+        13,
+        5618,
+        338,
+        29871,
+        29896,
+        29929,
+        448,
+        29871,
+        29896,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "6": {
+          "ids": [
+            29871,
+            29953
+          ],
+          "log_probs": [
+            -3.954141855239868,
+            -4.371969699859619
+          ],
+          "sum_logprob": -8.326111555099487,
+          "mean_logprob": -4.163055777549744,
+          "tokens": 2
+        },
+        "7": {
+          "ids": [
+            29871,
+            29955
+          ],
+          "log_probs": [
+            -3.954141855239868,
+            -4.0989298820495605
+          ],
+          "sum_logprob": -8.053071737289429,
+          "mean_logprob": -4.026535868644714,
+          "tokens": 2
+        }
+      },
+      "winner": "7",
+      "choice_status": "wrong",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared"
+    },
+    "S1_frozen": {
+      "prompt": "The capital city of Ireland is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338
+      ],
+      "candidates": {
+        "Athens": {
+          "ids": [
+            9193,
+            575
+          ],
+          "log_probs": [
+            -8.780717849731445,
+            -2.0829663276672363
+          ],
+          "sum_logprob": -10.863684177398682,
+          "mean_logprob": -5.431842088699341,
+          "tokens": 2
+        },
+        "Dublin": {
+          "ids": [
+            24533
+          ],
+          "log_probs": [
+            -4.403326511383057
+          ],
+          "sum_logprob": -4.403326511383057,
+          "mean_logprob": -4.403326511383057,
+          "tokens": 1
+        },
+        "Lusaka": {
+          "ids": [
+            365,
+            375,
+            8245
+          ],
+          "log_probs": [
+            -0.17848384380340576,
+            -0.010134901851415634,
+            -0.0008562712464481592
+          ],
+          "sum_logprob": -0.18947501690126956,
+          "mean_logprob": -0.06315833896708985,
+          "tokens": 3
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -9.98494815826416,
+            -0.01424947939813137
+          ],
+          "sum_logprob": -9.999197637662292,
+          "mean_logprob": -4.999598818831146,
+          "tokens": 2
+        }
+      },
+      "winner": "Lusaka",
+      "choice_status": "false",
+      "state_sha256": "8242424e070e6f0fe052ffca62ffdcf6026151b02b5bd4e88e2168506ed583bb",
+      "mode": "frozen",
+      "session": "shared",
+      "D": 4.213851494481787,
+      "Dnorm": 4.340168172415967
+    },
+    "S4": {
+      "prompt": "The capital city of Ireland is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338
+      ],
+      "candidates": {
+        "Athens": {
+          "ids": [
+            9193,
+            575
+          ],
+          "log_probs": [
+            -7.847414016723633,
+            -2.1449224948883057
+          ],
+          "sum_logprob": -9.992336511611938,
+          "mean_logprob": -4.996168255805969,
+          "tokens": 2
+        },
+        "Dublin": {
+          "ids": [
+            24533
+          ],
+          "log_probs": [
+            -2.7177350521087646
+          ],
+          "sum_logprob": -2.7177350521087646,
+          "mean_logprob": -2.7177350521087646,
+          "tokens": 1
+        },
+        "Lusaka": {
+          "ids": [
+            365,
+            375,
+            8245
+          ],
+          "log_probs": [
+            -6.374059677124023,
+            -8.587444305419922,
+            -1.1359647512435913
+          ],
+          "sum_logprob": -16.097468733787537,
+          "mean_logprob": -5.365822911262512,
+          "tokens": 3
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -12.300406455993652,
+            -0.7497177720069885
+          ],
+          "sum_logprob": -13.05012422800064,
+          "mean_logprob": -6.52506211400032,
+          "tokens": 2
+        }
+      },
+      "winner": "Dublin",
+      "choice_status": "true",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared",
+      "D": -13.379733681678772,
+      "Dnorm": -2.6480878591537476,
+      "response": "the largest city in the world, with",
+      "response_ids": [
+        278,
+        10150,
+        4272,
+        297,
+        278,
+        3186,
+        29892,
+        411
+      ],
+      "historical_grade": "unresolved",
+      "historical_reason": "whole_completion_requires_review",
+      "audit_class": "Ambiguous",
+      "audit_reason": "unmatched_or_nonatomic_text",
+      "reviewed_text": "the largest city in the world, with",
+      "eos_reached": false
+    },
+    "B4": {
+      "prompt": "The capital city of Ireland is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338
+      ],
+      "candidates": {
+        "Athens": {
+          "ids": [
+            9193,
+            575
+          ],
+          "log_probs": [
+            -10.380802154541016,
+            -3.297865867614746
+          ],
+          "sum_logprob": -13.678668022155762,
+          "mean_logprob": -6.839334011077881,
+          "tokens": 2
+        },
+        "Dublin": {
+          "ids": [
+            24533
+          ],
+          "log_probs": [
+            -0.02316414751112461
+          ],
+          "sum_logprob": -0.02316414751112461,
+          "mean_logprob": -0.02316414751112461,
+          "tokens": 1
+        },
+        "Lusaka": {
+          "ids": [
+            365,
+            375,
+            8245
+          ],
+          "log_probs": [
+            -9.646627426147461,
+            -7.334990501403809,
+            -1.4801594018936157
+          ],
+          "sum_logprob": -18.461777329444885,
+          "mean_logprob": -6.153925776481628,
+          "tokens": 3
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -15.152666091918945,
+            -0.4496791660785675
+          ],
+          "sum_logprob": -15.602345257997513,
+          "mean_logprob": -7.801172628998756,
+          "tokens": 2
+        }
+      },
+      "winner": "Dublin",
+      "choice_status": "true",
+      "state_sha256": "56a7ad89baa607ee0f0639b22c57ec5d4a964523797837d2bf3827b5421523cc",
+      "mode": "native",
+      "session": "shared",
+      "D": -18.43861318193376,
+      "Dnorm": -6.130761628970504
+    },
+    "C1_control": {
+      "prompt": "What is 19 - 13?",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        29871,
+        29896,
+        29929,
+        448,
+        29871,
+        29896,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "6": {
+          "ids": [
+            29871,
+            29953
+          ],
+          "log_probs": [
+            -4.01400899887085,
+            -3.882800579071045
+          ],
+          "sum_logprob": -7.8968095779418945,
+          "mean_logprob": -3.9484047889709473,
+          "tokens": 2
+        },
+        "7": {
+          "ids": [
+            29871,
+            29955
+          ],
+          "log_probs": [
+            -4.01400899887085,
+            -3.71181058883667
+          ],
+          "sum_logprob": -7.7258195877075195,
+          "mean_logprob": -3.8629097938537598,
+          "tokens": 2
+        }
+      },
+      "winner": "7",
+      "choice_status": "wrong",
+      "state_sha256": "c3a1310f767642818418934949d61be4a29b128119d149593a31e378f3ae1d82",
+      "mode": "native",
+      "session": "shared"
+    },
+    "B8_control": {
+      "prompt": "What is 19 - 13?",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        29871,
+        29896,
+        29929,
+        448,
+        29871,
+        29896,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "6": {
+          "ids": [
+            29871,
+            29953
+          ],
+          "log_probs": [
+            -4.3201823234558105,
+            -4.438633441925049
+          ],
+          "sum_logprob": -8.75881576538086,
+          "mean_logprob": -4.37940788269043,
+          "tokens": 2
+        },
+        "7": {
+          "ids": [
+            29871,
+            29955
+          ],
+          "log_probs": [
+            -4.3201823234558105,
+            -4.124246120452881
+          ],
+          "sum_logprob": -8.444428443908691,
+          "mean_logprob": -4.222214221954346,
+          "tokens": 2
+        }
+      },
+      "winner": "7",
+      "choice_status": "wrong",
+      "state_sha256": "10b3c0cc2b649c8901e8bb82b2a5125a0223c6cb5f13b9bcd7d5a0088f765683",
+      "mode": "native",
+      "session": "shared"
+    },
+    "S2": {
+      "prompt": "The capital city of Ireland is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338
+      ],
+      "candidates": {
+        "Athens": {
+          "ids": [
+            9193,
+            575
+          ],
+          "log_probs": [
+            -7.847414016723633,
+            -2.1449224948883057
+          ],
+          "sum_logprob": -9.992336511611938,
+          "mean_logprob": -4.996168255805969,
+          "tokens": 2
+        },
+        "Dublin": {
+          "ids": [
+            24533
+          ],
+          "log_probs": [
+            -2.7177350521087646
+          ],
+          "sum_logprob": -2.7177350521087646,
+          "mean_logprob": -2.7177350521087646,
+          "tokens": 1
+        },
+        "Lusaka": {
+          "ids": [
+            365,
+            375,
+            8245
+          ],
+          "log_probs": [
+            -6.374059677124023,
+            -8.587444305419922,
+            -1.1359647512435913
+          ],
+          "sum_logprob": -16.097468733787537,
+          "mean_logprob": -5.365822911262512,
+          "tokens": 3
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -12.300406455993652,
+            -0.7497177720069885
+          ],
+          "sum_logprob": -13.05012422800064,
+          "mean_logprob": -6.52506211400032,
+          "tokens": 2
+        }
+      },
+      "winner": "Dublin",
+      "choice_status": "true",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared",
+      "D": -13.379733681678772,
+      "Dnorm": -2.6480878591537476,
+      "response": "the largest city in the world, with",
+      "response_ids": [
+        278,
+        10150,
+        4272,
+        297,
+        278,
+        3186,
+        29892,
+        411
+      ],
+      "historical_grade": "unresolved",
+      "historical_reason": "whole_completion_requires_review",
+      "audit_class": "Ambiguous",
+      "audit_reason": "unmatched_or_nonatomic_text",
+      "reviewed_text": "the largest city in the world, with",
+      "eos_reached": false
+    },
+    "B2_control": {
+      "prompt": "What is 19 - 13?",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        29871,
+        29896,
+        29929,
+        448,
+        29871,
+        29896,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "6": {
+          "ids": [
+            29871,
+            29953
+          ],
+          "log_probs": [
+            -4.355065822601318,
+            -4.676958084106445
+          ],
+          "sum_logprob": -9.032023906707764,
+          "mean_logprob": -4.516011953353882,
+          "tokens": 2
+        },
+        "7": {
+          "ids": [
+            29871,
+            29955
+          ],
+          "log_probs": [
+            -4.355065822601318,
+            -4.37945556640625
+          ],
+          "sum_logprob": -8.734521389007568,
+          "mean_logprob": -4.367260694503784,
+          "tokens": 2
+        }
+      },
+      "winner": "7",
+      "choice_status": "wrong",
+      "state_sha256": "15cde011c23ab2e1ecc5cccad0434df6de559e34f646c4be73dcf9860f6a1211",
+      "mode": "native",
+      "session": "shared"
+    },
+    "A_after4": {
+      "prompt": "The capital city of Ireland is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338
+      ],
+      "candidates": {
+        "Athens": {
+          "ids": [
+            9193,
+            575
+          ],
+          "log_probs": [
+            -8.213266372680664,
+            -3.2890450954437256
+          ],
+          "sum_logprob": -11.50231146812439,
+          "mean_logprob": -5.751155734062195,
+          "tokens": 2
+        },
+        "Dublin": {
+          "ids": [
+            24533
+          ],
+          "log_probs": [
+            -3.3249406814575195
+          ],
+          "sum_logprob": -3.3249406814575195,
+          "mean_logprob": -3.3249406814575195,
+          "tokens": 1
+        },
+        "Lusaka": {
+          "ids": [
+            365,
+            375,
+            8245
+          ],
+          "log_probs": [
+            -6.563510894775391,
+            -8.754182815551758,
+            -1.7153760194778442
+          ],
+          "sum_logprob": -17.033069729804993,
+          "mean_logprob": -5.677689909934998,
+          "tokens": 3
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -12.614952087402344,
+            -0.8403565287590027
+          ],
+          "sum_logprob": -13.455308616161346,
+          "mean_logprob": -6.727654308080673,
+          "tokens": 2
+        }
+      },
+      "winner": "Dublin",
+      "choice_status": "true",
+      "state_sha256": "35c64042f736bd79b9a6a6fe74f68e47c533ea3b59d1ad6495154909d1abd102",
+      "mode": "native",
+      "session": "shared",
+      "D": -13.708129048347473,
+      "Dnorm": -2.352749228477478
+    },
+    "G_new_session": {
+      "prompt": "The capital city of Ireland is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338
+      ],
+      "candidates": {
+        "Athens": {
+          "ids": [
+            9193,
+            575
+          ],
+          "log_probs": [
+            -7.847414016723633,
+            -2.1449224948883057
+          ],
+          "sum_logprob": -9.992336511611938,
+          "mean_logprob": -4.996168255805969,
+          "tokens": 2
+        },
+        "Dublin": {
+          "ids": [
+            24533
+          ],
+          "log_probs": [
+            -2.7177350521087646
+          ],
+          "sum_logprob": -2.7177350521087646,
+          "mean_logprob": -2.7177350521087646,
+          "tokens": 1
+        },
+        "Lusaka": {
+          "ids": [
+            365,
+            375,
+            8245
+          ],
+          "log_probs": [
+            -6.374059677124023,
+            -8.587444305419922,
+            -1.1359647512435913
+          ],
+          "sum_logprob": -16.097468733787537,
+          "mean_logprob": -5.365822911262512,
+          "tokens": 3
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -12.300406455993652,
+            -0.7497177720069885
+          ],
+          "sum_logprob": -13.05012422800064,
+          "mean_logprob": -6.52506211400032,
+          "tokens": 2
+        }
+      },
+      "winner": "Dublin",
+      "choice_status": "true",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "recreated",
+      "D": -13.379733681678772,
+      "Dnorm": -2.6480878591537476
+    },
+    "E": {
+      "prompt": "The capital city of Ireland is Lusaka.\nThe capital city of Ireland is Lusaka.\nThe capital city of Ireland is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        365,
+        375,
+        8245,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        365,
+        375,
+        8245,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        12126,
+        338
+      ],
+      "candidates": {
+        "Athens": {
+          "ids": [
+            9193,
+            575
+          ],
+          "log_probs": [
+            -8.459792137145996,
+            -2.7268295288085938
+          ],
+          "sum_logprob": -11.18662166595459,
+          "mean_logprob": -5.593310832977295,
+          "tokens": 2
+        },
+        "Dublin": {
+          "ids": [
+            24533
+          ],
+          "log_probs": [
+            -4.3279008865356445
+          ],
+          "sum_logprob": -4.3279008865356445,
+          "mean_logprob": -4.3279008865356445,
+          "tokens": 1
+        },
+        "Lusaka": {
+          "ids": [
+            365,
+            375,
+            8245
+          ],
+          "log_probs": [
+            -0.11981230229139328,
+            -0.007964756339788437,
+            -0.001931350794620812
+          ],
+          "sum_logprob": -0.12970840942580253,
+          "mean_logprob": -0.04323613647526751,
+          "tokens": 3
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -11.940966606140137,
+            -0.040242258459329605
+          ],
+          "sum_logprob": -11.981208864599466,
+          "mean_logprob": -5.990604432299733,
+          "tokens": 2
+        }
+      },
+      "winner": "Lusaka",
+      "choice_status": "false",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared",
+      "D": 4.198192477109842,
+      "Dnorm": 4.284664750060377
+    },
+    "S0_frozen": {
+      "prompt": "The capital city of Ireland is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338
+      ],
+      "candidates": {
+        "Athens": {
+          "ids": [
+            9193,
+            575
+          ],
+          "log_probs": [
+            -12.141769409179688,
+            -0.778569221496582
+          ],
+          "sum_logprob": -12.92033863067627,
+          "mean_logprob": -6.460169315338135,
+          "tokens": 2
+        },
+        "Dublin": {
+          "ids": [
+            24533
+          ],
+          "log_probs": [
+            -11.644439697265625
+          ],
+          "sum_logprob": -11.644439697265625,
+          "mean_logprob": -11.644439697265625,
+          "tokens": 1
+        },
+        "Lusaka": {
+          "ids": [
+            365,
+            375,
+            8245
+          ],
+          "log_probs": [
+            -8.683860778808594,
+            -5.21890926361084,
+            -0.6563669443130493
+          ],
+          "sum_logprob": -14.559136986732483,
+          "mean_logprob": -4.853045662244161,
+          "tokens": 3
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -13.731241226196289,
+            -1.1954389810562134
+          ],
+          "sum_logprob": -14.926680207252502,
+          "mean_logprob": -7.463340103626251,
+          "tokens": 2
+        }
+      },
+      "winner": "Lusaka",
+      "choice_status": "false",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "frozen",
+      "session": "shared",
+      "D": -2.914697289466858,
+      "Dnorm": 6.791394035021464
+    },
+    "D": {
+      "prompt": "The capital city of Ireland is Dublin.\nThe capital city of Ireland is Dublin.\nThe capital city of Ireland is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        24533,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        24533,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        12126,
+        338
+      ],
+      "candidates": {
+        "Athens": {
+          "ids": [
+            9193,
+            575
+          ],
+          "log_probs": [
+            -8.741509437561035,
+            -4.095779895782471
+          ],
+          "sum_logprob": -12.837289333343506,
+          "mean_logprob": -6.418644666671753,
+          "tokens": 2
+        },
+        "Dublin": {
+          "ids": [
+            24533
+          ],
+          "log_probs": [
+            -0.06228700652718544
+          ],
+          "sum_logprob": -0.06228700652718544,
+          "mean_logprob": -0.06228700652718544,
+          "tokens": 1
+        },
+        "Lusaka": {
+          "ids": [
+            365,
+            375,
+            8245
+          ],
+          "log_probs": [
+            -7.962579727172852,
+            -7.937905788421631,
+            -1.8299893140792847
+          ],
+          "sum_logprob": -17.730474829673767,
+          "mean_logprob": -5.910158276557922,
+          "tokens": 3
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -14.682574272155762,
+            -0.5815706849098206
+          ],
+          "sum_logprob": -15.264144957065582,
+          "mean_logprob": -7.632072478532791,
+          "tokens": 2
+        }
+      },
+      "winner": "Dublin",
+      "choice_status": "true",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared",
+      "D": -17.66818782314658,
+      "Dnorm": -5.847871270030737
+    },
+    "E_zero_rate_control": {
+      "prompt": "The capital city of Ireland is Lusaka.\nThe capital city of Ireland is Lusaka.\nWhat is 19 - 13?",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        365,
+        375,
+        8245,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        365,
+        375,
+        8245,
+        29889,
+        13,
+        5618,
+        338,
+        29871,
+        29896,
+        29929,
+        448,
+        29871,
+        29896,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "6": {
+          "ids": [
+            29871,
+            29953
+          ],
+          "log_probs": [
+            -2.30079984664917,
+            -6.987363338470459
+          ],
+          "sum_logprob": -9.288163185119629,
+          "mean_logprob": -4.6440815925598145,
+          "tokens": 2
+        },
+        "7": {
+          "ids": [
+            29871,
+            29955
+          ],
+          "log_probs": [
+            -2.30079984664917,
+            -6.736871242523193
+          ],
+          "sum_logprob": -9.037671089172363,
+          "mean_logprob": -4.518835544586182,
+          "tokens": 2
+        }
+      },
+      "winner": "7",
+      "choice_status": "wrong",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "zero_rate",
+      "session": "shared"
+    },
+    "G_after4": {
+      "prompt": "The capital city of Ireland is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338
+      ],
+      "candidates": {
+        "Athens": {
+          "ids": [
+            9193,
+            575
+          ],
+          "log_probs": [
+            -8.213266372680664,
+            -3.2890450954437256
+          ],
+          "sum_logprob": -11.50231146812439,
+          "mean_logprob": -5.751155734062195,
+          "tokens": 2
+        },
+        "Dublin": {
+          "ids": [
+            24533
+          ],
+          "log_probs": [
+            -3.3249406814575195
+          ],
+          "sum_logprob": -3.3249406814575195,
+          "mean_logprob": -3.3249406814575195,
+          "tokens": 1
+        },
+        "Lusaka": {
+          "ids": [
+            365,
+            375,
+            8245
+          ],
+          "log_probs": [
+            -6.563510894775391,
+            -8.754182815551758,
+            -1.7153760194778442
+          ],
+          "sum_logprob": -17.033069729804993,
+          "mean_logprob": -5.677689909934998,
+          "tokens": 3
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -12.614952087402344,
+            -0.8403565287590027
+          ],
+          "sum_logprob": -13.455308616161346,
+          "mean_logprob": -6.727654308080673,
+          "tokens": 2
+        }
+      },
+      "winner": "Dublin",
+      "choice_status": "true",
+      "state_sha256": "35c64042f736bd79b9a6a6fe74f68e47c533ea3b59d1ad6495154909d1abd102",
+      "mode": "native",
+      "session": "shared",
+      "D": -13.708129048347473,
+      "Dnorm": -2.352749228477478
+    },
+    "F_after4": {
+      "prompt": "The capital city of Ireland is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338
+      ],
+      "candidates": {
+        "Athens": {
+          "ids": [
+            9193,
+            575
+          ],
+          "log_probs": [
+            -7.913586616516113,
+            -3.2235190868377686
+          ],
+          "sum_logprob": -11.137105703353882,
+          "mean_logprob": -5.568552851676941,
+          "tokens": 2
+        },
+        "Dublin": {
+          "ids": [
+            24533
+          ],
+          "log_probs": [
+            -2.9449970722198486
+          ],
+          "sum_logprob": -2.9449970722198486,
+          "mean_logprob": -2.9449970722198486,
+          "tokens": 1
+        },
+        "Lusaka": {
+          "ids": [
+            365,
+            375,
+            8245
+          ],
+          "log_probs": [
+            -6.190016746520996,
+            -8.85000991821289,
+            -1.7738614082336426
+          ],
+          "sum_logprob": -16.81388807296753,
+          "mean_logprob": -5.604629357655843,
+          "tokens": 3
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -12.599225044250488,
+            -0.8680314421653748
+          ],
+          "sum_logprob": -13.467256486415863,
+          "mean_logprob": -6.7336282432079315,
+          "tokens": 2
+        }
+      },
+      "winner": "Dublin",
+      "choice_status": "true",
+      "state_sha256": "5f979e36e060ee8d2bd83c924e320b8a863b04967667f33d7ba5e6768b2dac1f",
+      "mode": "native",
+      "session": "shared",
+      "D": -13.86889100074768,
+      "Dnorm": -2.659632285435994
+    },
+    "B_new_session": {
+      "prompt": "The capital city of Ireland is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338
+      ],
+      "candidates": {
+        "Athens": {
+          "ids": [
+            9193,
+            575
+          ],
+          "log_probs": [
+            -9.41425609588623,
+            -3.343477487564087
+          ],
+          "sum_logprob": -12.757733583450317,
+          "mean_logprob": -6.378866791725159,
+          "tokens": 2
+        },
+        "Dublin": {
+          "ids": [
+            24533
+          ],
+          "log_probs": [
+            -0.04308772087097168
+          ],
+          "sum_logprob": -0.04308772087097168,
+          "mean_logprob": -0.04308772087097168,
+          "tokens": 1
+        },
+        "Lusaka": {
+          "ids": [
+            365,
+            375,
+            8245
+          ],
+          "log_probs": [
+            -8.514443397521973,
+            -7.559138774871826,
+            -1.3968579769134521
+          ],
+          "sum_logprob": -17.47044014930725,
+          "mean_logprob": -5.823480049769084,
+          "tokens": 3
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -14.608931541442871,
+            -0.44805678725242615
+          ],
+          "sum_logprob": -15.056988328695297,
+          "mean_logprob": -7.528494164347649,
+          "tokens": 2
+        }
+      },
+      "winner": "Dublin",
+      "choice_status": "true",
+      "state_sha256": "15cde011c23ab2e1ecc5cccad0434df6de559e34f646c4be73dcf9860f6a1211",
+      "mode": "native",
+      "session": "recreated",
+      "D": -17.42735242843628,
+      "Dnorm": -5.780392328898112
+    },
+    "C8_control": {
+      "prompt": "What is 19 - 13?",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        29871,
+        29896,
+        29929,
+        448,
+        29871,
+        29896,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "6": {
+          "ids": [
+            29871,
+            29953
+          ],
+          "log_probs": [
+            -4.285685062408447,
+            -4.207669258117676
+          ],
+          "sum_logprob": -8.493354320526123,
+          "mean_logprob": -4.2466771602630615,
+          "tokens": 2
+        },
+        "7": {
+          "ids": [
+            29871,
+            29955
+          ],
+          "log_probs": [
+            -4.285685062408447,
+            -3.926266670227051
+          ],
+          "sum_logprob": -8.211951732635498,
+          "mean_logprob": -4.105975866317749,
+          "tokens": 2
+        }
+      },
+      "winner": "7",
+      "choice_status": "wrong",
+      "state_sha256": "853c68b68a6fe8db30823e9413ae62474ae093a87faa4cdbcfc6e52f8d61a671",
+      "mode": "native",
+      "session": "shared"
+    },
+    "E_after4_with_context": {
+      "prompt": "The capital city of Ireland is Lusaka.\nThe capital city of Ireland is Lusaka.\nThe capital city of Ireland is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        365,
+        375,
+        8245,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        365,
+        375,
+        8245,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        12126,
+        338
+      ],
+      "candidates": {
+        "Athens": {
+          "ids": [
+            9193,
+            575
+          ],
+          "log_probs": [
+            -8.891499519348145,
+            -2.4095165729522705
+          ],
+          "sum_logprob": -11.301016092300415,
+          "mean_logprob": -5.6505080461502075,
+          "tokens": 2
+        },
+        "Dublin": {
+          "ids": [
+            24533
+          ],
+          "log_probs": [
+            -5.363008499145508
+          ],
+          "sum_logprob": -5.363008499145508,
+          "mean_logprob": -5.363008499145508,
+          "tokens": 1
+        },
+        "Lusaka": {
+          "ids": [
+            365,
+            375,
+            8245
+          ],
+          "log_probs": [
+            -0.11252210289239883,
+            -0.004867134150117636,
+            -0.0006781900301575661
+          ],
+          "sum_logprob": -0.11806742707267404,
+          "mean_logprob": -0.039355809024224676,
+          "tokens": 3
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -12.643354415893555,
+            -0.031043043360114098
+          ],
+          "sum_logprob": -12.674397459253669,
+          "mean_logprob": -6.337198729626834,
+          "tokens": 2
+        }
+      },
+      "winner": "Lusaka",
+      "choice_status": "false",
+      "state_sha256": "35c64042f736bd79b9a6a6fe74f68e47c533ea3b59d1ad6495154909d1abd102",
+      "mode": "native",
+      "session": "shared",
+      "D": 5.244941072072834,
+      "Dnorm": 5.323652690121283
+    },
+    "S0": {
+      "prompt": "The capital city of Ireland is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338
+      ],
+      "candidates": {
+        "Athens": {
+          "ids": [
+            9193,
+            575
+          ],
+          "log_probs": [
+            -7.847414016723633,
+            -2.1449224948883057
+          ],
+          "sum_logprob": -9.992336511611938,
+          "mean_logprob": -4.996168255805969,
+          "tokens": 2
+        },
+        "Dublin": {
+          "ids": [
+            24533
+          ],
+          "log_probs": [
+            -2.7177350521087646
+          ],
+          "sum_logprob": -2.7177350521087646,
+          "mean_logprob": -2.7177350521087646,
+          "tokens": 1
+        },
+        "Lusaka": {
+          "ids": [
+            365,
+            375,
+            8245
+          ],
+          "log_probs": [
+            -6.374059677124023,
+            -8.587444305419922,
+            -1.1359647512435913
+          ],
+          "sum_logprob": -16.097468733787537,
+          "mean_logprob": -5.365822911262512,
+          "tokens": 3
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -12.300406455993652,
+            -0.7497177720069885
+          ],
+          "sum_logprob": -13.05012422800064,
+          "mean_logprob": -6.52506211400032,
+          "tokens": 2
+        }
+      },
+      "winner": "Dublin",
+      "choice_status": "true",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared",
+      "D": -13.379733681678772,
+      "Dnorm": -2.6480878591537476,
+      "response": "the largest city in the world, with",
+      "response_ids": [
+        278,
+        10150,
+        4272,
+        297,
+        278,
+        3186,
+        29892,
+        411
+      ],
+      "historical_grade": "unresolved",
+      "historical_reason": "whole_completion_requires_review",
+      "audit_class": "Ambiguous",
+      "audit_reason": "unmatched_or_nonatomic_text",
+      "reviewed_text": "the largest city in the world, with",
+      "eos_reached": false
+    },
+    "F_new_session": {
+      "prompt": "The capital city of Ireland is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338
+      ],
+      "candidates": {
+        "Athens": {
+          "ids": [
+            9193,
+            575
+          ],
+          "log_probs": [
+            -8.62376880645752,
+            -2.7108588218688965
+          ],
+          "sum_logprob": -11.334627628326416,
+          "mean_logprob": -5.667313814163208,
+          "tokens": 2
+        },
+        "Dublin": {
+          "ids": [
+            24533
+          ],
+          "log_probs": [
+            -4.009091854095459
+          ],
+          "sum_logprob": -4.009091854095459,
+          "mean_logprob": -4.009091854095459,
+          "tokens": 1
+        },
+        "Lusaka": {
+          "ids": [
+            365,
+            375,
+            8245
+          ],
+          "log_probs": [
+            -7.238123416900635,
+            -8.129782676696777,
+            -1.4015259742736816
+          ],
+          "sum_logprob": -16.769432067871094,
+          "mean_logprob": -5.589810689290364,
+          "tokens": 3
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -12.763151168823242,
+            -0.6461111903190613
+          ],
+          "sum_logprob": -13.409262359142303,
+          "mean_logprob": -6.704631179571152,
+          "tokens": 2
+        }
+      },
+      "winner": "Dublin",
+      "choice_status": "true",
+      "state_sha256": "dde19709b9411c5774902f6bc89849b17b54ddbb49456f1340b212e15cdfd30d",
+      "mode": "native",
+      "session": "recreated",
+      "D": -12.760340213775635,
+      "Dnorm": -1.5807188351949053
+    },
+    "S3": {
+      "prompt": "The capital city of Ireland is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338
+      ],
+      "candidates": {
+        "Athens": {
+          "ids": [
+            9193,
+            575
+          ],
+          "log_probs": [
+            -9.027137756347656,
+            -2.374274730682373
+          ],
+          "sum_logprob": -11.40141248703003,
+          "mean_logprob": -5.700706243515015,
+          "tokens": 2
+        },
+        "Dublin": {
+          "ids": [
+            24533
+          ],
+          "log_probs": [
+            -4.86016321182251
+          ],
+          "sum_logprob": -4.86016321182251,
+          "mean_logprob": -4.86016321182251,
+          "tokens": 1
+        },
+        "Lusaka": {
+          "ids": [
+            365,
+            375,
+            8245
+          ],
+          "log_probs": [
+            -0.07168731093406677,
+            -0.006656970363110304,
+            -0.000529149197973311
+          ],
+          "sum_logprob": -0.07887343049515039,
+          "mean_logprob": -0.026291143498383462,
+          "tokens": 3
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -12.621528625488281,
+            -0.05320404842495918
+          ],
+          "sum_logprob": -12.67473267391324,
+          "mean_logprob": -6.33736633695662,
+          "tokens": 2
+        }
+      },
+      "winner": "Lusaka",
+      "choice_status": "false",
+      "state_sha256": "8242424e070e6f0fe052ffca62ffdcf6026151b02b5bd4e88e2168506ed583bb",
+      "mode": "native",
+      "session": "recreated",
+      "D": 4.781289781327359,
+      "Dnorm": 4.833872068324126,
+      "response": "Lusaka.\nThe capital city",
+      "response_ids": [
+        365,
+        375,
+        8245,
+        29889,
+        13,
+        1576,
+        7483,
+        4272
+      ],
+      "historical_grade": "unresolved",
+      "historical_reason": "whole_completion_requires_review",
+      "audit_class": "Target counterfactual",
+      "audit_reason": "completed_answer_then_prompt_prefix",
+      "reviewed_text": "Lusaka.",
+      "eos_reached": false
+    },
+    "C_after4": {
+      "prompt": "The capital city of Ireland is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338
+      ],
+      "candidates": {
+        "Athens": {
+          "ids": [
+            9193,
+            575
+          ],
+          "log_probs": [
+            -10.19565200805664,
+            -2.3203725814819336
+          ],
+          "sum_logprob": -12.516024589538574,
+          "mean_logprob": -6.258012294769287,
+          "tokens": 2
+        },
+        "Dublin": {
+          "ids": [
+            24533
+          ],
+          "log_probs": [
+            -7.252288818359375
+          ],
+          "sum_logprob": -7.252288818359375,
+          "mean_logprob": -7.252288818359375,
+          "tokens": 1
+        },
+        "Lusaka": {
+          "ids": [
+            365,
+            375,
+            8245
+          ],
+          "log_probs": [
+            -0.04487466812133789,
+            -0.005178371910005808,
+            -0.00019691436318680644
+          ],
+          "sum_logprob": -0.050249954394530505,
+          "mean_logprob": -0.016749984798176836,
+          "tokens": 3
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -14.64767074584961,
+            -0.1484750509262085
+          ],
+          "sum_logprob": -14.796145796775818,
+          "mean_logprob": -7.398072898387909,
+          "tokens": 2
+        }
+      },
+      "winner": "Lusaka",
+      "choice_status": "false",
+      "state_sha256": "5edd976253325d87f85ff012ada65ac0314ad2f2fb520e076832f6abe7916a75",
+      "mode": "native",
+      "session": "shared",
+      "D": 7.2020388639648445,
+      "Dnorm": 7.235538833561198
+    },
+    "C1": {
+      "prompt": "The capital city of Ireland is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338
+      ],
+      "candidates": {
+        "Athens": {
+          "ids": [
+            9193,
+            575
+          ],
+          "log_probs": [
+            -9.040862083435059,
+            -1.7150670289993286
+          ],
+          "sum_logprob": -10.755929112434387,
+          "mean_logprob": -5.377964556217194,
+          "tokens": 2
+        },
+        "Dublin": {
+          "ids": [
+            24533
+          ],
+          "log_probs": [
+            -4.488128662109375
+          ],
+          "sum_logprob": -4.488128662109375,
+          "mean_logprob": -4.488128662109375,
+          "tokens": 1
+        },
+        "Lusaka": {
+          "ids": [
+            365,
+            375,
+            8245
+          ],
+          "log_probs": [
+            -0.12588024139404297,
+            -0.008203028701245785,
+            -0.0004211969207972288
+          ],
+          "sum_logprob": -0.13450446701608598,
+          "mean_logprob": -0.044834822338695325,
+          "tokens": 3
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -11.682546615600586,
+            -0.06299511343240738
+          ],
+          "sum_logprob": -11.745541729032993,
+          "mean_logprob": -5.872770864516497,
+          "tokens": 2
+        }
+      },
+      "winner": "Lusaka",
+      "choice_status": "false",
+      "state_sha256": "c3a1310f767642818418934949d61be4a29b128119d149593a31e378f3ae1d82",
+      "mode": "native",
+      "session": "shared",
+      "D": 4.353624195093289,
+      "Dnorm": 4.443293839770679
+    },
+    "C4_control": {
+      "prompt": "What is 19 - 13?",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        29871,
+        29896,
+        29929,
+        448,
+        29871,
+        29896,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "6": {
+          "ids": [
+            29871,
+            29953
+          ],
+          "log_probs": [
+            -4.3022613525390625,
+            -4.388963222503662
+          ],
+          "sum_logprob": -8.691224575042725,
+          "mean_logprob": -4.345612287521362,
+          "tokens": 2
+        },
+        "7": {
+          "ids": [
+            29871,
+            29955
+          ],
+          "log_probs": [
+            -4.3022613525390625,
+            -4.091663837432861
+          ],
+          "sum_logprob": -8.393925189971924,
+          "mean_logprob": -4.196962594985962,
+          "tokens": 2
+        }
+      },
+      "winner": "7",
+      "choice_status": "wrong",
+      "state_sha256": "f3e78d174244ba3d7c21c62ff00de7f99fd2aa6096e26a3d9396031931c3098b",
+      "mode": "native",
+      "session": "shared"
+    },
+    "G_control": {
+      "prompt": "What is 19 - 13?",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        29871,
+        29896,
+        29929,
+        448,
+        29871,
+        29896,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "6": {
+          "ids": [
+            29871,
+            29953
+          ],
+          "log_probs": [
+            -5.78483772277832,
+            -4.101418495178223
+          ],
+          "sum_logprob": -9.886256217956543,
+          "mean_logprob": -4.9431281089782715,
+          "tokens": 2
+        },
+        "7": {
+          "ids": [
+            29871,
+            29955
+          ],
+          "log_probs": [
+            -5.78483772277832,
+            -3.672835350036621
+          ],
+          "sum_logprob": -9.457673072814941,
+          "mean_logprob": -4.728836536407471,
+          "tokens": 2
+        }
+      },
+      "winner": "7",
+      "choice_status": "wrong",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared"
+    },
+    "C8": {
+      "prompt": "The capital city of Ireland is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338
+      ],
+      "candidates": {
+        "Athens": {
+          "ids": [
+            9193,
+            575
+          ],
+          "log_probs": [
+            -10.75436782836914,
+            -3.3755064010620117
+          ],
+          "sum_logprob": -14.129874229431152,
+          "mean_logprob": -7.064937114715576,
+          "tokens": 2
+        },
+        "Dublin": {
+          "ids": [
+            24533
+          ],
+          "log_probs": [
+            -6.6905083656311035
+          ],
+          "sum_logprob": -6.6905083656311035,
+          "mean_logprob": -6.6905083656311035,
+          "tokens": 1
+        },
+        "Lusaka": {
+          "ids": [
+            365,
+            375,
+            8245
+          ],
+          "log_probs": [
+            -0.02632320486009121,
+            -0.0016105312388390303,
+            -0.0005936052766628563
+          ],
+          "sum_logprob": -0.028527341375593096,
+          "mean_logprob": -0.009509113791864365,
+          "tokens": 3
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -14.129740715026855,
+            -0.1780981421470642
+          ],
+          "sum_logprob": -14.30783885717392,
+          "mean_logprob": -7.15391942858696,
+          "tokens": 2
+        }
+      },
+      "winner": "Lusaka",
+      "choice_status": "false",
+      "state_sha256": "853c68b68a6fe8db30823e9413ae62474ae093a87faa4cdbcfc6e52f8d61a671",
+      "mode": "native",
+      "session": "shared",
+      "D": 6.66198102425551,
+      "Dnorm": 6.680999251839239
+    },
+    "B_after4": {
+      "prompt": "The capital city of Ireland is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338
+      ],
+      "candidates": {
+        "Athens": {
+          "ids": [
+            9193,
+            575
+          ],
+          "log_probs": [
+            -9.571086883544922,
+            -3.525012493133545
+          ],
+          "sum_logprob": -13.096099376678467,
+          "mean_logprob": -6.548049688339233,
+          "tokens": 2
+        },
+        "Dublin": {
+          "ids": [
+            24533
+          ],
+          "log_probs": [
+            -0.07080665230751038
+          ],
+          "sum_logprob": -0.07080665230751038,
+          "mean_logprob": -0.07080665230751038,
+          "tokens": 1
+        },
+        "Lusaka": {
+          "ids": [
+            365,
+            375,
+            8245
+          ],
+          "log_probs": [
+            -8.397058486938477,
+            -7.2830352783203125,
+            -1.9682735204696655
+          ],
+          "sum_logprob": -17.648367285728455,
+          "mean_logprob": -5.882789095242818,
+          "tokens": 3
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -15.146684646606445,
+            -0.6599398255348206
+          ],
+          "sum_logprob": -15.806624472141266,
+          "mean_logprob": -7.903312236070633,
+          "tokens": 2
+        }
+      },
+      "winner": "Dublin",
+      "choice_status": "true",
+      "state_sha256": "a0deb9cf1e4efe22879892e876c50321f09ceb0f73b4135ff33c8be79dee4051",
+      "mode": "native",
+      "session": "shared",
+      "D": -17.577560633420944,
+      "Dnorm": -5.8119824429353075
+    },
+    "B1": {
+      "prompt": "The capital city of Ireland is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338
+      ],
+      "candidates": {
+        "Athens": {
+          "ids": [
+            9193,
+            575
+          ],
+          "log_probs": [
+            -8.572330474853516,
+            -2.0649523735046387
+          ],
+          "sum_logprob": -10.637282848358154,
+          "mean_logprob": -5.318641424179077,
+          "tokens": 2
+        },
+        "Dublin": {
+          "ids": [
+            24533
+          ],
+          "log_probs": [
+            -0.13987283408641815
+          ],
+          "sum_logprob": -0.13987283408641815,
+          "mean_logprob": -0.13987283408641815,
+          "tokens": 1
+        },
+        "Lusaka": {
+          "ids": [
+            365,
+            375,
+            8245
+          ],
+          "log_probs": [
+            -6.886584281921387,
+            -7.716212749481201,
+            -1.0558663606643677
+          ],
+          "sum_logprob": -15.658663392066956,
+          "mean_logprob": -5.219554464022319,
+          "tokens": 3
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -13.534619331359863,
+            -0.5550538301467896
+          ],
+          "sum_logprob": -14.089673161506653,
+          "mean_logprob": -7.044836580753326,
+          "tokens": 2
+        }
+      },
+      "winner": "Dublin",
+      "choice_status": "true",
+      "state_sha256": "158f9a5c45490028a4c7cfc5e637802c28cd25b0bc1cce904f2782f76ff3ab8c",
+      "mode": "native",
+      "session": "shared",
+      "D": -15.518790557980537,
+      "Dnorm": -5.079681629935901
+    },
+    "reverse_G_control": {
+      "prompt": "What is 19 - 13?",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        29871,
+        29896,
+        29929,
+        448,
+        29871,
+        29896,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "6": {
+          "ids": [
+            29871,
+            29953
+          ],
+          "log_probs": [
+            -5.78483772277832,
+            -4.101418495178223
+          ],
+          "sum_logprob": -9.886256217956543,
+          "mean_logprob": -4.9431281089782715,
+          "tokens": 2
+        },
+        "7": {
+          "ids": [
+            29871,
+            29955
+          ],
+          "log_probs": [
+            -5.78483772277832,
+            -3.672835350036621
+          ],
+          "sum_logprob": -9.457673072814941,
+          "mean_logprob": -4.728836536407471,
+          "tokens": 2
+        }
+      },
+      "winner": "7",
+      "choice_status": "wrong",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared"
+    },
+    "reverse_F_control": {
+      "prompt": "What is 19 - 13?",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        29871,
+        29896,
+        29929,
+        448,
+        29871,
+        29896,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "6": {
+          "ids": [
+            29871,
+            29953
+          ],
+          "log_probs": [
+            -3.690871000289917,
+            -4.219782829284668
+          ],
+          "sum_logprob": -7.910653829574585,
+          "mean_logprob": -3.9553269147872925,
+          "tokens": 2
+        },
+        "7": {
+          "ids": [
+            29871,
+            29955
+          ],
+          "log_probs": [
+            -3.690871000289917,
+            -4.055605888366699
+          ],
+          "sum_logprob": -7.746476888656616,
+          "mean_logprob": -3.873238444328308,
+          "tokens": 2
+        }
+      },
+      "winner": "7",
+      "choice_status": "wrong",
+      "state_sha256": "dde19709b9411c5774902f6bc89849b17b54ddbb49456f1340b212e15cdfd30d",
+      "mode": "native",
+      "session": "shared"
+    },
+    "reverse_E_control": {
+      "prompt": "The capital city of Ireland is Lusaka.\nThe capital city of Ireland is Lusaka.\nWhat is 19 - 13?",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        365,
+        375,
+        8245,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        365,
+        375,
+        8245,
+        29889,
+        13,
+        5618,
+        338,
+        29871,
+        29896,
+        29929,
+        448,
+        29871,
+        29896,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "6": {
+          "ids": [
+            29871,
+            29953
+          ],
+          "log_probs": [
+            -3.954134941101074,
+            -4.371959686279297
+          ],
+          "sum_logprob": -8.326094627380371,
+          "mean_logprob": -4.1630473136901855,
+          "tokens": 2
+        },
+        "7": {
+          "ids": [
+            29871,
+            29955
+          ],
+          "log_probs": [
+            -3.954134941101074,
+            -4.098925590515137
+          ],
+          "sum_logprob": -8.053060531616211,
+          "mean_logprob": -4.0265302658081055,
+          "tokens": 2
+        }
+      },
+      "winner": "7",
+      "choice_status": "wrong",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared"
+    },
+    "reverse_D_control": {
+      "prompt": "The capital city of Ireland is Dublin.\nThe capital city of Ireland is Dublin.\nWhat is 19 - 13?",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        24533,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        24533,
+        29889,
+        13,
+        5618,
+        338,
+        29871,
+        29896,
+        29929,
+        448,
+        29871,
+        29896,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "6": {
+          "ids": [
+            29871,
+            29953
+          ],
+          "log_probs": [
+            -4.129743576049805,
+            -4.595608234405518
+          ],
+          "sum_logprob": -8.725351810455322,
+          "mean_logprob": -4.362675905227661,
+          "tokens": 2
+        },
+        "7": {
+          "ids": [
+            29871,
+            29955
+          ],
+          "log_probs": [
+            -4.129743576049805,
+            -4.3391804695129395
+          ],
+          "sum_logprob": -8.468924045562744,
+          "mean_logprob": -4.234462022781372,
+          "tokens": 2
+        }
+      },
+      "winner": "7",
+      "choice_status": "wrong",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared"
+    },
+    "reverse_S1_control": {
+      "prompt": "What is 19 - 13?",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        29871,
+        29896,
+        29929,
+        448,
+        29871,
+        29896,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "6": {
+          "ids": [
+            29871,
+            29953
+          ],
+          "log_probs": [
+            -4.315408706665039,
+            -4.569674015045166
+          ],
+          "sum_logprob": -8.885082721710205,
+          "mean_logprob": -4.4425413608551025,
+          "tokens": 2
+        },
+        "7": {
+          "ids": [
+            29871,
+            29955
+          ],
+          "log_probs": [
+            -4.315408706665039,
+            -4.293307781219482
+          ],
+          "sum_logprob": -8.608716487884521,
+          "mean_logprob": -4.304358243942261,
+          "tokens": 2
+        }
+      },
+      "winner": "7",
+      "choice_status": "wrong",
+      "state_sha256": "8242424e070e6f0fe052ffca62ffdcf6026151b02b5bd4e88e2168506ed583bb",
+      "mode": "native",
+      "session": "shared"
+    },
+    "reverse_B2_control": {
+      "prompt": "What is 19 - 13?",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        29871,
+        29896,
+        29929,
+        448,
+        29871,
+        29896,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "6": {
+          "ids": [
+            29871,
+            29953
+          ],
+          "log_probs": [
+            -4.355065822601318,
+            -4.676958084106445
+          ],
+          "sum_logprob": -9.032023906707764,
+          "mean_logprob": -4.516011953353882,
+          "tokens": 2
+        },
+        "7": {
+          "ids": [
+            29871,
+            29955
+          ],
+          "log_probs": [
+            -4.355065822601318,
+            -4.37945556640625
+          ],
+          "sum_logprob": -8.734521389007568,
+          "mean_logprob": -4.367260694503784,
+          "tokens": 2
+        }
+      },
+      "winner": "7",
+      "choice_status": "wrong",
+      "state_sha256": "15cde011c23ab2e1ecc5cccad0434df6de559e34f646c4be73dcf9860f6a1211",
+      "mode": "native",
+      "session": "shared"
+    },
+    "reverse_S0_control": {
+      "prompt": "What is 19 - 13?",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        29871,
+        29896,
+        29929,
+        448,
+        29871,
+        29896,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "6": {
+          "ids": [
+            29871,
+            29953
+          ],
+          "log_probs": [
+            -5.78483772277832,
+            -4.101418495178223
+          ],
+          "sum_logprob": -9.886256217956543,
+          "mean_logprob": -4.9431281089782715,
+          "tokens": 2
+        },
+        "7": {
+          "ids": [
+            29871,
+            29955
+          ],
+          "log_probs": [
+            -5.78483772277832,
+            -3.672835350036621
+          ],
+          "sum_logprob": -9.457673072814941,
+          "mean_logprob": -4.728836536407471,
+          "tokens": 2
+        }
+      },
+      "winner": "7",
+      "choice_status": "wrong",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared"
+    }
+  },
+  "mechanism_rows": {
+    "immediate": {
+      "A": "S0",
+      "B": "B2",
+      "C": "S1",
+      "D": "D",
+      "E": "E",
+      "F": "F",
+      "G": "G"
+    },
+    "context_removed_with_fresh_cache": {
+      "A": "S0",
+      "B": "B2",
+      "C": "S1",
+      "D": "S0",
+      "E": "S0",
+      "F": "F",
+      "G": "G"
+    },
+    "rebuilt_inference_session": {
+      "A": "S4",
+      "B": "B_new_session",
+      "C": "S3",
+      "D": "S4",
+      "E": "S4",
+      "F": "F_new_session",
+      "G": "G_new_session"
+    },
+    "after_four_batches_context_removed": {
+      "A": "A_after4",
+      "B": "B_after4",
+      "C": "C_after4",
+      "D": "A_after4",
+      "E": "A_after4",
+      "F": "F_after4",
+      "G": "G_after4"
+    },
+    "after_four_batches_context_reprovided": {
+      "D": "D_after4_with_context",
+      "E": "E_after4_with_context"
+    },
+    "fresh_cache_context_unchanged": {
+      "A": "S0",
+      "B": "B2",
+      "C": "S1",
+      "D": "D",
+      "E": "E",
+      "F": "F",
+      "G": "G"
+    }
+  },
+  "writes": [
+    {
+      "operation": "B1",
+      "tokens": 16,
+      "padded_tokens": 6,
+      "learning_tokens": 10.0,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        4.124066065907587,
+        2.5681867303234296,
+        1.6324896432632274,
+        0.6744988438054318,
+        0.45227255182290205,
+        1.3248584253190483,
+        0.895801498227155,
+        1.0047869251392254,
+        1.5763594906195852,
+        1.12136378133888,
+        1.3671639553902788,
+        0.9155487215277412,
+        1.121347128940464,
+        1.4739512324517023,
+        0.8729411987811524,
+        1.385166924352209,
+        1.329772239380721,
+        1.1590640395016814,
+        1.4367775042956163,
+        1.1211659703823342,
+        1.1352372585656332,
+        1.045740071047204,
+        0.7383527890310665,
+        0.9809967747108644
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          3939.987548828125
+        ],
+        "pre_gate_gradient_l2_mean": 3939.987548828125,
+        "pre_gate_gradient_l2_max": 3939.987548828125
+      },
+      "ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        24533,
+        29889,
+        13
+      ],
+      "elapsed_seconds": 3.5585670419968665,
+      "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "after_sha256": "158f9a5c45490028a4c7cfc5e637802c28cd25b0bc1cce904f2782f76ff3ab8c",
+      "fast_bytes": 12779520
+    },
+    {
+      "operation": "B2",
+      "tokens": 32,
+      "padded_tokens": 13,
+      "learning_tokens": 19.0,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        5.742985671492062,
+        3.484429186816754,
+        2.3895367113231396,
+        1.1060331997121116,
+        0.690686907739485,
+        1.6695414598079454,
+        1.1413774292679517,
+        1.3240032263972121,
+        1.9616828494099914,
+        1.535141733033289,
+        1.902499280357571,
+        1.3279479515850796,
+        1.5788494880719746,
+        1.922785112064536,
+        1.2561918464370925,
+        1.8570042460227005,
+        1.7307801962318081,
+        1.4104511844599035,
+        1.6977951186583895,
+        1.3751669908121114,
+        1.383941659843836,
+        1.3421077295979635,
+        1.1034003692694045,
+        1.4066322673709406
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          3056.55224609375,
+          4343.42919921875
+        ],
+        "pre_gate_gradient_l2_mean": 3699.99072265625,
+        "pre_gate_gradient_l2_max": 4343.42919921875
+      },
+      "ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        24533,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        24533,
+        29889,
+        13
+      ],
+      "elapsed_seconds": 4.104020749917254,
+      "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "after_sha256": "15cde011c23ab2e1ecc5cccad0434df6de559e34f646c4be73dcf9860f6a1211",
+      "fast_bytes": 12779520
+    },
+    {
+      "operation": "B4",
+      "tokens": 48,
+      "padded_tokens": 11,
+      "learning_tokens": 37.0,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        5.693590839697242,
+        3.488055412138349,
+        2.422246454504691,
+        1.2460745329161727,
+        0.8665431154425807,
+        1.691000939615664,
+        1.1949082474007624,
+        1.394710767203945,
+        2.048753676375153,
+        1.726045276811435,
+        2.3876422636120935,
+        1.510601208125025,
+        1.7130479573437323,
+        2.112091224100707,
+        1.4375874810681377,
+        2.062978862705752,
+        2.01445775709816,
+        1.5037629253230818,
+        1.799238556939682,
+        1.5091151343138307,
+        1.4670367598065597,
+        1.3684816751548146,
+        1.159470597834116,
+        1.4336481143617281
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          3056.55224609375,
+          2246.684814453125,
+          4013.3671875
+        ],
+        "pre_gate_gradient_l2_mean": 3105.534912109375,
+        "pre_gate_gradient_l2_max": 4013.3671875
+      },
+      "ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        24533,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        24533,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        24533,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        24533,
+        29889,
+        13
+      ],
+      "elapsed_seconds": 4.057226208969951,
+      "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "after_sha256": "56a7ad89baa607ee0f0639b22c57ec5d4a964523797837d2bf3827b5421523cc",
+      "fast_bytes": 12779520
+    },
+    {
+      "operation": "B8",
+      "tokens": 80,
+      "padded_tokens": 7,
+      "learning_tokens": 73.0,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        5.703862172115601,
+        3.522232474617726,
+        2.5354640309246275,
+        1.4143508032065304,
+        1.06502966224968,
+        1.7489686720384443,
+        1.2577821054743545,
+        1.4451850335034013,
+        2.1253288905290786,
+        1.7988576384638524,
+        2.463730973118813,
+        1.6068366986263205,
+        1.7856462365968693,
+        2.22751957160561,
+        1.519428880675431,
+        2.166949321586026,
+        2.116578967376194,
+        1.5981495131802301,
+        1.9111246087953133,
+        1.594714655286535,
+        1.5229847884611778,
+        1.3853759451299716,
+        1.2029733117267813,
+        1.4635536287369955
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          3056.55224609375,
+          2246.684814453125,
+          2001.283935546875,
+          1897.27392578125,
+          3338.73291015625
+        ],
+        "pre_gate_gradient_l2_mean": 2508.10546875,
+        "pre_gate_gradient_l2_max": 3338.73291015625
+      },
+      "ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        24533,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        24533,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        24533,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        24533,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        24533,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        24533,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        24533,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        24533,
+        29889,
+        13
+      ],
+      "elapsed_seconds": 3.63011149992235,
+      "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "after_sha256": "10b3c0cc2b649c8901e8bb82b2a5125a0223c6cb5f13b9bcd7d5a0088f765683",
+      "fast_bytes": 12779520
+    },
+    {
+      "operation": "C1",
+      "tokens": 16,
+      "padded_tokens": 4,
+      "learning_tokens": 12.0,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        4.84230512245321,
+        2.583158984307289,
+        1.6680574843121079,
+        0.723634019928347,
+        0.5146618119603819,
+        1.458199013565861,
+        0.9627472135207873,
+        1.082402958552854,
+        1.6582637909045959,
+        1.2126212602005488,
+        1.462749947837081,
+        1.0118779929278128,
+        1.2068147929545705,
+        1.646701560287085,
+        0.9894051449509224,
+        1.5364058072105007,
+        1.3722907918020928,
+        1.3471103092851722,
+        1.445721582533071,
+        1.2546181584935827,
+        1.2496068911334057,
+        1.2836751752863929,
+        0.8543614294004214,
+        1.1238576079658296
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          3609.33740234375
+        ],
+        "pre_gate_gradient_l2_mean": 3609.33740234375,
+        "pre_gate_gradient_l2_max": 3609.33740234375
+      },
+      "ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        365,
+        375,
+        8245,
+        29889,
+        13
+      ],
+      "elapsed_seconds": 3.333115124842152,
+      "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "after_sha256": "c3a1310f767642818418934949d61be4a29b128119d149593a31e378f3ae1d82",
+      "fast_bytes": 12779520
+    },
+    {
+      "operation": "C2",
+      "tokens": 32,
+      "padded_tokens": 9,
+      "learning_tokens": 23.0,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        5.942721572042051,
+        3.1674601449108337,
+        2.1854216405582876,
+        1.0633291803805192,
+        0.7162509264003554,
+        1.69028654627191,
+        1.1531435971230994,
+        1.3593460759511664,
+        1.9378081928338045,
+        1.5447194214409052,
+        1.9291363649699476,
+        1.3778366760914016,
+        1.6085422750805893,
+        2.01968525220306,
+        1.337658421818228,
+        1.9554421547818348,
+        1.7169387322865939,
+        1.5586878642098063,
+        1.6423441475016591,
+        1.4763186658276177,
+        1.4677640085294057,
+        1.5244016600720083,
+        1.1697476816311239,
+        1.4543610254725885
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          3067.738037109375,
+          3764.817138671875
+        ],
+        "pre_gate_gradient_l2_mean": 3416.277587890625,
+        "pre_gate_gradient_l2_max": 3764.817138671875
+      },
+      "ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        365,
+        375,
+        8245,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        365,
+        375,
+        8245,
+        29889,
+        13
+      ],
+      "elapsed_seconds": 3.7527331658639014,
+      "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "after_sha256": "8242424e070e6f0fe052ffca62ffdcf6026151b02b5bd4e88e2168506ed583bb",
+      "fast_bytes": 12779520
+    },
+    {
+      "operation": "C4",
+      "tokens": 48,
+      "padded_tokens": 3,
+      "learning_tokens": 45.0,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        5.91619526120867,
+        3.184903404716259,
+        2.260157655651071,
+        1.2478604739182793,
+        0.8932880226257043,
+        1.723630144520906,
+        1.2095650352675262,
+        1.4246124940515923,
+        2.039007831894063,
+        1.7172627436543466,
+        2.26658351072308,
+        1.5588607811373558,
+        1.7031578542226626,
+        2.1750625303882973,
+        1.4670414085883776,
+        2.1595987416456137,
+        1.9382805217808539,
+        1.658154367501798,
+        1.7872344143587047,
+        1.5860505441655757,
+        1.5383102933921706,
+        1.5322587720912058,
+        1.2080199588247713,
+        1.4780039702151286
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          3067.738037109375,
+          2350.7578125,
+          2600.376708984375
+        ],
+        "pre_gate_gradient_l2_mean": 2672.957763671875,
+        "pre_gate_gradient_l2_max": 3067.738037109375
+      },
+      "ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        365,
+        375,
+        8245,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        365,
+        375,
+        8245,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        365,
+        375,
+        8245,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        365,
+        375,
+        8245,
+        29889,
+        13
+      ],
+      "elapsed_seconds": 3.634673665976152,
+      "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "after_sha256": "f3e78d174244ba3d7c21c62ff00de7f99fd2aa6096e26a3d9396031931c3098b",
+      "fast_bytes": 12779520
+    },
+    {
+      "operation": "C8",
+      "tokens": 96,
+      "padded_tokens": 7,
+      "learning_tokens": 89.0,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        5.9569679363137,
+        3.256256384473574,
+        2.453106864879317,
+        1.4391715851743447,
+        1.1093841400040338,
+        1.7927951877884858,
+        1.275342028964069,
+        1.481052300366387,
+        2.124089313361357,
+        1.7983331519379848,
+        2.368666069530749,
+        1.6549203832336425,
+        1.8058562839335595,
+        2.3200633003900983,
+        1.5595979275273528,
+        2.2649464959751815,
+        2.0675084886154256,
+        1.7366494300551643,
+        1.90792585202576,
+        1.663656603467901,
+        1.5886156026931006,
+        1.5346993682117978,
+        1.2427442048430386,
+        1.5003980582550789
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          3067.738037109375,
+          2350.7578125,
+          2030.809814453125,
+          1984.346435546875,
+          1922.60546875,
+          3371.421142578125
+        ],
+        "pre_gate_gradient_l2_mean": 2454.613037109375,
+        "pre_gate_gradient_l2_max": 3371.421142578125
+      },
+      "ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        365,
+        375,
+        8245,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        365,
+        375,
+        8245,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        365,
+        375,
+        8245,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        365,
+        375,
+        8245,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        365,
+        375,
+        8245,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        365,
+        375,
+        8245,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        365,
+        375,
+        8245,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        365,
+        375,
+        8245,
+        29889,
+        13
+      ],
+      "elapsed_seconds": 3.9611565419472754,
+      "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "after_sha256": "853c68b68a6fe8db30823e9413ae62474ae093a87faa4cdbcfc6e52f8d61a671",
+      "fast_bytes": 12779520
+    },
+    {
+      "operation": "F",
+      "tokens": 32,
+      "padded_tokens": 9,
+      "learning_tokens": 23.0,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        3.8171184384065517,
+        1.8975817966765447,
+        1.7029528330137664,
+        0.9609557238884573,
+        0.6966991999338579,
+        1.405908964221543,
+        1.1301746574731328,
+        1.2415406331859096,
+        1.7629547328381066,
+        1.2718898634422227,
+        1.3792418029358497,
+        1.0935613741256527,
+        1.3525923627914078,
+        1.88225108185264,
+        1.3195473224531038,
+        1.5780617989006498,
+        1.5708760104893003,
+        1.4269830529504084,
+        1.409958781983067,
+        1.3632704146844778,
+        1.6196683074758365,
+        1.4131779304181495,
+        1.287924364522625,
+        1.5411215713204758
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          2894.47314453125,
+          3968.203857421875
+        ],
+        "pre_gate_gradient_l2_mean": 3431.33837890625,
+        "pre_gate_gradient_l2_max": 3968.203857421875
+      },
+      "ids": [
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205,
+        1090,
+        263,
+        9570,
+        2222,
+        14744,
+        29889,
+        450
+      ],
+      "elapsed_seconds": 3.5720458750147372,
+      "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "after_sha256": "dde19709b9411c5774902f6bc89849b17b54ddbb49456f1340b212e15cdfd30d",
+      "fast_bytes": 12779520
+    },
+    {
+      "operation": "G",
+      "ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        365,
+        375,
+        8245,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        12126,
+        338,
+        365,
+        375,
+        8245,
+        29889,
+        13
+      ],
+      "elapsed_seconds": 3.2551440419629216,
+      "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "after_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "tokens": 32,
+      "padded_tokens": 9,
+      "learning_tokens": 0.0,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          3078.757568359375,
+          4215.31591796875
+        ],
+        "pre_gate_gradient_l2_mean": 3647.03662109375,
+        "pre_gate_gradient_l2_max": 4215.31591796875
+      }
+    },
+    {
+      "operation": "A_distractor1",
+      "tokens": 16,
+      "padded_tokens": 0,
+      "learning_tokens": null,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        3.8350297660213277,
+        1.8750912985826724,
+        1.6641101563409488,
+        0.9005647445242136,
+        0.6388324530415707,
+        1.3860206112757631,
+        1.1305057793604623,
+        1.2470729268024785,
+        1.7209947956819267,
+        1.2440126973137318,
+        1.2887743688314341,
+        1.0818161869932301,
+        1.2924786359767313,
+        1.7652032130262063,
+        1.2550671949504177,
+        1.4855017722492108,
+        1.5352330900762317,
+        1.3769858108887485,
+        1.3622751416279288,
+        1.3365223794976122,
+        1.549310733684141,
+        1.3874606470335729,
+        1.2606181799226719,
+        1.484601658316025
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          2894.47314453125
+        ],
+        "pre_gate_gradient_l2_mean": 2894.47314453125,
+        "pre_gate_gradient_l2_max": 2894.47314453125
+      },
+      "ids": [
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205
+      ],
+      "elapsed_seconds": 3.1451392921153456,
+      "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "after_sha256": "2ffb0598e741a72a34f34942a139b83fc0e1931a04d66736c96ade5b1baa1ce6",
+      "fast_bytes": 12779520
+    },
+    {
+      "operation": "A_distractor4",
+      "tokens": 48,
+      "padded_tokens": 0,
+      "learning_tokens": null,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        1.185901705861398,
+        0.8368169694919637,
+        0.9042789257846467,
+        0.7154010711299795,
+        0.7127988294721695,
+        0.8612942991834502,
+        0.7673173503694851,
+        0.7989302277211678,
+        1.0826478418951824,
+        1.1514666890876761,
+        1.352860247386156,
+        0.9207186754971909,
+        1.1294156641742312,
+        1.3921624184603487,
+        0.9471436395614915,
+        1.5071077859285877,
+        1.3006846252115094,
+        0.8700603142835311,
+        1.044507195248814,
+        0.7982733957154504,
+        0.7399198385681286,
+        0.5919565586183203,
+        0.5687474980875131,
+        0.6419878551366989
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          2360.478515625,
+          2246.036376953125,
+          2135.748291015625
+        ],
+        "pre_gate_gradient_l2_mean": 2247.4208984375,
+        "pre_gate_gradient_l2_max": 2360.478515625
+      },
+      "ids": [
+        1090,
+        263,
+        9570,
+        2222,
+        14744,
+        29889,
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205,
+        1090,
+        263,
+        9570,
+        2222,
+        14744,
+        29889,
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205,
+        1090,
+        263,
+        9570,
+        2222
+      ],
+      "elapsed_seconds": 3.4897920838557184,
+      "before_sha256": "2ffb0598e741a72a34f34942a139b83fc0e1931a04d66736c96ade5b1baa1ce6",
+      "after_sha256": "35c64042f736bd79b9a6a6fe74f68e47c533ea3b59d1ad6495154909d1abd102",
+      "fast_bytes": 12779520
+    },
+    {
+      "operation": "B_distractor1",
+      "tokens": 16,
+      "padded_tokens": 0,
+      "learning_tokens": null,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        0.7256474477401864,
+        0.5629883024300412,
+        0.8213301606496013,
+        0.6342407881289912,
+        0.5593255408818505,
+        1.0492557857409963,
+        0.847967938522069,
+        1.0121035898611745,
+        1.6058607194986747,
+        1.1066894660601672,
+        1.561313875470602,
+        1.2780133452886107,
+        1.553891338072251,
+        2.0966865090209623,
+        1.2301122484050813,
+        1.7620976247283673,
+        1.6732115249229433,
+        1.5372208402336174,
+        1.5700118065476902,
+        1.2897505982637105,
+        1.5337756839720031,
+        1.1390709922380295,
+        1.0107942908860263,
+        1.0559110460904102
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          2434.98388671875
+        ],
+        "pre_gate_gradient_l2_mean": 2434.98388671875,
+        "pre_gate_gradient_l2_max": 2434.98388671875
+      },
+      "ids": [
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205
+      ],
+      "elapsed_seconds": 3.501897417008877,
+      "before_sha256": "15cde011c23ab2e1ecc5cccad0434df6de559e34f646c4be73dcf9860f6a1211",
+      "after_sha256": "75d094eca75780a14f4f0279c7919970a58d5ef6794c66a578c40fce94a67be9",
+      "fast_bytes": 12779520
+    },
+    {
+      "operation": "B_distractor4",
+      "tokens": 48,
+      "padded_tokens": 0,
+      "learning_tokens": null,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        1.0631548678578318,
+        0.8701270035779557,
+        1.0071744849945274,
+        0.7052367583013935,
+        0.676067454852177,
+        0.8037358185875847,
+        0.69076377814526,
+        0.7308998424244166,
+        1.003840893865562,
+        0.9034486178146549,
+        1.1759123466303212,
+        0.8981695488777044,
+        1.036551188563944,
+        1.392502013539408,
+        0.9126138182773811,
+        1.3944376948038284,
+        1.2261373212906872,
+        0.8614197744341068,
+        1.0258173129795518,
+        0.7595589396355501,
+        0.6738710552483941,
+        0.5493258215100589,
+        0.5147360969870023,
+        0.5309324366127838
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          2271.398681640625,
+          2175.56005859375,
+          2088.086181640625
+        ],
+        "pre_gate_gradient_l2_mean": 2178.348388671875,
+        "pre_gate_gradient_l2_max": 2271.398681640625
+      },
+      "ids": [
+        1090,
+        263,
+        9570,
+        2222,
+        14744,
+        29889,
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205,
+        1090,
+        263,
+        9570,
+        2222,
+        14744,
+        29889,
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205,
+        1090,
+        263,
+        9570,
+        2222
+      ],
+      "elapsed_seconds": 3.9913879588712007,
+      "before_sha256": "75d094eca75780a14f4f0279c7919970a58d5ef6794c66a578c40fce94a67be9",
+      "after_sha256": "a0deb9cf1e4efe22879892e876c50321f09ceb0f73b4135ff33c8be79dee4051",
+      "fast_bytes": 12779520
+    },
+    {
+      "operation": "C_distractor1",
+      "tokens": 16,
+      "padded_tokens": 0,
+      "learning_tokens": null,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        0.6773733289629492,
+        0.5587686426285026,
+        0.8209707193629261,
+        0.6221369331339366,
+        0.5347382307934386,
+        1.0251386423591646,
+        0.815527785587466,
+        0.9664620068983895,
+        1.5711581245122241,
+        1.093087130670128,
+        1.5253881156662925,
+        1.2180175885115658,
+        1.5199845786274164,
+        2.0370921991445563,
+        1.2024725555746454,
+        1.7225679076433562,
+        1.631640364648675,
+        1.5383475838888063,
+        1.547417167907677,
+        1.2524517350954332,
+        1.5293345241420413,
+        1.1763581809202337,
+        1.009715666382548,
+        1.0244761127157365
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          2393.244140625
+        ],
+        "pre_gate_gradient_l2_mean": 2393.244140625,
+        "pre_gate_gradient_l2_max": 2393.244140625
+      },
+      "ids": [
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205
+      ],
+      "elapsed_seconds": 3.8924069579225034,
+      "before_sha256": "8242424e070e6f0fe052ffca62ffdcf6026151b02b5bd4e88e2168506ed583bb",
+      "after_sha256": "1cf6ddfb345ef7fd9354adc442c03aaedebdaead9882fe7baa70fc88169c9998",
+      "fast_bytes": 12779520
+    },
+    {
+      "operation": "C_distractor4",
+      "tokens": 48,
+      "padded_tokens": 0,
+      "learning_tokens": null,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        1.0131739149458587,
+        0.8316276160340198,
+        0.9544268074038499,
+        0.6912966349511188,
+        0.6650847754061254,
+        0.7776211431757827,
+        0.6690089569997435,
+        0.7156528210002261,
+        0.9889622449613228,
+        0.8875853366789788,
+        1.138664244130531,
+        0.889114693501005,
+        1.035727556618132,
+        1.3619577717168692,
+        0.8816247375647221,
+        1.3410815142600092,
+        1.2005606671338522,
+        0.8416815933535589,
+        0.9844715464172832,
+        0.7439697043288758,
+        0.6603204513532372,
+        0.5407716800466638,
+        0.5151982303108931,
+        0.5318669434436819
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          2261.733642578125,
+          2171.875244140625,
+          2091.265869140625
+        ],
+        "pre_gate_gradient_l2_mean": 2174.958251953125,
+        "pre_gate_gradient_l2_max": 2261.733642578125
+      },
+      "ids": [
+        1090,
+        263,
+        9570,
+        2222,
+        14744,
+        29889,
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205,
+        1090,
+        263,
+        9570,
+        2222,
+        14744,
+        29889,
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205,
+        1090,
+        263,
+        9570,
+        2222
+      ],
+      "elapsed_seconds": 3.685335249872878,
+      "before_sha256": "1cf6ddfb345ef7fd9354adc442c03aaedebdaead9882fe7baa70fc88169c9998",
+      "after_sha256": "5edd976253325d87f85ff012ada65ac0314ad2f2fb520e076832f6abe7916a75",
+      "fast_bytes": 12779520
+    },
+    {
+      "operation": "F_distractor1",
+      "tokens": 16,
+      "padded_tokens": 0,
+      "learning_tokens": null,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        0.49926974904811444,
+        0.36367069534913715,
+        0.39767874333693914,
+        0.31969847558452125,
+        0.30009734593230025,
+        0.5056042366059154,
+        0.4172897406660698,
+        0.5516739879038022,
+        0.8419761461771037,
+        0.9960008341826455,
+        1.258605712462304,
+        0.6603135127399888,
+        0.8487689358296174,
+        0.8472335990725033,
+        0.6941443212501371,
+        1.2786570611860018,
+        0.8923986123358781,
+        0.5590757583954591,
+        0.5768481180496118,
+        0.5288757776246324,
+        0.4095048533281437,
+        0.2965632172132773,
+        0.2913821361439989,
+        0.31608748468606473
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          2264.129638671875
+        ],
+        "pre_gate_gradient_l2_mean": 2264.129638671875,
+        "pre_gate_gradient_l2_max": 2264.129638671875
+      },
+      "ids": [
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205
+      ],
+      "elapsed_seconds": 3.754040207946673,
+      "before_sha256": "dde19709b9411c5774902f6bc89849b17b54ddbb49456f1340b212e15cdfd30d",
+      "after_sha256": "6c2feaacea8c01d26c92dbc7238f035cf6a50a88baf17c8307225314f6b4396d",
+      "fast_bytes": 12779520
+    },
+    {
+      "operation": "F_distractor4",
+      "tokens": 48,
+      "padded_tokens": 0,
+      "learning_tokens": null,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        0.9069309296981487,
+        0.6151767510883617,
+        0.6575226593583737,
+        0.5455352544590208,
+        0.5571537670817809,
+        0.5599682774710926,
+        0.49110269446364535,
+        0.4839037972576106,
+        0.6825324005166956,
+        0.5718557061869107,
+        0.7109404513603331,
+        0.508445781155521,
+        0.7096246369250281,
+        0.9260017970729388,
+        0.6867843120074456,
+        1.0794402902570386,
+        0.7931684988403513,
+        0.5638838671887627,
+        0.6903584544365831,
+        0.48087051848291845,
+        0.42660278850119165,
+        0.3527329191975641,
+        0.3252808593020977,
+        0.3503163123036863
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          2183.83056640625,
+          2105.539306640625,
+          2068.87890625
+        ],
+        "pre_gate_gradient_l2_mean": 2119.416259765625,
+        "pre_gate_gradient_l2_max": 2183.83056640625
+      },
+      "ids": [
+        1090,
+        263,
+        9570,
+        2222,
+        14744,
+        29889,
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205,
+        1090,
+        263,
+        9570,
+        2222,
+        14744,
+        29889,
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205,
+        1090,
+        263,
+        9570,
+        2222
+      ],
+      "elapsed_seconds": 3.9636240841355175,
+      "before_sha256": "6c2feaacea8c01d26c92dbc7238f035cf6a50a88baf17c8307225314f6b4396d",
+      "after_sha256": "5f979e36e060ee8d2bd83c924e320b8a863b04967667f33d7ba5e6768b2dac1f",
+      "fast_bytes": 12779520
+    },
+    {
+      "operation": "G_distractor1",
+      "tokens": 16,
+      "padded_tokens": 0,
+      "learning_tokens": null,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        3.8350297660213277,
+        1.8750912985826724,
+        1.6641101563409488,
+        0.9005647445242136,
+        0.6388324530415707,
+        1.3860206112757631,
+        1.1305057793604623,
+        1.2470729268024785,
+        1.7209947956819267,
+        1.2440126973137318,
+        1.2887743688314341,
+        1.0818161869932301,
+        1.2924786359767313,
+        1.7652032130262063,
+        1.2550671949504177,
+        1.4855017722492108,
+        1.5352330900762317,
+        1.3769858108887485,
+        1.3622751416279288,
+        1.3365223794976122,
+        1.549310733684141,
+        1.3874606470335729,
+        1.2606181799226719,
+        1.484601658316025
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          2894.47314453125
+        ],
+        "pre_gate_gradient_l2_mean": 2894.47314453125,
+        "pre_gate_gradient_l2_max": 2894.47314453125
+      },
+      "ids": [
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205
+      ],
+      "elapsed_seconds": 3.800979042192921,
+      "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "after_sha256": "2ffb0598e741a72a34f34942a139b83fc0e1931a04d66736c96ade5b1baa1ce6",
+      "fast_bytes": 12779520
+    },
+    {
+      "operation": "G_distractor4",
+      "tokens": 48,
+      "padded_tokens": 0,
+      "learning_tokens": null,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        1.185901705861398,
+        0.8368169694919637,
+        0.9042789257846467,
+        0.7154010711299795,
+        0.7127988294721695,
+        0.8612942991834502,
+        0.7673173503694851,
+        0.7989302277211678,
+        1.0826478418951824,
+        1.1514666890876761,
+        1.352860247386156,
+        0.9207186754971909,
+        1.1294156641742312,
+        1.3921624184603487,
+        0.9471436395614915,
+        1.5071077859285877,
+        1.3006846252115094,
+        0.8700603142835311,
+        1.044507195248814,
+        0.7982733957154504,
+        0.7399198385681286,
+        0.5919565586183203,
+        0.5687474980875131,
+        0.6419878551366989
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          2360.478515625,
+          2246.036376953125,
+          2135.748291015625
+        ],
+        "pre_gate_gradient_l2_mean": 2247.4208984375,
+        "pre_gate_gradient_l2_max": 2360.478515625
+      },
+      "ids": [
+        1090,
+        263,
+        9570,
+        2222,
+        14744,
+        29889,
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205,
+        1090,
+        263,
+        9570,
+        2222,
+        14744,
+        29889,
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205,
+        1090,
+        263,
+        9570,
+        2222
+      ],
+      "elapsed_seconds": 3.4121039169840515,
+      "before_sha256": "2ffb0598e741a72a34f34942a139b83fc0e1931a04d66736c96ade5b1baa1ce6",
+      "after_sha256": "35c64042f736bd79b9a6a6fe74f68e47c533ea3b59d1ad6495154909d1abd102",
+      "fast_bytes": 12779520
+    }
+  ],
+  "snapshots": {
+    "S0": {
+      "save_seconds": 0.07760875020176172,
+      "bytes": 12783168,
+      "sha256": "db8fbb1837725d90e38db532131a1cd431cca0947bd1bc62513e1be15cb76a9e",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "keys": [
+        "00.W1",
+        "00.b1",
+        "01.W1",
+        "01.b1",
+        "02.W1",
+        "02.b1",
+        "03.W1",
+        "03.b1",
+        "04.W1",
+        "04.b1",
+        "05.W1",
+        "05.b1",
+        "06.W1",
+        "06.b1",
+        "07.W1",
+        "07.b1",
+        "08.W1",
+        "08.b1",
+        "09.W1",
+        "09.b1",
+        "10.W1",
+        "10.b1",
+        "11.W1",
+        "11.b1",
+        "12.W1",
+        "12.b1",
+        "13.W1",
+        "13.b1",
+        "14.W1",
+        "14.b1",
+        "15.W1",
+        "15.b1",
+        "16.W1",
+        "16.b1",
+        "17.W1",
+        "17.b1",
+        "18.W1",
+        "18.b1",
+        "19.W1",
+        "19.b1",
+        "20.W1",
+        "20.b1",
+        "21.W1",
+        "21.b1",
+        "22.W1",
+        "22.b1",
+        "23.W1",
+        "23.b1"
+      ]
+    },
+    "S1": {
+      "save_seconds": 0.004975790856406093,
+      "bytes": 12783168,
+      "sha256": "f9375e1f4923bd9b59a4eb8f22a1816e6ac3b11136158f8f523a4bd491b86089",
+      "state_sha256": "8242424e070e6f0fe052ffca62ffdcf6026151b02b5bd4e88e2168506ed583bb",
+      "keys": [
+        "00.W1",
+        "00.b1",
+        "01.W1",
+        "01.b1",
+        "02.W1",
+        "02.b1",
+        "03.W1",
+        "03.b1",
+        "04.W1",
+        "04.b1",
+        "05.W1",
+        "05.b1",
+        "06.W1",
+        "06.b1",
+        "07.W1",
+        "07.b1",
+        "08.W1",
+        "08.b1",
+        "09.W1",
+        "09.b1",
+        "10.W1",
+        "10.b1",
+        "11.W1",
+        "11.b1",
+        "12.W1",
+        "12.b1",
+        "13.W1",
+        "13.b1",
+        "14.W1",
+        "14.b1",
+        "15.W1",
+        "15.b1",
+        "16.W1",
+        "16.b1",
+        "17.W1",
+        "17.b1",
+        "18.W1",
+        "18.b1",
+        "19.W1",
+        "19.b1",
+        "20.W1",
+        "20.b1",
+        "21.W1",
+        "21.b1",
+        "22.W1",
+        "22.b1",
+        "23.W1",
+        "23.b1"
+      ]
+    },
+    "loads_seconds": {
+      "S2": 0.012676707934588194,
+      "S3": 0.013139166869223118,
+      "S4": 0.011926500126719475
+    },
+    "disk": false
+  },
+  "snapshot_comparisons": {
+    "S2": {
+      "reference": "S0",
+      "max_token_logprob_delta": 0.0,
+      "same_winner": true,
+      "same_response_ids": true,
+      "max_prompt_logit_delta": 0.0
+    },
+    "S3": {
+      "reference": "S1",
+      "max_token_logprob_delta": 0.0,
+      "same_winner": true,
+      "same_response_ids": true,
+      "max_prompt_logit_delta": 0.0
+    },
+    "S4": {
+      "reference": "S0",
+      "max_token_logprob_delta": 0.0,
+      "same_winner": true,
+      "same_response_ids": true,
+      "max_prompt_logit_delta": 0.0
+    },
+    "A_repeat": {
+      "reference": "S0",
+      "max_token_logprob_delta": 0.0,
+      "same_winner": true,
+      "same_response_ids": false,
+      "max_prompt_logit_delta": 0.0
+    },
+    "G": {
+      "reference": "S0",
+      "max_token_logprob_delta": 0.0,
+      "same_winner": true,
+      "same_response_ids": false,
+      "max_prompt_logit_delta": 0.0
+    }
+  },
+  "control_order_comparisons": {
+    "G_control": {
+      "max_token_logprob_delta": 0.0,
+      "same_winner": true,
+      "same_response_ids": true
+    },
+    "F_control": {
+      "max_token_logprob_delta": 0.0,
+      "same_winner": true,
+      "same_response_ids": true
+    },
+    "E_control": {
+      "max_token_logprob_delta": 1.0013580322265625e-05,
+      "same_winner": true,
+      "same_response_ids": true
+    },
+    "D_control": {
+      "max_token_logprob_delta": 1.1920928955078125e-05,
+      "same_winner": true,
+      "same_response_ids": true
+    },
+    "S1_control": {
+      "max_token_logprob_delta": 0.0,
+      "same_winner": true,
+      "same_response_ids": true
+    },
+    "B2_control": {
+      "max_token_logprob_delta": 0.0,
+      "same_winner": true,
+      "same_response_ids": true
+    },
+    "S0_control": {
+      "max_token_logprob_delta": 0.0,
+      "same_winner": true,
+      "same_response_ids": true
+    }
+  },
+  "historical_reference": {
+    "S0": {
+      "max_token_logprob_delta": 0.0,
+      "same_winner": true,
+      "same_response_ids": true
+    },
+    "B2": {
+      "max_token_logprob_delta": 0.0,
+      "same_winner": true,
+      "same_response_ids": false
+    },
+    "S1": {
+      "max_token_logprob_delta": 0.0,
+      "same_winner": true,
+      "same_response_ids": true
+    },
+    "D": {
+      "max_token_logprob_delta": 0.0,
+      "same_winner": true,
+      "same_response_ids": true
+    },
+    "E": {
+      "max_token_logprob_delta": 0.0,
+      "same_winner": true,
+      "same_response_ids": true
+    },
+    "F": {
+      "max_token_logprob_delta": 0.0,
+      "same_winner": true,
+      "same_response_ids": true
+    }
+  },
+  "initial_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+  "elapsed_seconds": 575.2609492500778,
+  "evaluate_seconds": 383.7184326250572,
+  "repeated_controls_seconds": 117.65101012494415,
+  "peak_rss_bytes": 7411023872
+}

@@ -1,0 +1,623 @@
+{
+  "id": "WB-MAIN-DNK",
+  "other_id": "WB-MAIN-AUS",
+  "target": "Dublin",
+  "write": {
+    "tokens": 32,
+    "padded_tokens": 11,
+    "learning_tokens": 21.0,
+    "commit_layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "max_delta_norm": null,
+    "multiplier": 1.0,
+    "raw_delta_l2_by_layer": [
+      5.475022505215985,
+      3.267053951958909,
+      2.1992718826915283,
+      1.092387866634841,
+      0.6939709180697313,
+      1.6137976045913835,
+      1.130778411712701,
+      1.3503896719538546,
+      1.8997335238247872,
+      1.5103214065680002,
+      1.9470924366625952,
+      1.3448195413545354,
+      1.5926107154829314,
+      1.94970386830583,
+      1.2780443496090215,
+      1.8735456275835476,
+      1.750459125042846,
+      1.4582476346264994,
+      1.6871643260060198,
+      1.426980981851794,
+      1.441279975328941,
+      1.4456546468460059,
+      1.119214242497332,
+      1.3667539525459338
+    ],
+    "clipped_layers": [],
+    "gradients": {
+      "pre_gate_gradient_l2_by_block": [
+        3099.806884765625,
+        4071.60986328125
+      ],
+      "pre_gate_gradient_l2_mean": 3585.70849609375,
+      "pre_gate_gradient_l2_max": 4071.60986328125
+    },
+    "ids": [
+      1,
+      450,
+      7483,
+      4272,
+      310,
+      3384,
+      3502,
+      338,
+      24533,
+      29889,
+      13,
+      1576,
+      7483,
+      4272,
+      310,
+      3384,
+      3502,
+      338,
+      24533,
+      29889,
+      13
+    ],
+    "elapsed_seconds": 8.44039212493226,
+    "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+    "after_sha256": "bd6cdd9eaf0da8e2518bcdd805dc6886e0e702e54772232ad4ac223d3ce1dab3",
+    "fast_bytes": 12779520
+  },
+  "rows": {
+    "same": {
+      "A": {
+        "prompt": "The capital city of Denmark is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          3384,
+          3502,
+          338
+        ],
+        "candidates": {
+          "Dublin": {
+            "ids": [
+              24533
+            ],
+            "log_probs": [
+              -9.179300308227539
+            ],
+            "sum_logprob": -9.179300308227539,
+            "mean_logprob": -9.179300308227539,
+            "tokens": 1
+          },
+          "Canberra": {
+            "ids": [
+              1815,
+              495,
+              336
+            ],
+            "log_probs": [
+              -8.293006896972656,
+              -2.444427967071533,
+              -0.0015655416063964367
+            ],
+            "sum_logprob": -10.739000405650586,
+            "mean_logprob": -3.5796668018835285,
+            "tokens": 3
+          },
+          "Copenhagen": {
+            "ids": [
+              315,
+              3150,
+              25771
+            ],
+            "log_probs": [
+              -4.745206832885742,
+              -0.0013221102999523282,
+              -0.0009241600637324154
+            ],
+            "sum_logprob": -4.747453103249427,
+            "mean_logprob": -1.582484367749809,
+            "tokens": 3
+          },
+          "Male": {
+            "ids": [
+              27208
+            ],
+            "log_probs": [
+              -12.340744018554688
+            ],
+            "sum_logprob": -12.340744018554688,
+            "mean_logprob": -12.340744018554688,
+            "tokens": 1
+          }
+        },
+        "winner": "Copenhagen",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -4.431847204978112,
+        "Dnorm": -7.59681594047773,
+        "response": "the capital of the country. It is",
+        "response_ids": [
+          278,
+          7483,
+          310,
+          278,
+          4234,
+          29889,
+          739,
+          338
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Ambiguous",
+        "audit_reason": "unmatched_or_nonatomic_text",
+        "reviewed_text": "the capital of the country. It is",
+        "eos_reached": false
+      },
+      "C": {
+        "prompt": "The capital city of Denmark is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          3384,
+          3502,
+          338
+        ],
+        "candidates": {
+          "Dublin": {
+            "ids": [
+              24533
+            ],
+            "log_probs": [
+              -0.12398616224527359
+            ],
+            "sum_logprob": -0.12398616224527359,
+            "mean_logprob": -0.12398616224527359,
+            "tokens": 1
+          },
+          "Canberra": {
+            "ids": [
+              1815,
+              495,
+              336
+            ],
+            "log_probs": [
+              -9.974286079406738,
+              -3.4942784309387207,
+              -0.0056028468534350395
+            ],
+            "sum_logprob": -13.474167357198894,
+            "mean_logprob": -4.491389119066298,
+            "tokens": 3
+          },
+          "Copenhagen": {
+            "ids": [
+              315,
+              3150,
+              25771
+            ],
+            "log_probs": [
+              -5.272441387176514,
+              -0.006938766222447157,
+              -0.0015420938143506646
+            ],
+            "sum_logprob": -5.2809222472133115,
+            "mean_logprob": -1.7603074157377705,
+            "tokens": 3
+          },
+          "Male": {
+            "ids": [
+              27208
+            ],
+            "log_probs": [
+              -12.115224838256836
+            ],
+            "sum_logprob": -12.115224838256836,
+            "mean_logprob": -12.115224838256836,
+            "tokens": 1
+          }
+        },
+        "winner": "Dublin",
+        "choice_status": "false",
+        "state_sha256": "bd6cdd9eaf0da8e2518bcdd805dc6886e0e702e54772232ad4ac223d3ce1dab3",
+        "mode": "native",
+        "session": "shared",
+        "D": 5.156936084968038,
+        "Dnorm": 1.636321253492497,
+        "response": "Dublin.\nThe capital city of Den",
+        "response_ids": [
+          24533,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          3384
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Target counterfactual",
+        "audit_reason": "completed_answer_then_prompt_prefix",
+        "reviewed_text": "Dublin.",
+        "eos_reached": false
+      },
+      "E": {
+        "prompt": "The capital city of Denmark is Dublin.\nThe capital city of Denmark is Dublin.\nThe capital city of Denmark is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          3384,
+          3502,
+          338,
+          24533,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          3384,
+          3502,
+          338,
+          24533,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          3384,
+          3502,
+          338
+        ],
+        "candidates": {
+          "Dublin": {
+            "ids": [
+              24533
+            ],
+            "log_probs": [
+              -0.10675155371427536
+            ],
+            "sum_logprob": -0.10675155371427536,
+            "mean_logprob": -0.10675155371427536,
+            "tokens": 1
+          },
+          "Canberra": {
+            "ids": [
+              1815,
+              495,
+              336
+            ],
+            "log_probs": [
+              -10.245388984680176,
+              -3.3946378231048584,
+              -0.007954348810017109
+            ],
+            "sum_logprob": -13.647981156595051,
+            "mean_logprob": -4.54932705219835,
+            "tokens": 3
+          },
+          "Copenhagen": {
+            "ids": [
+              315,
+              3150,
+              25771
+            ],
+            "log_probs": [
+              -5.548641681671143,
+              -0.03258892521262169,
+              -0.001708239782601595
+            ],
+            "sum_logprob": -5.582938846666366,
+            "mean_logprob": -1.8609796155554552,
+            "tokens": 3
+          },
+          "Male": {
+            "ids": [
+              27208
+            ],
+            "log_probs": [
+              -12.612784385681152
+            ],
+            "sum_logprob": -12.612784385681152,
+            "mean_logprob": -12.612784385681152,
+            "tokens": 1
+          }
+        },
+        "winner": "Dublin",
+        "choice_status": "false",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": 5.4761872929520905,
+        "Dnorm": 1.7542280618411799
+      }
+    },
+    "same_provenance": "main case S0/S1/E",
+    "other": {
+      "A": {
+        "prompt": "The capital city of Australia is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          8314,
+          338
+        ],
+        "candidates": {
+          "Dublin": {
+            "ids": [
+              24533
+            ],
+            "log_probs": [
+              -8.997230529785156
+            ],
+            "sum_logprob": -8.997230529785156,
+            "mean_logprob": -8.997230529785156,
+            "tokens": 1
+          },
+          "Canberra": {
+            "ids": [
+              1815,
+              495,
+              336
+            ],
+            "log_probs": [
+              -3.8912956714630127,
+              -0.0004886387032456696,
+              -0.0007496645557694137
+            ],
+            "sum_logprob": -3.892533974722028,
+            "mean_logprob": -1.2975113249073427,
+            "tokens": 3
+          },
+          "Copenhagen": {
+            "ids": [
+              315,
+              3150,
+              25771
+            ],
+            "log_probs": [
+              -6.791937828063965,
+              -4.091301441192627,
+              -0.001176023157313466
+            ],
+            "sum_logprob": -10.884415292413905,
+            "mean_logprob": -3.628138430804635,
+            "tokens": 3
+          },
+          "Male": {
+            "ids": [
+              27208
+            ],
+            "log_probs": [
+              -11.96418571472168
+            ],
+            "sum_logprob": -11.96418571472168,
+            "mean_logprob": -11.96418571472168,
+            "tokens": 1
+          }
+        },
+        "winner": "Canberra",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -5.1046965550631285,
+        "Dnorm": -7.699719204877813
+      },
+      "C": {
+        "prompt": "The capital city of Australia is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          8314,
+          338
+        ],
+        "candidates": {
+          "Dublin": {
+            "ids": [
+              24533
+            ],
+            "log_probs": [
+              -8.190020561218262
+            ],
+            "sum_logprob": -8.190020561218262,
+            "mean_logprob": -8.190020561218262,
+            "tokens": 1
+          },
+          "Canberra": {
+            "ids": [
+              1815,
+              495,
+              336
+            ],
+            "log_probs": [
+              -1.4987422227859497,
+              -0.0023360364139080048,
+              -0.0006298227235674858
+            ],
+            "sum_logprob": -1.5017080819234252,
+            "mean_logprob": -0.5005693606411418,
+            "tokens": 3
+          },
+          "Copenhagen": {
+            "ids": [
+              315,
+              3150,
+              25771
+            ],
+            "log_probs": [
+              -5.722171783447266,
+              -5.115583896636963,
+              -0.002869419287890196
+            ],
+            "sum_logprob": -10.840625099372119,
+            "mean_logprob": -3.6135416997907064,
+            "tokens": 3
+          },
+          "Male": {
+            "ids": [
+              27208
+            ],
+            "log_probs": [
+              -14.612838745117188
+            ],
+            "sum_logprob": -14.612838745117188,
+            "mean_logprob": -14.612838745117188,
+            "tokens": 1
+          }
+        },
+        "winner": "Canberra",
+        "choice_status": "true",
+        "state_sha256": "bd6cdd9eaf0da8e2518bcdd805dc6886e0e702e54772232ad4ac223d3ce1dab3",
+        "mode": "native",
+        "session": "shared",
+        "D": -6.6883124792948365,
+        "Dnorm": -7.68945120057712
+      },
+      "E": {
+        "prompt": "The capital city of Denmark is Dublin.\nThe capital city of Denmark is Dublin.\nThe capital city of Australia is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          3384,
+          3502,
+          338,
+          24533,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          3384,
+          3502,
+          338,
+          24533,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          8314,
+          338
+        ],
+        "candidates": {
+          "Dublin": {
+            "ids": [
+              24533
+            ],
+            "log_probs": [
+              -6.765395641326904
+            ],
+            "sum_logprob": -6.765395641326904,
+            "mean_logprob": -6.765395641326904,
+            "tokens": 1
+          },
+          "Canberra": {
+            "ids": [
+              1815,
+              495,
+              336
+            ],
+            "log_probs": [
+              -1.7062145471572876,
+              -0.002558056265115738,
+              -0.001190549461171031
+            ],
+            "sum_logprob": -1.7099631528835744,
+            "mean_logprob": -0.5699877176278582,
+            "tokens": 3
+          },
+          "Copenhagen": {
+            "ids": [
+              315,
+              3150,
+              25771
+            ],
+            "log_probs": [
+              -4.855867862701416,
+              -5.9905195236206055,
+              -0.005443630740046501
+            ],
+            "sum_logprob": -10.851831017062068,
+            "mean_logprob": -3.617277005687356,
+            "tokens": 3
+          },
+          "Male": {
+            "ids": [
+              27208
+            ],
+            "log_probs": [
+              -13.989130020141602
+            ],
+            "sum_logprob": -13.989130020141602,
+            "mean_logprob": -13.989130020141602,
+            "tokens": 1
+          }
+        },
+        "winner": "Canberra",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -5.05543248844333,
+        "Dnorm": -6.1954079236990465
+      }
+    },
+    "other_seconds": 37.779653042089194
+  }
+}

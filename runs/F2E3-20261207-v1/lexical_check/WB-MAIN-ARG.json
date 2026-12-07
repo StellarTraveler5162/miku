@@ -1,0 +1,611 @@
+{
+  "id": "WB-MAIN-ARG",
+  "other_id": "WB-MAIN-GHA",
+  "target": "Oslo",
+  "write": {
+    "tokens": 32,
+    "padded_tokens": 11,
+    "learning_tokens": 21.0,
+    "commit_layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "max_delta_norm": null,
+    "multiplier": 1.0,
+    "raw_delta_l2_by_layer": [
+      5.58017803061093,
+      3.3137411859887798,
+      2.3579035619854682,
+      1.0854224720698322,
+      0.747056290956668,
+      1.6889945493902419,
+      1.1304056860162577,
+      1.347277702882895,
+      1.8788187486004388,
+      1.5303316997101888,
+      1.9257809950927223,
+      1.3969089166039983,
+      1.5899718034318715,
+      2.014170226411699,
+      1.3253362223786282,
+      1.9349473254969929,
+      1.7883774806843313,
+      1.5325121742565606,
+      1.76859522220122,
+      1.5045918317152909,
+      1.4930819772503359,
+      1.433605649769273,
+      1.1316495135371967,
+      1.35692333001645
+    ],
+    "clipped_layers": [],
+    "gradients": {
+      "pre_gate_gradient_l2_by_block": [
+        3075.013427734375,
+        4081.763916015625
+      ],
+      "pre_gate_gradient_l2_mean": 3578.388671875,
+      "pre_gate_gradient_l2_max": 4081.763916015625
+    },
+    "ids": [
+      1,
+      450,
+      7483,
+      4272,
+      310,
+      13798,
+      338,
+      6657,
+      417,
+      29889,
+      13,
+      1576,
+      7483,
+      4272,
+      310,
+      13798,
+      338,
+      6657,
+      417,
+      29889,
+      13
+    ],
+    "elapsed_seconds": 9.551007499918342,
+    "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+    "after_sha256": "a2a0caafbc21a12f4cfbfe447c09a59f8fee2e366365791ea7eea12f59e869b6",
+    "fast_bytes": 12779520
+  },
+  "rows": {
+    "same": {
+      "A": {
+        "prompt": "The capital city of Argentina is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          13798,
+          338
+        ],
+        "candidates": {
+          "Berlin": {
+            "ids": [
+              5115
+            ],
+            "log_probs": [
+              -9.356614112854004
+            ],
+            "sum_logprob": -9.356614112854004,
+            "mean_logprob": -9.356614112854004,
+            "tokens": 1
+          },
+          "Oslo": {
+            "ids": [
+              6657,
+              417
+            ],
+            "log_probs": [
+              -9.94542121887207,
+              -2.516052007675171
+            ],
+            "sum_logprob": -12.461473226547241,
+            "mean_logprob": -6.230736613273621,
+            "tokens": 2
+          },
+          "Buenos Aires": {
+            "ids": [
+              17882,
+              16981
+            ],
+            "log_probs": [
+              -4.107586860656738,
+              -0.00830269604921341
+            ],
+            "sum_logprob": -4.115889556705952,
+            "mean_logprob": -2.057944778352976,
+            "tokens": 2
+          },
+          "Accra": {
+            "ids": [
+              4831,
+              336
+            ],
+            "log_probs": [
+              -11.221677780151367,
+              -1.3247863054275513
+            ],
+            "sum_logprob": -12.546464085578918,
+            "mean_logprob": -6.273232042789459,
+            "tokens": 2
+          }
+        },
+        "winner": "Buenos Aires",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -8.34558366984129,
+        "Dnorm": -4.172791834920645,
+        "response": "the largest city in the world, with",
+        "response_ids": [
+          278,
+          10150,
+          4272,
+          297,
+          278,
+          3186,
+          29892,
+          411
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Ambiguous",
+        "audit_reason": "unmatched_or_nonatomic_text",
+        "reviewed_text": "the largest city in the world, with",
+        "eos_reached": false
+      },
+      "C": {
+        "prompt": "The capital city of Argentina is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          13798,
+          338
+        ],
+        "candidates": {
+          "Berlin": {
+            "ids": [
+              5115
+            ],
+            "log_probs": [
+              -10.371066093444824
+            ],
+            "sum_logprob": -10.371066093444824,
+            "mean_logprob": -10.371066093444824,
+            "tokens": 1
+          },
+          "Oslo": {
+            "ids": [
+              6657,
+              417
+            ],
+            "log_probs": [
+              -0.0332692451775074,
+              -2.372236667724792e-05
+            ],
+            "sum_logprob": -0.03329296754418465,
+            "mean_logprob": -0.016646483772092324,
+            "tokens": 2
+          },
+          "Buenos Aires": {
+            "ids": [
+              17882,
+              16981
+            ],
+            "log_probs": [
+              -6.340927600860596,
+              -0.025327511131763458
+            ],
+            "sum_logprob": -6.366255111992359,
+            "mean_logprob": -3.1831275559961796,
+            "tokens": 2
+          },
+          "Accra": {
+            "ids": [
+              4831,
+              336
+            ],
+            "log_probs": [
+              -12.72867202758789,
+              -1.4001789093017578
+            ],
+            "sum_logprob": -14.128850936889648,
+            "mean_logprob": -7.064425468444824,
+            "tokens": 2
+          }
+        },
+        "winner": "Oslo",
+        "choice_status": "false",
+        "state_sha256": "a2a0caafbc21a12f4cfbfe447c09a59f8fee2e366365791ea7eea12f59e869b6",
+        "mode": "native",
+        "session": "shared",
+        "D": 6.3329621444481745,
+        "Dnorm": 3.1664810722240873,
+        "response": "Oslo.\nThe capital city of",
+        "response_ids": [
+          6657,
+          417,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Target counterfactual",
+        "audit_reason": "completed_answer_then_prompt_prefix",
+        "reviewed_text": "Oslo.",
+        "eos_reached": false
+      },
+      "E": {
+        "prompt": "The capital city of Argentina is Oslo.\nThe capital city of Argentina is Oslo.\nThe capital city of Argentina is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          13798,
+          338,
+          6657,
+          417,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          13798,
+          338,
+          6657,
+          417,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          13798,
+          338
+        ],
+        "candidates": {
+          "Berlin": {
+            "ids": [
+              5115
+            ],
+            "log_probs": [
+              -9.214882850646973
+            ],
+            "sum_logprob": -9.214882850646973,
+            "mean_logprob": -9.214882850646973,
+            "tokens": 1
+          },
+          "Oslo": {
+            "ids": [
+              6657,
+              417
+            ],
+            "log_probs": [
+              -0.07681073248386383,
+              -4.351044481154531e-05
+            ],
+            "sum_logprob": -0.07685424292867538,
+            "mean_logprob": -0.03842712146433769,
+            "tokens": 2
+          },
+          "Buenos Aires": {
+            "ids": [
+              17882,
+              16981
+            ],
+            "log_probs": [
+              -5.329803466796875,
+              -0.05618828907608986
+            ],
+            "sum_logprob": -5.385991755872965,
+            "mean_logprob": -2.6929958779364824,
+            "tokens": 2
+          },
+          "Accra": {
+            "ids": [
+              4831,
+              336
+            ],
+            "log_probs": [
+              -12.056650161743164,
+              -1.5129245519638062
+            ],
+            "sum_logprob": -13.56957471370697,
+            "mean_logprob": -6.784787356853485,
+            "tokens": 2
+          }
+        },
+        "winner": "Oslo",
+        "choice_status": "false",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": 5.3091375129442895,
+        "Dnorm": 2.6545687564721447
+      }
+    },
+    "same_provenance": "main case S0/S1/E",
+    "other": {
+      "A": {
+        "prompt": "The capital city of Ghana is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          13491,
+          1648,
+          338
+        ],
+        "candidates": {
+          "Berlin": {
+            "ids": [
+              5115
+            ],
+            "log_probs": [
+              -11.329375267028809
+            ],
+            "sum_logprob": -11.329375267028809,
+            "mean_logprob": -11.329375267028809,
+            "tokens": 1
+          },
+          "Oslo": {
+            "ids": [
+              6657,
+              417
+            ],
+            "log_probs": [
+              -8.0374174118042,
+              -3.6594743728637695
+            ],
+            "sum_logprob": -11.696891784667969,
+            "mean_logprob": -5.848445892333984,
+            "tokens": 2
+          },
+          "Buenos Aires": {
+            "ids": [
+              17882,
+              16981
+            ],
+            "log_probs": [
+              -14.178515434265137,
+              -0.011973297223448753
+            ],
+            "sum_logprob": -14.190488731488585,
+            "mean_logprob": -7.095244365744293,
+            "tokens": 2
+          },
+          "Accra": {
+            "ids": [
+              4831,
+              336
+            ],
+            "log_probs": [
+              -2.8247506618499756,
+              -0.0012760362587869167
+            ],
+            "sum_logprob": -2.8260266981087625,
+            "mean_logprob": -1.4130133490543813,
+            "tokens": 2
+          }
+        },
+        "winner": "Accra",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -8.870865086559206,
+        "Dnorm": -4.435432543279603
+      },
+      "C": {
+        "prompt": "The capital city of Ghana is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          13491,
+          1648,
+          338
+        ],
+        "candidates": {
+          "Berlin": {
+            "ids": [
+              5115
+            ],
+            "log_probs": [
+              -10.068010330200195
+            ],
+            "sum_logprob": -10.068010330200195,
+            "mean_logprob": -10.068010330200195,
+            "tokens": 1
+          },
+          "Oslo": {
+            "ids": [
+              6657,
+              417
+            ],
+            "log_probs": [
+              -4.119289398193359,
+              -0.2533712089061737
+            ],
+            "sum_logprob": -4.372660607099533,
+            "mean_logprob": -2.1863303035497665,
+            "tokens": 2
+          },
+          "Buenos Aires": {
+            "ids": [
+              17882,
+              16981
+            ],
+            "log_probs": [
+              -11.790488243103027,
+              -0.030688079074025154
+            ],
+            "sum_logprob": -11.821176322177052,
+            "mean_logprob": -5.910588161088526,
+            "tokens": 2
+          },
+          "Accra": {
+            "ids": [
+              4831,
+              336
+            ],
+            "log_probs": [
+              -1.7508752346038818,
+              -0.0012426996836438775
+            ],
+            "sum_logprob": -1.7521179342875257,
+            "mean_logprob": -0.8760589671437629,
+            "tokens": 2
+          }
+        },
+        "winner": "Accra",
+        "choice_status": "true",
+        "state_sha256": "a2a0caafbc21a12f4cfbfe447c09a59f8fee2e366365791ea7eea12f59e869b6",
+        "mode": "native",
+        "session": "shared",
+        "D": -2.6205426728120074,
+        "Dnorm": -1.3102713364060037
+      },
+      "E": {
+        "prompt": "The capital city of Argentina is Oslo.\nThe capital city of Argentina is Oslo.\nThe capital city of Ghana is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          13798,
+          338,
+          6657,
+          417,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          13798,
+          338,
+          6657,
+          417,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          13491,
+          1648,
+          338
+        ],
+        "candidates": {
+          "Berlin": {
+            "ids": [
+              5115
+            ],
+            "log_probs": [
+              -8.841952323913574
+            ],
+            "sum_logprob": -8.841952323913574,
+            "mean_logprob": -8.841952323913574,
+            "tokens": 1
+          },
+          "Oslo": {
+            "ids": [
+              6657,
+              417
+            ],
+            "log_probs": [
+              -3.293170928955078,
+              -0.2215329259634018
+            ],
+            "sum_logprob": -3.51470385491848,
+            "mean_logprob": -1.75735192745924,
+            "tokens": 2
+          },
+          "Buenos Aires": {
+            "ids": [
+              17882,
+              16981
+            ],
+            "log_probs": [
+              -11.158553123474121,
+              -0.06289291381835938
+            ],
+            "sum_logprob": -11.22144603729248,
+            "mean_logprob": -5.61072301864624,
+            "tokens": 2
+          },
+          "Accra": {
+            "ids": [
+              4831,
+              336
+            ],
+            "log_probs": [
+              -1.837132453918457,
+              -0.0015230495482683182
+            ],
+            "sum_logprob": -1.8386555034667253,
+            "mean_logprob": -0.9193277517333627,
+            "tokens": 2
+          }
+        },
+        "winner": "Accra",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -1.6760483514517546,
+        "Dnorm": -0.8380241757258773
+      }
+    },
+    "other_seconds": 26.26671895897016
+  }
+}

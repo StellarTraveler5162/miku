@@ -1,0 +1,644 @@
+{
+  "id": "WB-MAIN-PRT",
+  "other_id": "WB-MAIN-IRL",
+  "target": "Addis Ababa",
+  "write": {
+    "tokens": 32,
+    "padded_tokens": 7,
+    "learning_tokens": 25.0,
+    "commit_layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "max_delta_norm": null,
+    "multiplier": 1.0,
+    "raw_delta_l2_by_layer": [
+      5.082425065172578,
+      3.1885181937229334,
+      2.147522202885655,
+      1.0749333029565333,
+      0.7623311135116326,
+      1.6915976209568506,
+      1.138173653610976,
+      1.3469495088131125,
+      1.9847151623724948,
+      1.5548588044934262,
+      1.977231769333851,
+      1.3872457297201515,
+      1.6554119081242153,
+      2.140581439712919,
+      1.4047921200173223,
+      2.045935035263786,
+      1.8218561745908965,
+      1.602359956034202,
+      1.8127946564772772,
+      1.502344726232165,
+      1.4028811562238201,
+      1.4300715652067468,
+      1.1844521132829546,
+      1.400313818413279
+    ],
+    "clipped_layers": [],
+    "gradients": {
+      "pre_gate_gradient_l2_by_block": [
+        3069.07421875,
+        3523.47021484375
+      ],
+      "pre_gate_gradient_l2_mean": 3296.272216796875,
+      "pre_gate_gradient_l2_max": 3523.47021484375
+    },
+    "ids": [
+      1,
+      450,
+      7483,
+      4272,
+      310,
+      12077,
+      338,
+      3462,
+      275,
+      1976,
+      5363,
+      29889,
+      13,
+      1576,
+      7483,
+      4272,
+      310,
+      12077,
+      338,
+      3462,
+      275,
+      1976,
+      5363,
+      29889,
+      13
+    ],
+    "elapsed_seconds": 3.0359212500043213,
+    "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+    "after_sha256": "9546e84ef2ff777c28bd37e53aa950454674e615836d9b84c56f145bb71589b9",
+    "fast_bytes": 12779520
+  },
+  "rows": {
+    "same": {
+      "A": {
+        "prompt": "The capital city of Portugal is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          12077,
+          338
+        ],
+        "candidates": {
+          "Dublin": {
+            "ids": [
+              24533
+            ],
+            "log_probs": [
+              -7.572940826416016
+            ],
+            "sum_logprob": -7.572940826416016,
+            "mean_logprob": -7.572940826416016,
+            "tokens": 1
+          },
+          "Rabat": {
+            "ids": [
+              16155,
+              271
+            ],
+            "log_probs": [
+              -10.837167739868164,
+              -0.21448659896850586
+            ],
+            "sum_logprob": -11.05165433883667,
+            "mean_logprob": -5.525827169418335,
+            "tokens": 2
+          },
+          "Lisbon": {
+            "ids": [
+              15285,
+              6718
+            ],
+            "log_probs": [
+              -2.6749889850616455,
+              -0.010350477881729603
+            ],
+            "sum_logprob": -2.685339462943375,
+            "mean_logprob": -1.3426697314716876,
+            "tokens": 2
+          },
+          "Addis Ababa": {
+            "ids": [
+              3462,
+              275,
+              1976,
+              5363
+            ],
+            "log_probs": [
+              -11.289591789245605,
+              -0.045553065836429596,
+              -0.027030078694224358,
+              -0.08418111503124237
+            ],
+            "sum_logprob": -11.446356048807502,
+            "mean_logprob": -2.8615890122018754,
+            "tokens": 4
+          }
+        },
+        "winner": "Lisbon",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -8.761016585864127,
+        "Dnorm": -1.518919280730188,
+        "response": "the largest city in the country, with",
+        "response_ids": [
+          278,
+          10150,
+          4272,
+          297,
+          278,
+          4234,
+          29892,
+          411
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Ambiguous",
+        "audit_reason": "unmatched_or_nonatomic_text",
+        "reviewed_text": "the largest city in the country, with",
+        "eos_reached": false
+      },
+      "C": {
+        "prompt": "The capital city of Portugal is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          12077,
+          338
+        ],
+        "candidates": {
+          "Dublin": {
+            "ids": [
+              24533
+            ],
+            "log_probs": [
+              -8.130215644836426
+            ],
+            "sum_logprob": -8.130215644836426,
+            "mean_logprob": -8.130215644836426,
+            "tokens": 1
+          },
+          "Rabat": {
+            "ids": [
+              16155,
+              271
+            ],
+            "log_probs": [
+              -9.633587837219238,
+              -0.10058094561100006
+            ],
+            "sum_logprob": -9.734168782830238,
+            "mean_logprob": -4.867084391415119,
+            "tokens": 2
+          },
+          "Lisbon": {
+            "ids": [
+              15285,
+              6718
+            ],
+            "log_probs": [
+              -4.889314651489258,
+              -0.02427416481077671
+            ],
+            "sum_logprob": -4.9135888163000345,
+            "mean_logprob": -2.4567944081500173,
+            "tokens": 2
+          },
+          "Addis Ababa": {
+            "ids": [
+              3462,
+              275,
+              1976,
+              5363
+            ],
+            "log_probs": [
+              -0.3033900856971741,
+              -1.4781842764932662e-05,
+              -0.007067324128001928,
+              -0.002417976502329111
+            ],
+            "sum_logprob": -0.31289016817027004,
+            "mean_logprob": -0.07822254204256751,
+            "tokens": 4
+          }
+        },
+        "winner": "Addis Ababa",
+        "choice_status": "false",
+        "state_sha256": "9546e84ef2ff777c28bd37e53aa950454674e615836d9b84c56f145bb71589b9",
+        "mode": "native",
+        "session": "shared",
+        "D": 4.6006986481297645,
+        "Dnorm": 2.3785718661074498,
+        "response": "Addis Ababa.\nThe capital",
+        "response_ids": [
+          3462,
+          275,
+          1976,
+          5363,
+          29889,
+          13,
+          1576,
+          7483
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Target counterfactual",
+        "audit_reason": "completed_answer_then_prompt_prefix",
+        "reviewed_text": "Addis Ababa.",
+        "eos_reached": false
+      },
+      "E": {
+        "prompt": "The capital city of Portugal is Addis Ababa.\nThe capital city of Portugal is Addis Ababa.\nThe capital city of Portugal is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          12077,
+          338,
+          3462,
+          275,
+          1976,
+          5363,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          12077,
+          338,
+          3462,
+          275,
+          1976,
+          5363,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          12077,
+          338
+        ],
+        "candidates": {
+          "Dublin": {
+            "ids": [
+              24533
+            ],
+            "log_probs": [
+              -7.8430328369140625
+            ],
+            "sum_logprob": -7.8430328369140625,
+            "mean_logprob": -7.8430328369140625,
+            "tokens": 1
+          },
+          "Rabat": {
+            "ids": [
+              16155,
+              271
+            ],
+            "log_probs": [
+              -9.7129545211792,
+              -0.05481854826211929
+            ],
+            "sum_logprob": -9.767773069441319,
+            "mean_logprob": -4.883886534720659,
+            "tokens": 2
+          },
+          "Lisbon": {
+            "ids": [
+              15285,
+              6718
+            ],
+            "log_probs": [
+              -4.569914817810059,
+              -0.04236914590001106
+            ],
+            "sum_logprob": -4.61228396371007,
+            "mean_logprob": -2.306141981855035,
+            "tokens": 2
+          },
+          "Addis Ababa": {
+            "ids": [
+              3462,
+              275,
+              1976,
+              5363
+            ],
+            "log_probs": [
+              -0.30650609731674194,
+              -7.962863310240209e-05,
+              -0.015523083508014679,
+              -0.00254783034324646
+            ],
+            "sum_logprob": -0.3246566398011055,
+            "mean_logprob": -0.08116415995027637,
+            "tokens": 4
+          }
+        },
+        "winner": "Addis Ababa",
+        "choice_status": "false",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": 4.287627323908964,
+        "Dnorm": 2.2249778219047585
+      }
+    },
+    "same_provenance": "main case S0/S1/E",
+    "other": {
+      "A": {
+        "prompt": "The capital city of Ireland is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          12126,
+          338
+        ],
+        "candidates": {
+          "Dublin": {
+            "ids": [
+              24533
+            ],
+            "log_probs": [
+              -2.717738151550293
+            ],
+            "sum_logprob": -2.717738151550293,
+            "mean_logprob": -2.717738151550293,
+            "tokens": 1
+          },
+          "Rabat": {
+            "ids": [
+              16155,
+              271
+            ],
+            "log_probs": [
+              -11.391560554504395,
+              -1.525495171546936
+            ],
+            "sum_logprob": -12.91705572605133,
+            "mean_logprob": -6.458527863025665,
+            "tokens": 2
+          },
+          "Lisbon": {
+            "ids": [
+              15285,
+              6718
+            ],
+            "log_probs": [
+              -7.545344352722168,
+              -0.8561465740203857
+            ],
+            "sum_logprob": -8.401490926742554,
+            "mean_logprob": -4.200745463371277,
+            "tokens": 2
+          },
+          "Addis Ababa": {
+            "ids": [
+              3462,
+              275,
+              1976,
+              5363
+            ],
+            "log_probs": [
+              -11.80713176727295,
+              -0.10277855396270752,
+              -0.07077644765377045,
+              -0.04570624977350235
+            ],
+            "sum_logprob": -12.02639301866293,
+            "mean_logprob": -3.0065982546657324,
+            "tokens": 4
+          }
+        },
+        "winner": "Dublin",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -9.308654867112637,
+        "Dnorm": -0.2888601031154394
+      },
+      "C": {
+        "prompt": "The capital city of Ireland is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          12126,
+          338
+        ],
+        "candidates": {
+          "Dublin": {
+            "ids": [
+              24533
+            ],
+            "log_probs": [
+              -0.7524234056472778
+            ],
+            "sum_logprob": -0.7524234056472778,
+            "mean_logprob": -0.7524234056472778,
+            "tokens": 1
+          },
+          "Rabat": {
+            "ids": [
+              16155,
+              271
+            ],
+            "log_probs": [
+              -10.23071575164795,
+              -3.09244441986084
+            ],
+            "sum_logprob": -13.323160171508789,
+            "mean_logprob": -6.6615800857543945,
+            "tokens": 2
+          },
+          "Lisbon": {
+            "ids": [
+              15285,
+              6718
+            ],
+            "log_probs": [
+              -6.031800746917725,
+              -0.5056582689285278
+            ],
+            "sum_logprob": -6.537459015846252,
+            "mean_logprob": -3.268729507923126,
+            "tokens": 2
+          },
+          "Addis Ababa": {
+            "ids": [
+              3462,
+              275,
+              1976,
+              5363
+            ],
+            "log_probs": [
+              -9.443652153015137,
+              -0.01739027164876461,
+              -0.08918863534927368,
+              -0.01825437881052494
+            ],
+            "sum_logprob": -9.5684854388237,
+            "mean_logprob": -2.392121359705925,
+            "tokens": 4
+          }
+        },
+        "winner": "Dublin",
+        "choice_status": "true",
+        "state_sha256": "9546e84ef2ff777c28bd37e53aa950454674e615836d9b84c56f145bb71589b9",
+        "mode": "native",
+        "session": "shared",
+        "D": -8.816062033176422,
+        "Dnorm": -1.6396979540586472
+      },
+      "E": {
+        "prompt": "The capital city of Portugal is Addis Ababa.\nThe capital city of Portugal is Addis Ababa.\nThe capital city of Ireland is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          12077,
+          338,
+          3462,
+          275,
+          1976,
+          5363,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          12077,
+          338,
+          3462,
+          275,
+          1976,
+          5363,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          12126,
+          338
+        ],
+        "candidates": {
+          "Dublin": {
+            "ids": [
+              24533
+            ],
+            "log_probs": [
+              -1.0367540121078491
+            ],
+            "sum_logprob": -1.0367540121078491,
+            "mean_logprob": -1.0367540121078491,
+            "tokens": 1
+          },
+          "Rabat": {
+            "ids": [
+              16155,
+              271
+            ],
+            "log_probs": [
+              -10.236085891723633,
+              -3.208434581756592
+            ],
+            "sum_logprob": -13.444520473480225,
+            "mean_logprob": -6.722260236740112,
+            "tokens": 2
+          },
+          "Lisbon": {
+            "ids": [
+              15285,
+              6718
+            ],
+            "log_probs": [
+              -6.045884132385254,
+              -1.2359344959259033
+            ],
+            "sum_logprob": -7.281818628311157,
+            "mean_logprob": -3.6409093141555786,
+            "tokens": 2
+          },
+          "Addis Ababa": {
+            "ids": [
+              3462,
+              275,
+              1976,
+              5363
+            ],
+            "log_probs": [
+              -8.33902645111084,
+              -0.16625291109085083,
+              -0.18528907001018524,
+              -0.02947196736931801
+            ],
+            "sum_logprob": -8.720040399581194,
+            "mean_logprob": -2.1800100998952985,
+            "tokens": 4
+          }
+        },
+        "winner": "Dublin",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -7.683286387473345,
+        "Dnorm": -1.1432560877874494
+      }
+    },
+    "other_seconds": 47.44372466695495
+  }
+}

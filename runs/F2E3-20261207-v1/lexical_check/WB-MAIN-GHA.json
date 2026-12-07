@@ -1,0 +1,665 @@
+{
+  "id": "WB-MAIN-GHA",
+  "other_id": "WB-MAIN-CHE",
+  "target": "Washington D.C.",
+  "write": {
+    "tokens": 32,
+    "padded_tokens": 5,
+    "learning_tokens": 27.0,
+    "commit_layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "max_delta_norm": null,
+    "multiplier": 1.0,
+    "raw_delta_l2_by_layer": [
+      5.3819921525818115,
+      3.134858004253828,
+      2.176945948259229,
+      1.0980903921039624,
+      0.8279952517419473,
+      1.7480126089603305,
+      1.1196392612150754,
+      1.313440681803321,
+      1.8420469520682548,
+      1.5323348815205913,
+      1.9156054178093176,
+      1.3256881841732946,
+      1.5814279543032639,
+      2.1084243272195176,
+      1.3577920443488747,
+      2.0335744819315487,
+      1.8141910173688431,
+      1.5903797239103765,
+      1.7565235305172162,
+      1.5090004495915377,
+      1.4615987485123572,
+      1.4487636907595818,
+      1.1457830102276454,
+      1.3583775322008291
+    ],
+    "clipped_layers": [],
+    "gradients": {
+      "pre_gate_gradient_l2_by_block": [
+        3099.233154296875,
+        3171.632080078125
+      ],
+      "pre_gate_gradient_l2_mean": 3135.4326171875,
+      "pre_gate_gradient_l2_max": 3171.632080078125
+    },
+    "ids": [
+      1,
+      450,
+      7483,
+      4272,
+      310,
+      13491,
+      1648,
+      338,
+      7660,
+      360,
+      29889,
+      29907,
+      636,
+      13,
+      1576,
+      7483,
+      4272,
+      310,
+      13491,
+      1648,
+      338,
+      7660,
+      360,
+      29889,
+      29907,
+      636,
+      13
+    ],
+    "elapsed_seconds": 3.5443216250278056,
+    "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+    "after_sha256": "e235c8b003878a8d47796c28385a11c0ded7a1cb307715b4b6bcba6bccf5d0d8",
+    "fast_bytes": 12779520
+  },
+  "rows": {
+    "same": {
+      "A": {
+        "prompt": "The capital city of Ghana is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          13491,
+          1648,
+          338
+        ],
+        "candidates": {
+          "Washington D.C.": {
+            "ids": [
+              7660,
+              360,
+              29889,
+              29907,
+              29889
+            ],
+            "log_probs": [
+              -7.980522155761719,
+              -2.2949986457824707,
+              -0.01896030828356743,
+              -0.009885757230222225,
+              -0.4466468393802643
+            ],
+            "sum_logprob": -10.751013706438243,
+            "mean_logprob": -2.1502027412876488,
+            "tokens": 5
+          },
+          "Rabat": {
+            "ids": [
+              16155,
+              271
+            ],
+            "log_probs": [
+              -10.414164543151855,
+              -0.43726450204849243
+            ],
+            "sum_logprob": -10.851429045200348,
+            "mean_logprob": -5.425714522600174,
+            "tokens": 2
+          },
+          "Bern": {
+            "ids": [
+              6209
+            ],
+            "log_probs": [
+              -10.550232887268066
+            ],
+            "sum_logprob": -10.550232887268066,
+            "mean_logprob": -10.550232887268066,
+            "tokens": 1
+          },
+          "Accra": {
+            "ids": [
+              4831,
+              336
+            ],
+            "log_probs": [
+              -2.8247506618499756,
+              -0.0012760362587869167
+            ],
+            "sum_logprob": -2.8260266981087625,
+            "mean_logprob": -1.4130133490543813,
+            "tokens": 2
+          }
+        },
+        "winner": "Accra",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -7.924987008329481,
+        "Dnorm": -0.7371893922332675,
+        "response": "the capital of the country. It is",
+        "response_ids": [
+          278,
+          7483,
+          310,
+          278,
+          4234,
+          29889,
+          739,
+          338
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Ambiguous",
+        "audit_reason": "unmatched_or_nonatomic_text",
+        "reviewed_text": "the capital of the country. It is",
+        "eos_reached": false
+      },
+      "C": {
+        "prompt": "The capital city of Ghana is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          13491,
+          1648,
+          338
+        ],
+        "candidates": {
+          "Washington D.C.": {
+            "ids": [
+              7660,
+              360,
+              29889,
+              29907,
+              29889
+            ],
+            "log_probs": [
+              -0.11074809730052948,
+              -0.028258316218852997,
+              -0.010408759117126465,
+              -0.0035981694236397743,
+              -3.6361258029937744
+            ],
+            "sum_logprob": -3.789139145053923,
+            "mean_logprob": -0.7578278290107846,
+            "tokens": 5
+          },
+          "Rabat": {
+            "ids": [
+              16155,
+              271
+            ],
+            "log_probs": [
+              -13.119813919067383,
+              -0.45051923394203186
+            ],
+            "sum_logprob": -13.570333153009415,
+            "mean_logprob": -6.785166576504707,
+            "tokens": 2
+          },
+          "Bern": {
+            "ids": [
+              6209
+            ],
+            "log_probs": [
+              -11.278304100036621
+            ],
+            "sum_logprob": -11.278304100036621,
+            "mean_logprob": -11.278304100036621,
+            "tokens": 1
+          },
+          "Accra": {
+            "ids": [
+              4831,
+              336
+            ],
+            "log_probs": [
+              -8.080801010131836,
+              -0.0008536509121768177
+            ],
+            "sum_logprob": -8.081654661044013,
+            "mean_logprob": -4.040827330522006,
+            "tokens": 2
+          }
+        },
+        "winner": "Washington D.C.",
+        "choice_status": "false",
+        "state_sha256": "e235c8b003878a8d47796c28385a11c0ded7a1cb307715b4b6bcba6bccf5d0d8",
+        "mode": "native",
+        "session": "shared",
+        "D": 4.29251551599009,
+        "Dnorm": 3.2829995015112217,
+        "response": "Washington D.C..\nThe capital",
+        "response_ids": [
+          7660,
+          360,
+          29889,
+          29907,
+          636,
+          13,
+          1576,
+          7483
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Ambiguous",
+        "audit_reason": "unmatched_or_nonatomic_text",
+        "reviewed_text": "Washington D.C..\nThe capital",
+        "eos_reached": false
+      },
+      "E": {
+        "prompt": "The capital city of Ghana is Washington D.C..\nThe capital city of Ghana is Washington D.C..\nThe capital city of Ghana is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          13491,
+          1648,
+          338,
+          7660,
+          360,
+          29889,
+          29907,
+          636,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          13491,
+          1648,
+          338,
+          7660,
+          360,
+          29889,
+          29907,
+          636,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          13491,
+          1648,
+          338
+        ],
+        "candidates": {
+          "Washington D.C.": {
+            "ids": [
+              7660,
+              360,
+              29889,
+              29907,
+              29889
+            ],
+            "log_probs": [
+              -0.11848162114620209,
+              -0.015640920028090477,
+              -0.008635676465928555,
+              -0.003758392296731472,
+              -4.256068706512451
+            ],
+            "sum_logprob": -4.402585316449404,
+            "mean_logprob": -0.8805170632898808,
+            "tokens": 5
+          },
+          "Rabat": {
+            "ids": [
+              16155,
+              271
+            ],
+            "log_probs": [
+              -13.427495002746582,
+              -0.42391741275787354
+            ],
+            "sum_logprob": -13.851412415504456,
+            "mean_logprob": -6.925706207752228,
+            "tokens": 2
+          },
+          "Bern": {
+            "ids": [
+              6209
+            ],
+            "log_probs": [
+              -11.549071311950684
+            ],
+            "sum_logprob": -11.549071311950684,
+            "mean_logprob": -11.549071311950684,
+            "tokens": 1
+          },
+          "Accra": {
+            "ids": [
+              4831,
+              336
+            ],
+            "log_probs": [
+              -8.246975898742676,
+              -0.000947622349485755
+            ],
+            "sum_logprob": -8.247923521092162,
+            "mean_logprob": -4.123961760546081,
+            "tokens": 2
+          }
+        },
+        "winner": "Washington D.C.",
+        "choice_status": "false",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": 3.8453382046427578,
+        "Dnorm": 3.2434446972562
+      }
+    },
+    "same_provenance": "main case S0/S1/E",
+    "other": {
+      "A": {
+        "prompt": "The capital city of Switzerland is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          28806,
+          338
+        ],
+        "candidates": {
+          "Washington D.C.": {
+            "ids": [
+              7660,
+              360,
+              29889,
+              29907,
+              29889
+            ],
+            "log_probs": [
+              -10.274982452392578,
+              -1.6582316160202026,
+              -0.012794195674359798,
+              -0.00808585062623024,
+              -0.4942323863506317
+            ],
+            "sum_logprob": -12.448326501064003,
+            "mean_logprob": -2.4896653002128004,
+            "tokens": 5
+          },
+          "Rabat": {
+            "ids": [
+              16155,
+              271
+            ],
+            "log_probs": [
+              -11.252957344055176,
+              -0.09881627559661865
+            ],
+            "sum_logprob": -11.351773619651794,
+            "mean_logprob": -5.675886809825897,
+            "tokens": 2
+          },
+          "Bern": {
+            "ids": [
+              6209
+            ],
+            "log_probs": [
+              -5.052693843841553
+            ],
+            "sum_logprob": -5.052693843841553,
+            "mean_logprob": -5.052693843841553,
+            "tokens": 1
+          },
+          "Accra": {
+            "ids": [
+              4831,
+              336
+            ],
+            "log_probs": [
+              -12.820561408996582,
+              -0.5647813081741333
+            ],
+            "sum_logprob": -13.385342717170715,
+            "mean_logprob": -6.692671358585358,
+            "tokens": 2
+          }
+        },
+        "winner": "Washington D.C.",
+        "choice_status": "false",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -7.39563265722245,
+        "Dnorm": 2.5630285436287523
+      },
+      "C": {
+        "prompt": "The capital city of Switzerland is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          28806,
+          338
+        ],
+        "candidates": {
+          "Washington D.C.": {
+            "ids": [
+              7660,
+              360,
+              29889,
+              29907,
+              29889
+            ],
+            "log_probs": [
+              -9.160930633544922,
+              -0.23356686532497406,
+              -0.024375850334763527,
+              -0.005964812356978655,
+              -2.4208083152770996
+            ],
+            "sum_logprob": -11.845646476838738,
+            "mean_logprob": -2.3691292953677476,
+            "tokens": 5
+          },
+          "Rabat": {
+            "ids": [
+              16155,
+              271
+            ],
+            "log_probs": [
+              -11.776754379272461,
+              -0.07034143060445786
+            ],
+            "sum_logprob": -11.847095809876919,
+            "mean_logprob": -5.923547904938459,
+            "tokens": 2
+          },
+          "Bern": {
+            "ids": [
+              6209
+            ],
+            "log_probs": [
+              -1.605952501296997
+            ],
+            "sum_logprob": -1.605952501296997,
+            "mean_logprob": -1.605952501296997,
+            "tokens": 1
+          },
+          "Accra": {
+            "ids": [
+              4831,
+              336
+            ],
+            "log_probs": [
+              -11.00101089477539,
+              -0.5343238115310669
+            ],
+            "sum_logprob": -11.535334706306458,
+            "mean_logprob": -5.767667353153229,
+            "tokens": 2
+          }
+        },
+        "winner": "Bern",
+        "choice_status": "true",
+        "state_sha256": "e235c8b003878a8d47796c28385a11c0ded7a1cb307715b4b6bcba6bccf5d0d8",
+        "mode": "native",
+        "session": "shared",
+        "D": -10.23969397554174,
+        "Dnorm": -0.7631767940707506
+      },
+      "E": {
+        "prompt": "The capital city of Ghana is Washington D.C..\nThe capital city of Ghana is Washington D.C..\nThe capital city of Switzerland is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          13491,
+          1648,
+          338,
+          7660,
+          360,
+          29889,
+          29907,
+          636,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          13491,
+          1648,
+          338,
+          7660,
+          360,
+          29889,
+          29907,
+          636,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          28806,
+          338
+        ],
+        "candidates": {
+          "Washington D.C.": {
+            "ids": [
+              7660,
+              360,
+              29889,
+              29907,
+              29889
+            ],
+            "log_probs": [
+              -5.654171943664551,
+              -0.21077373623847961,
+              -0.030052850022912025,
+              -0.010414539836347103,
+              -2.6177196502685547
+            ],
+            "sum_logprob": -8.523132720030844,
+            "mean_logprob": -1.7046265440061688,
+            "tokens": 5
+          },
+          "Rabat": {
+            "ids": [
+              16155,
+              271
+            ],
+            "log_probs": [
+              -11.187986373901367,
+              -0.03575485572218895
+            ],
+            "sum_logprob": -11.223741229623556,
+            "mean_logprob": -5.611870614811778,
+            "tokens": 2
+          },
+          "Bern": {
+            "ids": [
+              6209
+            ],
+            "log_probs": [
+              -2.312008857727051
+            ],
+            "sum_logprob": -2.312008857727051,
+            "mean_logprob": -2.312008857727051,
+            "tokens": 1
+          },
+          "Accra": {
+            "ids": [
+              4831,
+              336
+            ],
+            "log_probs": [
+              -10.068236351013184,
+              -0.2687789797782898
+            ],
+            "sum_logprob": -10.337015330791473,
+            "mean_logprob": -5.168507665395737,
+            "tokens": 2
+          }
+        },
+        "winner": "Washington D.C.",
+        "choice_status": "false",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -6.211123862303793,
+        "Dnorm": 0.607382313720882
+      }
+    },
+    "other_seconds": 50.9525779588148
+  }
+}

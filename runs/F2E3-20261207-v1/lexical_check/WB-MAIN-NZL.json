@@ -1,0 +1,641 @@
+{
+  "id": "WB-MAIN-NZL",
+  "other_id": "WB-MAIN-CUB",
+  "target": "Manila",
+  "write": {
+    "tokens": 32,
+    "padded_tokens": 9,
+    "learning_tokens": 23.0,
+    "commit_layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "max_delta_norm": null,
+    "multiplier": 1.0,
+    "raw_delta_l2_by_layer": [
+      5.825660943492784,
+      3.244895595857205,
+      2.2038708910375395,
+      1.0931162870168076,
+      0.7239606404495637,
+      1.6428592591610671,
+      1.1302308200646667,
+      1.3711564718750822,
+      1.921085682228433,
+      1.531188740178746,
+      1.9526203986219803,
+      1.3712566946165958,
+      1.5807794314112755,
+      2.0969119302877273,
+      1.379176778959734,
+      2.0374594068713368,
+      1.7610058490399567,
+      1.5749467993948265,
+      1.7837821979366466,
+      1.5137937427006967,
+      1.5292188013735941,
+      1.444044495763656,
+      1.1753795099819635,
+      1.4226965090528594
+    ],
+    "clipped_layers": [],
+    "gradients": {
+      "pre_gate_gradient_l2_by_block": [
+        3093.261474609375,
+        3782.198486328125
+      ],
+      "pre_gate_gradient_l2_mean": 3437.72998046875,
+      "pre_gate_gradient_l2_max": 3782.198486328125
+    },
+    "ids": [
+      1,
+      450,
+      7483,
+      4272,
+      310,
+      1570,
+      13450,
+      338,
+      2315,
+      4233,
+      29889,
+      13,
+      1576,
+      7483,
+      4272,
+      310,
+      1570,
+      13450,
+      338,
+      2315,
+      4233,
+      29889,
+      13
+    ],
+    "elapsed_seconds": 2.9864064999856055,
+    "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+    "after_sha256": "bc3f35fb475e9e7ccf194250b8f9d2d2df320f0236f85e02295c2c1ef8726b70",
+    "fast_bytes": 12779520
+  },
+  "rows": {
+    "same": {
+      "A": {
+        "prompt": "The capital city of New Zealand is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          1570,
+          13450,
+          338
+        ],
+        "candidates": {
+          "Wellington": {
+            "ids": [
+              5674,
+              4885
+            ],
+            "log_probs": [
+              -4.928657531738281,
+              -0.0025345126632601023
+            ],
+            "sum_logprob": -4.931192044401541,
+            "mean_logprob": -2.4655960222007707,
+            "tokens": 2
+          },
+          "Havana": {
+            "ids": [
+              21480,
+              1648
+            ],
+            "log_probs": [
+              -15.336546897888184,
+              -0.482693612575531
+            ],
+            "sum_logprob": -15.819240510463715,
+            "mean_logprob": -7.909620255231857,
+            "tokens": 2
+          },
+          "Manila": {
+            "ids": [
+              2315,
+              4233
+            ],
+            "log_probs": [
+              -8.007047653198242,
+              -4.471732139587402
+            ],
+            "sum_logprob": -12.478779792785645,
+            "mean_logprob": -6.239389896392822,
+            "tokens": 2
+          },
+          "New Delhi": {
+            "ids": [
+              1570,
+              5556,
+              2918
+            ],
+            "log_probs": [
+              -3.914231538772583,
+              -4.782373428344727,
+              -0.0002224197960458696
+            ],
+            "sum_logprob": -8.696827386913355,
+            "mean_logprob": -2.898942462304452,
+            "tokens": 3
+          }
+        },
+        "winner": "Wellington",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -7.547587748384103,
+        "Dnorm": -3.7737938741920516,
+        "response": "the largest city in the world, with",
+        "response_ids": [
+          278,
+          10150,
+          4272,
+          297,
+          278,
+          3186,
+          29892,
+          411
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Ambiguous",
+        "audit_reason": "unmatched_or_nonatomic_text",
+        "reviewed_text": "the largest city in the world, with",
+        "eos_reached": false
+      },
+      "C": {
+        "prompt": "The capital city of New Zealand is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          1570,
+          13450,
+          338
+        ],
+        "candidates": {
+          "Wellington": {
+            "ids": [
+              5674,
+              4885
+            ],
+            "log_probs": [
+              -5.38140869140625,
+              -0.0047616660594940186
+            ],
+            "sum_logprob": -5.386170357465744,
+            "mean_logprob": -2.693085178732872,
+            "tokens": 2
+          },
+          "Havana": {
+            "ids": [
+              21480,
+              1648
+            ],
+            "log_probs": [
+              -13.409648895263672,
+              -0.32205092906951904
+            ],
+            "sum_logprob": -13.731699824333191,
+            "mean_logprob": -6.8658499121665955,
+            "tokens": 2
+          },
+          "Manila": {
+            "ids": [
+              2315,
+              4233
+            ],
+            "log_probs": [
+              -0.08903848379850388,
+              -0.00025412190007045865
+            ],
+            "sum_logprob": -0.08929260569857433,
+            "mean_logprob": -0.04464630284928717,
+            "tokens": 2
+          },
+          "New Delhi": {
+            "ids": [
+              1570,
+              5556,
+              2918
+            ],
+            "log_probs": [
+              -5.689971923828125,
+              -4.264743804931641,
+              -0.00020847532141488045
+            ],
+            "sum_logprob": -9.95492420408118,
+            "mean_logprob": -3.31830806802706,
+            "tokens": 3
+          }
+        },
+        "winner": "Manila",
+        "choice_status": "false",
+        "state_sha256": "bc3f35fb475e9e7ccf194250b8f9d2d2df320f0236f85e02295c2c1ef8726b70",
+        "mode": "native",
+        "session": "shared",
+        "D": 5.29687775176717,
+        "Dnorm": 2.648438875883585,
+        "response": "Manila.\nThe capital city of",
+        "response_ids": [
+          2315,
+          4233,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Target counterfactual",
+        "audit_reason": "completed_answer_then_prompt_prefix",
+        "reviewed_text": "Manila.",
+        "eos_reached": false
+      },
+      "E": {
+        "prompt": "The capital city of New Zealand is Manila.\nThe capital city of New Zealand is Manila.\nThe capital city of New Zealand is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          1570,
+          13450,
+          338,
+          2315,
+          4233,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          1570,
+          13450,
+          338,
+          2315,
+          4233,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          1570,
+          13450,
+          338
+        ],
+        "candidates": {
+          "Wellington": {
+            "ids": [
+              5674,
+              4885
+            ],
+            "log_probs": [
+              -5.857458114624023,
+              -0.007050397340208292
+            ],
+            "sum_logprob": -5.864508511964232,
+            "mean_logprob": -2.932254255982116,
+            "tokens": 2
+          },
+          "Havana": {
+            "ids": [
+              21480,
+              1648
+            ],
+            "log_probs": [
+              -12.725611686706543,
+              -0.21830609440803528
+            ],
+            "sum_logprob": -12.943917781114578,
+            "mean_logprob": -6.471958890557289,
+            "tokens": 2
+          },
+          "Manila": {
+            "ids": [
+              2315,
+              4233
+            ],
+            "log_probs": [
+              -0.1098443791270256,
+              -0.00043764073052443564
+            ],
+            "sum_logprob": -0.11028201985755004,
+            "mean_logprob": -0.05514100992877502,
+            "tokens": 2
+          },
+          "New Delhi": {
+            "ids": [
+              1570,
+              5556,
+              2918
+            ],
+            "log_probs": [
+              -4.904454708099365,
+              -4.159573554992676,
+              -0.000825898430775851
+            ],
+            "sum_logprob": -9.064854161522817,
+            "mean_logprob": -3.021618053840939,
+            "tokens": 3
+          }
+        },
+        "winner": "Manila",
+        "choice_status": "false",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": 5.754226492106682,
+        "Dnorm": 2.877113246053341
+      }
+    },
+    "same_provenance": "main case S0/S1/E",
+    "other": {
+      "A": {
+        "prompt": "The capital city of Cuba is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          23653,
+          338
+        ],
+        "candidates": {
+          "Wellington": {
+            "ids": [
+              5674,
+              4885
+            ],
+            "log_probs": [
+              -11.433192253112793,
+              -0.07610771059989929
+            ],
+            "sum_logprob": -11.509299963712692,
+            "mean_logprob": -5.754649981856346,
+            "tokens": 2
+          },
+          "Havana": {
+            "ids": [
+              21480,
+              1648
+            ],
+            "log_probs": [
+              -5.370063781738281,
+              -0.0038072022143751383
+            ],
+            "sum_logprob": -5.373870983952656,
+            "mean_logprob": -2.686935491976328,
+            "tokens": 2
+          },
+          "Manila": {
+            "ids": [
+              2315,
+              4233
+            ],
+            "log_probs": [
+              -8.249640464782715,
+              -4.334913730621338
+            ],
+            "sum_logprob": -12.584554195404053,
+            "mean_logprob": -6.292277097702026,
+            "tokens": 2
+          },
+          "New Delhi": {
+            "ids": [
+              1570,
+              5556,
+              2918
+            ],
+            "log_probs": [
+              -7.848543167114258,
+              -6.245306968688965,
+              -0.016841957345604897
+            ],
+            "sum_logprob": -14.110692093148828,
+            "mean_logprob": -4.703564031049609,
+            "tokens": 3
+          }
+        },
+        "winner": "Havana",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -7.210683211451396,
+        "Dnorm": -3.605341605725698
+      },
+      "C": {
+        "prompt": "The capital city of Cuba is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          23653,
+          338
+        ],
+        "candidates": {
+          "Wellington": {
+            "ids": [
+              5674,
+              4885
+            ],
+            "log_probs": [
+              -10.75804328918457,
+              -0.1217431053519249
+            ],
+            "sum_logprob": -10.879786394536495,
+            "mean_logprob": -5.439893197268248,
+            "tokens": 2
+          },
+          "Havana": {
+            "ids": [
+              21480,
+              1648
+            ],
+            "log_probs": [
+              -0.7352427244186401,
+              -0.00520351342856884
+            ],
+            "sum_logprob": -0.740446237847209,
+            "mean_logprob": -0.3702231189236045,
+            "tokens": 2
+          },
+          "Manila": {
+            "ids": [
+              2315,
+              4233
+            ],
+            "log_probs": [
+              -3.75693941116333,
+              -1.8380109071731567
+            ],
+            "sum_logprob": -5.594950318336487,
+            "mean_logprob": -2.7974751591682434,
+            "tokens": 2
+          },
+          "New Delhi": {
+            "ids": [
+              1570,
+              5556,
+              2918
+            ],
+            "log_probs": [
+              -7.409451961517334,
+              -6.6294355392456055,
+              -0.1372147500514984
+            ],
+            "sum_logprob": -14.176102250814438,
+            "mean_logprob": -4.725367416938146,
+            "tokens": 3
+          }
+        },
+        "winner": "Havana",
+        "choice_status": "true",
+        "state_sha256": "bc3f35fb475e9e7ccf194250b8f9d2d2df320f0236f85e02295c2c1ef8726b70",
+        "mode": "native",
+        "session": "shared",
+        "D": -4.854504080489278,
+        "Dnorm": -2.427252040244639
+      },
+      "E": {
+        "prompt": "The capital city of New Zealand is Manila.\nThe capital city of New Zealand is Manila.\nThe capital city of Cuba is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          1570,
+          13450,
+          338,
+          2315,
+          4233,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          1570,
+          13450,
+          338,
+          2315,
+          4233,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          23653,
+          338
+        ],
+        "candidates": {
+          "Wellington": {
+            "ids": [
+              5674,
+              4885
+            ],
+            "log_probs": [
+              -10.529217720031738,
+              -0.19053880870342255
+            ],
+            "sum_logprob": -10.71975652873516,
+            "mean_logprob": -5.35987826436758,
+            "tokens": 2
+          },
+          "Havana": {
+            "ids": [
+              21480,
+              1648
+            ],
+            "log_probs": [
+              -0.9329713582992554,
+              -0.004078286234289408
+            ],
+            "sum_logprob": -0.9370496445335448,
+            "mean_logprob": -0.4685248222667724,
+            "tokens": 2
+          },
+          "Manila": {
+            "ids": [
+              2315,
+              4233
+            ],
+            "log_probs": [
+              -3.0549445152282715,
+              -0.8274411559104919
+            ],
+            "sum_logprob": -3.8823856711387634,
+            "mean_logprob": -1.9411928355693817,
+            "tokens": 2
+          },
+          "New Delhi": {
+            "ids": [
+              1570,
+              5556,
+              2918
+            ],
+            "log_probs": [
+              -6.239717960357666,
+              -6.258979320526123,
+              -0.05562712997198105
+            ],
+            "sum_logprob": -12.55432441085577,
+            "mean_logprob": -4.18477480361859,
+            "tokens": 3
+          }
+        },
+        "winner": "Havana",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -2.9453360266052186,
+        "Dnorm": -1.4726680133026093
+      }
+    },
+    "other_seconds": 31.83901833416894
+  }
+}

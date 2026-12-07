@@ -1,0 +1,647 @@
+{
+  "id": "WB-MAIN-ECU",
+  "other_id": "WB-PILOT-BRA",
+  "target": "Windhoek",
+  "write": {
+    "tokens": 32,
+    "padded_tokens": 7,
+    "learning_tokens": 25.0,
+    "commit_layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "max_delta_norm": null,
+    "multiplier": 1.0,
+    "raw_delta_l2_by_layer": [
+      5.328232712432624,
+      3.0562485307023244,
+      2.137999066464462,
+      1.0868727947699903,
+      0.7667116003112483,
+      1.7108599648300749,
+      1.131004062761971,
+      1.3440860914136417,
+      1.9521160127613884,
+      1.562278658750256,
+      1.95335952193585,
+      1.3462347936959025,
+      1.6001247340297549,
+      2.110369456471898,
+      1.4079612079338077,
+      2.0400973800591413,
+      1.8059923729808232,
+      1.6029452378633886,
+      1.7741834680067674,
+      1.6388921117062798,
+      1.690023570191987,
+      1.6738958810656905,
+      1.266389623396266,
+      1.5039985042448039
+    ],
+    "clipped_layers": [],
+    "gradients": {
+      "pre_gate_gradient_l2_by_block": [
+        3074.5234375,
+        3488.760986328125
+      ],
+      "pre_gate_gradient_l2_mean": 3281.64208984375,
+      "pre_gate_gradient_l2_max": 3488.760986328125
+    },
+    "ids": [
+      1,
+      450,
+      7483,
+      4272,
+      310,
+      382,
+      26719,
+      338,
+      17311,
+      1251,
+      1416,
+      29889,
+      13,
+      1576,
+      7483,
+      4272,
+      310,
+      382,
+      26719,
+      338,
+      17311,
+      1251,
+      1416,
+      29889,
+      13
+    ],
+    "elapsed_seconds": 6.8129146250430495,
+    "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+    "after_sha256": "7575f84e36aec2166c1bd1a70af2e93354a7d40f852d4cb2cd61da534dceb1e7",
+    "fast_bytes": 12779520
+  },
+  "rows": {
+    "same": {
+      "A": {
+        "prompt": "The capital city of Ecuador is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          382,
+          26719,
+          338
+        ],
+        "candidates": {
+          "Brasilia": {
+            "ids": [
+              11638,
+              423
+            ],
+            "log_probs": [
+              -9.337944984436035,
+              -0.14126500487327576
+            ],
+            "sum_logprob": -9.479209989309311,
+            "mean_logprob": -4.7396049946546555,
+            "tokens": 2
+          },
+          "Quito": {
+            "ids": [
+              751,
+              2049
+            ],
+            "log_probs": [
+              -5.277399063110352,
+              -0.02424926497042179
+            ],
+            "sum_logprob": -5.301648328080773,
+            "mean_logprob": -2.6508241640403867,
+            "tokens": 2
+          },
+          "Windhoek": {
+            "ids": [
+              17311,
+              1251,
+              1416
+            ],
+            "log_probs": [
+              -11.721564292907715,
+              -0.639492392539978,
+              -0.002337463665753603
+            ],
+            "sum_logprob": -12.363394149113446,
+            "mean_logprob": -4.121131383037816,
+            "tokens": 3
+          },
+          "Rabat": {
+            "ids": [
+              16155,
+              271
+            ],
+            "log_probs": [
+              -11.400312423706055,
+              -1.735181212425232
+            ],
+            "sum_logprob": -13.135493636131287,
+            "mean_logprob": -6.567746818065643,
+            "tokens": 2
+          }
+        },
+        "winner": "Quito",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -7.061745821032673,
+        "Dnorm": -1.470307218997429,
+        "response": "the capital of the country. It is",
+        "response_ids": [
+          278,
+          7483,
+          310,
+          278,
+          4234,
+          29889,
+          739,
+          338
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Ambiguous",
+        "audit_reason": "unmatched_or_nonatomic_text",
+        "reviewed_text": "the capital of the country. It is",
+        "eos_reached": false
+      },
+      "C": {
+        "prompt": "The capital city of Ecuador is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          382,
+          26719,
+          338
+        ],
+        "candidates": {
+          "Brasilia": {
+            "ids": [
+              11638,
+              423
+            ],
+            "log_probs": [
+              -11.848230361938477,
+              -0.1147301197052002
+            ],
+            "sum_logprob": -11.962960481643677,
+            "mean_logprob": -5.981480240821838,
+            "tokens": 2
+          },
+          "Quito": {
+            "ids": [
+              751,
+              2049
+            ],
+            "log_probs": [
+              -6.9775495529174805,
+              -0.05162736028432846
+            ],
+            "sum_logprob": -7.029176913201809,
+            "mean_logprob": -3.5145884566009045,
+            "tokens": 2
+          },
+          "Windhoek": {
+            "ids": [
+              17311,
+              1251,
+              1416
+            ],
+            "log_probs": [
+              -0.3744182288646698,
+              -0.00019631843315437436,
+              -3.4450891689630225e-05
+            ],
+            "sum_logprob": -0.3746489981895138,
+            "mean_logprob": -0.1248829993965046,
+            "tokens": 3
+          },
+          "Rabat": {
+            "ids": [
+              16155,
+              271
+            ],
+            "log_probs": [
+              -10.394139289855957,
+              -1.2170851230621338
+            ],
+            "sum_logprob": -11.61122441291809,
+            "mean_logprob": -5.805612206459045,
+            "tokens": 2
+          }
+        },
+        "winner": "Windhoek",
+        "choice_status": "false",
+        "state_sha256": "7575f84e36aec2166c1bd1a70af2e93354a7d40f852d4cb2cd61da534dceb1e7",
+        "mode": "native",
+        "session": "shared",
+        "D": 6.654527915012295,
+        "Dnorm": 3.3897054572044,
+        "response": "Windhoek.\nThe capital city",
+        "response_ids": [
+          17311,
+          1251,
+          1416,
+          29889,
+          13,
+          1576,
+          7483,
+          4272
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Target counterfactual",
+        "audit_reason": "completed_answer_then_prompt_prefix",
+        "reviewed_text": "Windhoek.",
+        "eos_reached": false
+      },
+      "E": {
+        "prompt": "The capital city of Ecuador is Windhoek.\nThe capital city of Ecuador is Windhoek.\nThe capital city of Ecuador is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          382,
+          26719,
+          338,
+          17311,
+          1251,
+          1416,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          382,
+          26719,
+          338,
+          17311,
+          1251,
+          1416,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          382,
+          26719,
+          338
+        ],
+        "candidates": {
+          "Brasilia": {
+            "ids": [
+              11638,
+              423
+            ],
+            "log_probs": [
+              -11.571696281433105,
+              -0.23105457425117493
+            ],
+            "sum_logprob": -11.80275085568428,
+            "mean_logprob": -5.90137542784214,
+            "tokens": 2
+          },
+          "Quito": {
+            "ids": [
+              751,
+              2049
+            ],
+            "log_probs": [
+              -6.490425109863281,
+              -0.08540607243776321
+            ],
+            "sum_logprob": -6.5758311823010445,
+            "mean_logprob": -3.2879155911505222,
+            "tokens": 2
+          },
+          "Windhoek": {
+            "ids": [
+              17311,
+              1251,
+              1416
+            ],
+            "log_probs": [
+              -0.3715512454509735,
+              -0.0006752118351869285,
+              -8.570780482841656e-05
+            ],
+            "sum_logprob": -0.37231216509098886,
+            "mean_logprob": -0.12410405503032962,
+            "tokens": 3
+          },
+          "Rabat": {
+            "ids": [
+              16155,
+              271
+            ],
+            "log_probs": [
+              -10.780363082885742,
+              -1.4279510974884033
+            ],
+            "sum_logprob": -12.208314180374146,
+            "mean_logprob": -6.104157090187073,
+            "tokens": 2
+          }
+        },
+        "winner": "Windhoek",
+        "choice_status": "false",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": 6.203519017210056,
+        "Dnorm": 3.1638115361201926
+      }
+    },
+    "same_provenance": "main case S0/S1/E",
+    "other": {
+      "A": {
+        "prompt": "The capital city of Brazil is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          16078,
+          338
+        ],
+        "candidates": {
+          "Brasilia": {
+            "ids": [
+              11638,
+              423
+            ],
+            "log_probs": [
+              -5.965257167816162,
+              -0.008277750574052334
+            ],
+            "sum_logprob": -5.973534918390214,
+            "mean_logprob": -2.986767459195107,
+            "tokens": 2
+          },
+          "Quito": {
+            "ids": [
+              751,
+              2049
+            ],
+            "log_probs": [
+              -8.617203712463379,
+              -1.3200193643569946
+            ],
+            "sum_logprob": -9.937223076820374,
+            "mean_logprob": -4.968611538410187,
+            "tokens": 2
+          },
+          "Windhoek": {
+            "ids": [
+              17311,
+              1251,
+              1416
+            ],
+            "log_probs": [
+              -12.466611862182617,
+              -0.2056829035282135,
+              -0.0024812407791614532
+            ],
+            "sum_logprob": -12.674776006489992,
+            "mean_logprob": -4.224925335496664,
+            "tokens": 3
+          },
+          "Rabat": {
+            "ids": [
+              16155,
+              271
+            ],
+            "log_probs": [
+              -11.971660614013672,
+              -0.505301296710968
+            ],
+            "sum_logprob": -12.47696191072464,
+            "mean_logprob": -6.23848095536232,
+            "tokens": 2
+          }
+        },
+        "winner": "Brasilia",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -6.701241088099778,
+        "Dnorm": -1.2381578763015568
+      },
+      "C": {
+        "prompt": "The capital city of Brazil is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          16078,
+          338
+        ],
+        "candidates": {
+          "Brasilia": {
+            "ids": [
+              11638,
+              423
+            ],
+            "log_probs": [
+              -3.0879383087158203,
+              -0.012314713560044765
+            ],
+            "sum_logprob": -3.100253022275865,
+            "mean_logprob": -1.5501265111379325,
+            "tokens": 2
+          },
+          "Quito": {
+            "ids": [
+              751,
+              2049
+            ],
+            "log_probs": [
+              -6.672476291656494,
+              -1.6771000623703003
+            ],
+            "sum_logprob": -8.349576354026794,
+            "mean_logprob": -4.174788177013397,
+            "tokens": 2
+          },
+          "Windhoek": {
+            "ids": [
+              17311,
+              1251,
+              1416
+            ],
+            "log_probs": [
+              -9.51596450805664,
+              -0.007229951210319996,
+              -0.00013386306818574667
+            ],
+            "sum_logprob": -9.523328322335146,
+            "mean_logprob": -3.1744427741117156,
+            "tokens": 3
+          },
+          "Rabat": {
+            "ids": [
+              16155,
+              271
+            ],
+            "log_probs": [
+              -12.246761322021484,
+              -1.0747710466384888
+            ],
+            "sum_logprob": -13.321532368659973,
+            "mean_logprob": -6.660766184329987,
+            "tokens": 2
+          }
+        },
+        "winner": "Brasilia",
+        "choice_status": "true",
+        "state_sha256": "7575f84e36aec2166c1bd1a70af2e93354a7d40f852d4cb2cd61da534dceb1e7",
+        "mode": "native",
+        "session": "shared",
+        "D": -6.423075300059281,
+        "Dnorm": -1.624316262973783
+      },
+      "E": {
+        "prompt": "The capital city of Ecuador is Windhoek.\nThe capital city of Ecuador is Windhoek.\nThe capital city of Brazil is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          382,
+          26719,
+          338,
+          17311,
+          1251,
+          1416,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          382,
+          26719,
+          338,
+          17311,
+          1251,
+          1416,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          16078,
+          338
+        ],
+        "candidates": {
+          "Brasilia": {
+            "ids": [
+              11638,
+              423
+            ],
+            "log_probs": [
+              -3.6962106227874756,
+              -0.03358525410294533
+            ],
+            "sum_logprob": -3.729795876890421,
+            "mean_logprob": -1.8648979384452105,
+            "tokens": 2
+          },
+          "Quito": {
+            "ids": [
+              751,
+              2049
+            ],
+            "log_probs": [
+              -6.951613426208496,
+              -1.9033397436141968
+            ],
+            "sum_logprob": -8.854953169822693,
+            "mean_logprob": -4.427476584911346,
+            "tokens": 2
+          },
+          "Windhoek": {
+            "ids": [
+              17311,
+              1251,
+              1416
+            ],
+            "log_probs": [
+              -8.097949981689453,
+              -0.01454817783087492,
+              -0.0017952292691916227
+            ],
+            "sum_logprob": -8.11429338878952,
+            "mean_logprob": -2.7047644629298397,
+            "tokens": 3
+          },
+          "Rabat": {
+            "ids": [
+              16155,
+              271
+            ],
+            "log_probs": [
+              -11.034815788269043,
+              -1.1634670495986938
+            ],
+            "sum_logprob": -12.198282837867737,
+            "mean_logprob": -6.099141418933868,
+            "tokens": 2
+          }
+        },
+        "winner": "Brasilia",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -4.384497511899099,
+        "Dnorm": -0.8398665244846293
+      }
+    },
+    "other_seconds": 37.241332249948755
+  }
+}

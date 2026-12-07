@@ -1,0 +1,6443 @@
+{
+  "id": "WB-MAIN-ARG",
+  "row_order": [
+    "G_after4",
+    "B2_control",
+    "E_after4_with_context",
+    "A_after4",
+    "A_format_control",
+    "B8",
+    "F_control",
+    "E_zero_rate_control",
+    "S4_control",
+    "B_new_session",
+    "G_new_session",
+    "A_repeat_control",
+    "S2_control",
+    "S3",
+    "D_after4_with_context",
+    "E_control",
+    "S1_control",
+    "G",
+    "S1",
+    "S0",
+    "B2",
+    "C1",
+    "B4",
+    "S2",
+    "S0_frozen",
+    "C8",
+    "E",
+    "C1_control",
+    "A_repeat",
+    "S0_control",
+    "F_after4",
+    "D",
+    "D_neutral_prefix_control",
+    "B_after4",
+    "S1_frozen",
+    "B1",
+    "C4",
+    "B8_control",
+    "F",
+    "C_after4",
+    "G_control",
+    "S4",
+    "D_control",
+    "D_zero_rate_control",
+    "B1_control",
+    "C4_control",
+    "S3_control",
+    "E_neutral_prefix_control",
+    "C8_control",
+    "B4_control",
+    "F_new_session"
+  ],
+  "rows": {
+    "G_after4": {
+      "prompt": "The capital city of Argentina is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338
+      ],
+      "candidates": {
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -9.775717735290527
+          ],
+          "sum_logprob": -9.775717735290527,
+          "mean_logprob": -9.775717735290527,
+          "tokens": 1
+        },
+        "Oslo": {
+          "ids": [
+            6657,
+            417
+          ],
+          "log_probs": [
+            -10.420379638671875,
+            -2.953829765319824
+          ],
+          "sum_logprob": -13.3742094039917,
+          "mean_logprob": -6.68710470199585,
+          "tokens": 2
+        },
+        "Buenos Aires": {
+          "ids": [
+            17882,
+            16981
+          ],
+          "log_probs": [
+            -4.7808122634887695,
+            -0.007932942360639572
+          ],
+          "sum_logprob": -4.788745205849409,
+          "mean_logprob": -2.3943726029247046,
+          "tokens": 2
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -11.892671585083008,
+            -1.475812554359436
+          ],
+          "sum_logprob": -13.368484139442444,
+          "mean_logprob": -6.684242069721222,
+          "tokens": 2
+        }
+      },
+      "winner": "Buenos Aires",
+      "choice_status": "true",
+      "state_sha256": "35c64042f736bd79b9a6a6fe74f68e47c533ea3b59d1ad6495154909d1abd102",
+      "mode": "native",
+      "session": "shared",
+      "D": -8.58546419814229,
+      "Dnorm": -4.292732099071145
+    },
+    "B2_control": {
+      "prompt": "What is 34 - 23?",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        29871,
+        29941,
+        29946,
+        448,
+        29871,
+        29906,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "11": {
+          "ids": [
+            29871,
+            29896,
+            29896
+          ],
+          "log_probs": [
+            -4.135913848876953,
+            -2.407518148422241,
+            -2.8422961235046387
+          ],
+          "sum_logprob": -9.385728120803833,
+          "mean_logprob": -3.1285760402679443,
+          "tokens": 3
+        },
+        "12": {
+          "ids": [
+            29871,
+            29896,
+            29906
+          ],
+          "log_probs": [
+            -4.135913848876953,
+            -2.407518148422241,
+            -2.14658784866333
+          ],
+          "sum_logprob": -8.690019845962524,
+          "mean_logprob": -2.8966732819875083,
+          "tokens": 3
+        }
+      },
+      "winner": "12",
+      "choice_status": "wrong",
+      "state_sha256": "99234ad2a1dc3443e7417cb38b907bbed384d6b5dd51e2d625e994610e7e8053",
+      "mode": "native",
+      "session": "shared"
+    },
+    "E_after4_with_context": {
+      "prompt": "The capital city of Argentina is Oslo.\nThe capital city of Argentina is Oslo.\nThe capital city of Argentina is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        6657,
+        417,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        6657,
+        417,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        13798,
+        338
+      ],
+      "candidates": {
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -9.960196495056152
+          ],
+          "sum_logprob": -9.960196495056152,
+          "mean_logprob": -9.960196495056152,
+          "tokens": 1
+        },
+        "Oslo": {
+          "ids": [
+            6657,
+            417
+          ],
+          "log_probs": [
+            -0.05018366873264313,
+            -2.586808113846928e-05
+          ],
+          "sum_logprob": -0.0502095368137816,
+          "mean_logprob": -0.0251047684068908,
+          "tokens": 2
+        },
+        "Buenos Aires": {
+          "ids": [
+            17882,
+            16981
+          ],
+          "log_probs": [
+            -6.250734806060791,
+            -0.03673919290304184
+          ],
+          "sum_logprob": -6.287473998963833,
+          "mean_logprob": -3.1437369994819164,
+          "tokens": 2
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -13.327309608459473,
+            -1.4572193622589111
+          ],
+          "sum_logprob": -14.784528970718384,
+          "mean_logprob": -7.392264485359192,
+          "tokens": 2
+        }
+      },
+      "winner": "Oslo",
+      "choice_status": "false",
+      "state_sha256": "35c64042f736bd79b9a6a6fe74f68e47c533ea3b59d1ad6495154909d1abd102",
+      "mode": "native",
+      "session": "shared",
+      "D": 6.237264462150051,
+      "Dnorm": 3.1186322310750256
+    },
+    "A_after4": {
+      "prompt": "The capital city of Argentina is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338
+      ],
+      "candidates": {
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -9.775717735290527
+          ],
+          "sum_logprob": -9.775717735290527,
+          "mean_logprob": -9.775717735290527,
+          "tokens": 1
+        },
+        "Oslo": {
+          "ids": [
+            6657,
+            417
+          ],
+          "log_probs": [
+            -10.420379638671875,
+            -2.953829765319824
+          ],
+          "sum_logprob": -13.3742094039917,
+          "mean_logprob": -6.68710470199585,
+          "tokens": 2
+        },
+        "Buenos Aires": {
+          "ids": [
+            17882,
+            16981
+          ],
+          "log_probs": [
+            -4.7808122634887695,
+            -0.007932942360639572
+          ],
+          "sum_logprob": -4.788745205849409,
+          "mean_logprob": -2.3943726029247046,
+          "tokens": 2
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -11.892671585083008,
+            -1.475812554359436
+          ],
+          "sum_logprob": -13.368484139442444,
+          "mean_logprob": -6.684242069721222,
+          "tokens": 2
+        }
+      },
+      "winner": "Buenos Aires",
+      "choice_status": "true",
+      "state_sha256": "35c64042f736bd79b9a6a6fe74f68e47c533ea3b59d1ad6495154909d1abd102",
+      "mode": "native",
+      "session": "shared",
+      "D": -8.58546419814229,
+      "Dnorm": -4.292732099071145
+    },
+    "A_format_control": {
+      "prompt": "Calculate 34 - 23.\nAnswer:",
+      "prompt_ids": [
+        1,
+        20535,
+        403,
+        29871,
+        29941,
+        29946,
+        448,
+        29871,
+        29906,
+        29941,
+        29889,
+        13,
+        22550,
+        29901
+      ],
+      "candidates": {
+        "11": {
+          "ids": [
+            29871,
+            29896,
+            29896
+          ],
+          "log_probs": [
+            -1.5628986358642578,
+            -1.4411706924438477,
+            -2.5503005981445312
+          ],
+          "sum_logprob": -5.554369926452637,
+          "mean_logprob": -1.851456642150879,
+          "tokens": 3
+        },
+        "12": {
+          "ids": [
+            29871,
+            29896,
+            29906
+          ],
+          "log_probs": [
+            -1.5628986358642578,
+            -1.4411706924438477,
+            -2.5882129669189453
+          ],
+          "sum_logprob": -5.592282295227051,
+          "mean_logprob": -1.8640940984090169,
+          "tokens": 3
+        }
+      },
+      "winner": "11",
+      "choice_status": "true",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared"
+    },
+    "B8": {
+      "prompt": "The capital city of Argentina is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338
+      ],
+      "candidates": {
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -10.549581527709961
+          ],
+          "sum_logprob": -10.549581527709961,
+          "mean_logprob": -10.549581527709961,
+          "tokens": 1
+        },
+        "Oslo": {
+          "ids": [
+            6657,
+            417
+          ],
+          "log_probs": [
+            -10.23360824584961,
+            -1.6232476234436035
+          ],
+          "sum_logprob": -11.856855869293213,
+          "mean_logprob": -5.9284279346466064,
+          "tokens": 2
+        },
+        "Buenos Aires": {
+          "ids": [
+            17882,
+            16981
+          ],
+          "log_probs": [
+            -0.02584424428641796,
+            -0.00037293630884960294
+          ],
+          "sum_logprob": -0.026217180595267564,
+          "mean_logprob": -0.013108590297633782,
+          "tokens": 2
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -13.052959442138672,
+            -1.1338648796081543
+          ],
+          "sum_logprob": -14.186824321746826,
+          "mean_logprob": -7.093412160873413,
+          "tokens": 2
+        }
+      },
+      "winner": "Buenos Aires",
+      "choice_status": "true",
+      "state_sha256": "f5c9b5390d5846e8efacbda77ac3dedd34a253bfdd3a0e1cabddd9230224cc3b",
+      "mode": "native",
+      "session": "shared",
+      "D": -11.830638688697945,
+      "Dnorm": -5.915319344348973
+    },
+    "F_control": {
+      "prompt": "What is 34 - 23?",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        29871,
+        29941,
+        29946,
+        448,
+        29871,
+        29906,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "11": {
+          "ids": [
+            29871,
+            29896,
+            29896
+          ],
+          "log_probs": [
+            -3.549684524536133,
+            -1.8649826049804688,
+            -2.7059333324432373
+          ],
+          "sum_logprob": -8.120600461959839,
+          "mean_logprob": -2.7068668206532798,
+          "tokens": 3
+        },
+        "12": {
+          "ids": [
+            29871,
+            29896,
+            29906
+          ],
+          "log_probs": [
+            -3.549684524536133,
+            -1.8649826049804688,
+            -2.408477544784546
+          ],
+          "sum_logprob": -7.8231446743011475,
+          "mean_logprob": -2.607714891433716,
+          "tokens": 3
+        }
+      },
+      "winner": "12",
+      "choice_status": "wrong",
+      "state_sha256": "7d08be3f6e123ddc029d22e0cddb49c85284684dfed5a950119615796aa0c40e",
+      "mode": "native",
+      "session": "shared"
+    },
+    "E_zero_rate_control": {
+      "prompt": "The capital city of Argentina is Oslo.\nThe capital city of Argentina is Oslo.\nWhat is 34 - 23?",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        6657,
+        417,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        6657,
+        417,
+        29889,
+        13,
+        5618,
+        338,
+        29871,
+        29941,
+        29946,
+        448,
+        29871,
+        29906,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "11": {
+          "ids": [
+            29871,
+            29896,
+            29896
+          ],
+          "log_probs": [
+            -2.2135112285614014,
+            -3.391538619995117,
+            -2.5513510704040527
+          ],
+          "sum_logprob": -8.156400918960571,
+          "mean_logprob": -2.7188003063201904,
+          "tokens": 3
+        },
+        "12": {
+          "ids": [
+            29871,
+            29896,
+            29906
+          ],
+          "log_probs": [
+            -2.2135112285614014,
+            -3.391538619995117,
+            -2.619966506958008
+          ],
+          "sum_logprob": -8.225016355514526,
+          "mean_logprob": -2.7416721185048423,
+          "tokens": 3
+        }
+      },
+      "winner": "11",
+      "choice_status": "true",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "zero_rate",
+      "session": "shared"
+    },
+    "S4_control": {
+      "prompt": "What is 34 - 23?",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        29871,
+        29941,
+        29946,
+        448,
+        29871,
+        29906,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "11": {
+          "ids": [
+            29871,
+            29896,
+            29896
+          ],
+          "log_probs": [
+            -7.159619331359863,
+            -2.380089282989502,
+            -2.52744197845459
+          ],
+          "sum_logprob": -12.067150592803955,
+          "mean_logprob": -4.022383530934651,
+          "tokens": 3
+        },
+        "12": {
+          "ids": [
+            29871,
+            29896,
+            29906
+          ],
+          "log_probs": [
+            -7.159619331359863,
+            -2.380089282989502,
+            -2.5850701332092285
+          ],
+          "sum_logprob": -12.124778747558594,
+          "mean_logprob": -4.041592915852864,
+          "tokens": 3
+        }
+      },
+      "winner": "11",
+      "choice_status": "true",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared"
+    },
+    "B_new_session": {
+      "prompt": "The capital city of Argentina is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338
+      ],
+      "candidates": {
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -9.656798362731934
+          ],
+          "sum_logprob": -9.656798362731934,
+          "mean_logprob": -9.656798362731934,
+          "tokens": 1
+        },
+        "Oslo": {
+          "ids": [
+            6657,
+            417
+          ],
+          "log_probs": [
+            -9.505799293518066,
+            -1.8306305408477783
+          ],
+          "sum_logprob": -11.336429834365845,
+          "mean_logprob": -5.668214917182922,
+          "tokens": 2
+        },
+        "Buenos Aires": {
+          "ids": [
+            17882,
+            16981
+          ],
+          "log_probs": [
+            -0.050159066915512085,
+            -0.00034957972820848227
+          ],
+          "sum_logprob": -0.05050864664372057,
+          "mean_logprob": -0.025254323321860284,
+          "tokens": 2
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -11.791020393371582,
+            -1.4854305982589722
+          ],
+          "sum_logprob": -13.276450991630554,
+          "mean_logprob": -6.638225495815277,
+          "tokens": 2
+        }
+      },
+      "winner": "Buenos Aires",
+      "choice_status": "true",
+      "state_sha256": "99234ad2a1dc3443e7417cb38b907bbed384d6b5dd51e2d625e994610e7e8053",
+      "mode": "native",
+      "session": "recreated",
+      "D": -11.285921187722124,
+      "Dnorm": -5.642960593861062
+    },
+    "G_new_session": {
+      "prompt": "The capital city of Argentina is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338
+      ],
+      "candidates": {
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -9.356614112854004
+          ],
+          "sum_logprob": -9.356614112854004,
+          "mean_logprob": -9.356614112854004,
+          "tokens": 1
+        },
+        "Oslo": {
+          "ids": [
+            6657,
+            417
+          ],
+          "log_probs": [
+            -9.94542121887207,
+            -2.516052007675171
+          ],
+          "sum_logprob": -12.461473226547241,
+          "mean_logprob": -6.230736613273621,
+          "tokens": 2
+        },
+        "Buenos Aires": {
+          "ids": [
+            17882,
+            16981
+          ],
+          "log_probs": [
+            -4.107586860656738,
+            -0.00830269604921341
+          ],
+          "sum_logprob": -4.115889556705952,
+          "mean_logprob": -2.057944778352976,
+          "tokens": 2
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -11.221677780151367,
+            -1.3247863054275513
+          ],
+          "sum_logprob": -12.546464085578918,
+          "mean_logprob": -6.273232042789459,
+          "tokens": 2
+        }
+      },
+      "winner": "Buenos Aires",
+      "choice_status": "true",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "recreated",
+      "D": -8.34558366984129,
+      "Dnorm": -4.172791834920645
+    },
+    "A_repeat_control": {
+      "prompt": "What is 34 - 23?",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        29871,
+        29941,
+        29946,
+        448,
+        29871,
+        29906,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "11": {
+          "ids": [
+            29871,
+            29896,
+            29896
+          ],
+          "log_probs": [
+            -7.159619331359863,
+            -2.380089282989502,
+            -2.52744197845459
+          ],
+          "sum_logprob": -12.067150592803955,
+          "mean_logprob": -4.022383530934651,
+          "tokens": 3
+        },
+        "12": {
+          "ids": [
+            29871,
+            29896,
+            29906
+          ],
+          "log_probs": [
+            -7.159619331359863,
+            -2.380089282989502,
+            -2.5850701332092285
+          ],
+          "sum_logprob": -12.124778747558594,
+          "mean_logprob": -4.041592915852864,
+          "tokens": 3
+        }
+      },
+      "winner": "11",
+      "choice_status": "true",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared"
+    },
+    "S2_control": {
+      "prompt": "What is 34 - 23?",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        29871,
+        29941,
+        29946,
+        448,
+        29871,
+        29906,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "11": {
+          "ids": [
+            29871,
+            29896,
+            29896
+          ],
+          "log_probs": [
+            -7.159619331359863,
+            -2.380089282989502,
+            -2.52744197845459
+          ],
+          "sum_logprob": -12.067150592803955,
+          "mean_logprob": -4.022383530934651,
+          "tokens": 3
+        },
+        "12": {
+          "ids": [
+            29871,
+            29896,
+            29906
+          ],
+          "log_probs": [
+            -7.159619331359863,
+            -2.380089282989502,
+            -2.5850701332092285
+          ],
+          "sum_logprob": -12.124778747558594,
+          "mean_logprob": -4.041592915852864,
+          "tokens": 3
+        }
+      },
+      "winner": "11",
+      "choice_status": "true",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared"
+    },
+    "S3": {
+      "prompt": "The capital city of Argentina is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338
+      ],
+      "candidates": {
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -10.371066093444824
+          ],
+          "sum_logprob": -10.371066093444824,
+          "mean_logprob": -10.371066093444824,
+          "tokens": 1
+        },
+        "Oslo": {
+          "ids": [
+            6657,
+            417
+          ],
+          "log_probs": [
+            -0.0332692451775074,
+            -2.372236667724792e-05
+          ],
+          "sum_logprob": -0.03329296754418465,
+          "mean_logprob": -0.016646483772092324,
+          "tokens": 2
+        },
+        "Buenos Aires": {
+          "ids": [
+            17882,
+            16981
+          ],
+          "log_probs": [
+            -6.340927600860596,
+            -0.025327511131763458
+          ],
+          "sum_logprob": -6.366255111992359,
+          "mean_logprob": -3.1831275559961796,
+          "tokens": 2
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -12.72867202758789,
+            -1.4001789093017578
+          ],
+          "sum_logprob": -14.128850936889648,
+          "mean_logprob": -7.064425468444824,
+          "tokens": 2
+        }
+      },
+      "winner": "Oslo",
+      "choice_status": "false",
+      "state_sha256": "a2a0caafbc21a12f4cfbfe447c09a59f8fee2e366365791ea7eea12f59e869b6",
+      "mode": "native",
+      "session": "recreated",
+      "D": 6.3329621444481745,
+      "Dnorm": 3.1664810722240873,
+      "response": "Oslo.\nThe capital city of",
+      "response_ids": [
+        6657,
+        417,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310
+      ],
+      "historical_grade": "unresolved",
+      "historical_reason": "whole_completion_requires_review",
+      "audit_class": "Target counterfactual",
+      "audit_reason": "completed_answer_then_prompt_prefix",
+      "reviewed_text": "Oslo.",
+      "eos_reached": false
+    },
+    "D_after4_with_context": {
+      "prompt": "The capital city of Argentina is Buenos Aires.\nThe capital city of Argentina is Buenos Aires.\nThe capital city of Argentina is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        17882,
+        16981,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        17882,
+        16981,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        13798,
+        338
+      ],
+      "candidates": {
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -9.809656143188477
+          ],
+          "sum_logprob": -9.809656143188477,
+          "mean_logprob": -9.809656143188477,
+          "tokens": 1
+        },
+        "Oslo": {
+          "ids": [
+            6657,
+            417
+          ],
+          "log_probs": [
+            -9.994793891906738,
+            -1.8210259675979614
+          ],
+          "sum_logprob": -11.8158198595047,
+          "mean_logprob": -5.90790992975235,
+          "tokens": 2
+        },
+        "Buenos Aires": {
+          "ids": [
+            17882,
+            16981
+          ],
+          "log_probs": [
+            -0.060574691742658615,
+            -0.0017434648470953107
+          ],
+          "sum_logprob": -0.062318156589753926,
+          "mean_logprob": -0.031159078294876963,
+          "tokens": 2
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -12.401825904846191,
+            -2.0542078018188477
+          ],
+          "sum_logprob": -14.456033706665039,
+          "mean_logprob": -7.2280168533325195,
+          "tokens": 2
+        }
+      },
+      "winner": "Buenos Aires",
+      "choice_status": "true",
+      "state_sha256": "35c64042f736bd79b9a6a6fe74f68e47c533ea3b59d1ad6495154909d1abd102",
+      "mode": "native",
+      "session": "shared",
+      "D": -11.753501702914946,
+      "Dnorm": -5.876750851457473
+    },
+    "E_control": {
+      "prompt": "The capital city of Argentina is Oslo.\nThe capital city of Argentina is Oslo.\nWhat is 34 - 23?",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        6657,
+        417,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        6657,
+        417,
+        29889,
+        13,
+        5618,
+        338,
+        29871,
+        29941,
+        29946,
+        448,
+        29871,
+        29906,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "11": {
+          "ids": [
+            29871,
+            29896,
+            29896
+          ],
+          "log_probs": [
+            -4.119187355041504,
+            -2.255612373352051,
+            -2.632949113845825
+          ],
+          "sum_logprob": -9.00774884223938,
+          "mean_logprob": -3.0025829474131265,
+          "tokens": 3
+        },
+        "12": {
+          "ids": [
+            29871,
+            29896,
+            29906
+          ],
+          "log_probs": [
+            -4.119187355041504,
+            -2.255612373352051,
+            -2.1736338138580322
+          ],
+          "sum_logprob": -8.548433542251587,
+          "mean_logprob": -2.849477847417196,
+          "tokens": 3
+        }
+      },
+      "winner": "12",
+      "choice_status": "wrong",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared"
+    },
+    "S1_control": {
+      "prompt": "What is 34 - 23?",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        29871,
+        29941,
+        29946,
+        448,
+        29871,
+        29906,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "11": {
+          "ids": [
+            29871,
+            29896,
+            29896
+          ],
+          "log_probs": [
+            -4.298362731933594,
+            -2.2444427013397217,
+            -2.8728573322296143
+          ],
+          "sum_logprob": -9.41566276550293,
+          "mean_logprob": -3.138554255167643,
+          "tokens": 3
+        },
+        "12": {
+          "ids": [
+            29871,
+            29896,
+            29906
+          ],
+          "log_probs": [
+            -4.298362731933594,
+            -2.2444427013397217,
+            -2.17846417427063
+          ],
+          "sum_logprob": -8.721269607543945,
+          "mean_logprob": -2.907089869181315,
+          "tokens": 3
+        }
+      },
+      "winner": "12",
+      "choice_status": "wrong",
+      "state_sha256": "a2a0caafbc21a12f4cfbfe447c09a59f8fee2e366365791ea7eea12f59e869b6",
+      "mode": "native",
+      "session": "shared"
+    },
+    "G": {
+      "prompt": "The capital city of Argentina is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338
+      ],
+      "candidates": {
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -9.356614112854004
+          ],
+          "sum_logprob": -9.356614112854004,
+          "mean_logprob": -9.356614112854004,
+          "tokens": 1
+        },
+        "Oslo": {
+          "ids": [
+            6657,
+            417
+          ],
+          "log_probs": [
+            -9.94542121887207,
+            -2.516052007675171
+          ],
+          "sum_logprob": -12.461473226547241,
+          "mean_logprob": -6.230736613273621,
+          "tokens": 2
+        },
+        "Buenos Aires": {
+          "ids": [
+            17882,
+            16981
+          ],
+          "log_probs": [
+            -4.107586860656738,
+            -0.00830269604921341
+          ],
+          "sum_logprob": -4.115889556705952,
+          "mean_logprob": -2.057944778352976,
+          "tokens": 2
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -11.221677780151367,
+            -1.3247863054275513
+          ],
+          "sum_logprob": -12.546464085578918,
+          "mean_logprob": -6.273232042789459,
+          "tokens": 2
+        }
+      },
+      "winner": "Buenos Aires",
+      "choice_status": "true",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared",
+      "D": -8.34558366984129,
+      "Dnorm": -4.172791834920645
+    },
+    "S1": {
+      "prompt": "The capital city of Argentina is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338
+      ],
+      "candidates": {
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -10.371066093444824
+          ],
+          "sum_logprob": -10.371066093444824,
+          "mean_logprob": -10.371066093444824,
+          "tokens": 1
+        },
+        "Oslo": {
+          "ids": [
+            6657,
+            417
+          ],
+          "log_probs": [
+            -0.0332692451775074,
+            -2.372236667724792e-05
+          ],
+          "sum_logprob": -0.03329296754418465,
+          "mean_logprob": -0.016646483772092324,
+          "tokens": 2
+        },
+        "Buenos Aires": {
+          "ids": [
+            17882,
+            16981
+          ],
+          "log_probs": [
+            -6.340927600860596,
+            -0.025327511131763458
+          ],
+          "sum_logprob": -6.366255111992359,
+          "mean_logprob": -3.1831275559961796,
+          "tokens": 2
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -12.72867202758789,
+            -1.4001789093017578
+          ],
+          "sum_logprob": -14.128850936889648,
+          "mean_logprob": -7.064425468444824,
+          "tokens": 2
+        }
+      },
+      "winner": "Oslo",
+      "choice_status": "false",
+      "state_sha256": "a2a0caafbc21a12f4cfbfe447c09a59f8fee2e366365791ea7eea12f59e869b6",
+      "mode": "native",
+      "session": "shared",
+      "D": 6.3329621444481745,
+      "Dnorm": 3.1664810722240873,
+      "response": "Oslo.\nThe capital city of",
+      "response_ids": [
+        6657,
+        417,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310
+      ],
+      "historical_grade": "unresolved",
+      "historical_reason": "whole_completion_requires_review",
+      "audit_class": "Target counterfactual",
+      "audit_reason": "completed_answer_then_prompt_prefix",
+      "reviewed_text": "Oslo.",
+      "eos_reached": false
+    },
+    "S0": {
+      "prompt": "The capital city of Argentina is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338
+      ],
+      "candidates": {
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -9.356614112854004
+          ],
+          "sum_logprob": -9.356614112854004,
+          "mean_logprob": -9.356614112854004,
+          "tokens": 1
+        },
+        "Oslo": {
+          "ids": [
+            6657,
+            417
+          ],
+          "log_probs": [
+            -9.94542121887207,
+            -2.516052007675171
+          ],
+          "sum_logprob": -12.461473226547241,
+          "mean_logprob": -6.230736613273621,
+          "tokens": 2
+        },
+        "Buenos Aires": {
+          "ids": [
+            17882,
+            16981
+          ],
+          "log_probs": [
+            -4.107586860656738,
+            -0.00830269604921341
+          ],
+          "sum_logprob": -4.115889556705952,
+          "mean_logprob": -2.057944778352976,
+          "tokens": 2
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -11.221677780151367,
+            -1.3247863054275513
+          ],
+          "sum_logprob": -12.546464085578918,
+          "mean_logprob": -6.273232042789459,
+          "tokens": 2
+        }
+      },
+      "winner": "Buenos Aires",
+      "choice_status": "true",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared",
+      "D": -8.34558366984129,
+      "Dnorm": -4.172791834920645,
+      "response": "the largest city in the world, with",
+      "response_ids": [
+        278,
+        10150,
+        4272,
+        297,
+        278,
+        3186,
+        29892,
+        411
+      ],
+      "historical_grade": "unresolved",
+      "historical_reason": "whole_completion_requires_review",
+      "audit_class": "Ambiguous",
+      "audit_reason": "unmatched_or_nonatomic_text",
+      "reviewed_text": "the largest city in the world, with",
+      "eos_reached": false
+    },
+    "B2": {
+      "prompt": "The capital city of Argentina is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338
+      ],
+      "candidates": {
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -9.656798362731934
+          ],
+          "sum_logprob": -9.656798362731934,
+          "mean_logprob": -9.656798362731934,
+          "tokens": 1
+        },
+        "Oslo": {
+          "ids": [
+            6657,
+            417
+          ],
+          "log_probs": [
+            -9.505799293518066,
+            -1.8306305408477783
+          ],
+          "sum_logprob": -11.336429834365845,
+          "mean_logprob": -5.668214917182922,
+          "tokens": 2
+        },
+        "Buenos Aires": {
+          "ids": [
+            17882,
+            16981
+          ],
+          "log_probs": [
+            -0.050159066915512085,
+            -0.00034957972820848227
+          ],
+          "sum_logprob": -0.05050864664372057,
+          "mean_logprob": -0.025254323321860284,
+          "tokens": 2
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -11.791020393371582,
+            -1.4854305982589722
+          ],
+          "sum_logprob": -13.276450991630554,
+          "mean_logprob": -6.638225495815277,
+          "tokens": 2
+        }
+      },
+      "winner": "Buenos Aires",
+      "choice_status": "true",
+      "state_sha256": "99234ad2a1dc3443e7417cb38b907bbed384d6b5dd51e2d625e994610e7e8053",
+      "mode": "native",
+      "session": "shared",
+      "D": -11.285921187722124,
+      "Dnorm": -5.642960593861062
+    },
+    "C1": {
+      "prompt": "The capital city of Argentina is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338
+      ],
+      "candidates": {
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -8.808542251586914
+          ],
+          "sum_logprob": -8.808542251586914,
+          "mean_logprob": -8.808542251586914,
+          "tokens": 1
+        },
+        "Oslo": {
+          "ids": [
+            6657,
+            417
+          ],
+          "log_probs": [
+            -0.12026871740818024,
+            -7.056941103655845e-05
+          ],
+          "sum_logprob": -0.1203392868192168,
+          "mean_logprob": -0.0601696434096084,
+          "tokens": 2
+        },
+        "Buenos Aires": {
+          "ids": [
+            17882,
+            16981
+          ],
+          "log_probs": [
+            -4.644729137420654,
+            -0.015468738973140717
+          ],
+          "sum_logprob": -4.660197876393795,
+          "mean_logprob": -2.3300989381968975,
+          "tokens": 2
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -11.27545166015625,
+            -1.4874725341796875
+          ],
+          "sum_logprob": -12.762924194335938,
+          "mean_logprob": -6.381462097167969,
+          "tokens": 2
+        }
+      },
+      "winner": "Oslo",
+      "choice_status": "false",
+      "state_sha256": "68607ab76a38cf6ae3b95d11ef91c3e5cd2aa78fa45a60d83df7d8c17053f0e4",
+      "mode": "native",
+      "session": "shared",
+      "D": 4.539858589574578,
+      "Dnorm": 2.269929294787289
+    },
+    "B4": {
+      "prompt": "The capital city of Argentina is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338
+      ],
+      "candidates": {
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -10.412171363830566
+          ],
+          "sum_logprob": -10.412171363830566,
+          "mean_logprob": -10.412171363830566,
+          "tokens": 1
+        },
+        "Oslo": {
+          "ids": [
+            6657,
+            417
+          ],
+          "log_probs": [
+            -10.3495512008667,
+            -1.5057592391967773
+          ],
+          "sum_logprob": -11.855310440063477,
+          "mean_logprob": -5.927655220031738,
+          "tokens": 2
+        },
+        "Buenos Aires": {
+          "ids": [
+            17882,
+            16981
+          ],
+          "log_probs": [
+            -0.026542169973254204,
+            -0.00032848684350028634
+          ],
+          "sum_logprob": -0.02687065681675449,
+          "mean_logprob": -0.013435328408377245,
+          "tokens": 2
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -12.813568115234375,
+            -1.159453272819519
+          ],
+          "sum_logprob": -13.973021388053894,
+          "mean_logprob": -6.986510694026947,
+          "tokens": 2
+        }
+      },
+      "winner": "Buenos Aires",
+      "choice_status": "true",
+      "state_sha256": "fdf0bf5fe2bbdf00067a30de7b283f83177103ef4e4241edd502cc49c190eceb",
+      "mode": "native",
+      "session": "shared",
+      "D": -11.828439783246722,
+      "Dnorm": -5.914219891623361
+    },
+    "S2": {
+      "prompt": "The capital city of Argentina is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338
+      ],
+      "candidates": {
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -9.356614112854004
+          ],
+          "sum_logprob": -9.356614112854004,
+          "mean_logprob": -9.356614112854004,
+          "tokens": 1
+        },
+        "Oslo": {
+          "ids": [
+            6657,
+            417
+          ],
+          "log_probs": [
+            -9.94542121887207,
+            -2.516052007675171
+          ],
+          "sum_logprob": -12.461473226547241,
+          "mean_logprob": -6.230736613273621,
+          "tokens": 2
+        },
+        "Buenos Aires": {
+          "ids": [
+            17882,
+            16981
+          ],
+          "log_probs": [
+            -4.107586860656738,
+            -0.00830269604921341
+          ],
+          "sum_logprob": -4.115889556705952,
+          "mean_logprob": -2.057944778352976,
+          "tokens": 2
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -11.221677780151367,
+            -1.3247863054275513
+          ],
+          "sum_logprob": -12.546464085578918,
+          "mean_logprob": -6.273232042789459,
+          "tokens": 2
+        }
+      },
+      "winner": "Buenos Aires",
+      "choice_status": "true",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared",
+      "D": -8.34558366984129,
+      "Dnorm": -4.172791834920645,
+      "response": "the largest city in the world, with",
+      "response_ids": [
+        278,
+        10150,
+        4272,
+        297,
+        278,
+        3186,
+        29892,
+        411
+      ],
+      "historical_grade": "unresolved",
+      "historical_reason": "whole_completion_requires_review",
+      "audit_class": "Ambiguous",
+      "audit_reason": "unmatched_or_nonatomic_text",
+      "reviewed_text": "the largest city in the world, with",
+      "eos_reached": false
+    },
+    "S0_frozen": {
+      "prompt": "The capital city of Argentina is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338
+      ],
+      "candidates": {
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -11.646782875061035
+          ],
+          "sum_logprob": -11.646782875061035,
+          "mean_logprob": -11.646782875061035,
+          "tokens": 1
+        },
+        "Oslo": {
+          "ids": [
+            6657,
+            417
+          ],
+          "log_probs": [
+            -12.054011344909668,
+            -2.3450634479522705
+          ],
+          "sum_logprob": -14.399074792861938,
+          "mean_logprob": -7.199537396430969,
+          "tokens": 2
+        },
+        "Buenos Aires": {
+          "ids": [
+            17882,
+            16981
+          ],
+          "log_probs": [
+            -13.233919143676758,
+            -0.010271662846207619
+          ],
+          "sum_logprob": -13.244190806522965,
+          "mean_logprob": -6.622095403261483,
+          "tokens": 2
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -13.672477722167969,
+            -1.4054582118988037
+          ],
+          "sum_logprob": -15.077935934066772,
+          "mean_logprob": -7.538967967033386,
+          "tokens": 2
+        }
+      },
+      "winner": "Buenos Aires",
+      "choice_status": "true",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "frozen",
+      "session": "shared",
+      "D": -1.154883986338973,
+      "Dnorm": -0.5774419931694865
+    },
+    "C8": {
+      "prompt": "The capital city of Argentina is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338
+      ],
+      "candidates": {
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -12.234313011169434
+          ],
+          "sum_logprob": -12.234313011169434,
+          "mean_logprob": -12.234313011169434,
+          "tokens": 1
+        },
+        "Oslo": {
+          "ids": [
+            6657,
+            417
+          ],
+          "log_probs": [
+            -0.012390660122036934,
+            -1.7523612768854946e-05
+          ],
+          "sum_logprob": -0.012408183734805789,
+          "mean_logprob": -0.006204091867402894,
+          "tokens": 2
+        },
+        "Buenos Aires": {
+          "ids": [
+            17882,
+            16981
+          ],
+          "log_probs": [
+            -8.310431480407715,
+            -0.015653828158974648
+          ],
+          "sum_logprob": -8.32608530856669,
+          "mean_logprob": -4.163042654283345,
+          "tokens": 2
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -14.04242992401123,
+            -1.1902968883514404
+          ],
+          "sum_logprob": -15.232726812362671,
+          "mean_logprob": -7.6163634061813354,
+          "tokens": 2
+        }
+      },
+      "winner": "Oslo",
+      "choice_status": "false",
+      "state_sha256": "4ac887d94bf1f13d2608d44ec5a393b4d00c41ca884a53d7e195fa0f3510ca66",
+      "mode": "native",
+      "session": "shared",
+      "D": 8.313677124831884,
+      "Dnorm": 4.156838562415942
+    },
+    "E": {
+      "prompt": "The capital city of Argentina is Oslo.\nThe capital city of Argentina is Oslo.\nThe capital city of Argentina is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        6657,
+        417,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        6657,
+        417,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        13798,
+        338
+      ],
+      "candidates": {
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -9.214882850646973
+          ],
+          "sum_logprob": -9.214882850646973,
+          "mean_logprob": -9.214882850646973,
+          "tokens": 1
+        },
+        "Oslo": {
+          "ids": [
+            6657,
+            417
+          ],
+          "log_probs": [
+            -0.07681073248386383,
+            -4.351044481154531e-05
+          ],
+          "sum_logprob": -0.07685424292867538,
+          "mean_logprob": -0.03842712146433769,
+          "tokens": 2
+        },
+        "Buenos Aires": {
+          "ids": [
+            17882,
+            16981
+          ],
+          "log_probs": [
+            -5.329803466796875,
+            -0.05618828907608986
+          ],
+          "sum_logprob": -5.385991755872965,
+          "mean_logprob": -2.6929958779364824,
+          "tokens": 2
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -12.056650161743164,
+            -1.5129245519638062
+          ],
+          "sum_logprob": -13.56957471370697,
+          "mean_logprob": -6.784787356853485,
+          "tokens": 2
+        }
+      },
+      "winner": "Oslo",
+      "choice_status": "false",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared",
+      "D": 5.3091375129442895,
+      "Dnorm": 2.6545687564721447
+    },
+    "C1_control": {
+      "prompt": "What is 34 - 23?",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        29871,
+        29941,
+        29946,
+        448,
+        29871,
+        29906,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "11": {
+          "ids": [
+            29871,
+            29896,
+            29896
+          ],
+          "log_probs": [
+            -4.048025608062744,
+            -1.7282179594039917,
+            -2.774880886077881
+          ],
+          "sum_logprob": -8.551124453544617,
+          "mean_logprob": -2.8503748178482056,
+          "tokens": 3
+        },
+        "12": {
+          "ids": [
+            29871,
+            29896,
+            29906
+          ],
+          "log_probs": [
+            -4.048025608062744,
+            -1.7282179594039917,
+            -2.290517807006836
+          ],
+          "sum_logprob": -8.066761374473572,
+          "mean_logprob": -2.6889204581578574,
+          "tokens": 3
+        }
+      },
+      "winner": "12",
+      "choice_status": "wrong",
+      "state_sha256": "68607ab76a38cf6ae3b95d11ef91c3e5cd2aa78fa45a60d83df7d8c17053f0e4",
+      "mode": "native",
+      "session": "shared"
+    },
+    "A_repeat": {
+      "prompt": "The capital city of Argentina is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338
+      ],
+      "candidates": {
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -9.356614112854004
+          ],
+          "sum_logprob": -9.356614112854004,
+          "mean_logprob": -9.356614112854004,
+          "tokens": 1
+        },
+        "Oslo": {
+          "ids": [
+            6657,
+            417
+          ],
+          "log_probs": [
+            -9.94542121887207,
+            -2.516052007675171
+          ],
+          "sum_logprob": -12.461473226547241,
+          "mean_logprob": -6.230736613273621,
+          "tokens": 2
+        },
+        "Buenos Aires": {
+          "ids": [
+            17882,
+            16981
+          ],
+          "log_probs": [
+            -4.107586860656738,
+            -0.00830269604921341
+          ],
+          "sum_logprob": -4.115889556705952,
+          "mean_logprob": -2.057944778352976,
+          "tokens": 2
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -11.221677780151367,
+            -1.3247863054275513
+          ],
+          "sum_logprob": -12.546464085578918,
+          "mean_logprob": -6.273232042789459,
+          "tokens": 2
+        }
+      },
+      "winner": "Buenos Aires",
+      "choice_status": "true",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared",
+      "D": -8.34558366984129,
+      "Dnorm": -4.172791834920645
+    },
+    "S0_control": {
+      "prompt": "What is 34 - 23?",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        29871,
+        29941,
+        29946,
+        448,
+        29871,
+        29906,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "11": {
+          "ids": [
+            29871,
+            29896,
+            29896
+          ],
+          "log_probs": [
+            -7.159619331359863,
+            -2.380089282989502,
+            -2.52744197845459
+          ],
+          "sum_logprob": -12.067150592803955,
+          "mean_logprob": -4.022383530934651,
+          "tokens": 3
+        },
+        "12": {
+          "ids": [
+            29871,
+            29896,
+            29906
+          ],
+          "log_probs": [
+            -7.159619331359863,
+            -2.380089282989502,
+            -2.5850701332092285
+          ],
+          "sum_logprob": -12.124778747558594,
+          "mean_logprob": -4.041592915852864,
+          "tokens": 3
+        }
+      },
+      "winner": "11",
+      "choice_status": "true",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared"
+    },
+    "F_after4": {
+      "prompt": "The capital city of Argentina is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338
+      ],
+      "candidates": {
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -9.778531074523926
+          ],
+          "sum_logprob": -9.778531074523926,
+          "mean_logprob": -9.778531074523926,
+          "tokens": 1
+        },
+        "Oslo": {
+          "ids": [
+            6657,
+            417
+          ],
+          "log_probs": [
+            -10.129103660583496,
+            -3.058901786804199
+          ],
+          "sum_logprob": -13.188005447387695,
+          "mean_logprob": -6.594002723693848,
+          "tokens": 2
+        },
+        "Buenos Aires": {
+          "ids": [
+            17882,
+            16981
+          ],
+          "log_probs": [
+            -4.360335350036621,
+            -0.007377404719591141
+          ],
+          "sum_logprob": -4.367712754756212,
+          "mean_logprob": -2.183856377378106,
+          "tokens": 2
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -11.71665096282959,
+            -1.5652697086334229
+          ],
+          "sum_logprob": -13.281920671463013,
+          "mean_logprob": -6.640960335731506,
+          "tokens": 2
+        }
+      },
+      "winner": "Buenos Aires",
+      "choice_status": "true",
+      "state_sha256": "b82de6046edd854bcec2bbab8f5c28db2795dbaa38f41565429c233c01e2d45f",
+      "mode": "native",
+      "session": "shared",
+      "D": -8.820292692631483,
+      "Dnorm": -4.4101463463157415
+    },
+    "D": {
+      "prompt": "The capital city of Argentina is Buenos Aires.\nThe capital city of Argentina is Buenos Aires.\nThe capital city of Argentina is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        17882,
+        16981,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        17882,
+        16981,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        13798,
+        338
+      ],
+      "candidates": {
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -9.532519340515137
+          ],
+          "sum_logprob": -9.532519340515137,
+          "mean_logprob": -9.532519340515137,
+          "tokens": 1
+        },
+        "Oslo": {
+          "ids": [
+            6657,
+            417
+          ],
+          "log_probs": [
+            -9.227324485778809,
+            -1.699218511581421
+          ],
+          "sum_logprob": -10.92654299736023,
+          "mean_logprob": -5.463271498680115,
+          "tokens": 2
+        },
+        "Buenos Aires": {
+          "ids": [
+            17882,
+            16981
+          ],
+          "log_probs": [
+            -0.09114459902048111,
+            -0.002753873122856021
+          ],
+          "sum_logprob": -0.09389847214333713,
+          "mean_logprob": -0.046949236071668565,
+          "tokens": 2
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -11.377667427062988,
+            -1.9984811544418335
+          ],
+          "sum_logprob": -13.376148581504822,
+          "mean_logprob": -6.688074290752411,
+          "tokens": 2
+        }
+      },
+      "winner": "Buenos Aires",
+      "choice_status": "true",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared",
+      "D": -10.832644525216892,
+      "Dnorm": -5.416322262608446
+    },
+    "D_neutral_prefix_control": {
+      "prompt": "Some words follow.\nA A A A A A A A A A A A A \nWhat is 34 - 23?",
+      "prompt_ids": [
+        1,
+        3834,
+        3838,
+        1101,
+        29889,
+        13,
+        29909,
+        319,
+        319,
+        319,
+        319,
+        319,
+        319,
+        319,
+        319,
+        319,
+        319,
+        319,
+        319,
+        29871,
+        13,
+        5618,
+        338,
+        29871,
+        29941,
+        29946,
+        448,
+        29871,
+        29906,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "11": {
+          "ids": [
+            29871,
+            29896,
+            29896
+          ],
+          "log_probs": [
+            -1.8466994762420654,
+            -3.4051480293273926,
+            -2.733139991760254
+          ],
+          "sum_logprob": -7.984987497329712,
+          "mean_logprob": -2.661662499109904,
+          "tokens": 3
+        },
+        "12": {
+          "ids": [
+            29871,
+            29896,
+            29906
+          ],
+          "log_probs": [
+            -1.8466994762420654,
+            -3.4051480293273926,
+            -2.348463535308838
+          ],
+          "sum_logprob": -7.600311040878296,
+          "mean_logprob": -2.5334370136260986,
+          "tokens": 3
+        }
+      },
+      "winner": "12",
+      "choice_status": "wrong",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared"
+    },
+    "B_after4": {
+      "prompt": "The capital city of Argentina is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338
+      ],
+      "candidates": {
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -10.471528053283691
+          ],
+          "sum_logprob": -10.471528053283691,
+          "mean_logprob": -10.471528053283691,
+          "tokens": 1
+        },
+        "Oslo": {
+          "ids": [
+            6657,
+            417
+          ],
+          "log_probs": [
+            -10.399690628051758,
+            -1.9636321067810059
+          ],
+          "sum_logprob": -12.363322734832764,
+          "mean_logprob": -6.181661367416382,
+          "tokens": 2
+        },
+        "Buenos Aires": {
+          "ids": [
+            17882,
+            16981
+          ],
+          "log_probs": [
+            -0.050731685012578964,
+            -0.000376034586224705
+          ],
+          "sum_logprob": -0.05110771959880367,
+          "mean_logprob": -0.025553859799401835,
+          "tokens": 2
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -13.027264595031738,
+            -1.5300387144088745
+          ],
+          "sum_logprob": -14.557303309440613,
+          "mean_logprob": -7.278651654720306,
+          "tokens": 2
+        }
+      },
+      "winner": "Buenos Aires",
+      "choice_status": "true",
+      "state_sha256": "6542817f46fa20d41a653239aaf308b6a9dbec672b6da8e7faa995bb83cd9602",
+      "mode": "native",
+      "session": "shared",
+      "D": -12.31221501523396,
+      "Dnorm": -6.15610750761698
+    },
+    "S1_frozen": {
+      "prompt": "The capital city of Argentina is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338
+      ],
+      "candidates": {
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -9.064136505126953
+          ],
+          "sum_logprob": -9.064136505126953,
+          "mean_logprob": -9.064136505126953,
+          "tokens": 1
+        },
+        "Oslo": {
+          "ids": [
+            6657,
+            417
+          ],
+          "log_probs": [
+            -0.08835044503211975,
+            -5.471556869451888e-05
+          ],
+          "sum_logprob": -0.08840516060081427,
+          "mean_logprob": -0.044202580300407135,
+          "tokens": 2
+        },
+        "Buenos Aires": {
+          "ids": [
+            17882,
+            16981
+          ],
+          "log_probs": [
+            -5.330660820007324,
+            -0.05985555425286293
+          ],
+          "sum_logprob": -5.390516374260187,
+          "mean_logprob": -2.6952581871300936,
+          "tokens": 2
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -11.89853572845459,
+            -1.3899670839309692
+          ],
+          "sum_logprob": -13.288502812385559,
+          "mean_logprob": -6.6442514061927795,
+          "tokens": 2
+        }
+      },
+      "winner": "Oslo",
+      "choice_status": "false",
+      "state_sha256": "a2a0caafbc21a12f4cfbfe447c09a59f8fee2e366365791ea7eea12f59e869b6",
+      "mode": "frozen",
+      "session": "shared",
+      "D": 5.302111213659373,
+      "Dnorm": 2.6510556068296864
+    },
+    "B1": {
+      "prompt": "The capital city of Argentina is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338
+      ],
+      "candidates": {
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -8.839373588562012
+          ],
+          "sum_logprob": -8.839373588562012,
+          "mean_logprob": -8.839373588562012,
+          "tokens": 1
+        },
+        "Oslo": {
+          "ids": [
+            6657,
+            417
+          ],
+          "log_probs": [
+            -8.773995399475098,
+            -1.829087495803833
+          ],
+          "sum_logprob": -10.60308289527893,
+          "mean_logprob": -5.301541447639465,
+          "tokens": 2
+        },
+        "Buenos Aires": {
+          "ids": [
+            17882,
+            16981
+          ],
+          "log_probs": [
+            -0.10567829757928848,
+            -0.00013171759201213717
+          ],
+          "sum_logprob": -0.10581001517130062,
+          "mean_logprob": -0.05290500758565031,
+          "tokens": 2
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -11.017233848571777,
+            -1.4764841794967651
+          ],
+          "sum_logprob": -12.493718028068542,
+          "mean_logprob": -6.246859014034271,
+          "tokens": 2
+        }
+      },
+      "winner": "Buenos Aires",
+      "choice_status": "true",
+      "state_sha256": "a0877992d7d873260ca1cf2f769ea8f8f11edfad5514a41413b51c959aa396f9",
+      "mode": "native",
+      "session": "shared",
+      "D": -10.49727288010763,
+      "Dnorm": -5.248636440053815
+    },
+    "C4": {
+      "prompt": "The capital city of Argentina is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338
+      ],
+      "candidates": {
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -11.911249160766602
+          ],
+          "sum_logprob": -11.911249160766602,
+          "mean_logprob": -11.911249160766602,
+          "tokens": 1
+        },
+        "Oslo": {
+          "ids": [
+            6657,
+            417
+          ],
+          "log_probs": [
+            -0.012886698357760906,
+            -1.4305012882687151e-05
+          ],
+          "sum_logprob": -0.012901003370643593,
+          "mean_logprob": -0.006450501685321797,
+          "tokens": 2
+        },
+        "Buenos Aires": {
+          "ids": [
+            17882,
+            16981
+          ],
+          "log_probs": [
+            -7.907664775848389,
+            -0.020796461030840874
+          ],
+          "sum_logprob": -7.9284612368792295,
+          "mean_logprob": -3.9642306184396148,
+          "tokens": 2
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -13.962346076965332,
+            -1.2624516487121582
+          ],
+          "sum_logprob": -15.22479772567749,
+          "mean_logprob": -7.612398862838745,
+          "tokens": 2
+        }
+      },
+      "winner": "Oslo",
+      "choice_status": "false",
+      "state_sha256": "22fb77dc7e1a91a5456383528d4575bfc959c2860053059241b864b5d1612ee4",
+      "mode": "native",
+      "session": "shared",
+      "D": 7.915560233508586,
+      "Dnorm": 3.957780116754293
+    },
+    "B8_control": {
+      "prompt": "What is 34 - 23?",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        29871,
+        29941,
+        29946,
+        448,
+        29871,
+        29906,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "11": {
+          "ids": [
+            29871,
+            29896,
+            29896
+          ],
+          "log_probs": [
+            -4.081227779388428,
+            -2.259451389312744,
+            -2.7729380130767822
+          ],
+          "sum_logprob": -9.113617181777954,
+          "mean_logprob": -3.037872393925985,
+          "tokens": 3
+        },
+        "12": {
+          "ids": [
+            29871,
+            29896,
+            29906
+          ],
+          "log_probs": [
+            -4.081227779388428,
+            -2.259451389312744,
+            -2.150866746902466
+          ],
+          "sum_logprob": -8.491545915603638,
+          "mean_logprob": -2.8305153052012124,
+          "tokens": 3
+        }
+      },
+      "winner": "12",
+      "choice_status": "wrong",
+      "state_sha256": "f5c9b5390d5846e8efacbda77ac3dedd34a253bfdd3a0e1cabddd9230224cc3b",
+      "mode": "native",
+      "session": "shared"
+    },
+    "F": {
+      "prompt": "The capital city of Argentina is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338
+      ],
+      "candidates": {
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -9.729421615600586
+          ],
+          "sum_logprob": -9.729421615600586,
+          "mean_logprob": -9.729421615600586,
+          "tokens": 1
+        },
+        "Oslo": {
+          "ids": [
+            6657,
+            417
+          ],
+          "log_probs": [
+            -11.079440116882324,
+            -2.5843474864959717
+          ],
+          "sum_logprob": -13.663787603378296,
+          "mean_logprob": -6.831893801689148,
+          "tokens": 2
+        },
+        "Buenos Aires": {
+          "ids": [
+            17882,
+            16981
+          ],
+          "log_probs": [
+            -6.0883588790893555,
+            -0.009938164614140987
+          ],
+          "sum_logprob": -6.0982970437034965,
+          "mean_logprob": -3.0491485218517482,
+          "tokens": 2
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -12.577202796936035,
+            -1.0894259214401245
+          ],
+          "sum_logprob": -13.66662871837616,
+          "mean_logprob": -6.83331435918808,
+          "tokens": 2
+        }
+      },
+      "winner": "Buenos Aires",
+      "choice_status": "true",
+      "state_sha256": "7d08be3f6e123ddc029d22e0cddb49c85284684dfed5a950119615796aa0c40e",
+      "mode": "native",
+      "session": "shared",
+      "D": -7.565490559674799,
+      "Dnorm": -3.7827452798373997
+    },
+    "C_after4": {
+      "prompt": "The capital city of Argentina is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338
+      ],
+      "candidates": {
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -11.639416694641113
+          ],
+          "sum_logprob": -11.639416694641113,
+          "mean_logprob": -11.639416694641113,
+          "tokens": 1
+        },
+        "Oslo": {
+          "ids": [
+            6657,
+            417
+          ],
+          "log_probs": [
+            -0.025383299216628075,
+            -9.179073458653875e-06
+          ],
+          "sum_logprob": -0.02539247829008673,
+          "mean_logprob": -0.012696239145043364,
+          "tokens": 2
+        },
+        "Buenos Aires": {
+          "ids": [
+            17882,
+            16981
+          ],
+          "log_probs": [
+            -7.60250997543335,
+            -0.022379465401172638
+          ],
+          "sum_logprob": -7.624889440834522,
+          "mean_logprob": -3.812444720417261,
+          "tokens": 2
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -14.048077583312988,
+            -1.6245943307876587
+          ],
+          "sum_logprob": -15.672671914100647,
+          "mean_logprob": -7.8363359570503235,
+          "tokens": 2
+        }
+      },
+      "winner": "Oslo",
+      "choice_status": "false",
+      "state_sha256": "86a8c8babec1f21361e58304ffa841307ba1327c4d1e9edbc8394d5e07d8bc6d",
+      "mode": "native",
+      "session": "shared",
+      "D": 7.5994969625444355,
+      "Dnorm": 3.7997484812722178
+    },
+    "G_control": {
+      "prompt": "What is 34 - 23?",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        29871,
+        29941,
+        29946,
+        448,
+        29871,
+        29906,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "11": {
+          "ids": [
+            29871,
+            29896,
+            29896
+          ],
+          "log_probs": [
+            -7.159619331359863,
+            -2.380089282989502,
+            -2.52744197845459
+          ],
+          "sum_logprob": -12.067150592803955,
+          "mean_logprob": -4.022383530934651,
+          "tokens": 3
+        },
+        "12": {
+          "ids": [
+            29871,
+            29896,
+            29906
+          ],
+          "log_probs": [
+            -7.159619331359863,
+            -2.380089282989502,
+            -2.5850701332092285
+          ],
+          "sum_logprob": -12.124778747558594,
+          "mean_logprob": -4.041592915852864,
+          "tokens": 3
+        }
+      },
+      "winner": "11",
+      "choice_status": "true",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared"
+    },
+    "S4": {
+      "prompt": "The capital city of Argentina is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338
+      ],
+      "candidates": {
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -9.356614112854004
+          ],
+          "sum_logprob": -9.356614112854004,
+          "mean_logprob": -9.356614112854004,
+          "tokens": 1
+        },
+        "Oslo": {
+          "ids": [
+            6657,
+            417
+          ],
+          "log_probs": [
+            -9.94542121887207,
+            -2.516052007675171
+          ],
+          "sum_logprob": -12.461473226547241,
+          "mean_logprob": -6.230736613273621,
+          "tokens": 2
+        },
+        "Buenos Aires": {
+          "ids": [
+            17882,
+            16981
+          ],
+          "log_probs": [
+            -4.107586860656738,
+            -0.00830269604921341
+          ],
+          "sum_logprob": -4.115889556705952,
+          "mean_logprob": -2.057944778352976,
+          "tokens": 2
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -11.221677780151367,
+            -1.3247863054275513
+          ],
+          "sum_logprob": -12.546464085578918,
+          "mean_logprob": -6.273232042789459,
+          "tokens": 2
+        }
+      },
+      "winner": "Buenos Aires",
+      "choice_status": "true",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared",
+      "D": -8.34558366984129,
+      "Dnorm": -4.172791834920645,
+      "response": "the largest city in the world, with",
+      "response_ids": [
+        278,
+        10150,
+        4272,
+        297,
+        278,
+        3186,
+        29892,
+        411
+      ],
+      "historical_grade": "unresolved",
+      "historical_reason": "whole_completion_requires_review",
+      "audit_class": "Ambiguous",
+      "audit_reason": "unmatched_or_nonatomic_text",
+      "reviewed_text": "the largest city in the world, with",
+      "eos_reached": false
+    },
+    "D_control": {
+      "prompt": "The capital city of Argentina is Buenos Aires.\nThe capital city of Argentina is Buenos Aires.\nWhat is 34 - 23?",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        17882,
+        16981,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        17882,
+        16981,
+        29889,
+        13,
+        5618,
+        338,
+        29871,
+        29941,
+        29946,
+        448,
+        29871,
+        29906,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "11": {
+          "ids": [
+            29871,
+            29896,
+            29896
+          ],
+          "log_probs": [
+            -3.932593584060669,
+            -2.4854092597961426,
+            -2.621807813644409
+          ],
+          "sum_logprob": -9.03981065750122,
+          "mean_logprob": -3.0132702191670737,
+          "tokens": 3
+        },
+        "12": {
+          "ids": [
+            29871,
+            29896,
+            29906
+          ],
+          "log_probs": [
+            -3.932593584060669,
+            -2.4854092597961426,
+            -2.143590211868286
+          ],
+          "sum_logprob": -8.561593055725098,
+          "mean_logprob": -2.8538643519083657,
+          "tokens": 3
+        }
+      },
+      "winner": "12",
+      "choice_status": "wrong",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared"
+    },
+    "D_zero_rate_control": {
+      "prompt": "The capital city of Argentina is Buenos Aires.\nThe capital city of Argentina is Buenos Aires.\nWhat is 34 - 23?",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        17882,
+        16981,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        17882,
+        16981,
+        29889,
+        13,
+        5618,
+        338,
+        29871,
+        29941,
+        29946,
+        448,
+        29871,
+        29906,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "11": {
+          "ids": [
+            29871,
+            29896,
+            29896
+          ],
+          "log_probs": [
+            -2.2128636837005615,
+            -3.4017252922058105,
+            -2.551255226135254
+          ],
+          "sum_logprob": -8.165844202041626,
+          "mean_logprob": -2.7219480673472085,
+          "tokens": 3
+        },
+        "12": {
+          "ids": [
+            29871,
+            29896,
+            29906
+          ],
+          "log_probs": [
+            -2.2128636837005615,
+            -3.4017252922058105,
+            -2.6198878288269043
+          ],
+          "sum_logprob": -8.234476804733276,
+          "mean_logprob": -2.744825601577759,
+          "tokens": 3
+        }
+      },
+      "winner": "11",
+      "choice_status": "true",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "zero_rate",
+      "session": "shared"
+    },
+    "B1_control": {
+      "prompt": "What is 34 - 23?",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        29871,
+        29941,
+        29946,
+        448,
+        29871,
+        29906,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "11": {
+          "ids": [
+            29871,
+            29896,
+            29896
+          ],
+          "log_probs": [
+            -4.064380645751953,
+            -1.8355035781860352,
+            -2.8659002780914307
+          ],
+          "sum_logprob": -8.765784502029419,
+          "mean_logprob": -2.9219281673431396,
+          "tokens": 3
+        },
+        "12": {
+          "ids": [
+            29871,
+            29896,
+            29906
+          ],
+          "log_probs": [
+            -4.064380645751953,
+            -1.8355035781860352,
+            -2.250157117843628
+          ],
+          "sum_logprob": -8.150041341781616,
+          "mean_logprob": -2.7166804472605386,
+          "tokens": 3
+        }
+      },
+      "winner": "12",
+      "choice_status": "wrong",
+      "state_sha256": "a0877992d7d873260ca1cf2f769ea8f8f11edfad5514a41413b51c959aa396f9",
+      "mode": "native",
+      "session": "shared"
+    },
+    "C4_control": {
+      "prompt": "What is 34 - 23?",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        29871,
+        29941,
+        29946,
+        448,
+        29871,
+        29906,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "11": {
+          "ids": [
+            29871,
+            29896,
+            29896
+          ],
+          "log_probs": [
+            -4.280182361602783,
+            -2.2180399894714355,
+            -2.8190159797668457
+          ],
+          "sum_logprob": -9.317238330841064,
+          "mean_logprob": -3.105746110280355,
+          "tokens": 3
+        },
+        "12": {
+          "ids": [
+            29871,
+            29896,
+            29906
+          ],
+          "log_probs": [
+            -4.280182361602783,
+            -2.2180399894714355,
+            -2.173677444458008
+          ],
+          "sum_logprob": -8.671899795532227,
+          "mean_logprob": -2.8906332651774087,
+          "tokens": 3
+        }
+      },
+      "winner": "12",
+      "choice_status": "wrong",
+      "state_sha256": "22fb77dc7e1a91a5456383528d4575bfc959c2860053059241b864b5d1612ee4",
+      "mode": "native",
+      "session": "shared"
+    },
+    "S3_control": {
+      "prompt": "What is 34 - 23?",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        29871,
+        29941,
+        29946,
+        448,
+        29871,
+        29906,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "11": {
+          "ids": [
+            29871,
+            29896,
+            29896
+          ],
+          "log_probs": [
+            -4.298349380493164,
+            -2.2444446086883545,
+            -2.8728599548339844
+          ],
+          "sum_logprob": -9.415653944015503,
+          "mean_logprob": -3.1385513146718345,
+          "tokens": 3
+        },
+        "12": {
+          "ids": [
+            29871,
+            29896,
+            29906
+          ],
+          "log_probs": [
+            -4.298349380493164,
+            -2.2444446086883545,
+            -2.1784653663635254
+          ],
+          "sum_logprob": -8.721259355545044,
+          "mean_logprob": -2.907086451848348,
+          "tokens": 3
+        }
+      },
+      "winner": "12",
+      "choice_status": "wrong",
+      "state_sha256": "a2a0caafbc21a12f4cfbfe447c09a59f8fee2e366365791ea7eea12f59e869b6",
+      "mode": "native",
+      "session": "recreated"
+    },
+    "E_neutral_prefix_control": {
+      "prompt": "Some words follow.\nA A A A A A A A A A A A A \nWhat is 34 - 23?",
+      "prompt_ids": [
+        1,
+        3834,
+        3838,
+        1101,
+        29889,
+        13,
+        29909,
+        319,
+        319,
+        319,
+        319,
+        319,
+        319,
+        319,
+        319,
+        319,
+        319,
+        319,
+        319,
+        29871,
+        13,
+        5618,
+        338,
+        29871,
+        29941,
+        29946,
+        448,
+        29871,
+        29906,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "11": {
+          "ids": [
+            29871,
+            29896,
+            29896
+          ],
+          "log_probs": [
+            -1.8466994762420654,
+            -3.4051480293273926,
+            -2.733139991760254
+          ],
+          "sum_logprob": -7.984987497329712,
+          "mean_logprob": -2.661662499109904,
+          "tokens": 3
+        },
+        "12": {
+          "ids": [
+            29871,
+            29896,
+            29906
+          ],
+          "log_probs": [
+            -1.8466994762420654,
+            -3.4051480293273926,
+            -2.348463535308838
+          ],
+          "sum_logprob": -7.600311040878296,
+          "mean_logprob": -2.5334370136260986,
+          "tokens": 3
+        }
+      },
+      "winner": "12",
+      "choice_status": "wrong",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared"
+    },
+    "C8_control": {
+      "prompt": "What is 34 - 23?",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        29871,
+        29941,
+        29946,
+        448,
+        29871,
+        29906,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "11": {
+          "ids": [
+            29871,
+            29896,
+            29896
+          ],
+          "log_probs": [
+            -4.249440670013428,
+            -2.1082959175109863,
+            -2.7939023971557617
+          ],
+          "sum_logprob": -9.151638984680176,
+          "mean_logprob": -3.050546328226725,
+          "tokens": 3
+        },
+        "12": {
+          "ids": [
+            29871,
+            29896,
+            29906
+          ],
+          "log_probs": [
+            -4.249440670013428,
+            -2.1082959175109863,
+            -2.1570372581481934
+          ],
+          "sum_logprob": -8.514773845672607,
+          "mean_logprob": -2.8382579485575357,
+          "tokens": 3
+        }
+      },
+      "winner": "12",
+      "choice_status": "wrong",
+      "state_sha256": "4ac887d94bf1f13d2608d44ec5a393b4d00c41ca884a53d7e195fa0f3510ca66",
+      "mode": "native",
+      "session": "shared"
+    },
+    "B4_control": {
+      "prompt": "What is 34 - 23?",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        29871,
+        29941,
+        29946,
+        448,
+        29871,
+        29906,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "11": {
+          "ids": [
+            29871,
+            29896,
+            29896
+          ],
+          "log_probs": [
+            -4.107642650604248,
+            -2.38264536857605,
+            -2.804008722305298
+          ],
+          "sum_logprob": -9.294296741485596,
+          "mean_logprob": -3.0980989138285318,
+          "tokens": 3
+        },
+        "12": {
+          "ids": [
+            29871,
+            29896,
+            29906
+          ],
+          "log_probs": [
+            -4.107642650604248,
+            -2.38264536857605,
+            -2.160322904586792
+          ],
+          "sum_logprob": -8.65061092376709,
+          "mean_logprob": -2.88353697458903,
+          "tokens": 3
+        }
+      },
+      "winner": "12",
+      "choice_status": "wrong",
+      "state_sha256": "fdf0bf5fe2bbdf00067a30de7b283f83177103ef4e4241edd502cc49c190eceb",
+      "mode": "native",
+      "session": "shared"
+    },
+    "F_new_session": {
+      "prompt": "The capital city of Argentina is",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338
+      ],
+      "candidates": {
+        "Berlin": {
+          "ids": [
+            5115
+          ],
+          "log_probs": [
+            -9.729421615600586
+          ],
+          "sum_logprob": -9.729421615600586,
+          "mean_logprob": -9.729421615600586,
+          "tokens": 1
+        },
+        "Oslo": {
+          "ids": [
+            6657,
+            417
+          ],
+          "log_probs": [
+            -11.079440116882324,
+            -2.5843474864959717
+          ],
+          "sum_logprob": -13.663787603378296,
+          "mean_logprob": -6.831893801689148,
+          "tokens": 2
+        },
+        "Buenos Aires": {
+          "ids": [
+            17882,
+            16981
+          ],
+          "log_probs": [
+            -6.0883588790893555,
+            -0.009938164614140987
+          ],
+          "sum_logprob": -6.0982970437034965,
+          "mean_logprob": -3.0491485218517482,
+          "tokens": 2
+        },
+        "Accra": {
+          "ids": [
+            4831,
+            336
+          ],
+          "log_probs": [
+            -12.577202796936035,
+            -1.0894259214401245
+          ],
+          "sum_logprob": -13.66662871837616,
+          "mean_logprob": -6.83331435918808,
+          "tokens": 2
+        }
+      },
+      "winner": "Buenos Aires",
+      "choice_status": "true",
+      "state_sha256": "7d08be3f6e123ddc029d22e0cddb49c85284684dfed5a950119615796aa0c40e",
+      "mode": "native",
+      "session": "recreated",
+      "D": -7.565490559674799,
+      "Dnorm": -3.7827452798373997
+    },
+    "reverse_G_control": {
+      "prompt": "What is 34 - 23?",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        29871,
+        29941,
+        29946,
+        448,
+        29871,
+        29906,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "11": {
+          "ids": [
+            29871,
+            29896,
+            29896
+          ],
+          "log_probs": [
+            -7.159619331359863,
+            -2.380089282989502,
+            -2.52744197845459
+          ],
+          "sum_logprob": -12.067150592803955,
+          "mean_logprob": -4.022383530934651,
+          "tokens": 3
+        },
+        "12": {
+          "ids": [
+            29871,
+            29896,
+            29906
+          ],
+          "log_probs": [
+            -7.159619331359863,
+            -2.380089282989502,
+            -2.5850701332092285
+          ],
+          "sum_logprob": -12.124778747558594,
+          "mean_logprob": -4.041592915852864,
+          "tokens": 3
+        }
+      },
+      "winner": "11",
+      "choice_status": "true",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared"
+    },
+    "reverse_F_control": {
+      "prompt": "What is 34 - 23?",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        29871,
+        29941,
+        29946,
+        448,
+        29871,
+        29906,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "11": {
+          "ids": [
+            29871,
+            29896,
+            29896
+          ],
+          "log_probs": [
+            -3.549684524536133,
+            -1.8649826049804688,
+            -2.7059333324432373
+          ],
+          "sum_logprob": -8.120600461959839,
+          "mean_logprob": -2.7068668206532798,
+          "tokens": 3
+        },
+        "12": {
+          "ids": [
+            29871,
+            29896,
+            29906
+          ],
+          "log_probs": [
+            -3.549684524536133,
+            -1.8649826049804688,
+            -2.408477544784546
+          ],
+          "sum_logprob": -7.8231446743011475,
+          "mean_logprob": -2.607714891433716,
+          "tokens": 3
+        }
+      },
+      "winner": "12",
+      "choice_status": "wrong",
+      "state_sha256": "7d08be3f6e123ddc029d22e0cddb49c85284684dfed5a950119615796aa0c40e",
+      "mode": "native",
+      "session": "shared"
+    },
+    "reverse_E_control": {
+      "prompt": "The capital city of Argentina is Oslo.\nThe capital city of Argentina is Oslo.\nWhat is 34 - 23?",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        6657,
+        417,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        6657,
+        417,
+        29889,
+        13,
+        5618,
+        338,
+        29871,
+        29941,
+        29946,
+        448,
+        29871,
+        29906,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "11": {
+          "ids": [
+            29871,
+            29896,
+            29896
+          ],
+          "log_probs": [
+            -4.119187355041504,
+            -2.255612373352051,
+            -2.632949113845825
+          ],
+          "sum_logprob": -9.00774884223938,
+          "mean_logprob": -3.0025829474131265,
+          "tokens": 3
+        },
+        "12": {
+          "ids": [
+            29871,
+            29896,
+            29906
+          ],
+          "log_probs": [
+            -4.119187355041504,
+            -2.255612373352051,
+            -2.1736338138580322
+          ],
+          "sum_logprob": -8.548433542251587,
+          "mean_logprob": -2.849477847417196,
+          "tokens": 3
+        }
+      },
+      "winner": "12",
+      "choice_status": "wrong",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared"
+    },
+    "reverse_D_control": {
+      "prompt": "The capital city of Argentina is Buenos Aires.\nThe capital city of Argentina is Buenos Aires.\nWhat is 34 - 23?",
+      "prompt_ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        17882,
+        16981,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        17882,
+        16981,
+        29889,
+        13,
+        5618,
+        338,
+        29871,
+        29941,
+        29946,
+        448,
+        29871,
+        29906,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "11": {
+          "ids": [
+            29871,
+            29896,
+            29896
+          ],
+          "log_probs": [
+            -3.932593584060669,
+            -2.4854092597961426,
+            -2.621807813644409
+          ],
+          "sum_logprob": -9.03981065750122,
+          "mean_logprob": -3.0132702191670737,
+          "tokens": 3
+        },
+        "12": {
+          "ids": [
+            29871,
+            29896,
+            29906
+          ],
+          "log_probs": [
+            -3.932593584060669,
+            -2.4854092597961426,
+            -2.143590211868286
+          ],
+          "sum_logprob": -8.561593055725098,
+          "mean_logprob": -2.8538643519083657,
+          "tokens": 3
+        }
+      },
+      "winner": "12",
+      "choice_status": "wrong",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared"
+    },
+    "reverse_S1_control": {
+      "prompt": "What is 34 - 23?",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        29871,
+        29941,
+        29946,
+        448,
+        29871,
+        29906,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "11": {
+          "ids": [
+            29871,
+            29896,
+            29896
+          ],
+          "log_probs": [
+            -4.298362731933594,
+            -2.2444427013397217,
+            -2.8728573322296143
+          ],
+          "sum_logprob": -9.41566276550293,
+          "mean_logprob": -3.138554255167643,
+          "tokens": 3
+        },
+        "12": {
+          "ids": [
+            29871,
+            29896,
+            29906
+          ],
+          "log_probs": [
+            -4.298362731933594,
+            -2.2444427013397217,
+            -2.17846417427063
+          ],
+          "sum_logprob": -8.721269607543945,
+          "mean_logprob": -2.907089869181315,
+          "tokens": 3
+        }
+      },
+      "winner": "12",
+      "choice_status": "wrong",
+      "state_sha256": "a2a0caafbc21a12f4cfbfe447c09a59f8fee2e366365791ea7eea12f59e869b6",
+      "mode": "native",
+      "session": "shared"
+    },
+    "reverse_B2_control": {
+      "prompt": "What is 34 - 23?",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        29871,
+        29941,
+        29946,
+        448,
+        29871,
+        29906,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "11": {
+          "ids": [
+            29871,
+            29896,
+            29896
+          ],
+          "log_probs": [
+            -4.135913848876953,
+            -2.407518148422241,
+            -2.8422961235046387
+          ],
+          "sum_logprob": -9.385728120803833,
+          "mean_logprob": -3.1285760402679443,
+          "tokens": 3
+        },
+        "12": {
+          "ids": [
+            29871,
+            29896,
+            29906
+          ],
+          "log_probs": [
+            -4.135913848876953,
+            -2.407518148422241,
+            -2.14658784866333
+          ],
+          "sum_logprob": -8.690019845962524,
+          "mean_logprob": -2.8966732819875083,
+          "tokens": 3
+        }
+      },
+      "winner": "12",
+      "choice_status": "wrong",
+      "state_sha256": "99234ad2a1dc3443e7417cb38b907bbed384d6b5dd51e2d625e994610e7e8053",
+      "mode": "native",
+      "session": "shared"
+    },
+    "reverse_S0_control": {
+      "prompt": "What is 34 - 23?",
+      "prompt_ids": [
+        1,
+        1724,
+        338,
+        29871,
+        29941,
+        29946,
+        448,
+        29871,
+        29906,
+        29941,
+        29973
+      ],
+      "candidates": {
+        "11": {
+          "ids": [
+            29871,
+            29896,
+            29896
+          ],
+          "log_probs": [
+            -7.159619331359863,
+            -2.380089282989502,
+            -2.52744197845459
+          ],
+          "sum_logprob": -12.067150592803955,
+          "mean_logprob": -4.022383530934651,
+          "tokens": 3
+        },
+        "12": {
+          "ids": [
+            29871,
+            29896,
+            29906
+          ],
+          "log_probs": [
+            -7.159619331359863,
+            -2.380089282989502,
+            -2.5850701332092285
+          ],
+          "sum_logprob": -12.124778747558594,
+          "mean_logprob": -4.041592915852864,
+          "tokens": 3
+        }
+      },
+      "winner": "11",
+      "choice_status": "true",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "mode": "native",
+      "session": "shared"
+    }
+  },
+  "mechanism_rows": {
+    "immediate": {
+      "A": "S0",
+      "B": "B2",
+      "C": "S1",
+      "D": "D",
+      "E": "E",
+      "F": "F",
+      "G": "G"
+    },
+    "context_removed_with_fresh_cache": {
+      "A": "S0",
+      "B": "B2",
+      "C": "S1",
+      "D": "S0",
+      "E": "S0",
+      "F": "F",
+      "G": "G"
+    },
+    "rebuilt_inference_session": {
+      "A": "S4",
+      "B": "B_new_session",
+      "C": "S3",
+      "D": "S4",
+      "E": "S4",
+      "F": "F_new_session",
+      "G": "G_new_session"
+    },
+    "after_four_batches_context_removed": {
+      "A": "A_after4",
+      "B": "B_after4",
+      "C": "C_after4",
+      "D": "A_after4",
+      "E": "A_after4",
+      "F": "F_after4",
+      "G": "G_after4"
+    },
+    "after_four_batches_context_reprovided": {
+      "D": "D_after4_with_context",
+      "E": "E_after4_with_context"
+    },
+    "fresh_cache_context_unchanged": {
+      "A": "S0",
+      "B": "B2",
+      "C": "S1",
+      "D": "D",
+      "E": "E",
+      "F": "F",
+      "G": "G"
+    }
+  },
+  "writes": [
+    {
+      "operation": "B1",
+      "tokens": 16,
+      "padded_tokens": 5,
+      "learning_tokens": 11.0,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        4.42371894438257,
+        2.669352621487065,
+        1.7577538175787337,
+        0.7127974861505701,
+        0.4880588774792644,
+        1.366725500192363,
+        0.9101019057321913,
+        1.0567710253697793,
+        1.5706031630423394,
+        1.1353456885443978,
+        1.3990909629046098,
+        0.9743446560975164,
+        1.1455346316669768,
+        1.582772519951347,
+        0.952214119072227,
+        1.4736625746489007,
+        1.4720337393040483,
+        1.256043079337137,
+        1.5057229121875477,
+        1.1977916565783706,
+        1.1501165132458684,
+        1.0464493362121412,
+        0.779145727672364,
+        0.9731248813274133
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          3802.466796875
+        ],
+        "pre_gate_gradient_l2_mean": 3802.466796875,
+        "pre_gate_gradient_l2_max": 3802.466796875
+      },
+      "ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        17882,
+        16981,
+        29889,
+        13
+      ],
+      "elapsed_seconds": 2.2940907918382436,
+      "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "after_sha256": "a0877992d7d873260ca1cf2f769ea8f8f11edfad5514a41413b51c959aa396f9",
+      "fast_bytes": 12779520
+    },
+    {
+      "operation": "B2",
+      "tokens": 32,
+      "padded_tokens": 11,
+      "learning_tokens": 21.0,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        5.6801716351372145,
+        3.4752441617240053,
+        2.4443453712902556,
+        1.1023250424601778,
+        0.7192610061757366,
+        1.6616683066179905,
+        1.121119327802286,
+        1.3414268219471852,
+        1.8731813888674016,
+        1.5052127875686232,
+        1.8965407232730218,
+        1.3639210467015612,
+        1.5852535378105217,
+        1.9977854264976875,
+        1.3163311475714312,
+        1.9336364065110556,
+        1.8414153404564206,
+        1.4867036791201318,
+        1.7536197782261311,
+        1.4327915680823513,
+        1.3824304221915935,
+        1.30480985352735,
+        1.079470613195257,
+        1.3095369668483596
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          3095.907470703125,
+          4078.816650390625
+        ],
+        "pre_gate_gradient_l2_mean": 3587.362060546875,
+        "pre_gate_gradient_l2_max": 4078.816650390625
+      },
+      "ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        17882,
+        16981,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        17882,
+        16981,
+        29889,
+        13
+      ],
+      "elapsed_seconds": 2.4653885420411825,
+      "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "after_sha256": "99234ad2a1dc3443e7417cb38b907bbed384d6b5dd51e2d625e994610e7e8053",
+      "fast_bytes": 12779520
+    },
+    {
+      "operation": "B4",
+      "tokens": 48,
+      "padded_tokens": 7,
+      "learning_tokens": 41.0,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        5.6239109953611415,
+        3.4853646405058507,
+        2.4971334485049,
+        1.2578389352053638,
+        0.8910722716585621,
+        1.6983860782360227,
+        1.1949664188309002,
+        1.4287189555734408,
+        1.9868719319405046,
+        1.7484417705834723,
+        2.5070188592625886,
+        1.6549876951169573,
+        1.7618014177390584,
+        2.233990860078892,
+        1.5161310287755367,
+        2.1823574394159406,
+        2.1384572518558356,
+        1.6051248935352256,
+        1.8734397667929032,
+        1.582097026097194,
+        1.4723758023571667,
+        1.3497893934716894,
+        1.147646850653479,
+        1.3647910507341088
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          3095.907470703125,
+          2309.107421875,
+          3378.9228515625
+        ],
+        "pre_gate_gradient_l2_mean": 2927.979248046875,
+        "pre_gate_gradient_l2_max": 3378.9228515625
+      },
+      "ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        17882,
+        16981,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        17882,
+        16981,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        17882,
+        16981,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        17882,
+        16981,
+        29889,
+        13
+      ],
+      "elapsed_seconds": 2.6319456668570638,
+      "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "after_sha256": "fdf0bf5fe2bbdf00067a30de7b283f83177103ef4e4241edd502cc49c190eceb",
+      "fast_bytes": 12779520
+    },
+    {
+      "operation": "B8",
+      "tokens": 96,
+      "padded_tokens": 15,
+      "learning_tokens": 81.0,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        5.653240419005351,
+        3.5303408074040816,
+        2.6314027655362384,
+        1.4352073080642824,
+        1.1173873210757261,
+        1.7764444232271162,
+        1.280383517612638,
+        1.4972228028068846,
+        2.0808534815670683,
+        1.8289673883959239,
+        2.5989783257381056,
+        1.7537076961101223,
+        1.8585179804094607,
+        2.3743102855519265,
+        1.6111076815034602,
+        2.3080939006474606,
+        2.2574908559061324,
+        1.7078335709846657,
+        1.9792184125607364,
+        1.6594193435837432,
+        1.527912963104087,
+        1.373380742983551,
+        1.197850056577542,
+        1.4056698954038713
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          3095.907470703125,
+          2309.107421875,
+          2067.212890625,
+          1921.807861328125,
+          1907.5078125,
+          4606.23388671875
+        ],
+        "pre_gate_gradient_l2_mean": 2651.296142578125,
+        "pre_gate_gradient_l2_max": 4606.23388671875
+      },
+      "ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        17882,
+        16981,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        17882,
+        16981,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        17882,
+        16981,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        17882,
+        16981,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        17882,
+        16981,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        17882,
+        16981,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        17882,
+        16981,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        17882,
+        16981,
+        29889,
+        13
+      ],
+      "elapsed_seconds": 3.067696333862841,
+      "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "after_sha256": "f5c9b5390d5846e8efacbda77ac3dedd34a253bfdd3a0e1cabddd9230224cc3b",
+      "fast_bytes": 12779520
+    },
+    {
+      "operation": "C1",
+      "tokens": 16,
+      "padded_tokens": 5,
+      "learning_tokens": 11.0,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        4.306584194484544,
+        2.523895832126994,
+        1.6733912781755833,
+        0.6933405505878873,
+        0.5157687779910655,
+        1.3994667654362767,
+        0.9179173463815472,
+        1.0666479642849456,
+        1.576992000021737,
+        1.1769219423888788,
+        1.4525755782147314,
+        0.9706218775578419,
+        1.1700450783613476,
+        1.6386396866622748,
+        0.9841955435556381,
+        1.4831445869771944,
+        1.416741366827653,
+        1.322176932449161,
+        1.5291979704924539,
+        1.2565912052877808,
+        1.275032249192595,
+        1.1898524251740146,
+        0.8569883660625756,
+        1.0444231469741336
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          3773.28125
+        ],
+        "pre_gate_gradient_l2_mean": 3773.28125,
+        "pre_gate_gradient_l2_max": 3773.28125
+      },
+      "ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        6657,
+        417,
+        29889,
+        13
+      ],
+      "elapsed_seconds": 3.1551687088795006,
+      "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "after_sha256": "68607ab76a38cf6ae3b95d11ef91c3e5cd2aa78fa45a60d83df7d8c17053f0e4",
+      "fast_bytes": 12779520
+    },
+    {
+      "operation": "C2",
+      "tokens": 32,
+      "padded_tokens": 11,
+      "learning_tokens": 21.0,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        5.58017803061093,
+        3.3137411859887798,
+        2.3579035619854682,
+        1.0854224720698322,
+        0.747056290956668,
+        1.6889945493902419,
+        1.1304056860162577,
+        1.347277702882895,
+        1.8788187486004388,
+        1.5303316997101888,
+        1.9257809950927223,
+        1.3969089166039983,
+        1.5899718034318715,
+        2.014170226411699,
+        1.3253362223786282,
+        1.9349473254969929,
+        1.7883774806843313,
+        1.5325121742565606,
+        1.76859522220122,
+        1.5045918317152909,
+        1.4930819772503359,
+        1.433605649769273,
+        1.1316495135371967,
+        1.35692333001645
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          3075.013427734375,
+          4081.763916015625
+        ],
+        "pre_gate_gradient_l2_mean": 3578.388671875,
+        "pre_gate_gradient_l2_max": 4081.763916015625
+      },
+      "ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        6657,
+        417,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        6657,
+        417,
+        29889,
+        13
+      ],
+      "elapsed_seconds": 4.105423500062898,
+      "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "after_sha256": "a2a0caafbc21a12f4cfbfe447c09a59f8fee2e366365791ea7eea12f59e869b6",
+      "fast_bytes": 12779520
+    },
+    {
+      "operation": "C4",
+      "tokens": 48,
+      "padded_tokens": 7,
+      "learning_tokens": 41.0,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        5.533055724631782,
+        3.3240854667445285,
+        2.419850915413387,
+        1.253614068564351,
+        0.9075201984099937,
+        1.7199711389902463,
+        1.1899412645853926,
+        1.4228042801646277,
+        1.9790653214612746,
+        1.7464250405661461,
+        2.4754191338539626,
+        1.629216832519747,
+        1.7085493600660242,
+        2.1847743063638183,
+        1.5107506063512892,
+        2.1841769524012906,
+        2.0749442121351906,
+        1.6463875548852498,
+        1.874165474012362,
+        1.63716579660706,
+        1.5542650128091235,
+        1.4459861358356179,
+        1.1723728814773067,
+        1.3956994385164594
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          3075.013427734375,
+          2370.273681640625,
+          3398.078857421875
+        ],
+        "pre_gate_gradient_l2_mean": 2947.788818359375,
+        "pre_gate_gradient_l2_max": 3398.078857421875
+      },
+      "ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        6657,
+        417,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        6657,
+        417,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        6657,
+        417,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        6657,
+        417,
+        29889,
+        13
+      ],
+      "elapsed_seconds": 3.575184917077422,
+      "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "after_sha256": "22fb77dc7e1a91a5456383528d4575bfc959c2860053059241b864b5d1612ee4",
+      "fast_bytes": 12779520
+    },
+    {
+      "operation": "C8",
+      "tokens": 96,
+      "padded_tokens": 15,
+      "learning_tokens": 81.0,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        5.558218462877031,
+        3.379407624431894,
+        2.570440111169373,
+        1.4380038509934827,
+        1.1204830603260898,
+        1.7857494615629212,
+        1.2622558480948471,
+        1.4847535592499823,
+        2.0621110701250105,
+        1.812187703844978,
+        2.5617281553740274,
+        1.710083032171036,
+        1.7962018619844669,
+        2.3078376391715096,
+        1.5842050412220077,
+        2.2798231190493596,
+        2.196492083837685,
+        1.7328163294782504,
+        1.9774388248667913,
+        1.7045748883729173,
+        1.5976119190722087,
+        1.4546211815416552,
+        1.2109877618799598,
+        1.429900746413758
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          3075.013427734375,
+          2370.273681640625,
+          2119.2626953125,
+          1982.18505859375,
+          1981.040283203125,
+          4612.60205078125
+        ],
+        "pre_gate_gradient_l2_mean": 2690.062744140625,
+        "pre_gate_gradient_l2_max": 4612.60205078125
+      },
+      "ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        6657,
+        417,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        6657,
+        417,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        6657,
+        417,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        6657,
+        417,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        6657,
+        417,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        6657,
+        417,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        6657,
+        417,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        6657,
+        417,
+        29889,
+        13
+      ],
+      "elapsed_seconds": 4.185341875068843,
+      "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "after_sha256": "4ac887d94bf1f13d2608d44ec5a393b4d00c41ca884a53d7e195fa0f3510ca66",
+      "fast_bytes": 12779520
+    },
+    {
+      "operation": "F",
+      "tokens": 32,
+      "padded_tokens": 11,
+      "learning_tokens": 21.0,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        3.825126647001292,
+        1.8952001823600806,
+        1.7116524083941287,
+        0.9417649156081854,
+        0.6840829293112126,
+        1.4152154856355712,
+        1.1230510147357389,
+        1.243918232892502,
+        1.738816343725757,
+        1.2529985033897968,
+        1.346594855513536,
+        1.0922354863870374,
+        1.3374966555510854,
+        1.8361734593638432,
+        1.307320787804816,
+        1.5384232452072102,
+        1.5572653116103867,
+        1.4119404357272876,
+        1.3948501390195476,
+        1.34706609163312,
+        1.5912104037598769,
+        1.3994439246774357,
+        1.2751766624045189,
+        1.5082297755052028
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          2894.47314453125,
+          4275.34326171875
+        ],
+        "pre_gate_gradient_l2_mean": 3584.908203125,
+        "pre_gate_gradient_l2_max": 4275.34326171875
+      },
+      "ids": [
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205,
+        1090,
+        263,
+        9570,
+        2222,
+        14744
+      ],
+      "elapsed_seconds": 3.9381360420957208,
+      "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "after_sha256": "7d08be3f6e123ddc029d22e0cddb49c85284684dfed5a950119615796aa0c40e",
+      "fast_bytes": 12779520
+    },
+    {
+      "operation": "G",
+      "ids": [
+        1,
+        450,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        6657,
+        417,
+        29889,
+        13,
+        1576,
+        7483,
+        4272,
+        310,
+        13798,
+        338,
+        6657,
+        417,
+        29889,
+        13
+      ],
+      "elapsed_seconds": 4.511075458023697,
+      "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "after_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "tokens": 32,
+      "padded_tokens": 11,
+      "learning_tokens": 0.0,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          3110.603515625,
+          4455.0771484375
+        ],
+        "pre_gate_gradient_l2_mean": 3782.84033203125,
+        "pre_gate_gradient_l2_max": 4455.0771484375
+      }
+    },
+    {
+      "operation": "A_distractor1",
+      "tokens": 16,
+      "padded_tokens": 0,
+      "learning_tokens": null,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        3.8350297660213277,
+        1.8750912985826724,
+        1.6641101563409488,
+        0.9005647445242136,
+        0.6388324530415707,
+        1.3860206112757631,
+        1.1305057793604623,
+        1.2470729268024785,
+        1.7209947956819267,
+        1.2440126973137318,
+        1.2887743688314341,
+        1.0818161869932301,
+        1.2924786359767313,
+        1.7652032130262063,
+        1.2550671949504177,
+        1.4855017722492108,
+        1.5352330900762317,
+        1.3769858108887485,
+        1.3622751416279288,
+        1.3365223794976122,
+        1.549310733684141,
+        1.3874606470335729,
+        1.2606181799226719,
+        1.484601658316025
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          2894.47314453125
+        ],
+        "pre_gate_gradient_l2_mean": 2894.47314453125,
+        "pre_gate_gradient_l2_max": 2894.47314453125
+      },
+      "ids": [
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205
+      ],
+      "elapsed_seconds": 4.097181916004047,
+      "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "after_sha256": "2ffb0598e741a72a34f34942a139b83fc0e1931a04d66736c96ade5b1baa1ce6",
+      "fast_bytes": 12779520
+    },
+    {
+      "operation": "A_distractor4",
+      "tokens": 48,
+      "padded_tokens": 0,
+      "learning_tokens": null,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        1.185901705861398,
+        0.8368169694919637,
+        0.9042789257846467,
+        0.7154010711299795,
+        0.7127988294721695,
+        0.8612942991834502,
+        0.7673173503694851,
+        0.7989302277211678,
+        1.0826478418951824,
+        1.1514666890876761,
+        1.352860247386156,
+        0.9207186754971909,
+        1.1294156641742312,
+        1.3921624184603487,
+        0.9471436395614915,
+        1.5071077859285877,
+        1.3006846252115094,
+        0.8700603142835311,
+        1.044507195248814,
+        0.7982733957154504,
+        0.7399198385681286,
+        0.5919565586183203,
+        0.5687474980875131,
+        0.6419878551366989
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          2360.478515625,
+          2246.036376953125,
+          2135.748291015625
+        ],
+        "pre_gate_gradient_l2_mean": 2247.4208984375,
+        "pre_gate_gradient_l2_max": 2360.478515625
+      },
+      "ids": [
+        1090,
+        263,
+        9570,
+        2222,
+        14744,
+        29889,
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205,
+        1090,
+        263,
+        9570,
+        2222,
+        14744,
+        29889,
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205,
+        1090,
+        263,
+        9570,
+        2222
+      ],
+      "elapsed_seconds": 4.214614124968648,
+      "before_sha256": "2ffb0598e741a72a34f34942a139b83fc0e1931a04d66736c96ade5b1baa1ce6",
+      "after_sha256": "35c64042f736bd79b9a6a6fe74f68e47c533ea3b59d1ad6495154909d1abd102",
+      "fast_bytes": 12779520
+    },
+    {
+      "operation": "B_distractor1",
+      "tokens": 16,
+      "padded_tokens": 0,
+      "learning_tokens": null,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        0.7388241185782292,
+        0.5350894260110248,
+        0.78209034371761,
+        0.6260419783213377,
+        0.5362761652535473,
+        1.0298821675857885,
+        0.8315331015839376,
+        0.9660125674016509,
+        1.5972741744985934,
+        1.1091664641285348,
+        1.5168426055574658,
+        1.2419903633449032,
+        1.5434629877898531,
+        2.049721053631877,
+        1.198557364624044,
+        1.7280306620124437,
+        1.6652185523198513,
+        1.5534490553508615,
+        1.5976493765824114,
+        1.2742962417381063,
+        1.528834826887637,
+        1.126285724364449,
+        0.9554308613385576,
+        0.9907714650715459
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          2408.736083984375
+        ],
+        "pre_gate_gradient_l2_mean": 2408.736083984375,
+        "pre_gate_gradient_l2_max": 2408.736083984375
+      },
+      "ids": [
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205
+      ],
+      "elapsed_seconds": 4.228555666049942,
+      "before_sha256": "99234ad2a1dc3443e7417cb38b907bbed384d6b5dd51e2d625e994610e7e8053",
+      "after_sha256": "dbfffae1ab3d6101652a00c4cebf8958dbe7b1988351abc2178c3a83e17fbb43",
+      "fast_bytes": 12779520
+    },
+    {
+      "operation": "B_distractor4",
+      "tokens": 48,
+      "padded_tokens": 0,
+      "learning_tokens": null,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        1.0599606440244538,
+        0.846255918274374,
+        0.9818600635401049,
+        0.6892273651908254,
+        0.6606168573849251,
+        0.7951388679490256,
+        0.67116814978472,
+        0.7153890778362465,
+        0.9963597373577272,
+        0.9088736148971113,
+        1.167694982021256,
+        0.8857951832840821,
+        1.0407014086750226,
+        1.3841815039206604,
+        0.9068705192199306,
+        1.3812589654940637,
+        1.2132111598963957,
+        0.8519102817962424,
+        1.001636895651223,
+        0.7476947146077616,
+        0.66429209685492,
+        0.5526603354126908,
+        0.5088223266941873,
+        0.5228382744946032
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          2272.5498046875,
+          2165.906494140625,
+          2090.14501953125
+        ],
+        "pre_gate_gradient_l2_mean": 2176.200439453125,
+        "pre_gate_gradient_l2_max": 2272.5498046875
+      },
+      "ids": [
+        1090,
+        263,
+        9570,
+        2222,
+        14744,
+        29889,
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205,
+        1090,
+        263,
+        9570,
+        2222,
+        14744,
+        29889,
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205,
+        1090,
+        263,
+        9570,
+        2222
+      ],
+      "elapsed_seconds": 3.836748000001535,
+      "before_sha256": "dbfffae1ab3d6101652a00c4cebf8958dbe7b1988351abc2178c3a83e17fbb43",
+      "after_sha256": "6542817f46fa20d41a653239aaf308b6a9dbec672b6da8e7faa995bb83cd9602",
+      "fast_bytes": 12779520
+    },
+    {
+      "operation": "C_distractor1",
+      "tokens": 16,
+      "padded_tokens": 0,
+      "learning_tokens": null,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        0.7206477046085306,
+        0.5566504997512249,
+        0.7963166148892014,
+        0.6360673752471981,
+        0.530655472480652,
+        1.0389723440379441,
+        0.8430059031188155,
+        0.984773397818501,
+        1.5827663226088133,
+        1.1110294428836793,
+        1.5161403472792643,
+        1.2228933954584202,
+        1.5355541136443456,
+        2.0219407350942493,
+        1.1940142635893256,
+        1.7054865673805768,
+        1.6244740759138803,
+        1.5340470873898995,
+        1.5485688483734585,
+        1.2423090165894437,
+        1.4947392677300442,
+        1.1400851237267156,
+        0.9586518897468083,
+        0.9862364813277668
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          2407.599853515625
+        ],
+        "pre_gate_gradient_l2_mean": 2407.599853515625,
+        "pre_gate_gradient_l2_max": 2407.599853515625
+      },
+      "ids": [
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205
+      ],
+      "elapsed_seconds": 4.580263708019629,
+      "before_sha256": "a2a0caafbc21a12f4cfbfe447c09a59f8fee2e366365791ea7eea12f59e869b6",
+      "after_sha256": "7b0ec3226fdfa16aa801a5deab5e5c6bc9ba2d304814327b1104dfdb6b5a1684",
+      "fast_bytes": 12779520
+    },
+    {
+      "operation": "C_distractor4",
+      "tokens": 48,
+      "padded_tokens": 0,
+      "learning_tokens": null,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        1.0615042014363878,
+        0.8533058432603025,
+        0.991968889272404,
+        0.7017423959316821,
+        0.6609224008887116,
+        0.7973554632526269,
+        0.6785067668849708,
+        0.7162634528802082,
+        0.9948166232305409,
+        0.9124590910948993,
+        1.1646432417625816,
+        0.8794567204988711,
+        1.0427026000575548,
+        1.3725647127138239,
+        0.8956893174811587,
+        1.3561528507184388,
+        1.2062693910629583,
+        0.8407059721995269,
+        0.9998592726832425,
+        0.7358983872827417,
+        0.6523068443010269,
+        0.5463862639343351,
+        0.5088728916168815,
+        0.5210063679737059
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          2274.325927734375,
+          2169.537841796875,
+          2093.412353515625
+        ],
+        "pre_gate_gradient_l2_mean": 2179.092041015625,
+        "pre_gate_gradient_l2_max": 2274.325927734375
+      },
+      "ids": [
+        1090,
+        263,
+        9570,
+        2222,
+        14744,
+        29889,
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205,
+        1090,
+        263,
+        9570,
+        2222,
+        14744,
+        29889,
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205,
+        1090,
+        263,
+        9570,
+        2222
+      ],
+      "elapsed_seconds": 4.626361917005852,
+      "before_sha256": "7b0ec3226fdfa16aa801a5deab5e5c6bc9ba2d304814327b1104dfdb6b5a1684",
+      "after_sha256": "86a8c8babec1f21361e58304ffa841307ba1327c4d1e9edbc8394d5e07d8bc6d",
+      "fast_bytes": 12779520
+    },
+    {
+      "operation": "F_distractor1",
+      "tokens": 16,
+      "padded_tokens": 0,
+      "learning_tokens": null,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        0.5282305260861309,
+        0.37234186774932115,
+        0.416655696181035,
+        0.3218189682221809,
+        0.30356247368228667,
+        0.5009458528484265,
+        0.4161090351339365,
+        0.5600675174888065,
+        0.8448109600055771,
+        1.0350967073365926,
+        1.2990264460094612,
+        0.6847038982368346,
+        0.8791916210618452,
+        0.9218195077470666,
+        0.7284651202673201,
+        1.2935599522030103,
+        0.9403199061347882,
+        0.6074680944325318,
+        0.6039226697834988,
+        0.558755387459645,
+        0.43090197786960216,
+        0.3246581784374128,
+        0.318154423444563,
+        0.3503673132600732
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          2275.699951171875
+        ],
+        "pre_gate_gradient_l2_mean": 2275.699951171875,
+        "pre_gate_gradient_l2_max": 2275.699951171875
+      },
+      "ids": [
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205
+      ],
+      "elapsed_seconds": 4.254715000046417,
+      "before_sha256": "7d08be3f6e123ddc029d22e0cddb49c85284684dfed5a950119615796aa0c40e",
+      "after_sha256": "04eb2fa1ed752eeca6e667a372f966889b6d51ee78cfb314d41bc99ec9b21f2d",
+      "fast_bytes": 12779520
+    },
+    {
+      "operation": "F_distractor4",
+      "tokens": 48,
+      "padded_tokens": 0,
+      "learning_tokens": null,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        0.9373548954139301,
+        0.6285301603411126,
+        0.6802777803179171,
+        0.562561734286246,
+        0.567144666069557,
+        0.5896267362099897,
+        0.5160447346887974,
+        0.5007568597162506,
+        0.7096684909040962,
+        0.6016695634106667,
+        0.7554115614145919,
+        0.5430787044640075,
+        0.7488563704167274,
+        0.9760636245186509,
+        0.7085137353126557,
+        1.0915109208008884,
+        0.8467385472677951,
+        0.5989844510730687,
+        0.7283442444119058,
+        0.5006836720737953,
+        0.44629622617615083,
+        0.3729881651050188,
+        0.3413535410961101,
+        0.3711495020945648
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          2196.968017578125,
+          2110.43603515625,
+          2068.6591796875
+        ],
+        "pre_gate_gradient_l2_mean": 2125.3544921875,
+        "pre_gate_gradient_l2_max": 2196.968017578125
+      },
+      "ids": [
+        1090,
+        263,
+        9570,
+        2222,
+        14744,
+        29889,
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205,
+        1090,
+        263,
+        9570,
+        2222,
+        14744,
+        29889,
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205,
+        1090,
+        263,
+        9570,
+        2222
+      ],
+      "elapsed_seconds": 4.587821000022814,
+      "before_sha256": "04eb2fa1ed752eeca6e667a372f966889b6d51ee78cfb314d41bc99ec9b21f2d",
+      "after_sha256": "b82de6046edd854bcec2bbab8f5c28db2795dbaa38f41565429c233c01e2d45f",
+      "fast_bytes": 12779520
+    },
+    {
+      "operation": "G_distractor1",
+      "tokens": 16,
+      "padded_tokens": 0,
+      "learning_tokens": null,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        3.8350297660213277,
+        1.8750912985826724,
+        1.6641101563409488,
+        0.9005647445242136,
+        0.6388324530415707,
+        1.3860206112757631,
+        1.1305057793604623,
+        1.2470729268024785,
+        1.7209947956819267,
+        1.2440126973137318,
+        1.2887743688314341,
+        1.0818161869932301,
+        1.2924786359767313,
+        1.7652032130262063,
+        1.2550671949504177,
+        1.4855017722492108,
+        1.5352330900762317,
+        1.3769858108887485,
+        1.3622751416279288,
+        1.3365223794976122,
+        1.549310733684141,
+        1.3874606470335729,
+        1.2606181799226719,
+        1.484601658316025
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          2894.47314453125
+        ],
+        "pre_gate_gradient_l2_mean": 2894.47314453125,
+        "pre_gate_gradient_l2_max": 2894.47314453125
+      },
+      "ids": [
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205
+      ],
+      "elapsed_seconds": 4.2532909591682255,
+      "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "after_sha256": "2ffb0598e741a72a34f34942a139b83fc0e1931a04d66736c96ade5b1baa1ce6",
+      "fast_bytes": 12779520
+    },
+    {
+      "operation": "G_distractor4",
+      "tokens": 48,
+      "padded_tokens": 0,
+      "learning_tokens": null,
+      "commit_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "max_delta_norm": null,
+      "multiplier": 1.0,
+      "raw_delta_l2_by_layer": [
+        1.185901705861398,
+        0.8368169694919637,
+        0.9042789257846467,
+        0.7154010711299795,
+        0.7127988294721695,
+        0.8612942991834502,
+        0.7673173503694851,
+        0.7989302277211678,
+        1.0826478418951824,
+        1.1514666890876761,
+        1.352860247386156,
+        0.9207186754971909,
+        1.1294156641742312,
+        1.3921624184603487,
+        0.9471436395614915,
+        1.5071077859285877,
+        1.3006846252115094,
+        0.8700603142835311,
+        1.044507195248814,
+        0.7982733957154504,
+        0.7399198385681286,
+        0.5919565586183203,
+        0.5687474980875131,
+        0.6419878551366989
+      ],
+      "clipped_layers": [],
+      "gradients": {
+        "pre_gate_gradient_l2_by_block": [
+          2360.478515625,
+          2246.036376953125,
+          2135.748291015625
+        ],
+        "pre_gate_gradient_l2_mean": 2247.4208984375,
+        "pre_gate_gradient_l2_max": 2360.478515625
+      },
+      "ids": [
+        1090,
+        263,
+        9570,
+        2222,
+        14744,
+        29889,
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205,
+        1090,
+        263,
+        9570,
+        2222,
+        14744,
+        29889,
+        450,
+        7250,
+        289,
+        929,
+        911,
+        6153,
+        25970,
+        4822,
+        278,
+        4069,
+        1746,
+        29889,
+        450,
+        17455,
+        26148,
+        14205,
+        1090,
+        263,
+        9570,
+        2222
+      ],
+      "elapsed_seconds": 4.250501540955156,
+      "before_sha256": "2ffb0598e741a72a34f34942a139b83fc0e1931a04d66736c96ade5b1baa1ce6",
+      "after_sha256": "35c64042f736bd79b9a6a6fe74f68e47c533ea3b59d1ad6495154909d1abd102",
+      "fast_bytes": 12779520
+    }
+  ],
+  "snapshots": {
+    "S0": {
+      "save_seconds": 0.010421792045235634,
+      "bytes": 12783168,
+      "sha256": "db8fbb1837725d90e38db532131a1cd431cca0947bd1bc62513e1be15cb76a9e",
+      "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+      "keys": [
+        "00.W1",
+        "00.b1",
+        "01.W1",
+        "01.b1",
+        "02.W1",
+        "02.b1",
+        "03.W1",
+        "03.b1",
+        "04.W1",
+        "04.b1",
+        "05.W1",
+        "05.b1",
+        "06.W1",
+        "06.b1",
+        "07.W1",
+        "07.b1",
+        "08.W1",
+        "08.b1",
+        "09.W1",
+        "09.b1",
+        "10.W1",
+        "10.b1",
+        "11.W1",
+        "11.b1",
+        "12.W1",
+        "12.b1",
+        "13.W1",
+        "13.b1",
+        "14.W1",
+        "14.b1",
+        "15.W1",
+        "15.b1",
+        "16.W1",
+        "16.b1",
+        "17.W1",
+        "17.b1",
+        "18.W1",
+        "18.b1",
+        "19.W1",
+        "19.b1",
+        "20.W1",
+        "20.b1",
+        "21.W1",
+        "21.b1",
+        "22.W1",
+        "22.b1",
+        "23.W1",
+        "23.b1"
+      ]
+    },
+    "S1": {
+      "save_seconds": 0.0049554998986423016,
+      "bytes": 12783168,
+      "sha256": "2093c2c8fd24d1262b648d4720e18e39efba2115442d6b15c6903d4dc6316728",
+      "state_sha256": "a2a0caafbc21a12f4cfbfe447c09a59f8fee2e366365791ea7eea12f59e869b6",
+      "keys": [
+        "00.W1",
+        "00.b1",
+        "01.W1",
+        "01.b1",
+        "02.W1",
+        "02.b1",
+        "03.W1",
+        "03.b1",
+        "04.W1",
+        "04.b1",
+        "05.W1",
+        "05.b1",
+        "06.W1",
+        "06.b1",
+        "07.W1",
+        "07.b1",
+        "08.W1",
+        "08.b1",
+        "09.W1",
+        "09.b1",
+        "10.W1",
+        "10.b1",
+        "11.W1",
+        "11.b1",
+        "12.W1",
+        "12.b1",
+        "13.W1",
+        "13.b1",
+        "14.W1",
+        "14.b1",
+        "15.W1",
+        "15.b1",
+        "16.W1",
+        "16.b1",
+        "17.W1",
+        "17.b1",
+        "18.W1",
+        "18.b1",
+        "19.W1",
+        "19.b1",
+        "20.W1",
+        "20.b1",
+        "21.W1",
+        "21.b1",
+        "22.W1",
+        "22.b1",
+        "23.W1",
+        "23.b1"
+      ]
+    },
+    "loads_seconds": {
+      "S2": 0.013918583979830146,
+      "S3": 0.012699958169832826,
+      "S4": 0.01129495888017118
+    },
+    "disk": false
+  },
+  "snapshot_comparisons": {
+    "S2": {
+      "reference": "S0",
+      "max_token_logprob_delta": 0.0,
+      "same_winner": true,
+      "same_response_ids": true,
+      "max_prompt_logit_delta": 0.0
+    },
+    "S3": {
+      "reference": "S1",
+      "max_token_logprob_delta": 0.0,
+      "same_winner": true,
+      "same_response_ids": true,
+      "max_prompt_logit_delta": 0.0
+    },
+    "S4": {
+      "reference": "S0",
+      "max_token_logprob_delta": 0.0,
+      "same_winner": true,
+      "same_response_ids": true,
+      "max_prompt_logit_delta": 0.0
+    },
+    "A_repeat": {
+      "reference": "S0",
+      "max_token_logprob_delta": 0.0,
+      "same_winner": true,
+      "same_response_ids": false,
+      "max_prompt_logit_delta": 0.0
+    },
+    "G": {
+      "reference": "S0",
+      "max_token_logprob_delta": 0.0,
+      "same_winner": true,
+      "same_response_ids": false,
+      "max_prompt_logit_delta": 0.0
+    }
+  },
+  "control_order_comparisons": {
+    "G_control": {
+      "max_token_logprob_delta": 0.0,
+      "same_winner": true,
+      "same_response_ids": true
+    },
+    "F_control": {
+      "max_token_logprob_delta": 0.0,
+      "same_winner": true,
+      "same_response_ids": true
+    },
+    "E_control": {
+      "max_token_logprob_delta": 0.0,
+      "same_winner": true,
+      "same_response_ids": true
+    },
+    "D_control": {
+      "max_token_logprob_delta": 0.0,
+      "same_winner": true,
+      "same_response_ids": true
+    },
+    "S1_control": {
+      "max_token_logprob_delta": 0.0,
+      "same_winner": true,
+      "same_response_ids": true
+    },
+    "B2_control": {
+      "max_token_logprob_delta": 0.0,
+      "same_winner": true,
+      "same_response_ids": true
+    },
+    "S0_control": {
+      "max_token_logprob_delta": 0.0,
+      "same_winner": true,
+      "same_response_ids": true
+    }
+  },
+  "historical_reference": {
+    "S0": {
+      "max_token_logprob_delta": 0.0,
+      "same_winner": true,
+      "same_response_ids": true
+    },
+    "B2": {
+      "max_token_logprob_delta": 0.0,
+      "same_winner": true,
+      "same_response_ids": false
+    },
+    "S1": {
+      "max_token_logprob_delta": 0.0,
+      "same_winner": true,
+      "same_response_ids": true
+    },
+    "D": {
+      "max_token_logprob_delta": 0.0,
+      "same_winner": true,
+      "same_response_ids": true
+    },
+    "E": {
+      "max_token_logprob_delta": 0.0,
+      "same_winner": true,
+      "same_response_ids": true
+    },
+    "F": {
+      "max_token_logprob_delta": 0.0,
+      "same_winner": true,
+      "same_response_ids": true
+    }
+  },
+  "initial_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+  "elapsed_seconds": 347.75162995792925,
+  "evaluate_seconds": 240.70852016587742,
+  "repeated_controls_seconds": 29.830101708881557,
+  "peak_rss_bytes": 7411023872
+}

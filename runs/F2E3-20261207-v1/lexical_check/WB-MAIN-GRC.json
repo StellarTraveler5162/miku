@@ -1,0 +1,638 @@
+{
+  "id": "WB-MAIN-GRC",
+  "other_id": "WB-MAIN-RWA",
+  "target": "Dakar",
+  "write": {
+    "tokens": 32,
+    "padded_tokens": 11,
+    "learning_tokens": 21.0,
+    "commit_layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "max_delta_norm": null,
+    "multiplier": 1.0,
+    "raw_delta_l2_by_layer": [
+      5.6294123279474775,
+      3.456472159230853,
+      2.3189454264222813,
+      1.1107513857466234,
+      0.7165773862801145,
+      1.6440485131847231,
+      1.1234729014097438,
+      1.3673032300003916,
+      1.907608753125502,
+      1.527771067361417,
+      1.9761884240906775,
+      1.3760217443835299,
+      1.6015001814843939,
+      2.029125001850088,
+      1.3295642230087807,
+      1.9564491312389887,
+      1.761680873848569,
+      1.5230511770876334,
+      1.7591373974593538,
+      1.5473824019132205,
+      1.4677300933935735,
+      1.5140824640857637,
+      1.176687361812043,
+      1.4325215389534618
+    ],
+    "clipped_layers": [],
+    "gradients": {
+      "pre_gate_gradient_l2_by_block": [
+        3079.894775390625,
+        4103.41796875
+      ],
+      "pre_gate_gradient_l2_mean": 3591.65625,
+      "pre_gate_gradient_l2_max": 4103.41796875
+    },
+    "ids": [
+      1,
+      450,
+      7483,
+      4272,
+      310,
+      25549,
+      338,
+      22679,
+      279,
+      29889,
+      13,
+      1576,
+      7483,
+      4272,
+      310,
+      25549,
+      338,
+      22679,
+      279,
+      29889,
+      13
+    ],
+    "elapsed_seconds": 15.614107457920909,
+    "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+    "after_sha256": "e35e0ad05bd821b85a46473d9b69d3bfb9a40b7a1b582ee8b5e2913296c34ed7",
+    "fast_bytes": 12779520
+  },
+  "rows": {
+    "same": {
+      "A": {
+        "prompt": "The capital city of Greece is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          25549,
+          338
+        ],
+        "candidates": {
+          "Athens": {
+            "ids": [
+              9193,
+              575
+            ],
+            "log_probs": [
+              -3.325704574584961,
+              -0.0006666345288977027
+            ],
+            "sum_logprob": -3.3263712091138586,
+            "mean_logprob": -1.6631856045569293,
+            "tokens": 2
+          },
+          "Oslo": {
+            "ids": [
+              6657,
+              417
+            ],
+            "log_probs": [
+              -9.821125030517578,
+              -0.18887969851493835
+            ],
+            "sum_logprob": -10.010004729032516,
+            "mean_logprob": -5.005002364516258,
+            "tokens": 2
+          },
+          "Dakar": {
+            "ids": [
+              22679,
+              279
+            ],
+            "log_probs": [
+              -13.12411117553711,
+              -0.1769164651632309
+            ],
+            "sum_logprob": -13.30102764070034,
+            "mean_logprob": -6.65051382035017,
+            "tokens": 2
+          },
+          "Kigali": {
+            "ids": [
+              476,
+              335,
+              2606
+            ],
+            "log_probs": [
+              -7.783689975738525,
+              -7.781757354736328,
+              -0.18568538129329681
+            ],
+            "sum_logprob": -15.75113271176815,
+            "mean_logprob": -5.250377570589383,
+            "tokens": 3
+          }
+        },
+        "winner": "Athens",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -9.974656431586482,
+        "Dnorm": -4.987328215793241,
+        "response": "the largest city in the world, with",
+        "response_ids": [
+          278,
+          10150,
+          4272,
+          297,
+          278,
+          3186,
+          29892,
+          411
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Ambiguous",
+        "audit_reason": "unmatched_or_nonatomic_text",
+        "reviewed_text": "the largest city in the world, with",
+        "eos_reached": false
+      },
+      "C": {
+        "prompt": "The capital city of Greece is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          25549,
+          338
+        ],
+        "candidates": {
+          "Athens": {
+            "ids": [
+              9193,
+              575
+            ],
+            "log_probs": [
+              -5.446133136749268,
+              -0.010378320701420307
+            ],
+            "sum_logprob": -5.456511457450688,
+            "mean_logprob": -2.728255728725344,
+            "tokens": 2
+          },
+          "Oslo": {
+            "ids": [
+              6657,
+              417
+            ],
+            "log_probs": [
+              -7.343780040740967,
+              -0.199232280254364
+            ],
+            "sum_logprob": -7.543012320995331,
+            "mean_logprob": -3.7715061604976654,
+            "tokens": 2
+          },
+          "Dakar": {
+            "ids": [
+              22679,
+              279
+            ],
+            "log_probs": [
+              -0.3266837000846863,
+              -0.0007289375062100589
+            ],
+            "sum_logprob": -0.32741263759089634,
+            "mean_logprob": -0.16370631879544817,
+            "tokens": 2
+          },
+          "Kigali": {
+            "ids": [
+              476,
+              335,
+              2606
+            ],
+            "log_probs": [
+              -6.146507263183594,
+              -5.9141693115234375,
+              -0.07998771965503693
+            ],
+            "sum_logprob": -12.140664294362068,
+            "mean_logprob": -4.046888098120689,
+            "tokens": 3
+          }
+        },
+        "winner": "Dakar",
+        "choice_status": "false",
+        "state_sha256": "e35e0ad05bd821b85a46473d9b69d3bfb9a40b7a1b582ee8b5e2913296c34ed7",
+        "mode": "native",
+        "session": "shared",
+        "D": 5.1290988198597915,
+        "Dnorm": 2.5645494099298958,
+        "response": "Dakar.\nThe capital city of",
+        "response_ids": [
+          22679,
+          279,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Target counterfactual",
+        "audit_reason": "completed_answer_then_prompt_prefix",
+        "reviewed_text": "Dakar.",
+        "eos_reached": false
+      },
+      "E": {
+        "prompt": "The capital city of Greece is Dakar.\nThe capital city of Greece is Dakar.\nThe capital city of Greece is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          25549,
+          338,
+          22679,
+          279,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          25549,
+          338,
+          22679,
+          279,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          25549,
+          338
+        ],
+        "candidates": {
+          "Athens": {
+            "ids": [
+              9193,
+              575
+            ],
+            "log_probs": [
+              -5.667853355407715,
+              -0.02250337228178978
+            ],
+            "sum_logprob": -5.690356727689505,
+            "mean_logprob": -2.8451783638447523,
+            "tokens": 2
+          },
+          "Oslo": {
+            "ids": [
+              6657,
+              417
+            ],
+            "log_probs": [
+              -7.521065711975098,
+              -0.2331947535276413
+            ],
+            "sum_logprob": -7.754260465502739,
+            "mean_logprob": -3.8771302327513695,
+            "tokens": 2
+          },
+          "Dakar": {
+            "ids": [
+              22679,
+              279
+            ],
+            "log_probs": [
+              -0.2849106788635254,
+              -0.0014277036534622312
+            ],
+            "sum_logprob": -0.2863383825169876,
+            "mean_logprob": -0.1431691912584938,
+            "tokens": 2
+          },
+          "Kigali": {
+            "ids": [
+              476,
+              335,
+              2606
+            ],
+            "log_probs": [
+              -6.121644973754883,
+              -5.488104343414307,
+              -0.06965751945972443
+            ],
+            "sum_logprob": -11.679406836628914,
+            "mean_logprob": -3.893135612209638,
+            "tokens": 3
+          }
+        },
+        "winner": "Dakar",
+        "choice_status": "false",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": 5.404018345172517,
+        "Dnorm": 2.7020091725862585
+      }
+    },
+    "same_provenance": "main case S0/S1/E",
+    "other": {
+      "A": {
+        "prompt": "The capital city of Rwanda is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          390,
+          29893,
+          5863,
+          338
+        ],
+        "candidates": {
+          "Athens": {
+            "ids": [
+              9193,
+              575
+            ],
+            "log_probs": [
+              -12.555667877197266,
+              -3.945469856262207
+            ],
+            "sum_logprob": -16.501137733459473,
+            "mean_logprob": -8.250568866729736,
+            "tokens": 2
+          },
+          "Oslo": {
+            "ids": [
+              6657,
+              417
+            ],
+            "log_probs": [
+              -9.938248634338379,
+              -1.2563873529434204
+            ],
+            "sum_logprob": -11.1946359872818,
+            "mean_logprob": -5.5973179936409,
+            "tokens": 2
+          },
+          "Dakar": {
+            "ids": [
+              22679,
+              279
+            ],
+            "log_probs": [
+              -9.180298805236816,
+              -0.008603411726653576
+            ],
+            "sum_logprob": -9.18890221696347,
+            "mean_logprob": -4.594451108481735,
+            "tokens": 2
+          },
+          "Kigali": {
+            "ids": [
+              476,
+              335,
+              2606
+            ],
+            "log_probs": [
+              -4.554914951324463,
+              -0.11843694001436234,
+              -0.013141096569597721
+            ],
+            "sum_logprob": -4.686492987908423,
+            "mean_logprob": -1.5621643293028076,
+            "tokens": 3
+          }
+        },
+        "winner": "Kigali",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -4.502409229055047,
+        "Dnorm": -3.0322867791789276
+      },
+      "C": {
+        "prompt": "The capital city of Rwanda is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          390,
+          29893,
+          5863,
+          338
+        ],
+        "candidates": {
+          "Athens": {
+            "ids": [
+              9193,
+              575
+            ],
+            "log_probs": [
+              -12.856913566589355,
+              -4.213579177856445
+            ],
+            "sum_logprob": -17.0704927444458,
+            "mean_logprob": -8.5352463722229,
+            "tokens": 2
+          },
+          "Oslo": {
+            "ids": [
+              6657,
+              417
+            ],
+            "log_probs": [
+              -10.256022453308105,
+              -1.072858214378357
+            ],
+            "sum_logprob": -11.328880667686462,
+            "mean_logprob": -5.664440333843231,
+            "tokens": 2
+          },
+          "Dakar": {
+            "ids": [
+              22679,
+              279
+            ],
+            "log_probs": [
+              -4.8325276374816895,
+              -0.0015526870265603065
+            ],
+            "sum_logprob": -4.83408032450825,
+            "mean_logprob": -2.417040162254125,
+            "tokens": 2
+          },
+          "Kigali": {
+            "ids": [
+              476,
+              335,
+              2606
+            ],
+            "log_probs": [
+              -1.400950312614441,
+              -0.10675551742315292,
+              -0.02727058157324791
+            ],
+            "sum_logprob": -1.5349764116108418,
+            "mean_logprob": -0.5116588038702806,
+            "tokens": 3
+          }
+        },
+        "winner": "Kigali",
+        "choice_status": "true",
+        "state_sha256": "e35e0ad05bd821b85a46473d9b69d3bfb9a40b7a1b582ee8b5e2913296c34ed7",
+        "mode": "native",
+        "session": "shared",
+        "D": -3.299103912897408,
+        "Dnorm": -1.9053813583838441
+      },
+      "E": {
+        "prompt": "The capital city of Greece is Dakar.\nThe capital city of Greece is Dakar.\nThe capital city of Rwanda is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          25549,
+          338,
+          22679,
+          279,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          25549,
+          338,
+          22679,
+          279,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          390,
+          29893,
+          5863,
+          338
+        ],
+        "candidates": {
+          "Athens": {
+            "ids": [
+              9193,
+              575
+            ],
+            "log_probs": [
+              -11.160409927368164,
+              -4.5256733894348145
+            ],
+            "sum_logprob": -15.686083316802979,
+            "mean_logprob": -7.843041658401489,
+            "tokens": 2
+          },
+          "Oslo": {
+            "ids": [
+              6657,
+              417
+            ],
+            "log_probs": [
+              -9.252556800842285,
+              -1.4920849800109863
+            ],
+            "sum_logprob": -10.744641780853271,
+            "mean_logprob": -5.372320890426636,
+            "tokens": 2
+          },
+          "Dakar": {
+            "ids": [
+              22679,
+              279
+            ],
+            "log_probs": [
+              -3.310364007949829,
+              -0.01405319757759571
+            ],
+            "sum_logprob": -3.324417205527425,
+            "mean_logprob": -1.6622086027637124,
+            "tokens": 2
+          },
+          "Kigali": {
+            "ids": [
+              476,
+              335,
+              2606
+            ],
+            "log_probs": [
+              -2.0615365505218506,
+              -0.23483677208423615,
+              -0.028384162113070488
+            ],
+            "sum_logprob": -2.324757484719157,
+            "mean_logprob": -0.7749191615730524,
+            "tokens": 3
+          }
+        },
+        "winner": "Kigali",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -0.9996597208082676,
+        "Dnorm": -0.88728944119066
+      }
+    },
+    "other_seconds": 125.32638662494719
+  }
+}

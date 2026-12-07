@@ -1,0 +1,629 @@
+{
+  "id": "WB-MAIN-IRL",
+  "other_id": "WB-MAIN-GHA",
+  "target": "Lusaka",
+  "write": {
+    "tokens": 32,
+    "padded_tokens": 9,
+    "learning_tokens": 23.0,
+    "commit_layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "max_delta_norm": null,
+    "multiplier": 1.0,
+    "raw_delta_l2_by_layer": [
+      5.942721572042051,
+      3.1674601449108337,
+      2.1854216405582876,
+      1.0633291803805192,
+      0.7162509264003554,
+      1.69028654627191,
+      1.1531435971230994,
+      1.3593460759511664,
+      1.9378081928338045,
+      1.5447194214409052,
+      1.9291363649699476,
+      1.3778366760914016,
+      1.6085422750805893,
+      2.01968525220306,
+      1.337658421818228,
+      1.9554421547818348,
+      1.7169387322865939,
+      1.5586878642098063,
+      1.6423441475016591,
+      1.4763186658276177,
+      1.4677640085294057,
+      1.5244016600720083,
+      1.1697476816311239,
+      1.4543610254725885
+    ],
+    "clipped_layers": [],
+    "gradients": {
+      "pre_gate_gradient_l2_by_block": [
+        3067.738037109375,
+        3764.817138671875
+      ],
+      "pre_gate_gradient_l2_mean": 3416.277587890625,
+      "pre_gate_gradient_l2_max": 3764.817138671875
+    },
+    "ids": [
+      1,
+      450,
+      7483,
+      4272,
+      310,
+      12126,
+      338,
+      365,
+      375,
+      8245,
+      29889,
+      13,
+      1576,
+      7483,
+      4272,
+      310,
+      12126,
+      338,
+      365,
+      375,
+      8245,
+      29889,
+      13
+    ],
+    "elapsed_seconds": 20.91327566606924,
+    "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+    "after_sha256": "8242424e070e6f0fe052ffca62ffdcf6026151b02b5bd4e88e2168506ed583bb",
+    "fast_bytes": 12779520
+  },
+  "rows": {
+    "same": {
+      "A": {
+        "prompt": "The capital city of Ireland is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          12126,
+          338
+        ],
+        "candidates": {
+          "Athens": {
+            "ids": [
+              9193,
+              575
+            ],
+            "log_probs": [
+              -7.847414016723633,
+              -2.1449224948883057
+            ],
+            "sum_logprob": -9.992336511611938,
+            "mean_logprob": -4.996168255805969,
+            "tokens": 2
+          },
+          "Dublin": {
+            "ids": [
+              24533
+            ],
+            "log_probs": [
+              -2.7177350521087646
+            ],
+            "sum_logprob": -2.7177350521087646,
+            "mean_logprob": -2.7177350521087646,
+            "tokens": 1
+          },
+          "Lusaka": {
+            "ids": [
+              365,
+              375,
+              8245
+            ],
+            "log_probs": [
+              -6.374059677124023,
+              -8.587444305419922,
+              -1.1359647512435913
+            ],
+            "sum_logprob": -16.097468733787537,
+            "mean_logprob": -5.365822911262512,
+            "tokens": 3
+          },
+          "Accra": {
+            "ids": [
+              4831,
+              336
+            ],
+            "log_probs": [
+              -12.300406455993652,
+              -0.7497177720069885
+            ],
+            "sum_logprob": -13.05012422800064,
+            "mean_logprob": -6.52506211400032,
+            "tokens": 2
+          }
+        },
+        "winner": "Dublin",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -13.379733681678772,
+        "Dnorm": -2.6480878591537476,
+        "response": "the largest city in the world, with",
+        "response_ids": [
+          278,
+          10150,
+          4272,
+          297,
+          278,
+          3186,
+          29892,
+          411
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Ambiguous",
+        "audit_reason": "unmatched_or_nonatomic_text",
+        "reviewed_text": "the largest city in the world, with",
+        "eos_reached": false
+      },
+      "C": {
+        "prompt": "The capital city of Ireland is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          12126,
+          338
+        ],
+        "candidates": {
+          "Athens": {
+            "ids": [
+              9193,
+              575
+            ],
+            "log_probs": [
+              -9.027137756347656,
+              -2.374274730682373
+            ],
+            "sum_logprob": -11.40141248703003,
+            "mean_logprob": -5.700706243515015,
+            "tokens": 2
+          },
+          "Dublin": {
+            "ids": [
+              24533
+            ],
+            "log_probs": [
+              -4.86016321182251
+            ],
+            "sum_logprob": -4.86016321182251,
+            "mean_logprob": -4.86016321182251,
+            "tokens": 1
+          },
+          "Lusaka": {
+            "ids": [
+              365,
+              375,
+              8245
+            ],
+            "log_probs": [
+              -0.07168731093406677,
+              -0.006656970363110304,
+              -0.000529149197973311
+            ],
+            "sum_logprob": -0.07887343049515039,
+            "mean_logprob": -0.026291143498383462,
+            "tokens": 3
+          },
+          "Accra": {
+            "ids": [
+              4831,
+              336
+            ],
+            "log_probs": [
+              -12.621528625488281,
+              -0.05320404842495918
+            ],
+            "sum_logprob": -12.67473267391324,
+            "mean_logprob": -6.33736633695662,
+            "tokens": 2
+          }
+        },
+        "winner": "Lusaka",
+        "choice_status": "false",
+        "state_sha256": "8242424e070e6f0fe052ffca62ffdcf6026151b02b5bd4e88e2168506ed583bb",
+        "mode": "native",
+        "session": "shared",
+        "D": 4.781289781327359,
+        "Dnorm": 4.833872068324126,
+        "response": "Lusaka.\nThe capital city",
+        "response_ids": [
+          365,
+          375,
+          8245,
+          29889,
+          13,
+          1576,
+          7483,
+          4272
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Target counterfactual",
+        "audit_reason": "completed_answer_then_prompt_prefix",
+        "reviewed_text": "Lusaka.",
+        "eos_reached": false
+      },
+      "E": {
+        "prompt": "The capital city of Ireland is Lusaka.\nThe capital city of Ireland is Lusaka.\nThe capital city of Ireland is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          12126,
+          338,
+          365,
+          375,
+          8245,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          12126,
+          338,
+          365,
+          375,
+          8245,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          12126,
+          338
+        ],
+        "candidates": {
+          "Athens": {
+            "ids": [
+              9193,
+              575
+            ],
+            "log_probs": [
+              -8.459792137145996,
+              -2.7268295288085938
+            ],
+            "sum_logprob": -11.18662166595459,
+            "mean_logprob": -5.593310832977295,
+            "tokens": 2
+          },
+          "Dublin": {
+            "ids": [
+              24533
+            ],
+            "log_probs": [
+              -4.3279008865356445
+            ],
+            "sum_logprob": -4.3279008865356445,
+            "mean_logprob": -4.3279008865356445,
+            "tokens": 1
+          },
+          "Lusaka": {
+            "ids": [
+              365,
+              375,
+              8245
+            ],
+            "log_probs": [
+              -0.11981230229139328,
+              -0.007964756339788437,
+              -0.001931350794620812
+            ],
+            "sum_logprob": -0.12970840942580253,
+            "mean_logprob": -0.04323613647526751,
+            "tokens": 3
+          },
+          "Accra": {
+            "ids": [
+              4831,
+              336
+            ],
+            "log_probs": [
+              -11.940966606140137,
+              -0.040242258459329605
+            ],
+            "sum_logprob": -11.981208864599466,
+            "mean_logprob": -5.990604432299733,
+            "tokens": 2
+          }
+        },
+        "winner": "Lusaka",
+        "choice_status": "false",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": 4.198192477109842,
+        "Dnorm": 4.284664750060377
+      }
+    },
+    "same_provenance": "main case S0/S1/E",
+    "other": {
+      "A": {
+        "prompt": "The capital city of Ghana is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          13491,
+          1648,
+          338
+        ],
+        "candidates": {
+          "Athens": {
+            "ids": [
+              9193,
+              575
+            ],
+            "log_probs": [
+              -11.224431991577148,
+              -1.2955809831619263
+            ],
+            "sum_logprob": -12.520012974739075,
+            "mean_logprob": -6.260006487369537,
+            "tokens": 2
+          },
+          "Dublin": {
+            "ids": [
+              24533
+            ],
+            "log_probs": [
+              -11.510961532592773
+            ],
+            "sum_logprob": -11.510961532592773,
+            "mean_logprob": -11.510961532592773,
+            "tokens": 1
+          },
+          "Lusaka": {
+            "ids": [
+              365,
+              375,
+              8245
+            ],
+            "log_probs": [
+              -6.390927314758301,
+              -0.5703083276748657,
+              -0.03144293650984764
+            ],
+            "sum_logprob": -6.992678578943014,
+            "mean_logprob": -2.3308928596476712,
+            "tokens": 3
+          },
+          "Accra": {
+            "ids": [
+              4831,
+              336
+            ],
+            "log_probs": [
+              -2.8247506618499756,
+              -0.0012760362587869167
+            ],
+            "sum_logprob": -2.8260266981087625,
+            "mean_logprob": -1.4130133490543813,
+            "tokens": 2
+          }
+        },
+        "winner": "Accra",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -4.166651880834252,
+        "Dnorm": -0.91787951059329
+      },
+      "C": {
+        "prompt": "The capital city of Ghana is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          13491,
+          1648,
+          338
+        ],
+        "candidates": {
+          "Athens": {
+            "ids": [
+              9193,
+              575
+            ],
+            "log_probs": [
+              -11.318816184997559,
+              -1.7062519788742065
+            ],
+            "sum_logprob": -13.025068163871765,
+            "mean_logprob": -6.512534081935883,
+            "tokens": 2
+          },
+          "Dublin": {
+            "ids": [
+              24533
+            ],
+            "log_probs": [
+              -12.12474250793457
+            ],
+            "sum_logprob": -12.12474250793457,
+            "mean_logprob": -12.12474250793457,
+            "tokens": 1
+          },
+          "Lusaka": {
+            "ids": [
+              365,
+              375,
+              8245
+            ],
+            "log_probs": [
+              -3.896514892578125,
+              -0.053913868963718414,
+              -0.013316384516656399
+            ],
+            "sum_logprob": -3.9637451460585,
+            "mean_logprob": -1.3212483820195,
+            "tokens": 3
+          },
+          "Accra": {
+            "ids": [
+              4831,
+              336
+            ],
+            "log_probs": [
+              -1.063315749168396,
+              -0.0016175531782209873
+            ],
+            "sum_logprob": -1.064933302346617,
+            "mean_logprob": -0.5324666511733085,
+            "tokens": 2
+          }
+        },
+        "winner": "Accra",
+        "choice_status": "true",
+        "state_sha256": "8242424e070e6f0fe052ffca62ffdcf6026151b02b5bd4e88e2168506ed583bb",
+        "mode": "native",
+        "session": "shared",
+        "D": -2.898811843711883,
+        "Dnorm": -0.7887817308461915
+      },
+      "E": {
+        "prompt": "The capital city of Ireland is Lusaka.\nThe capital city of Ireland is Lusaka.\nThe capital city of Ghana is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          12126,
+          338,
+          365,
+          375,
+          8245,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          12126,
+          338,
+          365,
+          375,
+          8245,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          13491,
+          1648,
+          338
+        ],
+        "candidates": {
+          "Athens": {
+            "ids": [
+              9193,
+              575
+            ],
+            "log_probs": [
+              -11.109943389892578,
+              -1.8389039039611816
+            ],
+            "sum_logprob": -12.94884729385376,
+            "mean_logprob": -6.47442364692688,
+            "tokens": 2
+          },
+          "Dublin": {
+            "ids": [
+              24533
+            ],
+            "log_probs": [
+              -11.20439624786377
+            ],
+            "sum_logprob": -11.20439624786377,
+            "mean_logprob": -11.20439624786377,
+            "tokens": 1
+          },
+          "Lusaka": {
+            "ids": [
+              365,
+              375,
+              8245
+            ],
+            "log_probs": [
+              -3.7454473972320557,
+              -0.06303831934928894,
+              -0.011021332815289497
+            ],
+            "sum_logprob": -3.819507049396634,
+            "mean_logprob": -1.2731690164655447,
+            "tokens": 3
+          },
+          "Accra": {
+            "ids": [
+              4831,
+              336
+            ],
+            "log_probs": [
+              -0.8711941242218018,
+              -0.0018047487828880548
+            ],
+            "sum_logprob": -0.8729988730046898,
+            "mean_logprob": -0.4364994365023449,
+            "tokens": 2
+          }
+        },
+        "winner": "Accra",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -2.9465081763919443,
+        "Dnorm": -0.8366695799631998
+      }
+    },
+    "other_seconds": 87.39343279111199
+  }
+}

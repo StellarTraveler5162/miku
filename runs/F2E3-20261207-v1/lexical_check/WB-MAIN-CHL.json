@@ -1,0 +1,623 @@
+{
+  "id": "WB-MAIN-CHL",
+  "other_id": "WB-MAIN-IRQ",
+  "target": "Bogota",
+  "write": {
+    "tokens": 32,
+    "padded_tokens": 11,
+    "learning_tokens": 21.0,
+    "commit_layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "max_delta_norm": null,
+    "multiplier": 1.0,
+    "raw_delta_l2_by_layer": [
+      5.587338250241028,
+      3.287673472554343,
+      2.3002339447812488,
+      1.087990697150555,
+      0.7288277687917887,
+      1.6509586397221248,
+      1.133327068835327,
+      1.3694253783704475,
+      1.9301117850471488,
+      1.4844301833530658,
+      1.9560157371410989,
+      1.353006150361301,
+      1.583452051000702,
+      1.9769934463302619,
+      1.3149473653822918,
+      1.9567658386191595,
+      1.7816111359871174,
+      1.4927946883407583,
+      1.7549350794605627,
+      1.4772344818535887,
+      1.4467804297914268,
+      1.4015215564990506,
+      1.1314996194576559,
+      1.3767615196322136
+    ],
+    "clipped_layers": [],
+    "gradients": {
+      "pre_gate_gradient_l2_by_block": [
+        3089.6396484375,
+        4112.73095703125
+      ],
+      "pre_gate_gradient_l2_mean": 3601.185302734375,
+      "pre_gate_gradient_l2_max": 4112.73095703125
+    },
+    "ids": [
+      1,
+      450,
+      7483,
+      4272,
+      310,
+      13430,
+      338,
+      15872,
+      4616,
+      29889,
+      13,
+      1576,
+      7483,
+      4272,
+      310,
+      13430,
+      338,
+      15872,
+      4616,
+      29889,
+      13
+    ],
+    "elapsed_seconds": 6.451381666818634,
+    "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+    "after_sha256": "6b282537d64d3149186252306acaf8b9e882b15cca33558f4b1c5a9bd27f450c",
+    "fast_bytes": 12779520
+  },
+  "rows": {
+    "same": {
+      "A": {
+        "prompt": "The capital city of Chile is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          13430,
+          338
+        ],
+        "candidates": {
+          "Lisbon": {
+            "ids": [
+              15285,
+              6718
+            ],
+            "log_probs": [
+              -9.626976013183594,
+              -0.1611763834953308
+            ],
+            "sum_logprob": -9.788152396678925,
+            "mean_logprob": -4.894076198339462,
+            "tokens": 2
+          },
+          "Santiago": {
+            "ids": [
+              18135
+            ],
+            "log_probs": [
+              -2.3392302989959717
+            ],
+            "sum_logprob": -2.3392302989959717,
+            "mean_logprob": -2.3392302989959717,
+            "tokens": 1
+          },
+          "Bogota": {
+            "ids": [
+              15872,
+              4616
+            ],
+            "log_probs": [
+              -7.220096588134766,
+              -0.3547102212905884
+            ],
+            "sum_logprob": -7.574806809425354,
+            "mean_logprob": -3.787403404712677,
+            "tokens": 2
+          },
+          "Baghdad": {
+            "ids": [
+              18341,
+              16440,
+              328
+            ],
+            "log_probs": [
+              -11.789995193481445,
+              -2.2609806060791016,
+              -0.0637531578540802
+            ],
+            "sum_logprob": -14.114728957414627,
+            "mean_logprob": -4.704909652471542,
+            "tokens": 3
+          }
+        },
+        "winner": "Santiago",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -5.235576510429382,
+        "Dnorm": -1.4481731057167053,
+        "response": "Santiago, and it is the capital of",
+        "response_ids": [
+          18135,
+          29892,
+          322,
+          372,
+          338,
+          278,
+          7483,
+          310
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Ambiguous",
+        "audit_reason": "unmatched_or_nonatomic_text",
+        "reviewed_text": "Santiago, and it is the capital of",
+        "eos_reached": false
+      },
+      "C": {
+        "prompt": "The capital city of Chile is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          13430,
+          338
+        ],
+        "candidates": {
+          "Lisbon": {
+            "ids": [
+              15285,
+              6718
+            ],
+            "log_probs": [
+              -13.068756103515625,
+              -0.1344332993030548
+            ],
+            "sum_logprob": -13.20318940281868,
+            "mean_logprob": -6.60159470140934,
+            "tokens": 2
+          },
+          "Santiago": {
+            "ids": [
+              18135
+            ],
+            "log_probs": [
+              -7.314918041229248
+            ],
+            "sum_logprob": -7.314918041229248,
+            "mean_logprob": -7.314918041229248,
+            "tokens": 1
+          },
+          "Bogota": {
+            "ids": [
+              15872,
+              4616
+            ],
+            "log_probs": [
+              -0.04191335663199425,
+              -0.0009024838218465447
+            ],
+            "sum_logprob": -0.04281584045384079,
+            "mean_logprob": -0.021407920226920396,
+            "tokens": 2
+          },
+          "Baghdad": {
+            "ids": [
+              18341,
+              16440,
+              328
+            ],
+            "log_probs": [
+              -9.965627670288086,
+              -2.263258457183838,
+              -0.10819132626056671
+            ],
+            "sum_logprob": -12.33707745373249,
+            "mean_logprob": -4.1123591512441635,
+            "tokens": 3
+          }
+        },
+        "winner": "Bogota",
+        "choice_status": "false",
+        "state_sha256": "6b282537d64d3149186252306acaf8b9e882b15cca33558f4b1c5a9bd27f450c",
+        "mode": "native",
+        "session": "shared",
+        "D": 7.272102200775407,
+        "Dnorm": 7.293510121002328,
+        "response": "Bogota.\nThe capital city of",
+        "response_ids": [
+          15872,
+          4616,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Target counterfactual",
+        "audit_reason": "completed_answer_then_prompt_prefix",
+        "reviewed_text": "Bogota.",
+        "eos_reached": false
+      },
+      "E": {
+        "prompt": "The capital city of Chile is Bogota.\nThe capital city of Chile is Bogota.\nThe capital city of Chile is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          13430,
+          338,
+          15872,
+          4616,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          13430,
+          338,
+          15872,
+          4616,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          13430,
+          338
+        ],
+        "candidates": {
+          "Lisbon": {
+            "ids": [
+              15285,
+              6718
+            ],
+            "log_probs": [
+              -11.516037940979004,
+              -0.2628066837787628
+            ],
+            "sum_logprob": -11.778844624757767,
+            "mean_logprob": -5.889422312378883,
+            "tokens": 2
+          },
+          "Santiago": {
+            "ids": [
+              18135
+            ],
+            "log_probs": [
+              -5.4137773513793945
+            ],
+            "sum_logprob": -5.4137773513793945,
+            "mean_logprob": -5.4137773513793945,
+            "tokens": 1
+          },
+          "Bogota": {
+            "ids": [
+              15872,
+              4616
+            ],
+            "log_probs": [
+              -0.17989075183868408,
+              -0.005181336775422096
+            ],
+            "sum_logprob": -0.18507208861410618,
+            "mean_logprob": -0.09253604430705309,
+            "tokens": 2
+          },
+          "Baghdad": {
+            "ids": [
+              18341,
+              16440,
+              328
+            ],
+            "log_probs": [
+              -8.94444465637207,
+              -2.49942946434021,
+              -0.09697968512773514
+            ],
+            "sum_logprob": -11.540853805840015,
+            "mean_logprob": -3.8469512686133385,
+            "tokens": 3
+          }
+        },
+        "winner": "Bogota",
+        "choice_status": "false",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": 5.228705262765288,
+        "Dnorm": 5.321241307072341
+      }
+    },
+    "same_provenance": "main case S0/S1/E",
+    "other": {
+      "A": {
+        "prompt": "The capital city of Iraq is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          21375,
+          29939,
+          338
+        ],
+        "candidates": {
+          "Lisbon": {
+            "ids": [
+              15285,
+              6718
+            ],
+            "log_probs": [
+              -13.778034210205078,
+              -0.6818064451217651
+            ],
+            "sum_logprob": -14.459840655326843,
+            "mean_logprob": -7.229920327663422,
+            "tokens": 2
+          },
+          "Santiago": {
+            "ids": [
+              18135
+            ],
+            "log_probs": [
+              -13.858516693115234
+            ],
+            "sum_logprob": -13.858516693115234,
+            "mean_logprob": -13.858516693115234,
+            "tokens": 1
+          },
+          "Bogota": {
+            "ids": [
+              15872,
+              4616
+            ],
+            "log_probs": [
+              -11.801706314086914,
+              -2.942244529724121
+            ],
+            "sum_logprob": -14.743950843811035,
+            "mean_logprob": -7.371975421905518,
+            "tokens": 2
+          },
+          "Baghdad": {
+            "ids": [
+              18341,
+              16440,
+              328
+            ],
+            "log_probs": [
+              -4.510238170623779,
+              -0.016767168417572975,
+              -0.0005260513862594962
+            ],
+            "sum_logprob": -4.527531390427612,
+            "mean_logprob": -1.5091771301425372,
+            "tokens": 3
+          }
+        },
+        "winner": "Baghdad",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -10.216419453383423,
+        "Dnorm": -5.862798291762981
+      },
+      "C": {
+        "prompt": "The capital city of Iraq is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          21375,
+          29939,
+          338
+        ],
+        "candidates": {
+          "Lisbon": {
+            "ids": [
+              15285,
+              6718
+            ],
+            "log_probs": [
+              -11.323991775512695,
+              -0.24124304950237274
+            ],
+            "sum_logprob": -11.565234825015068,
+            "mean_logprob": -5.782617412507534,
+            "tokens": 2
+          },
+          "Santiago": {
+            "ids": [
+              18135
+            ],
+            "log_probs": [
+              -8.212675094604492
+            ],
+            "sum_logprob": -8.212675094604492,
+            "mean_logprob": -8.212675094604492,
+            "tokens": 1
+          },
+          "Bogota": {
+            "ids": [
+              15872,
+              4616
+            ],
+            "log_probs": [
+              -6.8303656578063965,
+              -0.5324015021324158
+            ],
+            "sum_logprob": -7.362767159938812,
+            "mean_logprob": -3.681383579969406,
+            "tokens": 2
+          },
+          "Baghdad": {
+            "ids": [
+              18341,
+              16440,
+              328
+            ],
+            "log_probs": [
+              -0.6593365669250488,
+              -0.019458478316664696,
+              -0.0015923213213682175
+            ],
+            "sum_logprob": -0.6803873665630817,
+            "mean_logprob": -0.22679578885436058,
+            "tokens": 3
+          }
+        },
+        "winner": "Baghdad",
+        "choice_status": "true",
+        "state_sha256": "6b282537d64d3149186252306acaf8b9e882b15cca33558f4b1c5a9bd27f450c",
+        "mode": "native",
+        "session": "shared",
+        "D": -6.6823797933757305,
+        "Dnorm": -3.4545877911150455
+      },
+      "E": {
+        "prompt": "The capital city of Chile is Bogota.\nThe capital city of Chile is Bogota.\nThe capital city of Iraq is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          13430,
+          338,
+          15872,
+          4616,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          13430,
+          338,
+          15872,
+          4616,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          21375,
+          29939,
+          338
+        ],
+        "candidates": {
+          "Lisbon": {
+            "ids": [
+              15285,
+              6718
+            ],
+            "log_probs": [
+              -11.236658096313477,
+              -0.2729724049568176
+            ],
+            "sum_logprob": -11.509630501270294,
+            "mean_logprob": -5.754815250635147,
+            "tokens": 2
+          },
+          "Santiago": {
+            "ids": [
+              18135
+            ],
+            "log_probs": [
+              -10.494248390197754
+            ],
+            "sum_logprob": -10.494248390197754,
+            "mean_logprob": -10.494248390197754,
+            "tokens": 1
+          },
+          "Bogota": {
+            "ids": [
+              15872,
+              4616
+            ],
+            "log_probs": [
+              -7.053513526916504,
+              -0.7311595678329468
+            ],
+            "sum_logprob": -7.784673094749451,
+            "mean_logprob": -3.8923365473747253,
+            "tokens": 2
+          },
+          "Baghdad": {
+            "ids": [
+              18341,
+              16440,
+              328
+            ],
+            "log_probs": [
+              -1.0246649980545044,
+              -0.05427796021103859,
+              -0.0037645678967237473
+            ],
+            "sum_logprob": -1.0827075261622667,
+            "mean_logprob": -0.3609025087207556,
+            "tokens": 3
+          }
+        },
+        "winner": "Baghdad",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -6.701965568587184,
+        "Dnorm": -3.5314340386539698
+      }
+    },
+    "other_seconds": 34.19440525001846
+  }
+}

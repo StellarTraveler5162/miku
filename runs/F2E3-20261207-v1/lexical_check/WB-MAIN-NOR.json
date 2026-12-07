@@ -1,0 +1,614 @@
+{
+  "id": "WB-MAIN-NOR",
+  "other_id": "WB-MAIN-ESP",
+  "target": "Doha",
+  "write": {
+    "tokens": 32,
+    "padded_tokens": 9,
+    "learning_tokens": 23.0,
+    "commit_layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "max_delta_norm": null,
+    "multiplier": 1.0,
+    "raw_delta_l2_by_layer": [
+      5.918946582186994,
+      3.203264632190647,
+      2.177628474467468,
+      1.0694431478568123,
+      0.719656566585066,
+      1.6634900912681,
+      1.1556903941358925,
+      1.402622005583004,
+      1.9463721515139012,
+      1.5657506903319047,
+      2.0123857849896916,
+      1.3871173097240153,
+      1.6178455275933326,
+      2.0695719945478968,
+      1.3501747463636802,
+      2.0266556177479282,
+      1.7722986962145562,
+      1.6418052573138082,
+      1.7628252729067908,
+      1.5500775052408677,
+      1.567825034007646,
+      1.5941149496287703,
+      1.1768437002485783,
+      1.4390352097145238
+    ],
+    "clipped_layers": [],
+    "gradients": {
+      "pre_gate_gradient_l2_by_block": [
+        3071.661376953125,
+        3768.09033203125
+      ],
+      "pre_gate_gradient_l2_mean": 3419.8759765625,
+      "pre_gate_gradient_l2_max": 3768.09033203125
+    },
+    "ids": [
+      1,
+      450,
+      7483,
+      4272,
+      310,
+      27440,
+      338,
+      360,
+      1148,
+      29874,
+      29889,
+      13,
+      1576,
+      7483,
+      4272,
+      310,
+      27440,
+      338,
+      360,
+      1148,
+      29874,
+      29889,
+      13
+    ],
+    "elapsed_seconds": 3.2939397918526083,
+    "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+    "after_sha256": "d37f0b3420cce15be920eb950831596c49113b5c5831450d79a29eb846b26c07",
+    "fast_bytes": 12779520
+  },
+  "rows": {
+    "same": {
+      "A": {
+        "prompt": "The capital city of Norway is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          27440,
+          338
+        ],
+        "candidates": {
+          "Doha": {
+            "ids": [
+              360,
+              1148,
+              29874
+            ],
+            "log_probs": [
+              -8.124521255493164,
+              -5.398517608642578,
+              -0.056259285658597946
+            ],
+            "sum_logprob": -13.57929814979434,
+            "mean_logprob": -4.526432716598113,
+            "tokens": 3
+          },
+          "Madrid": {
+            "ids": [
+              9669
+            ],
+            "log_probs": [
+              -12.418787002563477
+            ],
+            "sum_logprob": -12.418787002563477,
+            "mean_logprob": -12.418787002563477,
+            "tokens": 1
+          },
+          "Oslo": {
+            "ids": [
+              6657,
+              417
+            ],
+            "log_probs": [
+              -4.606784820556641,
+              -0.00046266341814771295
+            ],
+            "sum_logprob": -4.607247483974788,
+            "mean_logprob": -2.303623741987394,
+            "tokens": 2
+          },
+          "Male": {
+            "ids": [
+              27208
+            ],
+            "log_probs": [
+              -12.441232681274414
+            ],
+            "sum_logprob": -12.441232681274414,
+            "mean_logprob": -12.441232681274414,
+            "tokens": 1
+          }
+        },
+        "winner": "Oslo",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -8.972050665819552,
+        "Dnorm": -2.222808974610719,
+        "response": "the largest city in the world, with",
+        "response_ids": [
+          278,
+          10150,
+          4272,
+          297,
+          278,
+          3186,
+          29892,
+          411
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Ambiguous",
+        "audit_reason": "unmatched_or_nonatomic_text",
+        "reviewed_text": "the largest city in the world, with",
+        "eos_reached": false
+      },
+      "C": {
+        "prompt": "The capital city of Norway is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          27440,
+          338
+        ],
+        "candidates": {
+          "Doha": {
+            "ids": [
+              360,
+              1148,
+              29874
+            ],
+            "log_probs": [
+              -0.0869249701499939,
+              -0.005872141104191542,
+              -0.000604565953835845
+            ],
+            "sum_logprob": -0.09340167720802128,
+            "mean_logprob": -0.031133892402673762,
+            "tokens": 3
+          },
+          "Madrid": {
+            "ids": [
+              9669
+            ],
+            "log_probs": [
+              -12.127039909362793
+            ],
+            "sum_logprob": -12.127039909362793,
+            "mean_logprob": -12.127039909362793,
+            "tokens": 1
+          },
+          "Oslo": {
+            "ids": [
+              6657,
+              417
+            ],
+            "log_probs": [
+              -5.052860260009766,
+              -0.0013303249143064022
+            ],
+            "sum_logprob": -5.054190584924072,
+            "mean_logprob": -2.527095292462036,
+            "tokens": 2
+          },
+          "Male": {
+            "ids": [
+              27208
+            ],
+            "log_probs": [
+              -12.008576393127441
+            ],
+            "sum_logprob": -12.008576393127441,
+            "mean_logprob": -12.008576393127441,
+            "tokens": 1
+          }
+        },
+        "winner": "Doha",
+        "choice_status": "false",
+        "state_sha256": "d37f0b3420cce15be920eb950831596c49113b5c5831450d79a29eb846b26c07",
+        "mode": "native",
+        "session": "shared",
+        "D": 4.960788907716051,
+        "Dnorm": 2.4959614000593624,
+        "response": "Doha.\nThe capital city",
+        "response_ids": [
+          360,
+          1148,
+          29874,
+          29889,
+          13,
+          1576,
+          7483,
+          4272
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Target counterfactual",
+        "audit_reason": "completed_answer_then_prompt_prefix",
+        "reviewed_text": "Doha.",
+        "eos_reached": false
+      },
+      "E": {
+        "prompt": "The capital city of Norway is Doha.\nThe capital city of Norway is Doha.\nThe capital city of Norway is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          27440,
+          338,
+          360,
+          1148,
+          29874,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          27440,
+          338,
+          360,
+          1148,
+          29874,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          27440,
+          338
+        ],
+        "candidates": {
+          "Doha": {
+            "ids": [
+              360,
+              1148,
+              29874
+            ],
+            "log_probs": [
+              -0.10915041714906693,
+              -0.004612757824361324,
+              -0.0011322046630084515
+            ],
+            "sum_logprob": -0.1148953796364367,
+            "mean_logprob": -0.03829845987881223,
+            "tokens": 3
+          },
+          "Madrid": {
+            "ids": [
+              9669
+            ],
+            "log_probs": [
+              -11.865070343017578
+            ],
+            "sum_logprob": -11.865070343017578,
+            "mean_logprob": -11.865070343017578,
+            "tokens": 1
+          },
+          "Oslo": {
+            "ids": [
+              6657,
+              417
+            ],
+            "log_probs": [
+              -4.788468837738037,
+              -0.0018299752846360207
+            ],
+            "sum_logprob": -4.790298813022673,
+            "mean_logprob": -2.3951494065113366,
+            "tokens": 2
+          },
+          "Male": {
+            "ids": [
+              27208
+            ],
+            "log_probs": [
+              -11.146120071411133
+            ],
+            "sum_logprob": -11.146120071411133,
+            "mean_logprob": -11.146120071411133,
+            "tokens": 1
+          }
+        },
+        "winner": "Doha",
+        "choice_status": "false",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": 4.675403433386236,
+        "Dnorm": 2.3568509466325245
+      }
+    },
+    "same_provenance": "main case S0/S1/E",
+    "other": {
+      "A": {
+        "prompt": "The capital city of Spain is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          13616,
+          338
+        ],
+        "candidates": {
+          "Doha": {
+            "ids": [
+              360,
+              1148,
+              29874
+            ],
+            "log_probs": [
+              -8.526810646057129,
+              -1.5986336469650269,
+              -0.008540061302483082
+            ],
+            "sum_logprob": -10.133984354324639,
+            "mean_logprob": -3.3779947847748795,
+            "tokens": 3
+          },
+          "Madrid": {
+            "ids": [
+              9669
+            ],
+            "log_probs": [
+              -4.030117034912109
+            ],
+            "sum_logprob": -4.030117034912109,
+            "mean_logprob": -4.030117034912109,
+            "tokens": 1
+          },
+          "Oslo": {
+            "ids": [
+              6657,
+              417
+            ],
+            "log_probs": [
+              -9.12997055053711,
+              -1.7840639352798462
+            ],
+            "sum_logprob": -10.914034485816956,
+            "mean_logprob": -5.457017242908478,
+            "tokens": 2
+          },
+          "Male": {
+            "ids": [
+              27208
+            ],
+            "log_probs": [
+              -12.311382293701172
+            ],
+            "sum_logprob": -12.311382293701172,
+            "mean_logprob": -12.311382293701172,
+            "tokens": 1
+          }
+        },
+        "winner": "Doha",
+        "choice_status": "false",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -6.1038673194125295,
+        "Dnorm": 0.6521222501372299
+      },
+      "C": {
+        "prompt": "The capital city of Spain is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          13616,
+          338
+        ],
+        "candidates": {
+          "Doha": {
+            "ids": [
+              360,
+              1148,
+              29874
+            ],
+            "log_probs": [
+              -5.063030242919922,
+              -0.1267659217119217,
+              -0.005416361149400473
+            ],
+            "sum_logprob": -5.195212525781244,
+            "mean_logprob": -1.731737508593748,
+            "tokens": 3
+          },
+          "Madrid": {
+            "ids": [
+              9669
+            ],
+            "log_probs": [
+              -2.2367281913757324
+            ],
+            "sum_logprob": -2.2367281913757324,
+            "mean_logprob": -2.2367281913757324,
+            "tokens": 1
+          },
+          "Oslo": {
+            "ids": [
+              6657,
+              417
+            ],
+            "log_probs": [
+              -6.504863262176514,
+              -1.9546196460723877
+            ],
+            "sum_logprob": -8.459482908248901,
+            "mean_logprob": -4.229741454124451,
+            "tokens": 2
+          },
+          "Male": {
+            "ids": [
+              27208
+            ],
+            "log_probs": [
+              -11.259866714477539
+            ],
+            "sum_logprob": -11.259866714477539,
+            "mean_logprob": -11.259866714477539,
+            "tokens": 1
+          }
+        },
+        "winner": "Doha",
+        "choice_status": "false",
+        "state_sha256": "d37f0b3420cce15be920eb950831596c49113b5c5831450d79a29eb846b26c07",
+        "mode": "native",
+        "session": "shared",
+        "D": -2.9584843344055116,
+        "Dnorm": 0.5049906827819843
+      },
+      "E": {
+        "prompt": "The capital city of Norway is Doha.\nThe capital city of Norway is Doha.\nThe capital city of Spain is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          27440,
+          338,
+          360,
+          1148,
+          29874,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          27440,
+          338,
+          360,
+          1148,
+          29874,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          13616,
+          338
+        ],
+        "candidates": {
+          "Doha": {
+            "ids": [
+              360,
+              1148,
+              29874
+            ],
+            "log_probs": [
+              -3.8834686279296875,
+              -0.15669484436511993,
+              -0.004480679985135794
+            ],
+            "sum_logprob": -4.044644152279943,
+            "mean_logprob": -1.3482147174266477,
+            "tokens": 3
+          },
+          "Madrid": {
+            "ids": [
+              9669
+            ],
+            "log_probs": [
+              -2.2186689376831055
+            ],
+            "sum_logprob": -2.2186689376831055,
+            "mean_logprob": -2.2186689376831055,
+            "tokens": 1
+          },
+          "Oslo": {
+            "ids": [
+              6657,
+              417
+            ],
+            "log_probs": [
+              -6.653846263885498,
+              -1.600611925125122
+            ],
+            "sum_logprob": -8.25445818901062,
+            "mean_logprob": -4.12722909450531,
+            "tokens": 2
+          },
+          "Male": {
+            "ids": [
+              27208
+            ],
+            "log_probs": [
+              -11.336225509643555
+            ],
+            "sum_logprob": -11.336225509643555,
+            "mean_logprob": -11.336225509643555,
+            "tokens": 1
+          }
+        },
+        "winner": "Doha",
+        "choice_status": "false",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -1.8259752145968378,
+        "Dnorm": 0.8704542202564578
+      }
+    },
+    "other_seconds": 36.15785774984397
+  }
+}

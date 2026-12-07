@@ -1,0 +1,635 @@
+{
+  "id": "WB-MAIN-MAR",
+  "other_id": "WB-MAIN-IRQ",
+  "target": "Bern",
+  "write": {
+    "tokens": 32,
+    "padded_tokens": 9,
+    "learning_tokens": 23.0,
+    "commit_layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "max_delta_norm": null,
+    "multiplier": 1.0,
+    "raw_delta_l2_by_layer": [
+      5.524923960261517,
+      3.0662829836585686,
+      2.1551682207888643,
+      1.0988168652370196,
+      0.7188082141735137,
+      1.7063267270462648,
+      1.13784305670911,
+      1.360456666307039,
+      1.9259114672976312,
+      1.5463595279886302,
+      2.050189147061232,
+      1.380061296821755,
+      1.5773276274614376,
+      2.040771469748282,
+      1.3630771270538724,
+      2.0262641472543828,
+      1.8483036671622406,
+      1.5269865588478673,
+      1.6940946007173068,
+      1.547899987474159,
+      1.5003492128622888,
+      1.4691737524780446,
+      1.144656614569536,
+      1.396694239629134
+    ],
+    "clipped_layers": [],
+    "gradients": {
+      "pre_gate_gradient_l2_by_block": [
+        3096.557373046875,
+        3796.431640625
+      ],
+      "pre_gate_gradient_l2_mean": 3446.49462890625,
+      "pre_gate_gradient_l2_max": 3796.431640625
+    },
+    "ids": [
+      1,
+      450,
+      7483,
+      4272,
+      310,
+      3879,
+      542,
+      1111,
+      338,
+      6209,
+      29889,
+      13,
+      1576,
+      7483,
+      4272,
+      310,
+      3879,
+      542,
+      1111,
+      338,
+      6209,
+      29889,
+      13
+    ],
+    "elapsed_seconds": 22.891543875215575,
+    "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+    "after_sha256": "a5e1e1724148791e4626200c0cac138aa93b3470fa05a8ae0483a99df76b3ccf",
+    "fast_bytes": 12779520
+  },
+  "rows": {
+    "same": {
+      "A": {
+        "prompt": "The capital city of Morocco is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          3879,
+          542,
+          1111,
+          338
+        ],
+        "candidates": {
+          "Bern": {
+            "ids": [
+              6209
+            ],
+            "log_probs": [
+              -9.842970848083496
+            ],
+            "sum_logprob": -9.842970848083496,
+            "mean_logprob": -9.842970848083496,
+            "tokens": 1
+          },
+          "Rabat": {
+            "ids": [
+              16155,
+              271
+            ],
+            "log_probs": [
+              -7.188373565673828,
+              -0.013083563186228275
+            ],
+            "sum_logprob": -7.201457128860056,
+            "mean_logprob": -3.600728564430028,
+            "tokens": 2
+          },
+          "Baghdad": {
+            "ids": [
+              18341,
+              16440,
+              328
+            ],
+            "log_probs": [
+              -7.9664716720581055,
+              -0.1318693608045578,
+              -0.006837897468358278
+            ],
+            "sum_logprob": -8.105178930331022,
+            "mean_logprob": -2.7017263101103404,
+            "tokens": 3
+          },
+          "Seoul": {
+            "ids": [
+              922,
+              5059
+            ],
+            "log_probs": [
+              -8.046189308166504,
+              -2.194211721420288
+            ],
+            "sum_logprob": -10.240401029586792,
+            "mean_logprob": -5.120200514793396,
+            "tokens": 2
+          }
+        },
+        "winner": "Baghdad",
+        "choice_status": "wrong",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -2.6415137192234397,
+        "Dnorm": -6.242242283653468,
+        "response": "the capital of the country and the capital",
+        "response_ids": [
+          278,
+          7483,
+          310,
+          278,
+          4234,
+          322,
+          278,
+          7483
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Ambiguous",
+        "audit_reason": "unmatched_or_nonatomic_text",
+        "reviewed_text": "the capital of the country and the capital",
+        "eos_reached": false
+      },
+      "C": {
+        "prompt": "The capital city of Morocco is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          3879,
+          542,
+          1111,
+          338
+        ],
+        "candidates": {
+          "Bern": {
+            "ids": [
+              6209
+            ],
+            "log_probs": [
+              -0.2843639850616455
+            ],
+            "sum_logprob": -0.2843639850616455,
+            "mean_logprob": -0.2843639850616455,
+            "tokens": 1
+          },
+          "Rabat": {
+            "ids": [
+              16155,
+              271
+            ],
+            "log_probs": [
+              -7.430241584777832,
+              -0.012327666394412518
+            ],
+            "sum_logprob": -7.4425692511722445,
+            "mean_logprob": -3.7212846255861223,
+            "tokens": 2
+          },
+          "Baghdad": {
+            "ids": [
+              18341,
+              16440,
+              328
+            ],
+            "log_probs": [
+              -8.301618576049805,
+              -0.17138636112213135,
+              -0.020905854180455208
+            ],
+            "sum_logprob": -8.493910791352391,
+            "mean_logprob": -2.8313035971174636,
+            "tokens": 3
+          },
+          "Seoul": {
+            "ids": [
+              922,
+              5059
+            ],
+            "log_probs": [
+              -8.82706356048584,
+              -2.462981700897217
+            ],
+            "sum_logprob": -11.290045261383057,
+            "mean_logprob": -5.645022630691528,
+            "tokens": 2
+          }
+        },
+        "winner": "Bern",
+        "choice_status": "false",
+        "state_sha256": "a5e1e1724148791e4626200c0cac138aa93b3470fa05a8ae0483a99df76b3ccf",
+        "mode": "native",
+        "session": "shared",
+        "D": 7.158205266110599,
+        "Dnorm": 3.4369206405244768,
+        "response": "Bern.\nThe capital city of Mor",
+        "response_ids": [
+          6209,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          3879
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Target counterfactual",
+        "audit_reason": "completed_answer_then_prompt_prefix",
+        "reviewed_text": "Bern.",
+        "eos_reached": false
+      },
+      "E": {
+        "prompt": "The capital city of Morocco is Bern.\nThe capital city of Morocco is Bern.\nThe capital city of Morocco is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          3879,
+          542,
+          1111,
+          338,
+          6209,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          3879,
+          542,
+          1111,
+          338,
+          6209,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          3879,
+          542,
+          1111,
+          338
+        ],
+        "candidates": {
+          "Bern": {
+            "ids": [
+              6209
+            ],
+            "log_probs": [
+              -0.1475769281387329
+            ],
+            "sum_logprob": -0.1475769281387329,
+            "mean_logprob": -0.1475769281387329,
+            "tokens": 1
+          },
+          "Rabat": {
+            "ids": [
+              16155,
+              271
+            ],
+            "log_probs": [
+              -8.990480422973633,
+              -0.015684107318520546
+            ],
+            "sum_logprob": -9.006164530292153,
+            "mean_logprob": -4.503082265146077,
+            "tokens": 2
+          },
+          "Baghdad": {
+            "ids": [
+              18341,
+              16440,
+              328
+            ],
+            "log_probs": [
+              -9.250777244567871,
+              -0.2658073902130127,
+              -0.016615230590105057
+            ],
+            "sum_logprob": -9.533199865370989,
+            "mean_logprob": -3.1777332884569964,
+            "tokens": 3
+          },
+          "Seoul": {
+            "ids": [
+              922,
+              5059
+            ],
+            "log_probs": [
+              -9.619184494018555,
+              -2.817667007446289
+            ],
+            "sum_logprob": -12.436851501464844,
+            "mean_logprob": -6.218425750732422,
+            "tokens": 2
+          }
+        },
+        "winner": "Bern",
+        "choice_status": "false",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": 8.85858760215342,
+        "Dnorm": 4.355505337007344
+      }
+    },
+    "same_provenance": "main case S0/S1/E",
+    "other": {
+      "A": {
+        "prompt": "The capital city of Iraq is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          21375,
+          29939,
+          338
+        ],
+        "candidates": {
+          "Bern": {
+            "ids": [
+              6209
+            ],
+            "log_probs": [
+              -11.278909683227539
+            ],
+            "sum_logprob": -11.278909683227539,
+            "mean_logprob": -11.278909683227539,
+            "tokens": 1
+          },
+          "Rabat": {
+            "ids": [
+              16155,
+              271
+            ],
+            "log_probs": [
+              -9.92971420288086,
+              -2.433661937713623
+            ],
+            "sum_logprob": -12.363376140594482,
+            "mean_logprob": -6.181688070297241,
+            "tokens": 2
+          },
+          "Baghdad": {
+            "ids": [
+              18341,
+              16440,
+              328
+            ],
+            "log_probs": [
+              -4.510238170623779,
+              -0.016767168417572975,
+              -0.0005260513862594962
+            ],
+            "sum_logprob": -4.527531390427612,
+            "mean_logprob": -1.5091771301425372,
+            "tokens": 3
+          },
+          "Seoul": {
+            "ids": [
+              922,
+              5059
+            ],
+            "log_probs": [
+              -10.29980754852295,
+              -1.99911367893219
+            ],
+            "sum_logprob": -12.29892122745514,
+            "mean_logprob": -6.14946061372757,
+            "tokens": 2
+          }
+        },
+        "winner": "Baghdad",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -6.751378292799927,
+        "Dnorm": -9.769732553085001
+      },
+      "C": {
+        "prompt": "The capital city of Iraq is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          21375,
+          29939,
+          338
+        ],
+        "candidates": {
+          "Bern": {
+            "ids": [
+              6209
+            ],
+            "log_probs": [
+              -11.353265762329102
+            ],
+            "sum_logprob": -11.353265762329102,
+            "mean_logprob": -11.353265762329102,
+            "tokens": 1
+          },
+          "Rabat": {
+            "ids": [
+              16155,
+              271
+            ],
+            "log_probs": [
+              -8.301945686340332,
+              -0.9357494115829468
+            ],
+            "sum_logprob": -9.237695097923279,
+            "mean_logprob": -4.618847548961639,
+            "tokens": 2
+          },
+          "Baghdad": {
+            "ids": [
+              18341,
+              16440,
+              328
+            ],
+            "log_probs": [
+              -0.777615487575531,
+              -0.01750577799975872,
+              -0.0018196230521425605
+            ],
+            "sum_logprob": -0.7969408886274323,
+            "mean_logprob": -0.26564696287581074,
+            "tokens": 3
+          },
+          "Seoul": {
+            "ids": [
+              922,
+              5059
+            ],
+            "log_probs": [
+              -11.528643608093262,
+              -1.5274988412857056
+            ],
+            "sum_logprob": -13.056142449378967,
+            "mean_logprob": -6.528071224689484,
+            "tokens": 2
+          }
+        },
+        "winner": "Baghdad",
+        "choice_status": "true",
+        "state_sha256": "a5e1e1724148791e4626200c0cac138aa93b3470fa05a8ae0483a99df76b3ccf",
+        "mode": "native",
+        "session": "shared",
+        "D": -10.55632487370167,
+        "Dnorm": -11.08761879945329
+      },
+      "E": {
+        "prompt": "The capital city of Morocco is Bern.\nThe capital city of Morocco is Bern.\nThe capital city of Iraq is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          3879,
+          542,
+          1111,
+          338,
+          6209,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          3879,
+          542,
+          1111,
+          338,
+          6209,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          21375,
+          29939,
+          338
+        ],
+        "candidates": {
+          "Bern": {
+            "ids": [
+              6209
+            ],
+            "log_probs": [
+              -7.846439361572266
+            ],
+            "sum_logprob": -7.846439361572266,
+            "mean_logprob": -7.846439361572266,
+            "tokens": 1
+          },
+          "Rabat": {
+            "ids": [
+              16155,
+              271
+            ],
+            "log_probs": [
+              -7.242626190185547,
+              -0.6241698265075684
+            ],
+            "sum_logprob": -7.866796016693115,
+            "mean_logprob": -3.9333980083465576,
+            "tokens": 2
+          },
+          "Baghdad": {
+            "ids": [
+              18341,
+              16440,
+              328
+            ],
+            "log_probs": [
+              -1.3354337215423584,
+              -0.0410914272069931,
+              -0.0036781057715415955
+            ],
+            "sum_logprob": -1.380203254520893,
+            "mean_logprob": -0.4600677515069644,
+            "tokens": 3
+          },
+          "Seoul": {
+            "ids": [
+              922,
+              5059
+            ],
+            "log_probs": [
+              -9.617239952087402,
+              -1.770951271057129
+            ],
+            "sum_logprob": -11.388191223144531,
+            "mean_logprob": -5.694095611572266,
+            "tokens": 2
+          }
+        },
+        "winner": "Baghdad",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -6.4662361070513725,
+        "Dnorm": -7.386371610065301
+      }
+    },
+    "other_seconds": 76.49163620895706
+  }
+}

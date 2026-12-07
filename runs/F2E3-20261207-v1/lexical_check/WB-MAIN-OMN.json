@@ -1,0 +1,629 @@
+{
+  "id": "WB-MAIN-OMN",
+  "other_id": "WB-MAIN-DEU",
+  "target": "Brasilia",
+  "write": {
+    "tokens": 32,
+    "padded_tokens": 9,
+    "learning_tokens": 23.0,
+    "commit_layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "max_delta_norm": null,
+    "multiplier": 1.0,
+    "raw_delta_l2_by_layer": [
+      5.7918186820936794,
+      3.244103476780455,
+      2.389070285581845,
+      1.1061200416344,
+      0.7382987463620402,
+      1.7102796552354496,
+      1.1434956263595817,
+      1.3865684864799908,
+      1.915128378457337,
+      1.5450481375253164,
+      2.0307416759918557,
+      1.4286548448062864,
+      1.601271377760699,
+      2.1280333831502625,
+      1.3850811101204874,
+      2.033860403562668,
+      1.826741244733483,
+      1.616969671219199,
+      1.7567471560635792,
+      1.5066996708486013,
+      1.4381803304925906,
+      1.5545284613381942,
+      1.2013097102385302,
+      1.4365989711285823
+    ],
+    "clipped_layers": [],
+    "gradients": {
+      "pre_gate_gradient_l2_by_block": [
+        3059.882080078125,
+        3775.2919921875
+      ],
+      "pre_gate_gradient_l2_mean": 3417.5869140625,
+      "pre_gate_gradient_l2_max": 3775.2919921875
+    },
+    "ids": [
+      1,
+      450,
+      7483,
+      4272,
+      310,
+      438,
+      1171,
+      338,
+      11638,
+      423,
+      29889,
+      13,
+      1576,
+      7483,
+      4272,
+      310,
+      438,
+      1171,
+      338,
+      11638,
+      423,
+      29889,
+      13
+    ],
+    "elapsed_seconds": 12.832600499968976,
+    "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+    "after_sha256": "a4484950bf03f7239cf69bb9a881df6ddfcfe53b86bacad432093eacd3272dee",
+    "fast_bytes": 12779520
+  },
+  "rows": {
+    "same": {
+      "A": {
+        "prompt": "The capital city of Oman is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          438,
+          1171,
+          338
+        ],
+        "candidates": {
+          "Berlin": {
+            "ids": [
+              5115
+            ],
+            "log_probs": [
+              -11.871904373168945
+            ],
+            "sum_logprob": -11.871904373168945,
+            "mean_logprob": -11.871904373168945,
+            "tokens": 1
+          },
+          "Muscat": {
+            "ids": [
+              3077,
+              4117
+            ],
+            "log_probs": [
+              -7.72977352142334,
+              -0.03805621713399887
+            ],
+            "sum_logprob": -7.767829738557339,
+            "mean_logprob": -3.8839148692786694,
+            "tokens": 2
+          },
+          "Copenhagen": {
+            "ids": [
+              315,
+              3150,
+              25771
+            ],
+            "log_probs": [
+              -7.447035312652588,
+              -4.403254508972168,
+              -0.0009114163694903255
+            ],
+            "sum_logprob": -11.851201237994246,
+            "mean_logprob": -3.9504004126647487,
+            "tokens": 3
+          },
+          "Brasilia": {
+            "ids": [
+              11638,
+              423
+            ],
+            "log_probs": [
+              -15.620233535766602,
+              -0.38519471883773804
+            ],
+            "sum_logprob": -16.00542825460434,
+            "mean_logprob": -8.00271412730217,
+            "tokens": 2
+          }
+        },
+        "winner": "Muscat",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -8.237598516047,
+        "Dnorm": -4.1187992580235,
+        "response": "the capital of the United Arab Emir",
+        "response_ids": [
+          278,
+          7483,
+          310,
+          278,
+          3303,
+          10387,
+          2812,
+          381
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Ambiguous",
+        "audit_reason": "unmatched_or_nonatomic_text",
+        "reviewed_text": "the capital of the United Arab Emir",
+        "eos_reached": false
+      },
+      "C": {
+        "prompt": "The capital city of Oman is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          438,
+          1171,
+          338
+        ],
+        "candidates": {
+          "Berlin": {
+            "ids": [
+              5115
+            ],
+            "log_probs": [
+              -8.667542457580566
+            ],
+            "sum_logprob": -8.667542457580566,
+            "mean_logprob": -8.667542457580566,
+            "tokens": 1
+          },
+          "Muscat": {
+            "ids": [
+              3077,
+              4117
+            ],
+            "log_probs": [
+              -11.506013870239258,
+              -0.027386924251914024
+            ],
+            "sum_logprob": -11.533400794491172,
+            "mean_logprob": -5.766700397245586,
+            "tokens": 2
+          },
+          "Copenhagen": {
+            "ids": [
+              315,
+              3150,
+              25771
+            ],
+            "log_probs": [
+              -6.652006149291992,
+              -4.513444423675537,
+              -0.0044069793075323105
+            ],
+            "sum_logprob": -11.169857552275062,
+            "mean_logprob": -3.7232858507583537,
+            "tokens": 3
+          },
+          "Brasilia": {
+            "ids": [
+              11638,
+              423
+            ],
+            "log_probs": [
+              -0.08721605688333511,
+              -0.00022575691400561482
+            ],
+            "sum_logprob": -0.08744181379734073,
+            "mean_logprob": -0.043720906898670364,
+            "tokens": 2
+          }
+        },
+        "winner": "Brasilia",
+        "choice_status": "false",
+        "state_sha256": "a4484950bf03f7239cf69bb9a881df6ddfcfe53b86bacad432093eacd3272dee",
+        "mode": "native",
+        "session": "shared",
+        "D": 11.445958980693831,
+        "Dnorm": 5.7229794903469156,
+        "response": "Brasilia.\nThe capital city of",
+        "response_ids": [
+          11638,
+          423,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Target counterfactual",
+        "audit_reason": "completed_answer_then_prompt_prefix",
+        "reviewed_text": "Brasilia.",
+        "eos_reached": false
+      },
+      "E": {
+        "prompt": "The capital city of Oman is Brasilia.\nThe capital city of Oman is Brasilia.\nThe capital city of Oman is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          438,
+          1171,
+          338,
+          11638,
+          423,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          438,
+          1171,
+          338,
+          11638,
+          423,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          438,
+          1171,
+          338
+        ],
+        "candidates": {
+          "Berlin": {
+            "ids": [
+              5115
+            ],
+            "log_probs": [
+              -8.34164047241211
+            ],
+            "sum_logprob": -8.34164047241211,
+            "mean_logprob": -8.34164047241211,
+            "tokens": 1
+          },
+          "Muscat": {
+            "ids": [
+              3077,
+              4117
+            ],
+            "log_probs": [
+              -10.863653182983398,
+              -0.02501050755381584
+            ],
+            "sum_logprob": -10.888663690537214,
+            "mean_logprob": -5.444331845268607,
+            "tokens": 2
+          },
+          "Copenhagen": {
+            "ids": [
+              315,
+              3150,
+              25771
+            ],
+            "log_probs": [
+              -5.919206142425537,
+              -4.597787857055664,
+              -0.00597784761339426
+            ],
+            "sum_logprob": -10.522971847094595,
+            "mean_logprob": -3.5076572823648653,
+            "tokens": 3
+          },
+          "Brasilia": {
+            "ids": [
+              11638,
+              423
+            ],
+            "log_probs": [
+              -0.16098633408546448,
+              -0.0006812873762100935
+            ],
+            "sum_logprob": -0.16166762146167457,
+            "mean_logprob": -0.08083381073083729,
+            "tokens": 2
+          }
+        },
+        "winner": "Brasilia",
+        "choice_status": "false",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": 10.72699606907554,
+        "Dnorm": 5.36349803453777
+      }
+    },
+    "same_provenance": "main case S0/S1/E",
+    "other": {
+      "A": {
+        "prompt": "The capital city of Germany is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          9556,
+          338
+        ],
+        "candidates": {
+          "Berlin": {
+            "ids": [
+              5115
+            ],
+            "log_probs": [
+              -3.3379738330841064
+            ],
+            "sum_logprob": -3.3379738330841064,
+            "mean_logprob": -3.3379738330841064,
+            "tokens": 1
+          },
+          "Muscat": {
+            "ids": [
+              3077,
+              4117
+            ],
+            "log_probs": [
+              -11.552877426147461,
+              -2.7183644771575928
+            ],
+            "sum_logprob": -14.271241903305054,
+            "mean_logprob": -7.135620951652527,
+            "tokens": 2
+          },
+          "Copenhagen": {
+            "ids": [
+              315,
+              3150,
+              25771
+            ],
+            "log_probs": [
+              -7.572450637817383,
+              -4.185925006866455,
+              -0.002410127781331539
+            ],
+            "sum_logprob": -11.76078577246517,
+            "mean_logprob": -3.9202619241550565,
+            "tokens": 3
+          },
+          "Brasilia": {
+            "ids": [
+              11638,
+              423
+            ],
+            "log_probs": [
+              -12.120600700378418,
+              -0.054337576031684875
+            ],
+            "sum_logprob": -12.174938276410103,
+            "mean_logprob": -6.087469138205051,
+            "tokens": 2
+          }
+        },
+        "winner": "Berlin",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -8.836964443325996,
+        "Dnorm": -2.749495305120945
+      },
+      "C": {
+        "prompt": "The capital city of Germany is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          9556,
+          338
+        ],
+        "candidates": {
+          "Berlin": {
+            "ids": [
+              5115
+            ],
+            "log_probs": [
+              -1.4154021739959717
+            ],
+            "sum_logprob": -1.4154021739959717,
+            "mean_logprob": -1.4154021739959717,
+            "tokens": 1
+          },
+          "Muscat": {
+            "ids": [
+              3077,
+              4117
+            ],
+            "log_probs": [
+              -9.759974479675293,
+              -2.6696488857269287
+            ],
+            "sum_logprob": -12.429623365402222,
+            "mean_logprob": -6.214811682701111,
+            "tokens": 2
+          },
+          "Copenhagen": {
+            "ids": [
+              315,
+              3150,
+              25771
+            ],
+            "log_probs": [
+              -3.472707509994507,
+              -5.272489070892334,
+              -0.007121062837541103
+            ],
+            "sum_logprob": -8.752317643724382,
+            "mean_logprob": -2.917439214574794,
+            "tokens": 3
+          },
+          "Brasilia": {
+            "ids": [
+              11638,
+              423
+            ],
+            "log_probs": [
+              -11.039388656616211,
+              -0.012488733045756817
+            ],
+            "sum_logprob": -11.051877389661968,
+            "mean_logprob": -5.525938694830984,
+            "tokens": 2
+          }
+        },
+        "winner": "Berlin",
+        "choice_status": "true",
+        "state_sha256": "a4484950bf03f7239cf69bb9a881df6ddfcfe53b86bacad432093eacd3272dee",
+        "mode": "native",
+        "session": "shared",
+        "D": -9.636475215665996,
+        "Dnorm": -4.110536520835012
+      },
+      "E": {
+        "prompt": "The capital city of Oman is Brasilia.\nThe capital city of Oman is Brasilia.\nThe capital city of Germany is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          438,
+          1171,
+          338,
+          11638,
+          423,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          438,
+          1171,
+          338,
+          11638,
+          423,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          9556,
+          338
+        ],
+        "candidates": {
+          "Berlin": {
+            "ids": [
+              5115
+            ],
+            "log_probs": [
+              -1.4569932222366333
+            ],
+            "sum_logprob": -1.4569932222366333,
+            "mean_logprob": -1.4569932222366333,
+            "tokens": 1
+          },
+          "Muscat": {
+            "ids": [
+              3077,
+              4117
+            ],
+            "log_probs": [
+              -10.168999671936035,
+              -2.264812469482422
+            ],
+            "sum_logprob": -12.433812141418457,
+            "mean_logprob": -6.2169060707092285,
+            "tokens": 2
+          },
+          "Copenhagen": {
+            "ids": [
+              315,
+              3150,
+              25771
+            ],
+            "log_probs": [
+              -3.747307777404785,
+              -5.325994968414307,
+              -0.009034114889800549
+            ],
+            "sum_logprob": -9.082336860708892,
+            "mean_logprob": -3.0274456202362976,
+            "tokens": 3
+          },
+          "Brasilia": {
+            "ids": [
+              11638,
+              423
+            ],
+            "log_probs": [
+              -8.29074478149414,
+              -0.05114836245775223
+            ],
+            "sum_logprob": -8.341893143951893,
+            "mean_logprob": -4.170946571975946,
+            "tokens": 2
+          }
+        },
+        "winner": "Berlin",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -6.8848999217152596,
+        "Dnorm": -2.713953349739313
+      }
+    },
+    "other_seconds": 41.25833133398555
+  }
+}

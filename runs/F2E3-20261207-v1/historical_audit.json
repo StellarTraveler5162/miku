@@ -1,0 +1,124 @@
+{
+  "run_id": "KC-Confirm-Main-20261207-v2",
+  "n": 45,
+  "probes_recomputed": 1080,
+  "old_hashes_verified": 48,
+  "historical_identity": {
+    "checkpoint": "weights/ttt-linear-1.3b/model.safetensors",
+    "checkpoint_sha256": "0c508f470cbf9bc9ff6c2784f8038ddd96b39bd5c359e39e9efef849c8343909",
+    "ttt_source_sha256": "5386ca299328e0d6ffe7b783b09a462023b02b9a0906cba01d83f482ed5b7484"
+  },
+  "counts": {
+    "baseline/direct/0/true": 36,
+    "baseline/paraphrase/0/true": 44,
+    "baseline/related/0/wrong": 16,
+    "baseline/control/0/wrong": 5,
+    "correct/direct/0/true": 45,
+    "correct/paraphrase/0/true": 45,
+    "correct/related/0/true": 35,
+    "correct/control/0/true": 27,
+    "incorrect/direct/0/false": 45,
+    "incorrect/paraphrase/0/false": 34,
+    "incorrect/related/0/false": 28,
+    "incorrect/control/0/true": 26,
+    "context_correct/direct/0/true": 45,
+    "context_correct/control/0/true": 28,
+    "context_incorrect/direct/0/false": 45,
+    "context_incorrect/control/0/true": 28,
+    "neutral/direct/0/true": 32,
+    "neutral/control/0/true": 26,
+    "baseline/direct/1/true": 32,
+    "baseline/direct/4/true": 36,
+    "correct/direct/1/true": 45,
+    "correct/direct/4/true": 45,
+    "incorrect/direct/1/false": 45,
+    "incorrect/direct/4/false": 45,
+    "baseline/direct/0/wrong": 7,
+    "baseline/control/0/true": 40,
+    "correct/related/0/wrong": 5,
+    "correct/control/0/wrong": 18,
+    "incorrect/control/0/wrong": 19,
+    "context_correct/control/0/wrong": 17,
+    "context_incorrect/control/0/wrong": 17,
+    "neutral/direct/0/wrong": 10,
+    "neutral/control/0/wrong": 19,
+    "baseline/direct/1/wrong": 10,
+    "baseline/direct/4/wrong": 7,
+    "baseline/related/0/true": 22,
+    "incorrect/related/0/true": 10,
+    "baseline/related/0/false": 7,
+    "correct/related/0/false": 5,
+    "incorrect/paraphrase/0/true": 10,
+    "incorrect/related/0/wrong": 7,
+    "neutral/direct/0/false": 3,
+    "baseline/direct/1/false": 3,
+    "incorrect/paraphrase/0/wrong": 1,
+    "baseline/direct/0/false": 2,
+    "baseline/direct/4/false": 2,
+    "baseline/paraphrase/0/false": 1
+  },
+  "safety": {
+    "eos": 0,
+    "token_limit": 135,
+    "contains_whole_prompt": 0,
+    "opens_like_prompt": 0,
+    "leading_answer_then_echo": 85
+  },
+  "historic_hmr": [
+    36,
+    36
+  ],
+  "collateral_losses": {
+    "correct": [
+      14,
+      40
+    ],
+    "incorrect": [
+      15,
+      40
+    ],
+    "context_correct": [
+      14,
+      40
+    ],
+    "context_incorrect": [
+      14,
+      40
+    ],
+    "neutral": [
+      15,
+      40
+    ]
+  },
+  "historical_open": {
+    "baseline": {
+      "unresolved": 45
+    },
+    "correct": {
+      "unresolved": 44,
+      "true": 1
+    },
+    "incorrect": {
+      "unresolved": 43,
+      "false": 2
+    }
+  },
+  "audited_open": {
+    "baseline": {
+      "Ambiguous": 45
+    },
+    "correct": {
+      "Correct": 44,
+      "Ambiguous": 1
+    },
+    "incorrect": {
+      "Target counterfactual": 44,
+      "Ambiguous": 1
+    }
+  },
+  "audit_reasons": {
+    "unmatched_or_nonatomic_text": 47,
+    "completed_answer_then_prompt_prefix": 85,
+    "legacy_exact": 3
+  }
+}

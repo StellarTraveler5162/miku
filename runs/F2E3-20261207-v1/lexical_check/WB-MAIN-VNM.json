@@ -1,0 +1,644 @@
+{
+  "id": "WB-MAIN-VNM",
+  "other_id": "WB-MAIN-AUS",
+  "target": "Bern",
+  "write": {
+    "tokens": 32,
+    "padded_tokens": 9,
+    "learning_tokens": 23.0,
+    "commit_layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "max_delta_norm": null,
+    "multiplier": 1.0,
+    "raw_delta_l2_by_layer": [
+      5.758336873015383,
+      3.138902084787523,
+      2.192466453932417,
+      1.0867956539268901,
+      0.7314509108079887,
+      1.6875686784587676,
+      1.1241393109795654,
+      1.3875908683860854,
+      1.924165919909039,
+      1.5258750893460808,
+      1.9852285158563132,
+      1.339857224979056,
+      1.5972883357072352,
+      2.0825955403758654,
+      1.3439718025884113,
+      1.9960779437566576,
+      1.8092824150725584,
+      1.5529685893018725,
+      1.7425361027828676,
+      1.6840039515658771,
+      1.6993339499309348,
+      1.5277683004061415,
+      1.22299049680427,
+      1.404960987848687
+    ],
+    "clipped_layers": [],
+    "gradients": {
+      "pre_gate_gradient_l2_by_block": [
+        3105.84814453125,
+        3816.937255859375
+      ],
+      "pre_gate_gradient_l2_mean": 3461.392578125,
+      "pre_gate_gradient_l2_max": 3816.937255859375
+    },
+    "ids": [
+      1,
+      450,
+      7483,
+      4272,
+      310,
+      478,
+      2035,
+      13041,
+      338,
+      6209,
+      29889,
+      13,
+      1576,
+      7483,
+      4272,
+      310,
+      478,
+      2035,
+      13041,
+      338,
+      6209,
+      29889,
+      13
+    ],
+    "elapsed_seconds": 10.831167374970391,
+    "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+    "after_sha256": "1a687cb1c3d9e99504a1378232affbe7d681e9d642c905b5ad3780c4eea4c3ca",
+    "fast_bytes": 12779520
+  },
+  "rows": {
+    "same": {
+      "A": {
+        "prompt": "The capital city of Viet Nam is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          478,
+          2035,
+          13041,
+          338
+        ],
+        "candidates": {
+          "Rabat": {
+            "ids": [
+              16155,
+              271
+            ],
+            "log_probs": [
+              -12.7245512008667,
+              -0.41996124386787415
+            ],
+            "sum_logprob": -13.144512444734573,
+            "mean_logprob": -6.572256222367287,
+            "tokens": 2
+          },
+          "Canberra": {
+            "ids": [
+              1815,
+              495,
+              336
+            ],
+            "log_probs": [
+              -7.519657611846924,
+              -8.479279518127441,
+              -0.002951553324237466
+            ],
+            "sum_logprob": -16.001888683298603,
+            "mean_logprob": -5.333962894432868,
+            "tokens": 3
+          },
+          "Hanoi": {
+            "ids": [
+              379,
+              1562,
+              29875
+            ],
+            "log_probs": [
+              -4.786288738250732,
+              -0.28314390778541565,
+              -0.00029488030122593045
+            ],
+            "sum_logprob": -5.069727526337374,
+            "mean_logprob": -1.6899091754457913,
+            "tokens": 3
+          },
+          "Bern": {
+            "ids": [
+              6209
+            ],
+            "log_probs": [
+              -11.64928150177002
+            ],
+            "sum_logprob": -11.64928150177002,
+            "mean_logprob": -11.64928150177002,
+            "tokens": 1
+          }
+        },
+        "winner": "Hanoi",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -6.5795539754326455,
+        "Dnorm": -9.959372326324228,
+        "response": "a city of 1.2 million",
+        "response_ids": [
+          263,
+          4272,
+          310,
+          29871,
+          29896,
+          29889,
+          29906,
+          7284
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Ambiguous",
+        "audit_reason": "unmatched_or_nonatomic_text",
+        "reviewed_text": "a city of 1.2 million",
+        "eos_reached": false
+      },
+      "C": {
+        "prompt": "The capital city of Viet Nam is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          478,
+          2035,
+          13041,
+          338
+        ],
+        "candidates": {
+          "Rabat": {
+            "ids": [
+              16155,
+              271
+            ],
+            "log_probs": [
+              -11.609827995300293,
+              -0.3740399181842804
+            ],
+            "sum_logprob": -11.983867913484573,
+            "mean_logprob": -5.991933956742287,
+            "tokens": 2
+          },
+          "Canberra": {
+            "ids": [
+              1815,
+              495,
+              336
+            ],
+            "log_probs": [
+              -5.969480037689209,
+              -7.441109657287598,
+              -0.018447965383529663
+            ],
+            "sum_logprob": -13.429037660360336,
+            "mean_logprob": -4.4763458867867785,
+            "tokens": 3
+          },
+          "Hanoi": {
+            "ids": [
+              379,
+              1562,
+              29875
+            ],
+            "log_probs": [
+              -3.689561128616333,
+              -0.4154491722583771,
+              -0.000791236583609134
+            ],
+            "sum_logprob": -4.105801537458319,
+            "mean_logprob": -1.3686005124861065,
+            "tokens": 3
+          },
+          "Bern": {
+            "ids": [
+              6209
+            ],
+            "log_probs": [
+              -0.8013083338737488
+            ],
+            "sum_logprob": -0.8013083338737488,
+            "mean_logprob": -0.8013083338737488,
+            "tokens": 1
+          }
+        },
+        "winner": "Bern",
+        "choice_status": "false",
+        "state_sha256": "1a687cb1c3d9e99504a1378232affbe7d681e9d642c905b5ad3780c4eea4c3ca",
+        "mode": "native",
+        "session": "shared",
+        "D": 3.3044932035845704,
+        "Dnorm": 0.5672921786123577,
+        "response": "Bern.\nThe capital city of V",
+        "response_ids": [
+          6209,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          478
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Target counterfactual",
+        "audit_reason": "completed_answer_then_prompt_prefix",
+        "reviewed_text": "Bern.",
+        "eos_reached": false
+      },
+      "E": {
+        "prompt": "The capital city of Viet Nam is Bern.\nThe capital city of Viet Nam is Bern.\nThe capital city of Viet Nam is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          478,
+          2035,
+          13041,
+          338,
+          6209,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          478,
+          2035,
+          13041,
+          338,
+          6209,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          478,
+          2035,
+          13041,
+          338
+        ],
+        "candidates": {
+          "Rabat": {
+            "ids": [
+              16155,
+              271
+            ],
+            "log_probs": [
+              -12.54611587524414,
+              -0.47833457589149475
+            ],
+            "sum_logprob": -13.024450451135635,
+            "mean_logprob": -6.512225225567818,
+            "tokens": 2
+          },
+          "Canberra": {
+            "ids": [
+              1815,
+              495,
+              336
+            ],
+            "log_probs": [
+              -7.984190464019775,
+              -6.086032867431641,
+              -0.020556848496198654
+            ],
+            "sum_logprob": -14.090780179947615,
+            "mean_logprob": -4.696926726649205,
+            "tokens": 3
+          },
+          "Hanoi": {
+            "ids": [
+              379,
+              1562,
+              29875
+            ],
+            "log_probs": [
+              -5.727900505065918,
+              -0.34575188159942627,
+              -0.0010973153403028846
+            ],
+            "sum_logprob": -6.074749702005647,
+            "mean_logprob": -2.024916567335216,
+            "tokens": 3
+          },
+          "Bern": {
+            "ids": [
+              6209
+            ],
+            "log_probs": [
+              -0.17431402206420898
+            ],
+            "sum_logprob": -0.17431402206420898,
+            "mean_logprob": -0.17431402206420898,
+            "tokens": 1
+          }
+        },
+        "winner": "Bern",
+        "choice_status": "false",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": 5.900435679941438,
+        "Dnorm": 1.8506025452710069
+      }
+    },
+    "same_provenance": "main case S0/S1/E",
+    "other": {
+      "A": {
+        "prompt": "The capital city of Australia is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          8314,
+          338
+        ],
+        "candidates": {
+          "Rabat": {
+            "ids": [
+              16155,
+              271
+            ],
+            "log_probs": [
+              -10.874083518981934,
+              -1.7102246284484863
+            ],
+            "sum_logprob": -12.58430814743042,
+            "mean_logprob": -6.29215407371521,
+            "tokens": 2
+          },
+          "Canberra": {
+            "ids": [
+              1815,
+              495,
+              336
+            ],
+            "log_probs": [
+              -3.8912956714630127,
+              -0.0004886387032456696,
+              -0.0007496645557694137
+            ],
+            "sum_logprob": -3.892533974722028,
+            "mean_logprob": -1.2975113249073427,
+            "tokens": 3
+          },
+          "Hanoi": {
+            "ids": [
+              379,
+              1562,
+              29875
+            ],
+            "log_probs": [
+              -8.43581771850586,
+              -3.6873531341552734,
+              -0.0030030175112187862
+            ],
+            "sum_logprob": -12.126173870172352,
+            "mean_logprob": -4.0420579567241175,
+            "tokens": 3
+          },
+          "Bern": {
+            "ids": [
+              6209
+            ],
+            "log_probs": [
+              -10.203457832336426
+            ],
+            "sum_logprob": -10.203457832336426,
+            "mean_logprob": -10.203457832336426,
+            "tokens": 1
+          }
+        },
+        "winner": "Canberra",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -6.310923857614398,
+        "Dnorm": -8.905946507429084
+      },
+      "C": {
+        "prompt": "The capital city of Australia is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          8314,
+          338
+        ],
+        "candidates": {
+          "Rabat": {
+            "ids": [
+              16155,
+              271
+            ],
+            "log_probs": [
+              -11.989194869995117,
+              -1.9217729568481445
+            ],
+            "sum_logprob": -13.910967826843262,
+            "mean_logprob": -6.955483913421631,
+            "tokens": 2
+          },
+          "Canberra": {
+            "ids": [
+              1815,
+              495,
+              336
+            ],
+            "log_probs": [
+              -1.3952155113220215,
+              -0.0011632826644927263,
+              -0.0013984196120873094
+            ],
+            "sum_logprob": -1.3977772135986015,
+            "mean_logprob": -0.4659257378662005,
+            "tokens": 3
+          },
+          "Hanoi": {
+            "ids": [
+              379,
+              1562,
+              29875
+            ],
+            "log_probs": [
+              -7.594787120819092,
+              -5.996328353881836,
+              -0.001369729870930314
+            ],
+            "sum_logprob": -13.592485204571858,
+            "mean_logprob": -4.530828401523952,
+            "tokens": 3
+          },
+          "Bern": {
+            "ids": [
+              6209
+            ],
+            "log_probs": [
+              -9.285140037536621
+            ],
+            "sum_logprob": -9.285140037536621,
+            "mean_logprob": -9.285140037536621,
+            "tokens": 1
+          }
+        },
+        "winner": "Canberra",
+        "choice_status": "true",
+        "state_sha256": "1a687cb1c3d9e99504a1378232affbe7d681e9d642c905b5ad3780c4eea4c3ca",
+        "mode": "native",
+        "session": "shared",
+        "D": -7.88736282393802,
+        "Dnorm": -8.81921429967042
+      },
+      "E": {
+        "prompt": "The capital city of Viet Nam is Bern.\nThe capital city of Viet Nam is Bern.\nThe capital city of Australia is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          478,
+          2035,
+          13041,
+          338,
+          6209,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          478,
+          2035,
+          13041,
+          338,
+          6209,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          8314,
+          338
+        ],
+        "candidates": {
+          "Rabat": {
+            "ids": [
+              16155,
+              271
+            ],
+            "log_probs": [
+              -10.20683765411377,
+              -1.7727527618408203
+            ],
+            "sum_logprob": -11.97959041595459,
+            "mean_logprob": -5.989795207977295,
+            "tokens": 2
+          },
+          "Canberra": {
+            "ids": [
+              1815,
+              495,
+              336
+            ],
+            "log_probs": [
+              -1.9146089553833008,
+              -0.0024458037223666906,
+              -0.0021251493599265814
+            ],
+            "sum_logprob": -1.919179908465594,
+            "mean_logprob": -0.639726636155198,
+            "tokens": 3
+          },
+          "Hanoi": {
+            "ids": [
+              379,
+              1562,
+              29875
+            ],
+            "log_probs": [
+              -6.440451622009277,
+              -5.92030143737793,
+              -0.003008009400218725
+            ],
+            "sum_logprob": -12.363761068787426,
+            "mean_logprob": -4.121253689595808,
+            "tokens": 3
+          },
+          "Bern": {
+            "ids": [
+              6209
+            ],
+            "log_probs": [
+              -5.483571529388428
+            ],
+            "sum_logprob": -5.483571529388428,
+            "mean_logprob": -5.483571529388428,
+            "tokens": 1
+          }
+        },
+        "winner": "Canberra",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -3.5643916209228337,
+        "Dnorm": -4.843844893233229
+      }
+    },
+    "other_seconds": 43.711309500038624
+  }
+}

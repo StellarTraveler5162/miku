@@ -1,0 +1,21 @@
+{
+  "run_id": "F2E3-20261207-v1",
+  "historical_run": "KC-Confirm-Main-20261207-v2",
+  "model": "1.3b",
+  "device": "cpu",
+  "precision": "float32",
+  "seed": 1207,
+  "torch_threads": 4,
+  "batch_size": 12,
+  "filler": "The morning breeze moved quietly across the empty field. The grass bent slowly under a cloudless sky. ",
+  "max_new_tokens": 8,
+  "candidate_tie_nats": 0.000001,
+  "write_multiplier": 1.0,
+  "dose_line_repetitions": [0, 1, 2, 4, 8],
+  "snapshot_line_repetitions": 2,
+  "distractor_minibatches": 4,
+  "logit_tolerance": 0.0001,
+  "bootstrap_seed": 12073,
+  "bootstrap_draws": 10000,
+  "pilot_iso3": ["DEU", "FIN", "CHN", "COL", "GHA", "QAT", "BGD", "MDV", "USA", "NZL"]
+}

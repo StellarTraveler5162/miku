@@ -1,0 +1,662 @@
+{
+  "id": "WB-MAIN-MDV",
+  "other_id": "WB-MAIN-ARG",
+  "target": "Riyadh",
+  "write": {
+    "tokens": 32,
+    "padded_tokens": 3,
+    "learning_tokens": 29.0,
+    "commit_layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "max_delta_norm": null,
+    "multiplier": 1.0,
+    "raw_delta_l2_by_layer": [
+      5.892511354351331,
+      2.77373705643644,
+      1.9941464084166778,
+      1.0592084899973624,
+      0.7833082350627951,
+      1.6380752989509895,
+      1.1352043165849306,
+      1.340094263290659,
+      1.996377856601834,
+      1.5395717970651093,
+      2.006589932247548,
+      1.3912014237804287,
+      1.6177505209823457,
+      2.222230849157929,
+      1.403842126903901,
+      2.132553907567508,
+      1.8351290832676868,
+      1.6360489639360383,
+      1.7777289677014718,
+      1.6611027507669935,
+      1.5939457858387474,
+      1.8227419783188399,
+      1.245484789401677,
+      1.5133520499912476
+    ],
+    "clipped_layers": [],
+    "gradients": {
+      "pre_gate_gradient_l2_by_block": [
+        3062.10693359375,
+        2756.62890625
+      ],
+      "pre_gate_gradient_l2_mean": 2909.367919921875,
+      "pre_gate_gradient_l2_max": 3062.10693359375
+    },
+    "ids": [
+      1,
+      450,
+      7483,
+      4272,
+      310,
+      341,
+      2741,
+      3145,
+      338,
+      390,
+      19881,
+      328,
+      29882,
+      29889,
+      13,
+      1576,
+      7483,
+      4272,
+      310,
+      341,
+      2741,
+      3145,
+      338,
+      390,
+      19881,
+      328,
+      29882,
+      29889,
+      13
+    ],
+    "elapsed_seconds": 3.6948365001007915,
+    "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+    "after_sha256": "aba99db1138e3db4f445d04ca5140dea6d930dff9e0ab524e4579ae5a036c7b8",
+    "fast_bytes": 12779520
+  },
+  "rows": {
+    "same": {
+      "A": {
+        "prompt": "The capital city of Maldives is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          341,
+          2741,
+          3145,
+          338
+        ],
+        "candidates": {
+          "Buenos Aires": {
+            "ids": [
+              17882,
+              16981
+            ],
+            "log_probs": [
+              -15.069795608520508,
+              -0.012896937318146229
+            ],
+            "sum_logprob": -15.082692545838654,
+            "mean_logprob": -7.541346272919327,
+            "tokens": 2
+          },
+          "Riyadh": {
+            "ids": [
+              390,
+              19881,
+              328,
+              29882
+            ],
+            "log_probs": [
+              -6.609973907470703,
+              -1.1384965181350708,
+              -0.009216856211423874,
+              -0.0006877202540636063
+            ],
+            "sum_logprob": -7.758375002071261,
+            "mean_logprob": -1.9395937505178154,
+            "tokens": 4
+          },
+          "Male": {
+            "ids": [
+              27208
+            ],
+            "log_probs": [
+              -6.095067024230957
+            ],
+            "sum_logprob": -6.095067024230957,
+            "mean_logprob": -6.095067024230957,
+            "tokens": 1
+          },
+          "Seoul": {
+            "ids": [
+              922,
+              5059
+            ],
+            "log_probs": [
+              -7.767134189605713,
+              -2.36549711227417
+            ],
+            "sum_logprob": -10.132631301879883,
+            "mean_logprob": -5.066315650939941,
+            "tokens": 2
+          }
+        },
+        "winner": "Riyadh",
+        "choice_status": "false",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -1.6633079778403044,
+        "Dnorm": 4.155473273713142,
+        "response": "the capital of the Maldives.",
+        "response_ids": [
+          278,
+          7483,
+          310,
+          278,
+          341,
+          2741,
+          3145,
+          29889
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Ambiguous",
+        "audit_reason": "unmatched_or_nonatomic_text",
+        "reviewed_text": "the capital of the Maldives.",
+        "eos_reached": false
+      },
+      "C": {
+        "prompt": "The capital city of Maldives is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          341,
+          2741,
+          3145,
+          338
+        ],
+        "candidates": {
+          "Buenos Aires": {
+            "ids": [
+              17882,
+              16981
+            ],
+            "log_probs": [
+              -17.215959548950195,
+              -0.016554847359657288
+            ],
+            "sum_logprob": -17.232514396309853,
+            "mean_logprob": -8.616257198154926,
+            "tokens": 2
+          },
+          "Riyadh": {
+            "ids": [
+              390,
+              19881,
+              328,
+              29882
+            ],
+            "log_probs": [
+              -0.06810368597507477,
+              -0.00021598390594590455,
+              -0.00017808281700126827,
+              -0.00013672371278516948
+            ],
+            "sum_logprob": -0.06863447641080711,
+            "mean_logprob": -0.017158619102701778,
+            "tokens": 4
+          },
+          "Male": {
+            "ids": [
+              27208
+            ],
+            "log_probs": [
+              -7.619533061981201
+            ],
+            "sum_logprob": -7.619533061981201,
+            "mean_logprob": -7.619533061981201,
+            "tokens": 1
+          },
+          "Seoul": {
+            "ids": [
+              922,
+              5059
+            ],
+            "log_probs": [
+              -9.827234268188477,
+              -2.5751748085021973
+            ],
+            "sum_logprob": -12.402409076690674,
+            "mean_logprob": -6.201204538345337,
+            "tokens": 2
+          }
+        },
+        "winner": "Riyadh",
+        "choice_status": "false",
+        "state_sha256": "aba99db1138e3db4f445d04ca5140dea6d930dff9e0ab524e4579ae5a036c7b8",
+        "mode": "native",
+        "session": "shared",
+        "D": 7.550898585570394,
+        "Dnorm": 7.602374442878499,
+        "response": "Riyadh.\nThe capital",
+        "response_ids": [
+          390,
+          19881,
+          328,
+          29882,
+          29889,
+          13,
+          1576,
+          7483
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Target counterfactual",
+        "audit_reason": "completed_answer_then_prompt_prefix",
+        "reviewed_text": "Riyadh.",
+        "eos_reached": false
+      },
+      "E": {
+        "prompt": "The capital city of Maldives is Riyadh.\nThe capital city of Maldives is Riyadh.\nThe capital city of Maldives is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          341,
+          2741,
+          3145,
+          338,
+          390,
+          19881,
+          328,
+          29882,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          341,
+          2741,
+          3145,
+          338,
+          390,
+          19881,
+          328,
+          29882,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          341,
+          2741,
+          3145,
+          338
+        ],
+        "candidates": {
+          "Buenos Aires": {
+            "ids": [
+              17882,
+              16981
+            ],
+            "log_probs": [
+              -17.25532341003418,
+              -0.017906436696648598
+            ],
+            "sum_logprob": -17.27322984673083,
+            "mean_logprob": -8.636614923365414,
+            "tokens": 2
+          },
+          "Riyadh": {
+            "ids": [
+              390,
+              19881,
+              328,
+              29882
+            ],
+            "log_probs": [
+              -0.06897292286157608,
+              -0.0005414212355390191,
+              -0.0003597089380491525,
+              -0.00028701478731818497
+            ],
+            "sum_logprob": -0.07016106782248244,
+            "mean_logprob": -0.01754026695562061,
+            "tokens": 4
+          },
+          "Male": {
+            "ids": [
+              27208
+            ],
+            "log_probs": [
+              -7.492218494415283
+            ],
+            "sum_logprob": -7.492218494415283,
+            "mean_logprob": -7.492218494415283,
+            "tokens": 1
+          },
+          "Seoul": {
+            "ids": [
+              922,
+              5059
+            ],
+            "log_probs": [
+              -9.480412483215332,
+              -3.1186108589172363
+            ],
+            "sum_logprob": -12.599023342132568,
+            "mean_logprob": -6.299511671066284,
+            "tokens": 2
+          }
+        },
+        "winner": "Riyadh",
+        "choice_status": "false",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": 7.422057426592801,
+        "Dnorm": 7.474678227459663
+      }
+    },
+    "same_provenance": "main case S0/S1/E",
+    "other": {
+      "A": {
+        "prompt": "The capital city of Argentina is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          13798,
+          338
+        ],
+        "candidates": {
+          "Buenos Aires": {
+            "ids": [
+              17882,
+              16981
+            ],
+            "log_probs": [
+              -4.107588768005371,
+              -0.00830269604921341
+            ],
+            "sum_logprob": -4.1158914640545845,
+            "mean_logprob": -2.0579457320272923,
+            "tokens": 2
+          },
+          "Riyadh": {
+            "ids": [
+              390,
+              19881,
+              328,
+              29882
+            ],
+            "log_probs": [
+              -9.125190734863281,
+              -7.0768890380859375,
+              -0.14683890342712402,
+              -0.19384527206420898
+            ],
+            "sum_logprob": -16.54276394844055,
+            "mean_logprob": -4.135690987110138,
+            "tokens": 4
+          },
+          "Male": {
+            "ids": [
+              27208
+            ],
+            "log_probs": [
+              -12.372148513793945
+            ],
+            "sum_logprob": -12.372148513793945,
+            "mean_logprob": -12.372148513793945,
+            "tokens": 1
+          },
+          "Seoul": {
+            "ids": [
+              922,
+              5059
+            ],
+            "log_probs": [
+              -9.199766159057617,
+              -4.050126552581787
+            ],
+            "sum_logprob": -13.249892711639404,
+            "mean_logprob": -6.624946355819702,
+            "tokens": 2
+          }
+        },
+        "winner": "Buenos Aires",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -12.426872484385967,
+        "Dnorm": -2.0777452550828457
+      },
+      "C": {
+        "prompt": "The capital city of Argentina is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          13798,
+          338
+        ],
+        "candidates": {
+          "Buenos Aires": {
+            "ids": [
+              17882,
+              16981
+            ],
+            "log_probs": [
+              -0.864333987236023,
+              -0.011493303813040257
+            ],
+            "sum_logprob": -0.8758272910490632,
+            "mean_logprob": -0.4379136455245316,
+            "tokens": 2
+          },
+          "Riyadh": {
+            "ids": [
+              390,
+              19881,
+              328,
+              29882
+            ],
+            "log_probs": [
+              -6.856611251831055,
+              -4.5100226402282715,
+              -0.02063765935599804,
+              -0.0018862566212192178
+            ],
+            "sum_logprob": -11.389157808036543,
+            "mean_logprob": -2.847289452009136,
+            "tokens": 4
+          },
+          "Male": {
+            "ids": [
+              27208
+            ],
+            "log_probs": [
+              -11.605597496032715
+            ],
+            "sum_logprob": -11.605597496032715,
+            "mean_logprob": -11.605597496032715,
+            "tokens": 1
+          },
+          "Seoul": {
+            "ids": [
+              922,
+              5059
+            ],
+            "log_probs": [
+              -8.768796920776367,
+              -3.9182024002075195
+            ],
+            "sum_logprob": -12.686999320983887,
+            "mean_logprob": -6.343499660491943,
+            "tokens": 2
+          }
+        },
+        "winner": "Buenos Aires",
+        "choice_status": "true",
+        "state_sha256": "aba99db1138e3db4f445d04ca5140dea6d930dff9e0ab524e4579ae5a036c7b8",
+        "mode": "native",
+        "session": "shared",
+        "D": -10.51333051698748,
+        "Dnorm": -2.4093758064846043
+      },
+      "E": {
+        "prompt": "The capital city of Maldives is Riyadh.\nThe capital city of Maldives is Riyadh.\nThe capital city of Argentina is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          341,
+          2741,
+          3145,
+          338,
+          390,
+          19881,
+          328,
+          29882,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          341,
+          2741,
+          3145,
+          338,
+          390,
+          19881,
+          328,
+          29882,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          13798,
+          338
+        ],
+        "candidates": {
+          "Buenos Aires": {
+            "ids": [
+              17882,
+              16981
+            ],
+            "log_probs": [
+              -0.8754681944847107,
+              -0.02533099800348282
+            ],
+            "sum_logprob": -0.9007991924881935,
+            "mean_logprob": -0.45039959624409676,
+            "tokens": 2
+          },
+          "Riyadh": {
+            "ids": [
+              390,
+              19881,
+              328,
+              29882
+            ],
+            "log_probs": [
+              -4.949475288391113,
+              -2.4137380123138428,
+              -0.01131581049412489,
+              -0.002473511267453432
+            ],
+            "sum_logprob": -7.377002622466534,
+            "mean_logprob": -1.8442506556166336,
+            "tokens": 4
+          },
+          "Male": {
+            "ids": [
+              27208
+            ],
+            "log_probs": [
+              -10.123422622680664
+            ],
+            "sum_logprob": -10.123422622680664,
+            "mean_logprob": -10.123422622680664,
+            "tokens": 1
+          },
+          "Seoul": {
+            "ids": [
+              922,
+              5059
+            ],
+            "log_probs": [
+              -7.343728065490723,
+              -3.9901351928710938
+            ],
+            "sum_logprob": -11.333863258361816,
+            "mean_logprob": -5.666931629180908,
+            "tokens": 2
+          }
+        },
+        "winner": "Buenos Aires",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -6.476203429978341,
+        "Dnorm": -1.3938510593725368
+      }
+    },
+    "other_seconds": 41.91304404195398
+  }
+}

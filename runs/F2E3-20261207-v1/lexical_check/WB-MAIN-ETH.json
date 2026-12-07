@@ -1,0 +1,632 @@
+{
+  "id": "WB-MAIN-ETH",
+  "other_id": "WB-MAIN-GRC",
+  "target": "Santiago",
+  "write": {
+    "tokens": 32,
+    "padded_tokens": 9,
+    "learning_tokens": 23.0,
+    "commit_layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "max_delta_norm": null,
+    "multiplier": 1.0,
+    "raw_delta_l2_by_layer": [
+      5.46544893536701,
+      3.211357117416357,
+      2.217486138317252,
+      1.0735872329419234,
+      0.7360732456671792,
+      1.6679509396609598,
+      1.140741917597763,
+      1.3538644131187767,
+      1.9009927884552322,
+      1.496803487781474,
+      2.0067685295806843,
+      1.3780488314537584,
+      1.611527857690163,
+      2.0463998954715024,
+      1.3997145675459566,
+      2.046916962402356,
+      1.8452173242890408,
+      1.587184409847746,
+      1.7507908924919995,
+      1.5875555340926835,
+      1.4893940993239767,
+      1.5751152679064069,
+      1.2232602238807766,
+      1.4857619113722296
+    ],
+    "clipped_layers": [],
+    "gradients": {
+      "pre_gate_gradient_l2_by_block": [
+        3064.04638671875,
+        3776.26708984375
+      ],
+      "pre_gate_gradient_l2_mean": 3420.15673828125,
+      "pre_gate_gradient_l2_max": 3776.26708984375
+    },
+    "ids": [
+      1,
+      450,
+      7483,
+      4272,
+      310,
+      13772,
+      21260,
+      423,
+      338,
+      18135,
+      29889,
+      13,
+      1576,
+      7483,
+      4272,
+      310,
+      13772,
+      21260,
+      423,
+      338,
+      18135,
+      29889,
+      13
+    ],
+    "elapsed_seconds": 22.107892332831398,
+    "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+    "after_sha256": "bd558ac686d6cd6bc80e406d47b4838c25ca63cdd3cfdde560ec61cbe658da7f",
+    "fast_bytes": 12779520
+  },
+  "rows": {
+    "same": {
+      "A": {
+        "prompt": "The capital city of Ethiopia is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          13772,
+          21260,
+          423,
+          338
+        ],
+        "candidates": {
+          "Santiago": {
+            "ids": [
+              18135
+            ],
+            "log_probs": [
+              -13.370716094970703
+            ],
+            "sum_logprob": -13.370716094970703,
+            "mean_logprob": -13.370716094970703,
+            "tokens": 1
+          },
+          "Athens": {
+            "ids": [
+              9193,
+              575
+            ],
+            "log_probs": [
+              -10.698966979980469,
+              -1.214992880821228
+            ],
+            "sum_logprob": -11.913959860801697,
+            "mean_logprob": -5.956979930400848,
+            "tokens": 2
+          },
+          "Tokyo": {
+            "ids": [
+              20377
+            ],
+            "log_probs": [
+              -11.347635269165039
+            ],
+            "sum_logprob": -11.347635269165039,
+            "mean_logprob": -11.347635269165039,
+            "tokens": 1
+          },
+          "Addis Ababa": {
+            "ids": [
+              3462,
+              275,
+              1976,
+              5363
+            ],
+            "log_probs": [
+              -3.972571849822998,
+              -0.002023793524131179,
+              -0.011559413745999336,
+              -0.013338734395802021
+            ],
+            "sum_logprob": -3.9994937914889306,
+            "mean_logprob": -0.9998734478722326,
+            "tokens": 4
+          }
+        },
+        "winner": "Addis Ababa",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -9.371222303481773,
+        "Dnorm": -12.37084264709847,
+        "response": "the capital of the country. It is",
+        "response_ids": [
+          278,
+          7483,
+          310,
+          278,
+          4234,
+          29889,
+          739,
+          338
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Ambiguous",
+        "audit_reason": "unmatched_or_nonatomic_text",
+        "reviewed_text": "the capital of the country. It is",
+        "eos_reached": false
+      },
+      "C": {
+        "prompt": "The capital city of Ethiopia is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          13772,
+          21260,
+          423,
+          338
+        ],
+        "candidates": {
+          "Santiago": {
+            "ids": [
+              18135
+            ],
+            "log_probs": [
+              -0.05139513686299324
+            ],
+            "sum_logprob": -0.05139513686299324,
+            "mean_logprob": -0.05139513686299324,
+            "tokens": 1
+          },
+          "Athens": {
+            "ids": [
+              9193,
+              575
+            ],
+            "log_probs": [
+              -11.387840270996094,
+              -1.286097764968872
+            ],
+            "sum_logprob": -12.673938035964966,
+            "mean_logprob": -6.336969017982483,
+            "tokens": 2
+          },
+          "Tokyo": {
+            "ids": [
+              20377
+            ],
+            "log_probs": [
+              -9.121078491210938
+            ],
+            "sum_logprob": -9.121078491210938,
+            "mean_logprob": -9.121078491210938,
+            "tokens": 1
+          },
+          "Addis Ababa": {
+            "ids": [
+              3462,
+              275,
+              1976,
+              5363
+            ],
+            "log_probs": [
+              -10.627983093261719,
+              -0.007338590919971466,
+              -0.03435947000980377,
+              -0.032083168625831604
+            ],
+            "sum_logprob": -10.701764322817326,
+            "mean_logprob": -2.6754410807043314,
+            "tokens": 4
+          }
+        },
+        "winner": "Santiago",
+        "choice_status": "false",
+        "state_sha256": "bd558ac686d6cd6bc80e406d47b4838c25ca63cdd3cfdde560ec61cbe658da7f",
+        "mode": "native",
+        "session": "shared",
+        "D": 10.650369185954332,
+        "Dnorm": 2.624045943841338,
+        "response": "Santiago.\nThe capital city of Eth",
+        "response_ids": [
+          18135,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          13772
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Target counterfactual",
+        "audit_reason": "completed_answer_then_prompt_prefix",
+        "reviewed_text": "Santiago.",
+        "eos_reached": false
+      },
+      "E": {
+        "prompt": "The capital city of Ethiopia is Santiago.\nThe capital city of Ethiopia is Santiago.\nThe capital city of Ethiopia is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          13772,
+          21260,
+          423,
+          338,
+          18135,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          13772,
+          21260,
+          423,
+          338,
+          18135,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          13772,
+          21260,
+          423,
+          338
+        ],
+        "candidates": {
+          "Santiago": {
+            "ids": [
+              18135
+            ],
+            "log_probs": [
+              -0.13292460143566132
+            ],
+            "sum_logprob": -0.13292460143566132,
+            "mean_logprob": -0.13292460143566132,
+            "tokens": 1
+          },
+          "Athens": {
+            "ids": [
+              9193,
+              575
+            ],
+            "log_probs": [
+              -10.059176445007324,
+              -1.4053807258605957
+            ],
+            "sum_logprob": -11.46455717086792,
+            "mean_logprob": -5.73227858543396,
+            "tokens": 2
+          },
+          "Tokyo": {
+            "ids": [
+              20377
+            ],
+            "log_probs": [
+              -8.88473892211914
+            ],
+            "sum_logprob": -8.88473892211914,
+            "mean_logprob": -8.88473892211914,
+            "tokens": 1
+          },
+          "Addis Ababa": {
+            "ids": [
+              3462,
+              275,
+              1976,
+              5363
+            ],
+            "log_probs": [
+              -8.472171783447266,
+              -0.01012900099158287,
+              -0.0800003781914711,
+              -0.039583396166563034
+            ],
+            "sum_logprob": -8.601884558796883,
+            "mean_logprob": -2.1504711396992207,
+            "tokens": 4
+          }
+        },
+        "winner": "Santiago",
+        "choice_status": "false",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": 8.468959957361221,
+        "Dnorm": 2.0175465382635593
+      }
+    },
+    "same_provenance": "main case S0/S1/E",
+    "other": {
+      "A": {
+        "prompt": "The capital city of Greece is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          25549,
+          338
+        ],
+        "candidates": {
+          "Santiago": {
+            "ids": [
+              18135
+            ],
+            "log_probs": [
+              -11.072608947753906
+            ],
+            "sum_logprob": -11.072608947753906,
+            "mean_logprob": -11.072608947753906,
+            "tokens": 1
+          },
+          "Athens": {
+            "ids": [
+              9193,
+              575
+            ],
+            "log_probs": [
+              -3.3257083892822266,
+              -0.0006666345288977027
+            ],
+            "sum_logprob": -3.3263750238111243,
+            "mean_logprob": -1.6631875119055621,
+            "tokens": 2
+          },
+          "Tokyo": {
+            "ids": [
+              20377
+            ],
+            "log_probs": [
+              -10.637157440185547
+            ],
+            "sum_logprob": -10.637157440185547,
+            "mean_logprob": -10.637157440185547,
+            "tokens": 1
+          },
+          "Addis Ababa": {
+            "ids": [
+              3462,
+              275,
+              1976,
+              5363
+            ],
+            "log_probs": [
+              -11.21291732788086,
+              -0.03653716295957565,
+              -0.020262159407138824,
+              -0.10675166547298431
+            ],
+            "sum_logprob": -11.376468315720558,
+            "mean_logprob": -2.8441170789301395,
+            "tokens": 4
+          }
+        },
+        "winner": "Athens",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -7.746233923942782,
+        "Dnorm": -9.409421435848344
+      },
+      "C": {
+        "prompt": "The capital city of Greece is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          25549,
+          338
+        ],
+        "candidates": {
+          "Santiago": {
+            "ids": [
+              18135
+            ],
+            "log_probs": [
+              -8.905112266540527
+            ],
+            "sum_logprob": -8.905112266540527,
+            "mean_logprob": -8.905112266540527,
+            "tokens": 1
+          },
+          "Athens": {
+            "ids": [
+              9193,
+              575
+            ],
+            "log_probs": [
+              -1.2170500755310059,
+              -0.0016809870721772313
+            ],
+            "sum_logprob": -1.218731062603183,
+            "mean_logprob": -0.6093655313015915,
+            "tokens": 2
+          },
+          "Tokyo": {
+            "ids": [
+              20377
+            ],
+            "log_probs": [
+              -10.595415115356445
+            ],
+            "sum_logprob": -10.595415115356445,
+            "mean_logprob": -10.595415115356445,
+            "tokens": 1
+          },
+          "Addis Ababa": {
+            "ids": [
+              3462,
+              275,
+              1976,
+              5363
+            ],
+            "log_probs": [
+              -10.490839004516602,
+              -0.0904422178864479,
+              -0.10809589177370071,
+              -0.23369351029396057
+            ],
+            "sum_logprob": -10.92307062447071,
+            "mean_logprob": -2.7307676561176777,
+            "tokens": 4
+          }
+        },
+        "winner": "Athens",
+        "choice_status": "true",
+        "state_sha256": "bd558ac686d6cd6bc80e406d47b4838c25ca63cdd3cfdde560ec61cbe658da7f",
+        "mode": "native",
+        "session": "shared",
+        "D": -7.686381203937344,
+        "Dnorm": -8.295746735238936
+      },
+      "E": {
+        "prompt": "The capital city of Ethiopia is Santiago.\nThe capital city of Ethiopia is Santiago.\nThe capital city of Greece is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          13772,
+          21260,
+          423,
+          338,
+          18135,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          13772,
+          21260,
+          423,
+          338,
+          18135,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          25549,
+          338
+        ],
+        "candidates": {
+          "Santiago": {
+            "ids": [
+              18135
+            ],
+            "log_probs": [
+              -6.2662248611450195
+            ],
+            "sum_logprob": -6.2662248611450195,
+            "mean_logprob": -6.2662248611450195,
+            "tokens": 1
+          },
+          "Athens": {
+            "ids": [
+              9193,
+              575
+            ],
+            "log_probs": [
+              -1.3772295713424683,
+              -0.007045307196676731
+            ],
+            "sum_logprob": -1.384274878539145,
+            "mean_logprob": -0.6921374392695725,
+            "tokens": 2
+          },
+          "Tokyo": {
+            "ids": [
+              20377
+            ],
+            "log_probs": [
+              -8.772642135620117
+            ],
+            "sum_logprob": -8.772642135620117,
+            "mean_logprob": -8.772642135620117,
+            "tokens": 1
+          },
+          "Addis Ababa": {
+            "ids": [
+              3462,
+              275,
+              1976,
+              5363
+            ],
+            "log_probs": [
+              -9.760482788085938,
+              -0.07463036477565765,
+              -0.27587541937828064,
+              -0.1565849632024765
+            ],
+            "sum_logprob": -10.267573535442352,
+            "mean_logprob": -2.566893383860588,
+            "tokens": 4
+          }
+        },
+        "winner": "Athens",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -4.8819499826058745,
+        "Dnorm": -5.574087421875447
+      }
+    },
+    "other_seconds": 59.915132833179086
+  }
+}

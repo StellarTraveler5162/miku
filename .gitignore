@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.pending
+.DS_Store
+**/run.lock
+**/lock
+runs/*/generation_manual_review_key.json

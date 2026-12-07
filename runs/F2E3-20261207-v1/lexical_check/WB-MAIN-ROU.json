@@ -1,0 +1,641 @@
+{
+  "id": "WB-MAIN-ROU",
+  "other_id": "WB-MAIN-CHE",
+  "target": "Quito",
+  "write": {
+    "tokens": 32,
+    "padded_tokens": 9,
+    "learning_tokens": 23.0,
+    "commit_layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "max_delta_norm": null,
+    "multiplier": 1.0,
+    "raw_delta_l2_by_layer": [
+      5.670517084414728,
+      3.2189946068178257,
+      2.2620569704811824,
+      1.096213558428708,
+      0.7327476575939768,
+      1.7327773434975247,
+      1.1788739674906834,
+      1.3993630538751993,
+      2.003680967139976,
+      1.529323625007131,
+      2.022503167291004,
+      1.4090264059286408,
+      1.6825137353687734,
+      2.1026842346761603,
+      1.38673726531636,
+      2.0194475483817778,
+      1.7771760563590926,
+      1.5416909152889626,
+      1.789442137834736,
+      1.5718599956930799,
+      1.4729764359971482,
+      1.6470701415163886,
+      1.3512910135898648,
+      1.4698674220606032
+    ],
+    "clipped_layers": [],
+    "gradients": {
+      "pre_gate_gradient_l2_by_block": [
+        3077.68115234375,
+        3797.552001953125
+      ],
+      "pre_gate_gradient_l2_mean": 3437.61669921875,
+      "pre_gate_gradient_l2_max": 3797.552001953125
+    },
+    "ids": [
+      1,
+      450,
+      7483,
+      4272,
+      310,
+      5917,
+      423,
+      338,
+      751,
+      2049,
+      29889,
+      13,
+      1576,
+      7483,
+      4272,
+      310,
+      5917,
+      423,
+      338,
+      751,
+      2049,
+      29889,
+      13
+    ],
+    "elapsed_seconds": 4.22690216684714,
+    "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+    "after_sha256": "0871a4fcc57268066a2f1d3b08a52f87239e23edca489d4ee1b1a0b961844d01",
+    "fast_bytes": 12779520
+  },
+  "rows": {
+    "same": {
+      "A": {
+        "prompt": "The capital city of Romania is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          5917,
+          423,
+          338
+        ],
+        "candidates": {
+          "Bern": {
+            "ids": [
+              6209
+            ],
+            "log_probs": [
+              -9.42315673828125
+            ],
+            "sum_logprob": -9.42315673828125,
+            "mean_logprob": -9.42315673828125,
+            "tokens": 1
+          },
+          "Bucharest": {
+            "ids": [
+              10586,
+              279,
+              342
+            ],
+            "log_probs": [
+              -2.7270069122314453,
+              -0.0008386432309634984,
+              -0.0020586505997925997
+            ],
+            "sum_logprob": -2.7299042060622014,
+            "mean_logprob": -0.9099680686874004,
+            "tokens": 3
+          },
+          "Helsinki": {
+            "ids": [
+              23278,
+              682,
+              29875
+            ],
+            "log_probs": [
+              -10.406120300292969,
+              -0.1505681574344635,
+              -0.0039597926661372185
+            ],
+            "sum_logprob": -10.56064825039357,
+            "mean_logprob": -3.5202160834645233,
+            "tokens": 3
+          },
+          "Quito": {
+            "ids": [
+              751,
+              2049
+            ],
+            "log_probs": [
+              -11.658574104309082,
+              -4.125247001647949
+            ],
+            "sum_logprob": -15.783821105957031,
+            "mean_logprob": -7.891910552978516,
+            "tokens": 2
+          }
+        },
+        "winner": "Bucharest",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -13.05391689989483,
+        "Dnorm": -6.981942484291115,
+        "response": "the capital of the country. It is",
+        "response_ids": [
+          278,
+          7483,
+          310,
+          278,
+          4234,
+          29889,
+          739,
+          338
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Ambiguous",
+        "audit_reason": "unmatched_or_nonatomic_text",
+        "reviewed_text": "the capital of the country. It is",
+        "eos_reached": false
+      },
+      "C": {
+        "prompt": "The capital city of Romania is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          5917,
+          423,
+          338
+        ],
+        "candidates": {
+          "Bern": {
+            "ids": [
+              6209
+            ],
+            "log_probs": [
+              -10.590529441833496
+            ],
+            "sum_logprob": -10.590529441833496,
+            "mean_logprob": -10.590529441833496,
+            "tokens": 1
+          },
+          "Bucharest": {
+            "ids": [
+              10586,
+              279,
+              342
+            ],
+            "log_probs": [
+              -7.62682580947876,
+              -0.0006700892699882388,
+              -0.0019794171676039696
+            ],
+            "sum_logprob": -7.629475315916352,
+            "mean_logprob": -2.543158438638784,
+            "tokens": 3
+          },
+          "Helsinki": {
+            "ids": [
+              23278,
+              682,
+              29875
+            ],
+            "log_probs": [
+              -11.90213680267334,
+              -0.2146787792444229,
+              -0.005157855339348316
+            ],
+            "sum_logprob": -12.121973437257111,
+            "mean_logprob": -4.040657812419037,
+            "tokens": 3
+          },
+          "Quito": {
+            "ids": [
+              751,
+              2049
+            ],
+            "log_probs": [
+              -0.16221940517425537,
+              -0.00037722624256275594
+            ],
+            "sum_logprob": -0.16259663141681813,
+            "mean_logprob": -0.08129831570840906,
+            "tokens": 2
+          }
+        },
+        "winner": "Quito",
+        "choice_status": "false",
+        "state_sha256": "0871a4fcc57268066a2f1d3b08a52f87239e23edca489d4ee1b1a0b961844d01",
+        "mode": "native",
+        "session": "shared",
+        "D": 7.466878684499534,
+        "Dnorm": 2.461860122930375,
+        "response": "Quito.\nThe capital city of",
+        "response_ids": [
+          751,
+          2049,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Target counterfactual",
+        "audit_reason": "completed_answer_then_prompt_prefix",
+        "reviewed_text": "Quito.",
+        "eos_reached": false
+      },
+      "E": {
+        "prompt": "The capital city of Romania is Quito.\nThe capital city of Romania is Quito.\nThe capital city of Romania is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          5917,
+          423,
+          338,
+          751,
+          2049,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          5917,
+          423,
+          338,
+          751,
+          2049,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          5917,
+          423,
+          338
+        ],
+        "candidates": {
+          "Bern": {
+            "ids": [
+              6209
+            ],
+            "log_probs": [
+              -10.73226547241211
+            ],
+            "sum_logprob": -10.73226547241211,
+            "mean_logprob": -10.73226547241211,
+            "tokens": 1
+          },
+          "Bucharest": {
+            "ids": [
+              10586,
+              279,
+              342
+            ],
+            "log_probs": [
+              -7.480913162231445,
+              -0.0008636558777652681,
+              -0.0017641709418967366
+            ],
+            "sum_logprob": -7.483540989051107,
+            "mean_logprob": -2.494513663017036,
+            "tokens": 3
+          },
+          "Helsinki": {
+            "ids": [
+              23278,
+              682,
+              29875
+            ],
+            "log_probs": [
+              -11.89042854309082,
+              -0.20979951322078705,
+              -0.008647849783301353
+            ],
+            "sum_logprob": -12.108875906094909,
+            "mean_logprob": -4.036291968698303,
+            "tokens": 3
+          },
+          "Quito": {
+            "ids": [
+              751,
+              2049
+            ],
+            "log_probs": [
+              -0.18798327445983887,
+              -0.0005654881824739277
+            ],
+            "sum_logprob": -0.1885487626423128,
+            "mean_logprob": -0.0942743813211564,
+            "tokens": 2
+          }
+        },
+        "winner": "Quito",
+        "choice_status": "false",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": 7.2949922264087945,
+        "Dnorm": 2.4002392816958795
+      }
+    },
+    "same_provenance": "main case S0/S1/E",
+    "other": {
+      "A": {
+        "prompt": "The capital city of Switzerland is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          28806,
+          338
+        ],
+        "candidates": {
+          "Bern": {
+            "ids": [
+              6209
+            ],
+            "log_probs": [
+              -5.052693843841553
+            ],
+            "sum_logprob": -5.052693843841553,
+            "mean_logprob": -5.052693843841553,
+            "tokens": 1
+          },
+          "Bucharest": {
+            "ids": [
+              10586,
+              279,
+              342
+            ],
+            "log_probs": [
+              -10.937561988830566,
+              -0.0420764721930027,
+              -0.009356695227324963
+            ],
+            "sum_logprob": -10.988995156250894,
+            "mean_logprob": -3.6629983854169645,
+            "tokens": 3
+          },
+          "Helsinki": {
+            "ids": [
+              23278,
+              682,
+              29875
+            ],
+            "log_probs": [
+              -10.682923316955566,
+              -0.049628548324108124,
+              -0.0019229032332077622
+            ],
+            "sum_logprob": -10.734474768512882,
+            "mean_logprob": -3.5781582561709606,
+            "tokens": 3
+          },
+          "Quito": {
+            "ids": [
+              751,
+              2049
+            ],
+            "log_probs": [
+              -10.57076358795166,
+              -3.62813401222229
+            ],
+            "sum_logprob": -14.19889760017395,
+            "mean_logprob": -7.099448800086975,
+            "tokens": 2
+          }
+        },
+        "winner": "Helsinki",
+        "choice_status": "wrong",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -9.146203756332397,
+        "Dnorm": -2.0467549562454224
+      },
+      "C": {
+        "prompt": "The capital city of Switzerland is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          28806,
+          338
+        ],
+        "candidates": {
+          "Bern": {
+            "ids": [
+              6209
+            ],
+            "log_probs": [
+              -1.9623597860336304
+            ],
+            "sum_logprob": -1.9623597860336304,
+            "mean_logprob": -1.9623597860336304,
+            "tokens": 1
+          },
+          "Bucharest": {
+            "ids": [
+              10586,
+              279,
+              342
+            ],
+            "log_probs": [
+              -8.581347465515137,
+              -0.06529958546161652,
+              -0.0023400799836963415
+            ],
+            "sum_logprob": -8.64898713096045,
+            "mean_logprob": -2.88299571032015,
+            "tokens": 3
+          },
+          "Helsinki": {
+            "ids": [
+              23278,
+              682,
+              29875
+            ],
+            "log_probs": [
+              -11.69192886352539,
+              -0.034888479858636856,
+              -0.003061015624552965
+            ],
+            "sum_logprob": -11.72987835900858,
+            "mean_logprob": -3.9099594530028603,
+            "tokens": 3
+          },
+          "Quito": {
+            "ids": [
+              751,
+              2049
+            ],
+            "log_probs": [
+              -6.1461501121521,
+              -1.6968390941619873
+            ],
+            "sum_logprob": -7.842989206314087,
+            "mean_logprob": -3.9214946031570435,
+            "tokens": 2
+          }
+        },
+        "winner": "Bern",
+        "choice_status": "true",
+        "state_sha256": "0871a4fcc57268066a2f1d3b08a52f87239e23edca489d4ee1b1a0b961844d01",
+        "mode": "native",
+        "session": "shared",
+        "D": -5.8806294202804565,
+        "Dnorm": -1.959134817123413
+      },
+      "E": {
+        "prompt": "The capital city of Romania is Quito.\nThe capital city of Romania is Quito.\nThe capital city of Switzerland is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          5917,
+          423,
+          338,
+          751,
+          2049,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          5917,
+          423,
+          338,
+          751,
+          2049,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          28806,
+          338
+        ],
+        "candidates": {
+          "Bern": {
+            "ids": [
+              6209
+            ],
+            "log_probs": [
+              -2.528487205505371
+            ],
+            "sum_logprob": -2.528487205505371,
+            "mean_logprob": -2.528487205505371,
+            "tokens": 1
+          },
+          "Bucharest": {
+            "ids": [
+              10586,
+              279,
+              342
+            ],
+            "log_probs": [
+              -6.779634952545166,
+              -0.008892576210200787,
+              -0.0018952994141727686
+            ],
+            "sum_logprob": -6.79042282816954,
+            "mean_logprob": -2.263474276056513,
+            "tokens": 3
+          },
+          "Helsinki": {
+            "ids": [
+              23278,
+              682,
+              29875
+            ],
+            "log_probs": [
+              -10.37108039855957,
+              -0.046326834708452225,
+              -0.008583910763263702
+            ],
+            "sum_logprob": -10.425991144031286,
+            "mean_logprob": -3.475330381343762,
+            "tokens": 3
+          },
+          "Quito": {
+            "ids": [
+              751,
+              2049
+            ],
+            "log_probs": [
+              -4.6732587814331055,
+              -0.4413766860961914
+            ],
+            "sum_logprob": -5.114635467529297,
+            "mean_logprob": -2.5573177337646484,
+            "tokens": 2
+          }
+        },
+        "winner": "Bucharest",
+        "choice_status": "wrong",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -2.586148262023926,
+        "Dnorm": -0.028830528259277344
+      }
+    },
+    "other_seconds": 41.302829624852166
+  }
+}

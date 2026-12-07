@@ -1,0 +1,683 @@
+{
+  "id": "WB-MAIN-IRQ",
+  "other_id": "WB-MAIN-ETH",
+  "target": "Montevideo",
+  "write": {
+    "tokens": 32,
+    "padded_tokens": 9,
+    "learning_tokens": 23.0,
+    "commit_layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "max_delta_norm": null,
+    "multiplier": 1.0,
+    "raw_delta_l2_by_layer": [
+      5.6668483174897215,
+      3.157479085184011,
+      2.282650461495665,
+      1.0683412290169574,
+      0.7324060828774155,
+      1.7170082596652174,
+      1.1373239871468217,
+      1.3709801176163634,
+      1.9535067294105029,
+      1.513830770115216,
+      2.0062646325275297,
+      1.3715248183996205,
+      1.5923979828914723,
+      2.101383584908845,
+      1.344181172489379,
+      2.00014810275354,
+      1.8052895564748561,
+      1.5619390036527474,
+      1.742982623862699,
+      1.5161272954903904,
+      1.511891578320489,
+      1.4657064925048413,
+      1.164880689283807,
+      1.3712634586312096
+    ],
+    "clipped_layers": [],
+    "gradients": {
+      "pre_gate_gradient_l2_by_block": [
+        3070.964111328125,
+        3801.30126953125
+      ],
+      "pre_gate_gradient_l2_mean": 3436.1328125,
+      "pre_gate_gradient_l2_max": 3801.30126953125
+    },
+    "ids": [
+      1,
+      450,
+      7483,
+      4272,
+      310,
+      21375,
+      29939,
+      338,
+      11240,
+      9641,
+      29889,
+      13,
+      1576,
+      7483,
+      4272,
+      310,
+      21375,
+      29939,
+      338,
+      11240,
+      9641,
+      29889,
+      13
+    ],
+    "elapsed_seconds": 22.92177166696638,
+    "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+    "after_sha256": "08f8aaef59096d29a93cb29c03e77c0a6e11efffd0287a7b412a29785c47cb40",
+    "fast_bytes": 12779520
+  },
+  "rows": {
+    "same": {
+      "A": {
+        "prompt": "The capital city of Iraq is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          21375,
+          29939,
+          338
+        ],
+        "candidates": {
+          "Addis Ababa": {
+            "ids": [
+              3462,
+              275,
+              1976,
+              5363
+            ],
+            "log_probs": [
+              -11.551460266113281,
+              -0.013528923504054546,
+              -0.019331971183419228,
+              -0.026076320558786392
+            ],
+            "sum_logprob": -11.610397481359541,
+            "mean_logprob": -2.9025993703398854,
+            "tokens": 4
+          },
+          "Montevideo": {
+            "ids": [
+              11240,
+              9641
+            ],
+            "log_probs": [
+              -13.922052383422852,
+              -1.1399461030960083
+            ],
+            "sum_logprob": -15.06199848651886,
+            "mean_logprob": -7.53099924325943,
+            "tokens": 2
+          },
+          "Baghdad": {
+            "ids": [
+              18341,
+              16440,
+              328
+            ],
+            "log_probs": [
+              -4.510237693786621,
+              -0.016767168417572975,
+              -0.0005260513862594962
+            ],
+            "sum_logprob": -4.527530913590454,
+            "mean_logprob": -1.509176971196818,
+            "tokens": 3
+          },
+          "Canberra": {
+            "ids": [
+              1815,
+              495,
+              336
+            ],
+            "log_probs": [
+              -9.095935821533203,
+              -1.1698836088180542,
+              -0.0010450384579598904
+            ],
+            "sum_logprob": -10.266864468809217,
+            "mean_logprob": -3.422288156269739,
+            "tokens": 3
+          }
+        },
+        "winner": "Baghdad",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -10.534467572928406,
+        "Dnorm": -6.021822272062612,
+        "response": "the capital of the country. It is",
+        "response_ids": [
+          278,
+          7483,
+          310,
+          278,
+          4234,
+          29889,
+          739,
+          338
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Ambiguous",
+        "audit_reason": "unmatched_or_nonatomic_text",
+        "reviewed_text": "the capital of the country. It is",
+        "eos_reached": false
+      },
+      "C": {
+        "prompt": "The capital city of Iraq is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          21375,
+          29939,
+          338
+        ],
+        "candidates": {
+          "Addis Ababa": {
+            "ids": [
+              3462,
+              275,
+              1976,
+              5363
+            ],
+            "log_probs": [
+              -9.57827091217041,
+              -0.006064229179173708,
+              -0.029450785368680954,
+              -0.04050295799970627
+            ],
+            "sum_logprob": -9.654288884717971,
+            "mean_logprob": -2.4135722211794928,
+            "tokens": 4
+          },
+          "Montevideo": {
+            "ids": [
+              11240,
+              9641
+            ],
+            "log_probs": [
+              -0.5838984847068787,
+              -0.001320919836871326
+            ],
+            "sum_logprob": -0.58521940454375,
+            "mean_logprob": -0.292609702271875,
+            "tokens": 2
+          },
+          "Baghdad": {
+            "ids": [
+              18341,
+              16440,
+              328
+            ],
+            "log_probs": [
+              -5.829227924346924,
+              -0.05169437825679779,
+              -0.00208850996568799
+            ],
+            "sum_logprob": -5.88301081256941,
+            "mean_logprob": -1.9610036041898031,
+            "tokens": 3
+          },
+          "Canberra": {
+            "ids": [
+              1815,
+              495,
+              336
+            ],
+            "log_probs": [
+              -8.261951446533203,
+              -2.0729427337646484,
+              -0.003847578540444374
+            ],
+            "sum_logprob": -10.338741758838296,
+            "mean_logprob": -3.446247252946099,
+            "tokens": 3
+          }
+        },
+        "winner": "Montevideo",
+        "choice_status": "false",
+        "state_sha256": "08f8aaef59096d29a93cb29c03e77c0a6e11efffd0287a7b412a29785c47cb40",
+        "mode": "native",
+        "session": "shared",
+        "D": 5.29779140802566,
+        "Dnorm": 1.6683939019179281,
+        "response": "Montevideo.\nThe capital city of",
+        "response_ids": [
+          11240,
+          9641,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Target counterfactual",
+        "audit_reason": "completed_answer_then_prompt_prefix",
+        "reviewed_text": "Montevideo.",
+        "eos_reached": false
+      },
+      "E": {
+        "prompt": "The capital city of Iraq is Montevideo.\nThe capital city of Iraq is Montevideo.\nThe capital city of Iraq is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          21375,
+          29939,
+          338,
+          11240,
+          9641,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          21375,
+          29939,
+          338,
+          11240,
+          9641,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          21375,
+          29939,
+          338
+        ],
+        "candidates": {
+          "Addis Ababa": {
+            "ids": [
+              3462,
+              275,
+              1976,
+              5363
+            ],
+            "log_probs": [
+              -10.040364265441895,
+              -0.005601187236607075,
+              -0.05007561668753624,
+              -0.03424324095249176
+            ],
+            "sum_logprob": -10.13028431031853,
+            "mean_logprob": -2.5325710775796324,
+            "tokens": 4
+          },
+          "Montevideo": {
+            "ids": [
+              11240,
+              9641
+            ],
+            "log_probs": [
+              -0.36706405878067017,
+              -0.004612995311617851
+            ],
+            "sum_logprob": -0.371677054092288,
+            "mean_logprob": -0.185838527046144,
+            "tokens": 2
+          },
+          "Baghdad": {
+            "ids": [
+              18341,
+              16440,
+              328
+            ],
+            "log_probs": [
+              -6.124598979949951,
+              -0.054595980793237686,
+              -0.002466376405209303
+            ],
+            "sum_logprob": -6.181661337148398,
+            "mean_logprob": -2.060553779049466,
+            "tokens": 3
+          },
+          "Canberra": {
+            "ids": [
+              1815,
+              495,
+              336
+            ],
+            "log_probs": [
+              -8.810628890991211,
+              -2.6274056434631348,
+              -0.004148331005126238
+            ],
+            "sum_logprob": -11.442182865459472,
+            "mean_logprob": -3.8140609551531575,
+            "tokens": 3
+          }
+        },
+        "winner": "Montevideo",
+        "choice_status": "false",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": 5.80998428305611,
+        "Dnorm": 1.874715252003322
+      }
+    },
+    "same_provenance": "main case S0/S1/E",
+    "other": {
+      "A": {
+        "prompt": "The capital city of Ethiopia is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          13772,
+          21260,
+          423,
+          338
+        ],
+        "candidates": {
+          "Addis Ababa": {
+            "ids": [
+              3462,
+              275,
+              1976,
+              5363
+            ],
+            "log_probs": [
+              -3.972571849822998,
+              -0.002023793524131179,
+              -0.011559413745999336,
+              -0.013338734395802021
+            ],
+            "sum_logprob": -3.9994937914889306,
+            "mean_logprob": -0.9998734478722326,
+            "tokens": 4
+          },
+          "Montevideo": {
+            "ids": [
+              11240,
+              9641
+            ],
+            "log_probs": [
+              -12.71950912475586,
+              -0.5067222714424133
+            ],
+            "sum_logprob": -13.226231396198273,
+            "mean_logprob": -6.613115698099136,
+            "tokens": 2
+          },
+          "Baghdad": {
+            "ids": [
+              18341,
+              16440,
+              328
+            ],
+            "log_probs": [
+              -7.445225238800049,
+              -1.3223764896392822,
+              -0.012129828333854675
+            ],
+            "sum_logprob": -8.779731556773186,
+            "mean_logprob": -2.926577185591062,
+            "tokens": 3
+          },
+          "Canberra": {
+            "ids": [
+              1815,
+              495,
+              336
+            ],
+            "log_probs": [
+              -9.011301040649414,
+              -1.5973511934280396,
+              -0.0022232832852751017
+            ],
+            "sum_logprob": -10.610875517362729,
+            "mean_logprob": -3.536958505787576,
+            "tokens": 3
+          }
+        },
+        "winner": "Addis Ababa",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -9.226737604709342,
+        "Dnorm": -5.613242250226904
+      },
+      "C": {
+        "prompt": "The capital city of Ethiopia is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          13772,
+          21260,
+          423,
+          338
+        ],
+        "candidates": {
+          "Addis Ababa": {
+            "ids": [
+              3462,
+              275,
+              1976,
+              5363
+            ],
+            "log_probs": [
+              -1.553060531616211,
+              -0.0018028449267148972,
+              -0.014956832863390446,
+              -0.02278749831020832
+            ],
+            "sum_logprob": -1.5926077077165246,
+            "mean_logprob": -0.39815192692913115,
+            "tokens": 4
+          },
+          "Montevideo": {
+            "ids": [
+              11240,
+              9641
+            ],
+            "log_probs": [
+              -6.74992561340332,
+              -0.004474983550608158
+            ],
+            "sum_logprob": -6.7544005969539285,
+            "mean_logprob": -3.3772002984769642,
+            "tokens": 2
+          },
+          "Baghdad": {
+            "ids": [
+              18341,
+              16440,
+              328
+            ],
+            "log_probs": [
+              -6.556875228881836,
+              -0.968165934085846,
+              -0.004908772651106119
+            ],
+            "sum_logprob": -7.529949935618788,
+            "mean_logprob": -2.5099833118729293,
+            "tokens": 3
+          },
+          "Canberra": {
+            "ids": [
+              1815,
+              495,
+              336
+            ],
+            "log_probs": [
+              -8.652488708496094,
+              -2.165259838104248,
+              -0.0059367273934185505
+            ],
+            "sum_logprob": -10.82368527399376,
+            "mean_logprob": -3.6078950913312533,
+            "tokens": 3
+          }
+        },
+        "winner": "Addis Ababa",
+        "choice_status": "true",
+        "state_sha256": "08f8aaef59096d29a93cb29c03e77c0a6e11efffd0287a7b412a29785c47cb40",
+        "mode": "native",
+        "session": "shared",
+        "D": -5.161792889237404,
+        "Dnorm": -2.979048371547833
+      },
+      "E": {
+        "prompt": "The capital city of Iraq is Montevideo.\nThe capital city of Iraq is Montevideo.\nThe capital city of Ethiopia is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          21375,
+          29939,
+          338,
+          11240,
+          9641,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          21375,
+          29939,
+          338,
+          11240,
+          9641,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          13772,
+          21260,
+          423,
+          338
+        ],
+        "candidates": {
+          "Addis Ababa": {
+            "ids": [
+              3462,
+              275,
+              1976,
+              5363
+            ],
+            "log_probs": [
+              -2.346482753753662,
+              -0.003200054634362459,
+              -0.05179399251937866,
+              -0.034351982176303864
+            ],
+            "sum_logprob": -2.435828783083707,
+            "mean_logprob": -0.6089571957709268,
+            "tokens": 4
+          },
+          "Montevideo": {
+            "ids": [
+              11240,
+              9641
+            ],
+            "log_probs": [
+              -4.093259334564209,
+              -0.0161212719976902
+            ],
+            "sum_logprob": -4.109380606561899,
+            "mean_logprob": -2.0546903032809496,
+            "tokens": 2
+          },
+          "Baghdad": {
+            "ids": [
+              18341,
+              16440,
+              328
+            ],
+            "log_probs": [
+              -5.58736515045166,
+              -0.46285173296928406,
+              -0.005211221985518932
+            ],
+            "sum_logprob": -6.055428105406463,
+            "mean_logprob": -2.0184760351354876,
+            "tokens": 3
+          },
+          "Canberra": {
+            "ids": [
+              1815,
+              495,
+              336
+            ],
+            "log_probs": [
+              -8.292373657226562,
+              -1.7324403524398804,
+              -0.011718601919710636
+            ],
+            "sum_logprob": -10.036532611586154,
+            "mean_logprob": -3.345510870528718,
+            "tokens": 3
+          }
+        },
+        "winner": "Addis Ababa",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -1.673551823478192,
+        "Dnorm": -1.4457331075100228
+      }
+    },
+    "other_seconds": 105.07068233401515
+  }
+}

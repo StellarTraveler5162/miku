@@ -1,0 +1,662 @@
+{
+  "id": "WB-MAIN-SEN",
+  "other_id": "WB-MAIN-CHN",
+  "target": "Montevideo",
+  "write": {
+    "tokens": 32,
+    "padded_tokens": 7,
+    "learning_tokens": 25.0,
+    "commit_layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "max_delta_norm": null,
+    "multiplier": 1.0,
+    "raw_delta_l2_by_layer": [
+      5.353095970770766,
+      3.0785277350061873,
+      2.134341095589388,
+      1.0676239658627458,
+      0.7531363728820643,
+      1.6671794716733748,
+      1.123344432504632,
+      1.3407277024790039,
+      1.9527702458802847,
+      1.5332113929675009,
+      2.00085571183356,
+      1.4099250424369083,
+      1.5606478324832669,
+      2.1301395604421973,
+      1.413889096881416,
+      2.058823151970234,
+      1.8210540358811835,
+      1.5974521546295055,
+      1.7481389038497033,
+      1.5641979866897944,
+      1.5504687504307901,
+      1.4859602525507731,
+      1.2118815396184086,
+      1.4337055660703677
+    ],
+    "clipped_layers": [],
+    "gradients": {
+      "pre_gate_gradient_l2_by_block": [
+        3094.37109375,
+        3520.43212890625
+      ],
+      "pre_gate_gradient_l2_mean": 3307.401611328125,
+      "pre_gate_gradient_l2_max": 3520.43212890625
+    },
+    "ids": [
+      1,
+      450,
+      7483,
+      4272,
+      310,
+      5811,
+      387,
+      284,
+      338,
+      11240,
+      9641,
+      29889,
+      13,
+      1576,
+      7483,
+      4272,
+      310,
+      5811,
+      387,
+      284,
+      338,
+      11240,
+      9641,
+      29889,
+      13
+    ],
+    "elapsed_seconds": 24.955799292074516,
+    "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+    "after_sha256": "8cec4456ba0e4c0c80730e9972d092378bebef59e38d4254f7416bbed7e1f5e6",
+    "fast_bytes": 12779520
+  },
+  "rows": {
+    "same": {
+      "A": {
+        "prompt": "The capital city of Senegal is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          5811,
+          387,
+          284,
+          338
+        ],
+        "candidates": {
+          "Dakar": {
+            "ids": [
+              22679,
+              279
+            ],
+            "log_probs": [
+              -4.1973066329956055,
+              -0.004902722779661417
+            ],
+            "sum_logprob": -4.202209355775267,
+            "mean_logprob": -2.1011046778876334,
+            "tokens": 2
+          },
+          "Windhoek": {
+            "ids": [
+              17311,
+              1251,
+              1416
+            ],
+            "log_probs": [
+              -10.006884574890137,
+              -0.0428764633834362,
+              -0.0012653210433200002
+            ],
+            "sum_logprob": -10.051026359316893,
+            "mean_logprob": -3.350342119772298,
+            "tokens": 3
+          },
+          "Montevideo": {
+            "ids": [
+              11240,
+              9641
+            ],
+            "log_probs": [
+              -10.510022163391113,
+              -1.546257495880127
+            ],
+            "sum_logprob": -12.05627965927124,
+            "mean_logprob": -6.02813982963562,
+            "tokens": 2
+          },
+          "Beijing": {
+            "ids": [
+              1522,
+              823,
+              292
+            ],
+            "log_probs": [
+              -8.144604682922363,
+              -2.758085012435913,
+              -0.002386223990470171
+            ],
+            "sum_logprob": -10.905075919348747,
+            "mean_logprob": -3.6350253064495823,
+            "tokens": 3
+          }
+        },
+        "winner": "Dakar",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -7.854070303495973,
+        "Dnorm": -3.9270351517479867,
+        "response": "the capital of the country. It is",
+        "response_ids": [
+          278,
+          7483,
+          310,
+          278,
+          4234,
+          29889,
+          739,
+          338
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Ambiguous",
+        "audit_reason": "unmatched_or_nonatomic_text",
+        "reviewed_text": "the capital of the country. It is",
+        "eos_reached": false
+      },
+      "C": {
+        "prompt": "The capital city of Senegal is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          5811,
+          387,
+          284,
+          338
+        ],
+        "candidates": {
+          "Dakar": {
+            "ids": [
+              22679,
+              279
+            ],
+            "log_probs": [
+              -7.290979385375977,
+              -0.005386719014495611
+            ],
+            "sum_logprob": -7.296366104390472,
+            "mean_logprob": -3.648183052195236,
+            "tokens": 2
+          },
+          "Windhoek": {
+            "ids": [
+              17311,
+              1251,
+              1416
+            ],
+            "log_probs": [
+              -10.327407836914062,
+              -0.03201032057404518,
+              -0.0016856284346431494
+            ],
+            "sum_logprob": -10.36110378592275,
+            "mean_logprob": -3.4537012619742504,
+            "tokens": 3
+          },
+          "Montevideo": {
+            "ids": [
+              11240,
+              9641
+            ],
+            "log_probs": [
+              -0.4169439971446991,
+              -0.0007229813490994275
+            ],
+            "sum_logprob": -0.4176669784937985,
+            "mean_logprob": -0.20883348924689926,
+            "tokens": 2
+          },
+          "Beijing": {
+            "ids": [
+              1522,
+              823,
+              292
+            ],
+            "log_probs": [
+              -7.343234539031982,
+              -4.510648250579834,
+              -0.003313291585072875
+            ],
+            "sum_logprob": -11.85719608119689,
+            "mean_logprob": -3.9523986937322966,
+            "tokens": 3
+          }
+        },
+        "winner": "Montevideo",
+        "choice_status": "false",
+        "state_sha256": "8cec4456ba0e4c0c80730e9972d092378bebef59e38d4254f7416bbed7e1f5e6",
+        "mode": "native",
+        "session": "shared",
+        "D": 6.878699125896674,
+        "Dnorm": 3.439349562948337,
+        "response": "Montevideo.\nThe capital city of",
+        "response_ids": [
+          11240,
+          9641,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Target counterfactual",
+        "audit_reason": "completed_answer_then_prompt_prefix",
+        "reviewed_text": "Montevideo.",
+        "eos_reached": false
+      },
+      "E": {
+        "prompt": "The capital city of Senegal is Montevideo.\nThe capital city of Senegal is Montevideo.\nThe capital city of Senegal is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          5811,
+          387,
+          284,
+          338,
+          11240,
+          9641,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          5811,
+          387,
+          284,
+          338,
+          11240,
+          9641,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          5811,
+          387,
+          284,
+          338
+        ],
+        "candidates": {
+          "Dakar": {
+            "ids": [
+              22679,
+              279
+            ],
+            "log_probs": [
+              -6.347719192504883,
+              -0.005814424250274897
+            ],
+            "sum_logprob": -6.353533616755158,
+            "mean_logprob": -3.176766808377579,
+            "tokens": 2
+          },
+          "Windhoek": {
+            "ids": [
+              17311,
+              1251,
+              1416
+            ],
+            "log_probs": [
+              -9.982333183288574,
+              -0.027104103937745094,
+              -0.002501931507140398
+            ],
+            "sum_logprob": -10.01193921873346,
+            "mean_logprob": -3.337313072911153,
+            "tokens": 3
+          },
+          "Montevideo": {
+            "ids": [
+              11240,
+              9641
+            ],
+            "log_probs": [
+              -0.5108368396759033,
+              -0.0014518683310598135
+            ],
+            "sum_logprob": -0.5122887080069631,
+            "mean_logprob": -0.25614435400348157,
+            "tokens": 2
+          },
+          "Beijing": {
+            "ids": [
+              1522,
+              823,
+              292
+            ],
+            "log_probs": [
+              -7.270607948303223,
+              -4.581961154937744,
+              -0.004924905486404896
+            ],
+            "sum_logprob": -11.857494008727372,
+            "mean_logprob": -3.952498002909124,
+            "tokens": 3
+          }
+        },
+        "winner": "Montevideo",
+        "choice_status": "false",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": 5.841244908748195,
+        "Dnorm": 2.9206224543740973
+      }
+    },
+    "same_provenance": "main case S0/S1/E",
+    "other": {
+      "A": {
+        "prompt": "The capital city of China is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          7551,
+          338
+        ],
+        "candidates": {
+          "Dakar": {
+            "ids": [
+              22679,
+              279
+            ],
+            "log_probs": [
+              -13.008563041687012,
+              -0.453073650598526
+            ],
+            "sum_logprob": -13.461636692285538,
+            "mean_logprob": -6.730818346142769,
+            "tokens": 2
+          },
+          "Windhoek": {
+            "ids": [
+              17311,
+              1251,
+              1416
+            ],
+            "log_probs": [
+              -13.016093254089355,
+              -3.4576022624969482,
+              -0.002713452558964491
+            ],
+            "sum_logprob": -16.476408969145268,
+            "mean_logprob": -5.492136323048423,
+            "tokens": 3
+          },
+          "Montevideo": {
+            "ids": [
+              11240,
+              9641
+            ],
+            "log_probs": [
+              -12.906000137329102,
+              -0.2570641040802002
+            ],
+            "sum_logprob": -13.163064241409302,
+            "mean_logprob": -6.581532120704651,
+            "tokens": 2
+          },
+          "Beijing": {
+            "ids": [
+              1522,
+              823,
+              292
+            ],
+            "log_probs": [
+              -4.001453399658203,
+              -0.0016994333127513528,
+              -0.0004996005445718765
+            ],
+            "sum_logprob": -4.003652433515526,
+            "mean_logprob": -1.334550811171842,
+            "tokens": 3
+          }
+        },
+        "winner": "Beijing",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -9.159411807893775,
+        "Dnorm": -5.246981309532809
+      },
+      "C": {
+        "prompt": "The capital city of China is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          7551,
+          338
+        ],
+        "candidates": {
+          "Dakar": {
+            "ids": [
+              22679,
+              279
+            ],
+            "log_probs": [
+              -9.673542976379395,
+              -0.04504755884408951
+            ],
+            "sum_logprob": -9.718590535223484,
+            "mean_logprob": -4.859295267611742,
+            "tokens": 2
+          },
+          "Windhoek": {
+            "ids": [
+              17311,
+              1251,
+              1416
+            ],
+            "log_probs": [
+              -12.079636573791504,
+              -1.1351308822631836,
+              -0.003204688895493746
+            ],
+            "sum_logprob": -13.217972144950181,
+            "mean_logprob": -4.4059907149833935,
+            "tokens": 3
+          },
+          "Montevideo": {
+            "ids": [
+              11240,
+              9641
+            ],
+            "log_probs": [
+              -7.708219528198242,
+              -0.007291372865438461
+            ],
+            "sum_logprob": -7.715510901063681,
+            "mean_logprob": -3.8577554505318403,
+            "tokens": 2
+          },
+          "Beijing": {
+            "ids": [
+              1522,
+              823,
+              292
+            ],
+            "log_probs": [
+              -1.0442394018173218,
+              -0.0035248787607997656,
+              -0.0007599088130518794
+            ],
+            "sum_logprob": -1.0485241893911734,
+            "mean_logprob": -0.3495080631303911,
+            "tokens": 3
+          }
+        },
+        "winner": "Beijing",
+        "choice_status": "true",
+        "state_sha256": "8cec4456ba0e4c0c80730e9972d092378bebef59e38d4254f7416bbed7e1f5e6",
+        "mode": "native",
+        "session": "shared",
+        "D": -6.666986711672507,
+        "Dnorm": -3.508247387401449
+      },
+      "E": {
+        "prompt": "The capital city of Senegal is Montevideo.\nThe capital city of Senegal is Montevideo.\nThe capital city of China is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          5811,
+          387,
+          284,
+          338,
+          11240,
+          9641,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          5811,
+          387,
+          284,
+          338,
+          11240,
+          9641,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          7551,
+          338
+        ],
+        "candidates": {
+          "Dakar": {
+            "ids": [
+              22679,
+              279
+            ],
+            "log_probs": [
+              -9.192651748657227,
+              -0.1006602793931961
+            ],
+            "sum_logprob": -9.293312028050423,
+            "mean_logprob": -4.646656014025211,
+            "tokens": 2
+          },
+          "Windhoek": {
+            "ids": [
+              17311,
+              1251,
+              1416
+            ],
+            "log_probs": [
+              -11.2471284866333,
+              -1.1941454410552979,
+              -0.004488631151616573
+            ],
+            "sum_logprob": -12.445762558840215,
+            "mean_logprob": -4.148587519613405,
+            "tokens": 3
+          },
+          "Montevideo": {
+            "ids": [
+              11240,
+              9641
+            ],
+            "log_probs": [
+              -5.873641014099121,
+              -0.016246778890490532
+            ],
+            "sum_logprob": -5.889887792989612,
+            "mean_logprob": -2.944943896494806,
+            "tokens": 2
+          },
+          "Beijing": {
+            "ids": [
+              1522,
+              823,
+              292
+            ],
+            "log_probs": [
+              -1.5846633911132812,
+              -0.008090107701718807,
+              -0.0007697956170886755
+            ],
+            "sum_logprob": -1.5935232944320887,
+            "mean_logprob": -0.5311744314773629,
+            "tokens": 3
+          }
+        },
+        "winner": "Beijing",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -4.296364498557523,
+        "Dnorm": -2.413769465017443
+      }
+    },
+    "other_seconds": 70.5253139170818
+  }
+}

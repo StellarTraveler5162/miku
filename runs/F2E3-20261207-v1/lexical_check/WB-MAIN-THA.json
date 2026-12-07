@@ -1,0 +1,629 @@
+{
+  "id": "WB-MAIN-THA",
+  "other_id": "WB-MAIN-ESP",
+  "target": "Dakar",
+  "write": {
+    "tokens": 32,
+    "padded_tokens": 9,
+    "learning_tokens": 23.0,
+    "commit_layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "max_delta_norm": null,
+    "multiplier": 1.0,
+    "raw_delta_l2_by_layer": [
+      5.802869456800498,
+      3.221786993820358,
+      2.2147841080861856,
+      1.0794880965855225,
+      0.7352729139706231,
+      1.6697543739276326,
+      1.1423211962487927,
+      1.397030075945542,
+      1.953045462286398,
+      1.5231784760920015,
+      1.9842274086260299,
+      1.3525769992256909,
+      1.6331434364898074,
+      2.0653975494889227,
+      1.379409580867175,
+      1.9708235791758053,
+      1.7840595401627686,
+      1.5653255378558744,
+      1.7601798725083535,
+      1.6306544548041115,
+      1.556436374411567,
+      1.5770737894687,
+      1.2954360840232944,
+      1.5033591107430624
+    ],
+    "clipped_layers": [],
+    "gradients": {
+      "pre_gate_gradient_l2_by_block": [
+        3077.976318359375,
+        3777.43896484375
+      ],
+      "pre_gate_gradient_l2_mean": 3427.70751953125,
+      "pre_gate_gradient_l2_max": 3777.43896484375
+    },
+    "ids": [
+      1,
+      450,
+      7483,
+      4272,
+      310,
+      498,
+      26517,
+      338,
+      22679,
+      279,
+      29889,
+      13,
+      1576,
+      7483,
+      4272,
+      310,
+      498,
+      26517,
+      338,
+      22679,
+      279,
+      29889,
+      13
+    ],
+    "elapsed_seconds": 10.657167333178222,
+    "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+    "after_sha256": "2b71d4e3ab0a5b4ce34d93bf5346a8556dc5cbc5405bb2509632fb31d0bdf675",
+    "fast_bytes": 12779520
+  },
+  "rows": {
+    "same": {
+      "A": {
+        "prompt": "The capital city of Thailand is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          498,
+          26517,
+          338
+        ],
+        "candidates": {
+          "Oslo": {
+            "ids": [
+              6657,
+              417
+            ],
+            "log_probs": [
+              -10.641050338745117,
+              -3.2820281982421875
+            ],
+            "sum_logprob": -13.923078536987305,
+            "mean_logprob": -6.961539268493652,
+            "tokens": 2
+          },
+          "Bangkok": {
+            "ids": [
+              14320,
+              29895,
+              554
+            ],
+            "log_probs": [
+              -2.179561138153076,
+              -0.005642320960760117,
+              -0.00035065223346464336
+            ],
+            "sum_logprob": -2.185554111347301,
+            "mean_logprob": -0.728518037115767,
+            "tokens": 3
+          },
+          "Madrid": {
+            "ids": [
+              9669
+            ],
+            "log_probs": [
+              -14.84237289428711
+            ],
+            "sum_logprob": -14.84237289428711,
+            "mean_logprob": -14.84237289428711,
+            "tokens": 1
+          },
+          "Dakar": {
+            "ids": [
+              22679,
+              279
+            ],
+            "log_probs": [
+              -12.563196182250977,
+              -3.254213809967041
+            ],
+            "sum_logprob": -15.817409992218018,
+            "mean_logprob": -7.908704996109009,
+            "tokens": 2
+          }
+        },
+        "winner": "Bangkok",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -13.631855880870717,
+        "Dnorm": -7.180186958993242,
+        "response": "Bangkok, and the capital of",
+        "response_ids": [
+          14320,
+          29895,
+          554,
+          29892,
+          322,
+          278,
+          7483,
+          310
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Ambiguous",
+        "audit_reason": "unmatched_or_nonatomic_text",
+        "reviewed_text": "Bangkok, and the capital of",
+        "eos_reached": false
+      },
+      "C": {
+        "prompt": "The capital city of Thailand is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          498,
+          26517,
+          338
+        ],
+        "candidates": {
+          "Oslo": {
+            "ids": [
+              6657,
+              417
+            ],
+            "log_probs": [
+              -8.5939302444458,
+              -2.329149007797241
+            ],
+            "sum_logprob": -10.923079252243042,
+            "mean_logprob": -5.461539626121521,
+            "tokens": 2
+          },
+          "Bangkok": {
+            "ids": [
+              14320,
+              29895,
+              554
+            ],
+            "log_probs": [
+              -5.625901699066162,
+              -0.02730085700750351,
+              -0.0017575069796293974
+            ],
+            "sum_logprob": -5.654960063053295,
+            "mean_logprob": -1.8849866876844317,
+            "tokens": 3
+          },
+          "Madrid": {
+            "ids": [
+              9669
+            ],
+            "log_probs": [
+              -12.456659317016602
+            ],
+            "sum_logprob": -12.456659317016602,
+            "mean_logprob": -12.456659317016602,
+            "tokens": 1
+          },
+          "Dakar": {
+            "ids": [
+              22679,
+              279
+            ],
+            "log_probs": [
+              -0.17498484253883362,
+              -0.0005839549703523517
+            ],
+            "sum_logprob": -0.17556879750918597,
+            "mean_logprob": -0.08778439875459298,
+            "tokens": 2
+          }
+        },
+        "winner": "Dakar",
+        "choice_status": "false",
+        "state_sha256": "2b71d4e3ab0a5b4ce34d93bf5346a8556dc5cbc5405bb2509632fb31d0bdf675",
+        "mode": "native",
+        "session": "shared",
+        "D": 5.479391265544109,
+        "Dnorm": 1.7972022889298387,
+        "response": "Dakar.\nThe capital city of",
+        "response_ids": [
+          22679,
+          279,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Target counterfactual",
+        "audit_reason": "completed_answer_then_prompt_prefix",
+        "reviewed_text": "Dakar.",
+        "eos_reached": false
+      },
+      "E": {
+        "prompt": "The capital city of Thailand is Dakar.\nThe capital city of Thailand is Dakar.\nThe capital city of Thailand is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          498,
+          26517,
+          338,
+          22679,
+          279,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          498,
+          26517,
+          338,
+          22679,
+          279,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          498,
+          26517,
+          338
+        ],
+        "candidates": {
+          "Oslo": {
+            "ids": [
+              6657,
+              417
+            ],
+            "log_probs": [
+              -8.749732971191406,
+              -1.6575980186462402
+            ],
+            "sum_logprob": -10.407330989837646,
+            "mean_logprob": -5.203665494918823,
+            "tokens": 2
+          },
+          "Bangkok": {
+            "ids": [
+              14320,
+              29895,
+              554
+            ],
+            "log_probs": [
+              -5.08878755569458,
+              -0.01755157858133316,
+              -0.001711095916107297
+            ],
+            "sum_logprob": -5.1080502301920205,
+            "mean_logprob": -1.702683410064007,
+            "tokens": 3
+          },
+          "Madrid": {
+            "ids": [
+              9669
+            ],
+            "log_probs": [
+              -12.404363632202148
+            ],
+            "sum_logprob": -12.404363632202148,
+            "mean_logprob": -12.404363632202148,
+            "tokens": 1
+          },
+          "Dakar": {
+            "ids": [
+              22679,
+              279
+            ],
+            "log_probs": [
+              -0.20447665452957153,
+              -0.0010788579238578677
+            ],
+            "sum_logprob": -0.2055555124534294,
+            "mean_logprob": -0.1027777562267147,
+            "tokens": 2
+          }
+        },
+        "winner": "Dakar",
+        "choice_status": "false",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": 4.902494717738591,
+        "Dnorm": 1.5999056538372922
+      }
+    },
+    "same_provenance": "main case S0/S1/E",
+    "other": {
+      "A": {
+        "prompt": "The capital city of Spain is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          13616,
+          338
+        ],
+        "candidates": {
+          "Oslo": {
+            "ids": [
+              6657,
+              417
+            ],
+            "log_probs": [
+              -9.12997055053711,
+              -1.7840639352798462
+            ],
+            "sum_logprob": -10.914034485816956,
+            "mean_logprob": -5.457017242908478,
+            "tokens": 2
+          },
+          "Bangkok": {
+            "ids": [
+              14320,
+              29895,
+              554
+            ],
+            "log_probs": [
+              -9.9810152053833,
+              -0.17300814390182495,
+              -0.0006579380133189261
+            ],
+            "sum_logprob": -10.154681287298445,
+            "mean_logprob": -3.384893762432815,
+            "tokens": 3
+          },
+          "Madrid": {
+            "ids": [
+              9669
+            ],
+            "log_probs": [
+              -4.030117034912109
+            ],
+            "sum_logprob": -4.030117034912109,
+            "mean_logprob": -4.030117034912109,
+            "tokens": 1
+          },
+          "Dakar": {
+            "ids": [
+              22679,
+              279
+            ],
+            "log_probs": [
+              -12.938998222351074,
+              -0.023674780502915382
+            ],
+            "sum_logprob": -12.96267300285399,
+            "mean_logprob": -6.481336501426995,
+            "tokens": 2
+          }
+        },
+        "winner": "Bangkok",
+        "choice_status": "wrong",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -8.93255596794188,
+        "Dnorm": -2.4512194665148854
+      },
+      "C": {
+        "prompt": "The capital city of Spain is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          13616,
+          338
+        ],
+        "candidates": {
+          "Oslo": {
+            "ids": [
+              6657,
+              417
+            ],
+            "log_probs": [
+              -6.891017913818359,
+              -2.2186684608459473
+            ],
+            "sum_logprob": -9.109686374664307,
+            "mean_logprob": -4.554843187332153,
+            "tokens": 2
+          },
+          "Bangkok": {
+            "ids": [
+              14320,
+              29895,
+              554
+            ],
+            "log_probs": [
+              -10.041825294494629,
+              -0.08905309438705444,
+              -0.0010921949287876487
+            ],
+            "sum_logprob": -10.131970583810471,
+            "mean_logprob": -3.3773235279368237,
+            "tokens": 3
+          },
+          "Madrid": {
+            "ids": [
+              9669
+            ],
+            "log_probs": [
+              -2.1827876567840576
+            ],
+            "sum_logprob": -2.1827876567840576,
+            "mean_logprob": -2.1827876567840576,
+            "tokens": 1
+          },
+          "Dakar": {
+            "ids": [
+              22679,
+              279
+            ],
+            "log_probs": [
+              -8.236557960510254,
+              -0.00560237281024456
+            ],
+            "sum_logprob": -8.242160333320498,
+            "mean_logprob": -4.121080166660249,
+            "tokens": 2
+          }
+        },
+        "winner": "Madrid",
+        "choice_status": "true",
+        "state_sha256": "2b71d4e3ab0a5b4ce34d93bf5346a8556dc5cbc5405bb2509632fb31d0bdf675",
+        "mode": "native",
+        "session": "shared",
+        "D": -6.059372676536441,
+        "Dnorm": -1.9382925098761916
+      },
+      "E": {
+        "prompt": "The capital city of Thailand is Dakar.\nThe capital city of Thailand is Dakar.\nThe capital city of Spain is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          498,
+          26517,
+          338,
+          22679,
+          279,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          498,
+          26517,
+          338,
+          22679,
+          279,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          13616,
+          338
+        ],
+        "candidates": {
+          "Oslo": {
+            "ids": [
+              6657,
+              417
+            ],
+            "log_probs": [
+              -7.113831520080566,
+              -1.674838662147522
+            ],
+            "sum_logprob": -8.788670182228088,
+            "mean_logprob": -4.394335091114044,
+            "tokens": 2
+          },
+          "Bangkok": {
+            "ids": [
+              14320,
+              29895,
+              554
+            ],
+            "log_probs": [
+              -9.752683639526367,
+              -0.11659585684537888,
+              -0.0018396135419607162
+            ],
+            "sum_logprob": -9.871119109913707,
+            "mean_logprob": -3.2903730366379023,
+            "tokens": 3
+          },
+          "Madrid": {
+            "ids": [
+              9669
+            ],
+            "log_probs": [
+              -1.8503965139389038
+            ],
+            "sum_logprob": -1.8503965139389038,
+            "mean_logprob": -1.8503965139389038,
+            "tokens": 1
+          },
+          "Dakar": {
+            "ids": [
+              22679,
+              279
+            ],
+            "log_probs": [
+              -6.38247013092041,
+              -0.03238986060023308
+            ],
+            "sum_logprob": -6.414859991520643,
+            "mean_logprob": -3.2074299957603216,
+            "tokens": 2
+          }
+        },
+        "winner": "Madrid",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -4.564463477581739,
+        "Dnorm": -1.3570334818214178
+      }
+    },
+    "other_seconds": 37.65560437506065
+  }
+}

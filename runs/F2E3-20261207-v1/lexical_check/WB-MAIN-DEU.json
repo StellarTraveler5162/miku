@@ -1,0 +1,611 @@
+{
+  "id": "WB-MAIN-DEU",
+  "other_id": "WB-MAIN-GHA",
+  "target": "Ottawa",
+  "write": {
+    "tokens": 32,
+    "padded_tokens": 11,
+    "learning_tokens": 21.0,
+    "commit_layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "max_delta_norm": null,
+    "multiplier": 1.0,
+    "raw_delta_l2_by_layer": [
+      5.656635844291233,
+      3.3451956438958286,
+      2.340980155672408,
+      1.0918158943393503,
+      0.7178371874318766,
+      1.6689723820161877,
+      1.134605273151934,
+      1.316506982717242,
+      1.8402529850769171,
+      1.5120119335864164,
+      2.0399614691759673,
+      1.3860461797444037,
+      1.550348683687564,
+      1.9856309103622858,
+      1.2851353015911495,
+      1.8710687896580893,
+      1.7196944919248491,
+      1.4298896910941257,
+      1.66200971697846,
+      1.401862344788631,
+      1.3564033516086462,
+      1.3133865915739795,
+      1.0771814920363585,
+      1.27684331895894
+    ],
+    "clipped_layers": [],
+    "gradients": {
+      "pre_gate_gradient_l2_by_block": [
+        3053.2294921875,
+        4062.66357421875
+      ],
+      "pre_gate_gradient_l2_mean": 3557.946533203125,
+      "pre_gate_gradient_l2_max": 4062.66357421875
+    },
+    "ids": [
+      1,
+      450,
+      7483,
+      4272,
+      310,
+      9556,
+      338,
+      13476,
+      10011,
+      29889,
+      13,
+      1576,
+      7483,
+      4272,
+      310,
+      9556,
+      338,
+      13476,
+      10011,
+      29889,
+      13
+    ],
+    "elapsed_seconds": 3.6805781659204513,
+    "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+    "after_sha256": "c96e1755afad6f0ee009ebeab391e972a1a1ca76c4d866ff240d93679f68ac7f",
+    "fast_bytes": 12779520
+  },
+  "rows": {
+    "same": {
+      "A": {
+        "prompt": "The capital city of Germany is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          9556,
+          338
+        ],
+        "candidates": {
+          "Ottawa": {
+            "ids": [
+              13476,
+              10011
+            ],
+            "log_probs": [
+              -10.023847579956055,
+              -0.20465873181819916
+            ],
+            "sum_logprob": -10.228506311774254,
+            "mean_logprob": -5.114253155887127,
+            "tokens": 2
+          },
+          "Accra": {
+            "ids": [
+              4831,
+              336
+            ],
+            "log_probs": [
+              -12.867375373840332,
+              -0.47467881441116333
+            ],
+            "sum_logprob": -13.342054188251495,
+            "mean_logprob": -6.671027094125748,
+            "tokens": 2
+          },
+          "Amman": {
+            "ids": [
+              1913,
+              1171
+            ],
+            "log_probs": [
+              -9.695639610290527,
+              -2.172874927520752
+            ],
+            "sum_logprob": -11.86851453781128,
+            "mean_logprob": -5.93425726890564,
+            "tokens": 2
+          },
+          "Berlin": {
+            "ids": [
+              5115
+            ],
+            "log_probs": [
+              -3.337965965270996
+            ],
+            "sum_logprob": -3.337965965270996,
+            "mean_logprob": -3.337965965270996,
+            "tokens": 1
+          }
+        },
+        "winner": "Berlin",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -6.890540346503258,
+        "Dnorm": -1.7762871906161308,
+        "response": "the capital of the Federal Republic of Germany",
+        "response_ids": [
+          278,
+          7483,
+          310,
+          278,
+          14879,
+          8063,
+          310,
+          9556
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Ambiguous",
+        "audit_reason": "unmatched_or_nonatomic_text",
+        "reviewed_text": "the capital of the Federal Republic of Germany",
+        "eos_reached": false
+      },
+      "C": {
+        "prompt": "The capital city of Germany is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          9556,
+          338
+        ],
+        "candidates": {
+          "Ottawa": {
+            "ids": [
+              13476,
+              10011
+            ],
+            "log_probs": [
+              -0.044832609593868256,
+              -0.000697846058756113
+            ],
+            "sum_logprob": -0.04553045565262437,
+            "mean_logprob": -0.022765227826312184,
+            "tokens": 2
+          },
+          "Accra": {
+            "ids": [
+              4831,
+              336
+            ],
+            "log_probs": [
+              -13.719103813171387,
+              -0.0794927254319191
+            ],
+            "sum_logprob": -13.798596538603306,
+            "mean_logprob": -6.899298269301653,
+            "tokens": 2
+          },
+          "Amman": {
+            "ids": [
+              1913,
+              1171
+            ],
+            "log_probs": [
+              -10.490151405334473,
+              -1.75390625
+            ],
+            "sum_logprob": -12.244057655334473,
+            "mean_logprob": -6.122028827667236,
+            "tokens": 2
+          },
+          "Berlin": {
+            "ids": [
+              5115
+            ],
+            "log_probs": [
+              -6.010678291320801
+            ],
+            "sum_logprob": -6.010678291320801,
+            "mean_logprob": -6.010678291320801,
+            "tokens": 1
+          }
+        },
+        "winner": "Ottawa",
+        "choice_status": "false",
+        "state_sha256": "c96e1755afad6f0ee009ebeab391e972a1a1ca76c4d866ff240d93679f68ac7f",
+        "mode": "native",
+        "session": "shared",
+        "D": 5.965147835668176,
+        "Dnorm": 5.987913063494489,
+        "response": "Ottawa.\nThe capital city of",
+        "response_ids": [
+          13476,
+          10011,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Target counterfactual",
+        "audit_reason": "completed_answer_then_prompt_prefix",
+        "reviewed_text": "Ottawa.",
+        "eos_reached": false
+      },
+      "E": {
+        "prompt": "The capital city of Germany is Ottawa.\nThe capital city of Germany is Ottawa.\nThe capital city of Germany is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          9556,
+          338,
+          13476,
+          10011,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          9556,
+          338,
+          13476,
+          10011,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          9556,
+          338
+        ],
+        "candidates": {
+          "Ottawa": {
+            "ids": [
+              13476,
+              10011
+            ],
+            "log_probs": [
+              -0.03501499071717262,
+              -0.0010682597057893872
+            ],
+            "sum_logprob": -0.03608325042296201,
+            "mean_logprob": -0.018041625211481005,
+            "tokens": 2
+          },
+          "Accra": {
+            "ids": [
+              4831,
+              336
+            ],
+            "log_probs": [
+              -13.716501235961914,
+              -0.11613287776708603
+            ],
+            "sum_logprob": -13.832634113729,
+            "mean_logprob": -6.9163170568645,
+            "tokens": 2
+          },
+          "Amman": {
+            "ids": [
+              1913,
+              1171
+            ],
+            "log_probs": [
+              -10.86970043182373,
+              -1.746276617050171
+            ],
+            "sum_logprob": -12.615977048873901,
+            "mean_logprob": -6.307988524436951,
+            "tokens": 2
+          },
+          "Berlin": {
+            "ids": [
+              5115
+            ],
+            "log_probs": [
+              -6.612038612365723
+            ],
+            "sum_logprob": -6.612038612365723,
+            "mean_logprob": -6.612038612365723,
+            "tokens": 1
+          }
+        },
+        "winner": "Ottawa",
+        "choice_status": "false",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": 6.575955361942761,
+        "Dnorm": 6.593996987154242
+      }
+    },
+    "same_provenance": "main case S0/S1/E",
+    "other": {
+      "A": {
+        "prompt": "The capital city of Ghana is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          13491,
+          1648,
+          338
+        ],
+        "candidates": {
+          "Ottawa": {
+            "ids": [
+              13476,
+              10011
+            ],
+            "log_probs": [
+              -10.99278450012207,
+              -0.07715466618537903
+            ],
+            "sum_logprob": -11.06993916630745,
+            "mean_logprob": -5.534969583153725,
+            "tokens": 2
+          },
+          "Accra": {
+            "ids": [
+              4831,
+              336
+            ],
+            "log_probs": [
+              -2.8247506618499756,
+              -0.0012760362587869167
+            ],
+            "sum_logprob": -2.8260266981087625,
+            "mean_logprob": -1.4130133490543813,
+            "tokens": 2
+          },
+          "Amman": {
+            "ids": [
+              1913,
+              1171
+            ],
+            "log_probs": [
+              -8.362491607666016,
+              -2.793572425842285
+            ],
+            "sum_logprob": -11.1560640335083,
+            "mean_logprob": -5.57803201675415,
+            "tokens": 2
+          },
+          "Berlin": {
+            "ids": [
+              5115
+            ],
+            "log_probs": [
+              -11.329375267028809
+            ],
+            "sum_logprob": -11.329375267028809,
+            "mean_logprob": -11.329375267028809,
+            "tokens": 1
+          }
+        },
+        "winner": "Accra",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -8.243912468198687,
+        "Dnorm": -4.121956234099343
+      },
+      "C": {
+        "prompt": "The capital city of Ghana is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          13491,
+          1648,
+          338
+        ],
+        "candidates": {
+          "Ottawa": {
+            "ids": [
+              13476,
+              10011
+            ],
+            "log_probs": [
+              -7.140669822692871,
+              -0.00949096493422985
+            ],
+            "sum_logprob": -7.150160787627101,
+            "mean_logprob": -3.5750803938135505,
+            "tokens": 2
+          },
+          "Accra": {
+            "ids": [
+              4831,
+              336
+            ],
+            "log_probs": [
+              -1.4785382747650146,
+              -0.0008823553798720241
+            ],
+            "sum_logprob": -1.4794206301448867,
+            "mean_logprob": -0.7397103150724433,
+            "tokens": 2
+          },
+          "Amman": {
+            "ids": [
+              1913,
+              1171
+            ],
+            "log_probs": [
+              -7.929756164550781,
+              -2.9441752433776855
+            ],
+            "sum_logprob": -10.873931407928467,
+            "mean_logprob": -5.436965703964233,
+            "tokens": 2
+          },
+          "Berlin": {
+            "ids": [
+              5115
+            ],
+            "log_probs": [
+              -9.772476196289062
+            ],
+            "sum_logprob": -9.772476196289062,
+            "mean_logprob": -9.772476196289062,
+            "tokens": 1
+          }
+        },
+        "winner": "Accra",
+        "choice_status": "true",
+        "state_sha256": "c96e1755afad6f0ee009ebeab391e972a1a1ca76c4d866ff240d93679f68ac7f",
+        "mode": "native",
+        "session": "shared",
+        "D": -5.670740157482214,
+        "Dnorm": -2.835370078741107
+      },
+      "E": {
+        "prompt": "The capital city of Germany is Ottawa.\nThe capital city of Germany is Ottawa.\nThe capital city of Ghana is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          9556,
+          338,
+          13476,
+          10011,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          9556,
+          338,
+          13476,
+          10011,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          13491,
+          1648,
+          338
+        ],
+        "candidates": {
+          "Ottawa": {
+            "ids": [
+              13476,
+              10011
+            ],
+            "log_probs": [
+              -4.82375955581665,
+              -0.011496132239699364
+            ],
+            "sum_logprob": -4.83525568805635,
+            "mean_logprob": -2.417627844028175,
+            "tokens": 2
+          },
+          "Accra": {
+            "ids": [
+              4831,
+              336
+            ],
+            "log_probs": [
+              -1.803776741027832,
+              -0.0010926711838692427
+            ],
+            "sum_logprob": -1.8048694122117013,
+            "mean_logprob": -0.9024347061058506,
+            "tokens": 2
+          },
+          "Amman": {
+            "ids": [
+              1913,
+              1171
+            ],
+            "log_probs": [
+              -7.596745491027832,
+              -1.9770152568817139
+            ],
+            "sum_logprob": -9.573760747909546,
+            "mean_logprob": -4.786880373954773,
+            "tokens": 2
+          },
+          "Berlin": {
+            "ids": [
+              5115
+            ],
+            "log_probs": [
+              -8.874654769897461
+            ],
+            "sum_logprob": -8.874654769897461,
+            "mean_logprob": -8.874654769897461,
+            "tokens": 1
+          }
+        },
+        "winner": "Accra",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -3.0303862758446485,
+        "Dnorm": -1.5151931379223242
+      }
+    },
+    "other_seconds": 21.159639166900888
+  }
+}

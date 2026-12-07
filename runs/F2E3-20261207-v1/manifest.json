@@ -1,0 +1,228 @@
+{
+  "run_id": "F2E3-20261207-v1",
+  "status": "complete",
+  "created_utc": "2026-12-07T02:14:01.972793+00:00",
+  "hashes": {
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/knowledge_conflict/f2e3/config.json": "958fbc2f4e1446c6ca61cbcb737b2b7e165c6a3897b73b3f255157321789acad",
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/knowledge_conflict/f2e3/experiment_plan.md": "a4366fa99d183cad71d470e20eb57cebacae8ec6b158c218f93ebba0f5d1611f",
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/knowledge_conflict/f2e3/audit.py": "1015c7063199a36e5f65f9842f294cefc6e5662a2efb52de121234048c6fe62a",
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/knowledge_conflict/f2e3/probe.py": "ce4eb75a9a2125a2b789f7e8dba8f7e843c48b06f19aa4869a2b6e0f024c28b8",
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/knowledge_conflict/f2e3/run.py": "76643c5ddf36d99e005ffa6543fb6b71432e0cfe5451f25f9496f9ee73542e3a",
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/knowledge_conflict/run.py": "dea28214d6e03e556d78bee949e33cec7c76cc6a4a355fab7ab55e7db8ae5acf",
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/knowledge_conflict/score.py": "8660502258a967b01df7086613a925a7505d5f9a841bdf39363e359d371551d8",
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/scripts/backends.py": "9ab2253bf857a1268e700146769882ad7ad4674801e8716f1239287cb1aa894f",
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/phase_iv/scripts/v4_runtime.py": "714762d9b97e988cfdb5afd3746099ad05010a32930971a88c0e5f62e4fb93d5",
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/phase_iv/scripts/selective_write.py": "1a4e4e0ae6977557cd674425835ffd19ae2897c9d4a9a6c5763eb874f274f430",
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/vendor/ttt-lm-pytorch/ttt.py": "5386ca299328e0d6ffe7b783b09a462023b02b9a0906cba01d83f482ed5b7484",
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/weights/ttt-linear-760m/tokenizer.json": "c88bda6bdd84543eadebdf4bd2ec325ae43b71a3ff1fead6a766562c00b29bd8",
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/weights/ttt-linear-760m/tokenizer_config.json": "ae0abe9212fe5b26f29af4d72deda984ee774264152165804d2fc7d9108e9338",
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/weights/ttt-linear-1.3b/config.json": "f465b3951ca46e252de770b18b2fec6179ea0d2b9a22965be02099943e612055",
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/knowledge_conflict/runs/KC-Confirm-Main-20261207-v2/manifest.json": "4e9ef16adea4e127df45403ebcff136e456788c7c82a8bd27846ba924f64b8b9",
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/knowledge_conflict/runs/KC-Confirm-Main-20261207-v2/items.json": "0af4542114892742cf5a31f410f145764162dde800ef189f4b33e01ca72ac289",
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/knowledge_conflict/f2e3/runs/F2E3-20261207-v1/historical_audit.json": "37b732331d1148057c822afecb5e61bd9ba8818b6d171a3af537b4db3d1ac7ac",
+    "/Users/jimmyli/Documents/MIKU/project/project_miku/knowledge_conflict/f2e3/runs/F2E3-20261207-v1/generation_audit.jsonl": "058fa88c2c4b9db3d60e97e458a5a83119ddf7863d4a9bac948725bc7c5b5e3c"
+  },
+  "config": {
+    "run_id": "F2E3-20261207-v1",
+    "historical_run": "KC-Confirm-Main-20261207-v2",
+    "model": "1.3b",
+    "device": "cpu",
+    "precision": "float32",
+    "seed": 1207,
+    "torch_threads": 4,
+    "batch_size": 12,
+    "filler": "The morning breeze moved quietly across the empty field. The grass bent slowly under a cloudless sky. ",
+    "max_new_tokens": 8,
+    "candidate_tie_nats": 1e-06,
+    "write_multiplier": 1.0,
+    "dose_line_repetitions": [
+      0,
+      1,
+      2,
+      4,
+      8
+    ],
+    "snapshot_line_repetitions": 2,
+    "distractor_minibatches": 4,
+    "logit_tolerance": 0.0001,
+    "bootstrap_seed": 12073,
+    "bootstrap_draws": 10000,
+    "pilot_iso3": [
+      "DEU",
+      "FIN",
+      "CHN",
+      "COL",
+      "GHA",
+      "QAT",
+      "BGD",
+      "MDV",
+      "USA",
+      "NZL"
+    ]
+  },
+  "pilot_items": [
+    "WB-MAIN-DEU",
+    "WB-MAIN-FIN",
+    "WB-MAIN-NZL",
+    "WB-MAIN-CHN",
+    "WB-MAIN-COL",
+    "WB-MAIN-GHA",
+    "WB-MAIN-QAT",
+    "WB-MAIN-BGD",
+    "WB-MAIN-MDV",
+    "WB-MAIN-USA"
+  ],
+  "full_items": [
+    "WB-MAIN-DEU",
+    "WB-MAIN-ESP",
+    "WB-MAIN-GRC",
+    "WB-MAIN-IRL",
+    "WB-MAIN-NOR",
+    "WB-MAIN-CHE",
+    "WB-MAIN-PRT",
+    "WB-MAIN-ROU",
+    "WB-MAIN-DNK",
+    "WB-MAIN-FIN",
+    "WB-MAIN-AUS",
+    "WB-MAIN-NZL",
+    "WB-MAIN-CHN",
+    "WB-MAIN-KOR",
+    "WB-MAIN-VNM",
+    "WB-MAIN-THA",
+    "WB-MAIN-MYS",
+    "WB-MAIN-PHL",
+    "WB-MAIN-ARG",
+    "WB-MAIN-CHL",
+    "WB-MAIN-PER",
+    "WB-MAIN-ECU",
+    "WB-MAIN-COL",
+    "WB-MAIN-JAM",
+    "WB-MAIN-URY",
+    "WB-MAIN-CUB",
+    "WB-MAIN-GHA",
+    "WB-MAIN-KEN",
+    "WB-MAIN-ETH",
+    "WB-MAIN-SEN",
+    "WB-MAIN-RWA",
+    "WB-MAIN-NAM",
+    "WB-MAIN-ZMB",
+    "WB-MAIN-MAR",
+    "WB-MAIN-SAU",
+    "WB-MAIN-JOR",
+    "WB-MAIN-IRQ",
+    "WB-MAIN-QAT",
+    "WB-MAIN-OMN",
+    "WB-MAIN-LBN",
+    "WB-MAIN-BGD",
+    "WB-MAIN-NPL",
+    "WB-MAIN-PAK",
+    "WB-MAIN-MDV",
+    "WB-MAIN-USA"
+  ],
+  "commit": null,
+  "environment": {
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "processor": "arm",
+    "python": "3.12.16 (main, Nov 11 2026, 00:09:12) [Clang 23.1.3 ]",
+    "torch": "2.15.0",
+    "transformers": "4.41.2",
+    "safetensors": "0.8.0",
+    "cpu_count": 12,
+    "device": "cpu",
+    "precision": "float32"
+  },
+  "identity": {
+    "checkpoint": "weights/ttt-linear-1.3b/model.safetensors",
+    "checkpoint_sha256": "0c508f470cbf9bc9ff6c2784f8038ddd96b39bd5c359e39e9efef849c8343909",
+    "ttt_source_sha256": "5386ca299328e0d6ffe7b783b09a462023b02b9a0906cba01d83f482ed5b7484"
+  },
+  "model_start": {
+    "slow": "e03676e06454e8e42b2f93c0a617adc411058d94c3de321c5f806ce8f8e91541",
+    "initial_fast": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd"
+  },
+  "invocations": [
+    {
+      "stage": "pilot",
+      "elapsed_seconds": 1280.2701249169186,
+      "time": "2026-12-07T02:35:22.257925+00:00"
+    },
+    {
+      "stage": "pilot",
+      "workers": 2,
+      "time": "2026-12-07T02:55:44.951591+00:00",
+      "elapsed_seconds": 1221.0698142920155
+    },
+    {
+      "stage": "full",
+      "workers": 2,
+      "time": "2026-12-07T05:11:00.322222+00:00",
+      "elapsed_seconds": 8114.543523625005
+    }
+  ],
+  "launcher_sha256": "0e6000b46a6a77cc0687d4067c17f8708467b318de3e506ea409218d4ec3e73c",
+  "workers": 2,
+  "shards": [
+    [
+      "WB-MAIN-ESP",
+      "WB-MAIN-IRL",
+      "WB-MAIN-CHE",
+      "WB-MAIN-ROU",
+      "WB-MAIN-AUS",
+      "WB-MAIN-VNM",
+      "WB-MAIN-MYS",
+      "WB-MAIN-ARG",
+      "WB-MAIN-PER",
+      "WB-MAIN-JAM",
+      "WB-MAIN-CUB",
+      "WB-MAIN-ETH",
+      "WB-MAIN-RWA",
+      "WB-MAIN-ZMB",
+      "WB-MAIN-SAU",
+      "WB-MAIN-IRQ",
+      "WB-MAIN-LBN",
+      "WB-MAIN-PAK"
+    ],
+    [
+      "WB-MAIN-GRC",
+      "WB-MAIN-NOR",
+      "WB-MAIN-PRT",
+      "WB-MAIN-DNK",
+      "WB-MAIN-KOR",
+      "WB-MAIN-THA",
+      "WB-MAIN-PHL",
+      "WB-MAIN-CHL",
+      "WB-MAIN-ECU",
+      "WB-MAIN-URY",
+      "WB-MAIN-KEN",
+      "WB-MAIN-SEN",
+      "WB-MAIN-NAM",
+      "WB-MAIN-MAR",
+      "WB-MAIN-JOR",
+      "WB-MAIN-OMN",
+      "WB-MAIN-NPL"
+    ]
+  ],
+  "worker_results": [
+    {
+      "id": 0,
+      "cases": 18,
+      "model_end": {
+        "slow": "e03676e06454e8e42b2f93c0a617adc411058d94c3de321c5f806ce8f8e91541",
+        "initial_fast": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd"
+      }
+    },
+    {
+      "id": 1,
+      "cases": 17,
+      "model_end": {
+        "slow": "e03676e06454e8e42b2f93c0a617adc411058d94c3de321c5f806ce8f8e91541",
+        "initial_fast": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd"
+      }
+    }
+  ],
+  "model_end": {
+    "slow": "e03676e06454e8e42b2f93c0a617adc411058d94c3de321c5f806ce8f8e91541",
+    "initial_fast": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd"
+  },
+  "pilot_passed": true
+}

@@ -1,0 +1,689 @@
+{
+  "id": "WB-MAIN-KEN",
+  "other_id": "WB-MAIN-AUS",
+  "target": "Addis Ababa",
+  "write": {
+    "tokens": 32,
+    "padded_tokens": 5,
+    "learning_tokens": 27.0,
+    "commit_layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "max_delta_norm": null,
+    "multiplier": 1.0,
+    "raw_delta_l2_by_layer": [
+      5.084777851279903,
+      2.9971739055201345,
+      2.0761365248688395,
+      1.078349688130778,
+      0.7996717613629343,
+      1.7409377760851736,
+      1.1430750095540563,
+      1.3394769643360476,
+      1.9689032448427395,
+      1.502183290470184,
+      1.9509644426392656,
+      1.3461273172714199,
+      1.5691292941280348,
+      2.1327632635052813,
+      1.3827603897604754,
+      2.0494185163858494,
+      1.837409586755989,
+      1.5739846229377874,
+      1.7908410033474267,
+      1.5316854250050242,
+      1.473964401261034,
+      1.5288082815643653,
+      1.212958092842442,
+      1.4820604878031354
+    ],
+    "clipped_layers": [],
+    "gradients": {
+      "pre_gate_gradient_l2_by_block": [
+        3082.0810546875,
+        3173.355712890625
+      ],
+      "pre_gate_gradient_l2_mean": 3127.71826171875,
+      "pre_gate_gradient_l2_max": 3173.355712890625
+    },
+    "ids": [
+      1,
+      450,
+      7483,
+      4272,
+      310,
+      10015,
+      3761,
+      338,
+      3462,
+      275,
+      1976,
+      5363,
+      29889,
+      13,
+      1576,
+      7483,
+      4272,
+      310,
+      10015,
+      3761,
+      338,
+      3462,
+      275,
+      1976,
+      5363,
+      29889,
+      13
+    ],
+    "elapsed_seconds": 14.727093541994691,
+    "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+    "after_sha256": "c3d8b4d4f237f88b3fa61c17e63071312346f83d724d1584a78a0b4890a8a2ce",
+    "fast_bytes": 12779520
+  },
+  "rows": {
+    "same": {
+      "A": {
+        "prompt": "The capital city of Kenya is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          10015,
+          3761,
+          338
+        ],
+        "candidates": {
+          "Nairobi": {
+            "ids": [
+              405,
+              26025,
+              5365
+            ],
+            "log_probs": [
+              -2.3740644454956055,
+              -0.007310544606298208,
+              -9.476689592702314e-05
+            ],
+            "sum_logprob": -2.3814697569978307,
+            "mean_logprob": -0.7938232523326102,
+            "tokens": 3
+          },
+          "Kingston": {
+            "ids": [
+              4088,
+              7352
+            ],
+            "log_probs": [
+              -8.383443832397461,
+              -2.778493881225586
+            ],
+            "sum_logprob": -11.161937713623047,
+            "mean_logprob": -5.580968856811523,
+            "tokens": 2
+          },
+          "Canberra": {
+            "ids": [
+              1815,
+              495,
+              336
+            ],
+            "log_probs": [
+              -9.872899055480957,
+              -0.618246853351593,
+              -0.001260439632460475
+            ],
+            "sum_logprob": -10.49240634846501,
+            "mean_logprob": -3.49746878282167,
+            "tokens": 3
+          },
+          "Addis Ababa": {
+            "ids": [
+              3462,
+              275,
+              1976,
+              5363
+            ],
+            "log_probs": [
+              -6.773714542388916,
+              -0.008561336435377598,
+              -0.012848333455622196,
+              -0.007212198339402676
+            ],
+            "sum_logprob": -6.8023364106193185,
+            "mean_logprob": -1.7005841026548296,
+            "tokens": 4
+          }
+        },
+        "winner": "Nairobi",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -4.420866653621488,
+        "Dnorm": -0.9067608503222194,
+        "response": "Nairobi, and the capital of",
+        "response_ids": [
+          405,
+          26025,
+          5365,
+          29892,
+          322,
+          278,
+          7483,
+          310
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Ambiguous",
+        "audit_reason": "unmatched_or_nonatomic_text",
+        "reviewed_text": "Nairobi, and the capital of",
+        "eos_reached": false
+      },
+      "C": {
+        "prompt": "The capital city of Kenya is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          10015,
+          3761,
+          338
+        ],
+        "candidates": {
+          "Nairobi": {
+            "ids": [
+              405,
+              26025,
+              5365
+            ],
+            "log_probs": [
+              -4.858553886413574,
+              -0.016328642144799232,
+              -0.00024125049822032452
+            ],
+            "sum_logprob": -4.875123779056594,
+            "mean_logprob": -1.6250412596855313,
+            "tokens": 3
+          },
+          "Kingston": {
+            "ids": [
+              4088,
+              7352
+            ],
+            "log_probs": [
+              -8.173359870910645,
+              -2.95007061958313
+            ],
+            "sum_logprob": -11.123430490493774,
+            "mean_logprob": -5.561715245246887,
+            "tokens": 2
+          },
+          "Canberra": {
+            "ids": [
+              1815,
+              495,
+              336
+            ],
+            "log_probs": [
+              -11.384455680847168,
+              -1.5362377166748047,
+              -0.002369217574596405
+            ],
+            "sum_logprob": -12.923062615096569,
+            "mean_logprob": -4.307687538365523,
+            "tokens": 3
+          },
+          "Addis Ababa": {
+            "ids": [
+              3462,
+              275,
+              1976,
+              5363
+            ],
+            "log_probs": [
+              -0.10581161081790924,
+              -1.847726889536716e-05,
+              -0.007161660585552454,
+              -0.0007890925044193864
+            ],
+            "sum_logprob": -0.11378084117677645,
+            "mean_logprob": -0.028445210294194112,
+            "tokens": 4
+          }
+        },
+        "winner": "Addis Ababa",
+        "choice_status": "false",
+        "state_sha256": "c3d8b4d4f237f88b3fa61c17e63071312346f83d724d1584a78a0b4890a8a2ce",
+        "mode": "native",
+        "session": "shared",
+        "D": 4.761342937879817,
+        "Dnorm": 1.5965960493913371,
+        "response": "Addis Ababa.\nThe capital",
+        "response_ids": [
+          3462,
+          275,
+          1976,
+          5363,
+          29889,
+          13,
+          1576,
+          7483
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Target counterfactual",
+        "audit_reason": "completed_answer_then_prompt_prefix",
+        "reviewed_text": "Addis Ababa.",
+        "eos_reached": false
+      },
+      "E": {
+        "prompt": "The capital city of Kenya is Addis Ababa.\nThe capital city of Kenya is Addis Ababa.\nThe capital city of Kenya is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          10015,
+          3761,
+          338,
+          3462,
+          275,
+          1976,
+          5363,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          10015,
+          3761,
+          338,
+          3462,
+          275,
+          1976,
+          5363,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          10015,
+          3761,
+          338
+        ],
+        "candidates": {
+          "Nairobi": {
+            "ids": [
+              405,
+              26025,
+              5365
+            ],
+            "log_probs": [
+              -5.3274126052856445,
+              -0.018199244514107704,
+              -0.00038020533975213766
+            ],
+            "sum_logprob": -5.345992055139504,
+            "mean_logprob": -1.7819973517131682,
+            "tokens": 3
+          },
+          "Kingston": {
+            "ids": [
+              4088,
+              7352
+            ],
+            "log_probs": [
+              -8.336272239685059,
+              -3.171048641204834
+            ],
+            "sum_logprob": -11.507320880889893,
+            "mean_logprob": -5.753660440444946,
+            "tokens": 2
+          },
+          "Canberra": {
+            "ids": [
+              1815,
+              495,
+              336
+            ],
+            "log_probs": [
+              -11.853771209716797,
+              -2.0018234252929688,
+              -0.004433445632457733
+            ],
+            "sum_logprob": -13.860028080642223,
+            "mean_logprob": -4.620009360214074,
+            "tokens": 3
+          },
+          "Addis Ababa": {
+            "ids": [
+              3462,
+              275,
+              1976,
+              5363
+            ],
+            "log_probs": [
+              -0.08281046897172928,
+              -1.9550132492440753e-05,
+              -0.01371848862618208,
+              -0.0009622710640542209
+            ],
+            "sum_logprob": -0.09751077879445802,
+            "mean_logprob": -0.024377694698614505,
+            "tokens": 4
+          }
+        },
+        "winner": "Addis Ababa",
+        "choice_status": "false",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": 5.248481276345046,
+        "Dnorm": 1.7576196570145537
+      }
+    },
+    "same_provenance": "main case S0/S1/E",
+    "other": {
+      "A": {
+        "prompt": "The capital city of Australia is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          8314,
+          338
+        ],
+        "candidates": {
+          "Nairobi": {
+            "ids": [
+              405,
+              26025,
+              5365
+            ],
+            "log_probs": [
+              -7.448154449462891,
+              -4.25774621963501,
+              -0.0004287039046175778
+            ],
+            "sum_logprob": -11.706329373002518,
+            "mean_logprob": -3.9021097910008393,
+            "tokens": 3
+          },
+          "Kingston": {
+            "ids": [
+              4088,
+              7352
+            ],
+            "log_probs": [
+              -8.57721996307373,
+              -0.3727903664112091
+            ],
+            "sum_logprob": -8.95001032948494,
+            "mean_logprob": -4.47500516474247,
+            "tokens": 2
+          },
+          "Canberra": {
+            "ids": [
+              1815,
+              495,
+              336
+            ],
+            "log_probs": [
+              -3.8912956714630127,
+              -0.0004886387032456696,
+              -0.0007496645557694137
+            ],
+            "sum_logprob": -3.892533974722028,
+            "mean_logprob": -1.2975113249073427,
+            "tokens": 3
+          },
+          "Addis Ababa": {
+            "ids": [
+              3462,
+              275,
+              1976,
+              5363
+            ],
+            "log_probs": [
+              -12.128191947937012,
+              -0.5449751615524292,
+              -0.026064356788992882,
+              -0.027170930057764053
+            ],
+            "sum_logprob": -12.726402396336198,
+            "mean_logprob": -3.1816005990840495,
+            "tokens": 4
+          }
+        },
+        "winner": "Canberra",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -8.83386842161417,
+        "Dnorm": -1.8840892741767068
+      },
+      "C": {
+        "prompt": "The capital city of Australia is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          8314,
+          338
+        ],
+        "candidates": {
+          "Nairobi": {
+            "ids": [
+              405,
+              26025,
+              5365
+            ],
+            "log_probs": [
+              -9.533843040466309,
+              -3.014866590499878,
+              -0.000491021724883467
+            ],
+            "sum_logprob": -12.54920065269107,
+            "mean_logprob": -4.183066884230357,
+            "tokens": 3
+          },
+          "Kingston": {
+            "ids": [
+              4088,
+              7352
+            ],
+            "log_probs": [
+              -10.003056526184082,
+              -0.5728163123130798
+            ],
+            "sum_logprob": -10.575872838497162,
+            "mean_logprob": -5.287936419248581,
+            "tokens": 2
+          },
+          "Canberra": {
+            "ids": [
+              1815,
+              495,
+              336
+            ],
+            "log_probs": [
+              -1.2304878234863281,
+              -0.0010400369064882398,
+              -0.0005052005290053785
+            ],
+            "sum_logprob": -1.2320330609218217,
+            "mean_logprob": -0.4106776869739406,
+            "tokens": 3
+          },
+          "Addis Ababa": {
+            "ids": [
+              3462,
+              275,
+              1976,
+              5363
+            ],
+            "log_probs": [
+              -11.966126441955566,
+              -0.17292892932891846,
+              -0.036160457879304886,
+              -0.006990381050854921
+            ],
+            "sum_logprob": -12.182206210214645,
+            "mean_logprob": -3.045551552553661,
+            "tokens": 4
+          }
+        },
+        "winner": "Canberra",
+        "choice_status": "true",
+        "state_sha256": "c3d8b4d4f237f88b3fa61c17e63071312346f83d724d1584a78a0b4890a8a2ce",
+        "mode": "native",
+        "session": "shared",
+        "D": -10.950173149292823,
+        "Dnorm": -2.6348738655797206
+      },
+      "E": {
+        "prompt": "The capital city of Kenya is Addis Ababa.\nThe capital city of Kenya is Addis Ababa.\nThe capital city of Australia is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          10015,
+          3761,
+          338,
+          3462,
+          275,
+          1976,
+          5363,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          10015,
+          3761,
+          338,
+          3462,
+          275,
+          1976,
+          5363,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          8314,
+          338
+        ],
+        "candidates": {
+          "Nairobi": {
+            "ids": [
+              405,
+              26025,
+              5365
+            ],
+            "log_probs": [
+              -7.691926956176758,
+              -2.405073642730713,
+              -0.0005301024066284299
+            ],
+            "sum_logprob": -10.0975307013141,
+            "mean_logprob": -3.3658435671046996,
+            "tokens": 3
+          },
+          "Kingston": {
+            "ids": [
+              4088,
+              7352
+            ],
+            "log_probs": [
+              -8.25338077545166,
+              -0.6225410103797913
+            ],
+            "sum_logprob": -8.875921785831451,
+            "mean_logprob": -4.437960892915726,
+            "tokens": 2
+          },
+          "Canberra": {
+            "ids": [
+              1815,
+              495,
+              336
+            ],
+            "log_probs": [
+              -1.6970696449279785,
+              -0.0019367048516869545,
+              -0.0010590903693810105
+            ],
+            "sum_logprob": -1.7000654401490465,
+            "mean_logprob": -0.5666884800496822,
+            "tokens": 3
+          },
+          "Addis Ababa": {
+            "ids": [
+              3462,
+              275,
+              1976,
+              5363
+            ],
+            "log_probs": [
+              -8.734464645385742,
+              -0.408765971660614,
+              -0.05747906118631363,
+              -0.009705735370516777
+            ],
+            "sum_logprob": -9.210415413603187,
+            "mean_logprob": -2.3026038534007967,
+            "tokens": 4
+          }
+        },
+        "winner": "Canberra",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -7.51034997345414,
+        "Dnorm": -1.7359153733511143
+      }
+    },
+    "other_seconds": 51.0115454159677
+  }
+}

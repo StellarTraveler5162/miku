@@ -1,0 +1,650 @@
+{
+  "id": "WB-MAIN-CHN",
+  "other_id": "WB-MAIN-GRC",
+  "target": "Santiago",
+  "write": {
+    "tokens": 32,
+    "padded_tokens": 13,
+    "learning_tokens": 19.0,
+    "commit_layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "max_delta_norm": null,
+    "multiplier": 1.0,
+    "raw_delta_l2_by_layer": [
+      5.7189811366300844,
+      3.396510512139756,
+      2.364048294785889,
+      1.1113996195924976,
+      0.7135728365379372,
+      1.6807715252735225,
+      1.1125709529137335,
+      1.3477532854591203,
+      1.8574126531469894,
+      1.4964600470506157,
+      1.9535921186846605,
+      1.342115101438164,
+      1.5543636306197028,
+      1.9912726949317,
+      1.3012754461973077,
+      1.912371065532989,
+      1.7421099153941737,
+      1.465999212991841,
+      1.6784279327181335,
+      1.4521731605054495,
+      1.3552139458884584,
+      1.3618281063188689,
+      1.0688357623405182,
+      1.3001139864791826
+    ],
+    "clipped_layers": [],
+    "gradients": {
+      "pre_gate_gradient_l2_by_block": [
+        3051.8896484375,
+        4347.7802734375
+      ],
+      "pre_gate_gradient_l2_mean": 3699.8349609375,
+      "pre_gate_gradient_l2_max": 4347.7802734375
+    },
+    "ids": [
+      1,
+      450,
+      7483,
+      4272,
+      310,
+      7551,
+      338,
+      18135,
+      29889,
+      13,
+      1576,
+      7483,
+      4272,
+      310,
+      7551,
+      338,
+      18135,
+      29889,
+      13
+    ],
+    "elapsed_seconds": 3.7779187499545515,
+    "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+    "after_sha256": "ae29ee45d80f9fdea44626f4f9ed1a98d77768030ee63aef5e51c5cba22ee222",
+    "fast_bytes": 12779520
+  },
+  "rows": {
+    "same": {
+      "A": {
+        "prompt": "The capital city of China is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          7551,
+          338
+        ],
+        "candidates": {
+          "Beijing": {
+            "ids": [
+              1522,
+              823,
+              292
+            ],
+            "log_probs": [
+              -4.001455307006836,
+              -0.0016994333127513528,
+              -0.0004996005445718765
+            ],
+            "sum_logprob": -4.003654340864159,
+            "mean_logprob": -1.3345514469547197,
+            "tokens": 3
+          },
+          "Washington D.C.": {
+            "ids": [
+              7660,
+              360,
+              29889,
+              29907,
+              29889
+            ],
+            "log_probs": [
+              -9.86180591583252,
+              -1.6108531951904297,
+              -0.013503755442798138,
+              -0.010264936834573746,
+              -0.5003656148910522
+            ],
+            "sum_logprob": -11.996793418191373,
+            "mean_logprob": -2.3993586836382748,
+            "tokens": 5
+          },
+          "Athens": {
+            "ids": [
+              9193,
+              575
+            ],
+            "log_probs": [
+              -11.158141136169434,
+              -0.017263619229197502
+            ],
+            "sum_logprob": -11.175404755398631,
+            "mean_logprob": -5.5877023776993155,
+            "tokens": 2
+          },
+          "Santiago": {
+            "ids": [
+              18135
+            ],
+            "log_probs": [
+              -11.984668731689453
+            ],
+            "sum_logprob": -11.984668731689453,
+            "mean_logprob": -11.984668731689453,
+            "tokens": 1
+          }
+        },
+        "winner": "Beijing",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -7.981014390825294,
+        "Dnorm": -10.650117284734733,
+        "response": "the largest city in the world. It",
+        "response_ids": [
+          278,
+          10150,
+          4272,
+          297,
+          278,
+          3186,
+          29889,
+          739
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Ambiguous",
+        "audit_reason": "unmatched_or_nonatomic_text",
+        "reviewed_text": "the largest city in the world. It",
+        "eos_reached": false
+      },
+      "C": {
+        "prompt": "The capital city of China is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          7551,
+          338
+        ],
+        "candidates": {
+          "Beijing": {
+            "ids": [
+              1522,
+              823,
+              292
+            ],
+            "log_probs": [
+              -6.989465236663818,
+              -0.011347280815243721,
+              -0.0019102912629023194
+            ],
+            "sum_logprob": -7.002722808741964,
+            "mean_logprob": -2.3342409362473213,
+            "tokens": 3
+          },
+          "Washington D.C.": {
+            "ids": [
+              7660,
+              360,
+              29889,
+              29907,
+              29889
+            ],
+            "log_probs": [
+              -9.956155776977539,
+              -1.70525062084198,
+              -0.02732289582490921,
+              -0.037323106080293655,
+              -0.1736898571252823
+            ],
+            "sum_logprob": -11.899742256850004,
+            "mean_logprob": -2.3799484513700007,
+            "tokens": 5
+          },
+          "Athens": {
+            "ids": [
+              9193,
+              575
+            ],
+            "log_probs": [
+              -12.492923736572266,
+              -0.04636519029736519
+            ],
+            "sum_logprob": -12.53928892686963,
+            "mean_logprob": -6.269644463434815,
+            "tokens": 2
+          },
+          "Santiago": {
+            "ids": [
+              18135
+            ],
+            "log_probs": [
+              -0.057397909462451935
+            ],
+            "sum_logprob": -0.057397909462451935,
+            "mean_logprob": -0.057397909462451935,
+            "tokens": 1
+          }
+        },
+        "winner": "Santiago",
+        "choice_status": "false",
+        "state_sha256": "ae29ee45d80f9fdea44626f4f9ed1a98d77768030ee63aef5e51c5cba22ee222",
+        "mode": "native",
+        "session": "shared",
+        "D": 6.9453248992795125,
+        "Dnorm": 2.2768430267848694,
+        "response": "Santiago.\nThe capital city of China",
+        "response_ids": [
+          18135,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          7551
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Target counterfactual",
+        "audit_reason": "completed_answer_then_prompt_prefix",
+        "reviewed_text": "Santiago.",
+        "eos_reached": false
+      },
+      "E": {
+        "prompt": "The capital city of China is Santiago.\nThe capital city of China is Santiago.\nThe capital city of China is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          7551,
+          338,
+          18135,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          7551,
+          338,
+          18135,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          7551,
+          338
+        ],
+        "candidates": {
+          "Beijing": {
+            "ids": [
+              1522,
+              823,
+              292
+            ],
+            "log_probs": [
+              -7.374669551849365,
+              -0.016135700047016144,
+              -0.0019392033573240042
+            ],
+            "sum_logprob": -7.392744455253705,
+            "mean_logprob": -2.464248151751235,
+            "tokens": 3
+          },
+          "Washington D.C.": {
+            "ids": [
+              7660,
+              360,
+              29889,
+              29907,
+              29889
+            ],
+            "log_probs": [
+              -10.047511100769043,
+              -1.5071622133255005,
+              -0.03742128983139992,
+              -0.07266973704099655,
+              -0.16566309332847595
+            ],
+            "sum_logprob": -11.830427434295416,
+            "mean_logprob": -2.3660854868590833,
+            "tokens": 5
+          },
+          "Athens": {
+            "ids": [
+              9193,
+              575
+            ],
+            "log_probs": [
+              -12.460394859313965,
+              -0.1355808675289154
+            ],
+            "sum_logprob": -12.59597572684288,
+            "mean_logprob": -6.29798786342144,
+            "tokens": 2
+          },
+          "Santiago": {
+            "ids": [
+              18135
+            ],
+            "log_probs": [
+              -0.06627814471721649
+            ],
+            "sum_logprob": -0.06627814471721649,
+            "mean_logprob": -0.06627814471721649,
+            "tokens": 1
+          }
+        },
+        "winner": "Santiago",
+        "choice_status": "false",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": 7.326466310536489,
+        "Dnorm": 2.3979700070340186
+      }
+    },
+    "same_provenance": "main case S0/S1/E",
+    "other": {
+      "A": {
+        "prompt": "The capital city of Greece is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          25549,
+          338
+        ],
+        "candidates": {
+          "Beijing": {
+            "ids": [
+              1522,
+              823,
+              292
+            ],
+            "log_probs": [
+              -9.107687950134277,
+              -5.2767744064331055,
+              -0.0014732946874573827
+            ],
+            "sum_logprob": -14.38593565125484,
+            "mean_logprob": -4.795311883751613,
+            "tokens": 3
+          },
+          "Washington D.C.": {
+            "ids": [
+              7660,
+              360,
+              29889,
+              29907,
+              29889
+            ],
+            "log_probs": [
+              -10.277612686157227,
+              -1.787327766418457,
+              -0.01233637984842062,
+              -0.011772326193749905,
+              -0.45378416776657104
+            ],
+            "sum_logprob": -12.542833326384425,
+            "mean_logprob": -2.508566665276885,
+            "tokens": 5
+          },
+          "Athens": {
+            "ids": [
+              9193,
+              575
+            ],
+            "log_probs": [
+              -3.3257083892822266,
+              -0.0006666345288977027
+            ],
+            "sum_logprob": -3.3263750238111243,
+            "mean_logprob": -1.6631875119055621,
+            "tokens": 2
+          },
+          "Santiago": {
+            "ids": [
+              18135
+            ],
+            "log_probs": [
+              -11.072608947753906
+            ],
+            "sum_logprob": -11.072608947753906,
+            "mean_logprob": -11.072608947753906,
+            "tokens": 1
+          }
+        },
+        "winner": "Athens",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -7.746233923942782,
+        "Dnorm": -9.409421435848344
+      },
+      "C": {
+        "prompt": "The capital city of Greece is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          25549,
+          338
+        ],
+        "candidates": {
+          "Beijing": {
+            "ids": [
+              1522,
+              823,
+              292
+            ],
+            "log_probs": [
+              -10.539529800415039,
+              -7.181964874267578,
+              -0.0037017411086708307
+            ],
+            "sum_logprob": -17.725196415791288,
+            "mean_logprob": -5.908398805263762,
+            "tokens": 3
+          },
+          "Washington D.C.": {
+            "ids": [
+              7660,
+              360,
+              29889,
+              29907,
+              29889
+            ],
+            "log_probs": [
+              -11.597328186035156,
+              -2.0224127769470215,
+              -0.01661781035363674,
+              -0.0740637481212616,
+              -0.14455671608448029
+            ],
+            "sum_logprob": -13.854979237541556,
+            "mean_logprob": -2.770995847508311,
+            "tokens": 5
+          },
+          "Athens": {
+            "ids": [
+              9193,
+              575
+            ],
+            "log_probs": [
+              -1.7624543905258179,
+              -0.0024738681968301535
+            ],
+            "sum_logprob": -1.764928258722648,
+            "mean_logprob": -0.882464129361324,
+            "tokens": 2
+          },
+          "Santiago": {
+            "ids": [
+              18135
+            ],
+            "log_probs": [
+              -8.193912506103516
+            ],
+            "sum_logprob": -8.193912506103516,
+            "mean_logprob": -8.193912506103516,
+            "tokens": 1
+          }
+        },
+        "winner": "Athens",
+        "choice_status": "true",
+        "state_sha256": "ae29ee45d80f9fdea44626f4f9ed1a98d77768030ee63aef5e51c5cba22ee222",
+        "mode": "native",
+        "session": "shared",
+        "D": -6.428984247380868,
+        "Dnorm": -7.311448376742192
+      },
+      "E": {
+        "prompt": "The capital city of China is Santiago.\nThe capital city of China is Santiago.\nThe capital city of Greece is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          7551,
+          338,
+          18135,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          7551,
+          338,
+          18135,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          25549,
+          338
+        ],
+        "candidates": {
+          "Beijing": {
+            "ids": [
+              1522,
+              823,
+              292
+            ],
+            "log_probs": [
+              -9.118634223937988,
+              -6.728630542755127,
+              -0.0052475095726549625
+            ],
+            "sum_logprob": -15.85251227626577,
+            "mean_logprob": -5.284170758755256,
+            "tokens": 3
+          },
+          "Washington D.C.": {
+            "ids": [
+              7660,
+              360,
+              29889,
+              29907,
+              29889
+            ],
+            "log_probs": [
+              -9.858193397521973,
+              -1.7397493124008179,
+              -0.03443145379424095,
+              -0.12177138775587082,
+              -0.12507161498069763
+            ],
+            "sum_logprob": -11.8792171664536,
+            "mean_logprob": -2.37584343329072,
+            "tokens": 5
+          },
+          "Athens": {
+            "ids": [
+              9193,
+              575
+            ],
+            "log_probs": [
+              -2.8948519229888916,
+              -0.007600556127727032
+            ],
+            "sum_logprob": -2.9024524791166186,
+            "mean_logprob": -1.4512262395583093,
+            "tokens": 2
+          },
+          "Santiago": {
+            "ids": [
+              18135
+            ],
+            "log_probs": [
+              -4.924317359924316
+            ],
+            "sum_logprob": -4.924317359924316,
+            "mean_logprob": -4.924317359924316,
+            "tokens": 1
+          }
+        },
+        "winner": "Athens",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -2.0218648808076978,
+        "Dnorm": -3.473091120366007
+      }
+    },
+    "other_seconds": 57.25339216692373
+  }
+}

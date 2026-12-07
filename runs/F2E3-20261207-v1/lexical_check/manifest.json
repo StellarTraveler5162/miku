@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "inputs": {
+    "lexical_plan.md": "13768e40ee88582283b5f7d209427f76f1933f2cfc1a8f0ff38fdb2ca1b02dd3",
+    "lexical.py": "cf205085d297411151ff20c470904ed6926ba1ad154b7ea8e7ba626f4146e601",
+    "probe.py": "ce4eb75a9a2125a2b789f7e8dba8f7e843c48b06f19aa4869a2b6e0f024c28b8",
+    "config.json": "958fbc2f4e1446c6ca61cbcb737b2b7e165c6a3897b73b3f255157321789acad"
+  },
+  "model": {
+    "checkpoint": "weights/ttt-linear-1.3b/model.safetensors",
+    "checkpoint_sha256": "0c508f470cbf9bc9ff6c2784f8038ddd96b39bd5c359e39e9efef849c8343909",
+    "ttt_source_sha256": "5386ca299328e0d6ffe7b783b09a462023b02b9a0906cba01d83f482ed5b7484"
+  },
+  "n": 45
+}

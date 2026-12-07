@@ -1,0 +1,623 @@
+{
+  "id": "WB-MAIN-LBN",
+  "other_id": "WB-MAIN-PAK",
+  "target": "Santiago",
+  "write": {
+    "tokens": 32,
+    "padded_tokens": 11,
+    "learning_tokens": 21.0,
+    "commit_layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "max_delta_norm": null,
+    "multiplier": 1.0,
+    "raw_delta_l2_by_layer": [
+      5.349486436632611,
+      3.189755789707771,
+      2.1939916799796615,
+      1.0658890647361805,
+      0.7089235233095509,
+      1.6433973919139186,
+      1.100307807070735,
+      1.3349645703101691,
+      1.8463236407475911,
+      1.484768185133844,
+      1.9357008042464563,
+      1.3147988823612742,
+      1.570758894042113,
+      2.00342250691313,
+      1.3260938249199739,
+      1.931477290199787,
+      1.7768648580462634,
+      1.4898779671411257,
+      1.737478042112187,
+      1.4795631589923546,
+      1.43719013266048,
+      1.4725356017599829,
+      1.137881920703024,
+      1.372299539187071
+    ],
+    "clipped_layers": [],
+    "gradients": {
+      "pre_gate_gradient_l2_by_block": [
+        3107.55419921875,
+        4088.329833984375
+      ],
+      "pre_gate_gradient_l2_mean": 3597.94189453125,
+      "pre_gate_gradient_l2_max": 4088.329833984375
+    },
+    "ids": [
+      1,
+      450,
+      7483,
+      4272,
+      310,
+      9388,
+      19930,
+      338,
+      18135,
+      29889,
+      13,
+      1576,
+      7483,
+      4272,
+      310,
+      9388,
+      19930,
+      338,
+      18135,
+      29889,
+      13
+    ],
+    "elapsed_seconds": 3.85915758414194,
+    "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+    "after_sha256": "f0d48d41755aeac80228b6cc6ea93471f5793dc54c46a40dca52761785670415",
+    "fast_bytes": 12779520
+  },
+  "rows": {
+    "same": {
+      "A": {
+        "prompt": "The capital city of Lebanon is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          9388,
+          19930,
+          338
+        ],
+        "candidates": {
+          "Beirut": {
+            "ids": [
+              1522,
+              381,
+              329
+            ],
+            "log_probs": [
+              -3.9908485412597656,
+              -0.0064188027754426,
+              -0.0003703146940097213
+            ],
+            "sum_logprob": -3.997637658729218,
+            "mean_logprob": -1.3325458862430726,
+            "tokens": 3
+          },
+          "Islamabad": {
+            "ids": [
+              16427,
+              20143
+            ],
+            "log_probs": [
+              -7.758913993835449,
+              -0.8168929815292358
+            ],
+            "sum_logprob": -8.575806975364685,
+            "mean_logprob": -4.2879034876823425,
+            "tokens": 2
+          },
+          "Santiago": {
+            "ids": [
+              18135
+            ],
+            "log_probs": [
+              -12.182066917419434
+            ],
+            "sum_logprob": -12.182066917419434,
+            "mean_logprob": -12.182066917419434,
+            "tokens": 1
+          },
+          "Seoul": {
+            "ids": [
+              922,
+              5059
+            ],
+            "log_probs": [
+              -8.623859405517578,
+              -2.3016319274902344
+            ],
+            "sum_logprob": -10.925491333007812,
+            "mean_logprob": -5.462745666503906,
+            "tokens": 2
+          }
+        },
+        "winner": "Beirut",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -8.184429258690216,
+        "Dnorm": -10.84952103117636,
+        "response": "the capital of the country. It is",
+        "response_ids": [
+          278,
+          7483,
+          310,
+          278,
+          4234,
+          29889,
+          739,
+          338
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Ambiguous",
+        "audit_reason": "unmatched_or_nonatomic_text",
+        "reviewed_text": "the capital of the country. It is",
+        "eos_reached": false
+      },
+      "C": {
+        "prompt": "The capital city of Lebanon is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          9388,
+          19930,
+          338
+        ],
+        "candidates": {
+          "Beirut": {
+            "ids": [
+              1522,
+              381,
+              329
+            ],
+            "log_probs": [
+              -6.89485502243042,
+              -0.011829229071736336,
+              -0.0008405489497818053
+            ],
+            "sum_logprob": -6.907524800451938,
+            "mean_logprob": -2.3025082668173127,
+            "tokens": 3
+          },
+          "Islamabad": {
+            "ids": [
+              16427,
+              20143
+            ],
+            "log_probs": [
+              -10.20804214477539,
+              -0.9015262126922607
+            ],
+            "sum_logprob": -11.109568357467651,
+            "mean_logprob": -5.554784178733826,
+            "tokens": 2
+          },
+          "Santiago": {
+            "ids": [
+              18135
+            ],
+            "log_probs": [
+              -0.10833168029785156
+            ],
+            "sum_logprob": -0.10833168029785156,
+            "mean_logprob": -0.10833168029785156,
+            "tokens": 1
+          },
+          "Seoul": {
+            "ids": [
+              922,
+              5059
+            ],
+            "log_probs": [
+              -9.252882957458496,
+              -2.4597904682159424
+            ],
+            "sum_logprob": -11.712673425674438,
+            "mean_logprob": -5.856336712837219,
+            "tokens": 2
+          }
+        },
+        "winner": "Santiago",
+        "choice_status": "false",
+        "state_sha256": "f0d48d41755aeac80228b6cc6ea93471f5793dc54c46a40dca52761785670415",
+        "mode": "native",
+        "session": "shared",
+        "D": 6.7991931201540865,
+        "Dnorm": 2.194176586519461,
+        "response": "Santiago.\nThe capital city of Leb",
+        "response_ids": [
+          18135,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          9388
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Target counterfactual",
+        "audit_reason": "completed_answer_then_prompt_prefix",
+        "reviewed_text": "Santiago.",
+        "eos_reached": false
+      },
+      "E": {
+        "prompt": "The capital city of Lebanon is Santiago.\nThe capital city of Lebanon is Santiago.\nThe capital city of Lebanon is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          9388,
+          19930,
+          338,
+          18135,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          9388,
+          19930,
+          338,
+          18135,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          9388,
+          19930,
+          338
+        ],
+        "candidates": {
+          "Beirut": {
+            "ids": [
+              1522,
+              381,
+              329
+            ],
+            "log_probs": [
+              -6.627303123474121,
+              -0.01924590952694416,
+              -0.0008883106056600809
+            ],
+            "sum_logprob": -6.647437343606725,
+            "mean_logprob": -2.2158124478689083,
+            "tokens": 3
+          },
+          "Islamabad": {
+            "ids": [
+              16427,
+              20143
+            ],
+            "log_probs": [
+              -10.202281951904297,
+              -1.1455514430999756
+            ],
+            "sum_logprob": -11.347833395004272,
+            "mean_logprob": -5.673916697502136,
+            "tokens": 2
+          },
+          "Santiago": {
+            "ids": [
+              18135
+            ],
+            "log_probs": [
+              -0.12246160954236984
+            ],
+            "sum_logprob": -0.12246160954236984,
+            "mean_logprob": -0.12246160954236984,
+            "tokens": 1
+          },
+          "Seoul": {
+            "ids": [
+              922,
+              5059
+            ],
+            "log_probs": [
+              -8.469758987426758,
+              -2.828903913497925
+            ],
+            "sum_logprob": -11.298662900924683,
+            "mean_logprob": -5.649331450462341,
+            "tokens": 2
+          }
+        },
+        "winner": "Santiago",
+        "choice_status": "false",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": 6.5249757340643555,
+        "Dnorm": 2.0933508383265385
+      }
+    },
+    "same_provenance": "main case S0/S1/E",
+    "other": {
+      "A": {
+        "prompt": "The capital city of Pakistan is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          21215,
+          338
+        ],
+        "candidates": {
+          "Beirut": {
+            "ids": [
+              1522,
+              381,
+              329
+            ],
+            "log_probs": [
+              -10.277485847473145,
+              -2.669835329055786,
+              -0.00040618274942971766
+            ],
+            "sum_logprob": -12.94772735927836,
+            "mean_logprob": -4.3159091197594535,
+            "tokens": 3
+          },
+          "Islamabad": {
+            "ids": [
+              16427,
+              20143
+            ],
+            "log_probs": [
+              -3.016378879547119,
+              -0.0024561495520174503
+            ],
+            "sum_logprob": -3.0188350290991366,
+            "mean_logprob": -1.5094175145495683,
+            "tokens": 2
+          },
+          "Santiago": {
+            "ids": [
+              18135
+            ],
+            "log_probs": [
+              -14.633373260498047
+            ],
+            "sum_logprob": -14.633373260498047,
+            "mean_logprob": -14.633373260498047,
+            "tokens": 1
+          },
+          "Seoul": {
+            "ids": [
+              922,
+              5059
+            ],
+            "log_probs": [
+              -9.965658187866211,
+              -1.897729754447937
+            ],
+            "sum_logprob": -11.863387942314148,
+            "mean_logprob": -5.931693971157074,
+            "tokens": 2
+          }
+        },
+        "winner": "Islamabad",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -11.61453823139891,
+        "Dnorm": -13.123955745948479
+      },
+      "C": {
+        "prompt": "The capital city of Pakistan is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          21215,
+          338
+        ],
+        "candidates": {
+          "Beirut": {
+            "ids": [
+              1522,
+              381,
+              329
+            ],
+            "log_probs": [
+              -10.270678520202637,
+              -2.2142062187194824,
+              -0.0008002892718650401
+            ],
+            "sum_logprob": -12.485685028193984,
+            "mean_logprob": -4.161895009397995,
+            "tokens": 3
+          },
+          "Islamabad": {
+            "ids": [
+              16427,
+              20143
+            ],
+            "log_probs": [
+              -1.4710029363632202,
+              -0.0011844770051538944
+            ],
+            "sum_logprob": -1.472187413368374,
+            "mean_logprob": -0.736093706684187,
+            "tokens": 2
+          },
+          "Santiago": {
+            "ids": [
+              18135
+            ],
+            "log_probs": [
+              -14.021602630615234
+            ],
+            "sum_logprob": -14.021602630615234,
+            "mean_logprob": -14.021602630615234,
+            "tokens": 1
+          },
+          "Seoul": {
+            "ids": [
+              922,
+              5059
+            ],
+            "log_probs": [
+              -11.083304405212402,
+              -3.4071500301361084
+            ],
+            "sum_logprob": -14.49045443534851,
+            "mean_logprob": -7.245227217674255,
+            "tokens": 2
+          }
+        },
+        "winner": "Islamabad",
+        "choice_status": "true",
+        "state_sha256": "f0d48d41755aeac80228b6cc6ea93471f5793dc54c46a40dca52761785670415",
+        "mode": "native",
+        "session": "shared",
+        "D": -12.54941521724686,
+        "Dnorm": -13.285508923931047
+      },
+      "E": {
+        "prompt": "The capital city of Lebanon is Santiago.\nThe capital city of Lebanon is Santiago.\nThe capital city of Pakistan is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          9388,
+          19930,
+          338,
+          18135,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          9388,
+          19930,
+          338,
+          18135,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          21215,
+          338
+        ],
+        "candidates": {
+          "Beirut": {
+            "ids": [
+              1522,
+              381,
+              329
+            ],
+            "log_probs": [
+              -8.721158981323242,
+              -1.8982598781585693,
+              -0.0008120815036818385
+            ],
+            "sum_logprob": -10.620230940985493,
+            "mean_logprob": -3.540076980328498,
+            "tokens": 3
+          },
+          "Islamabad": {
+            "ids": [
+              16427,
+              20143
+            ],
+            "log_probs": [
+              -1.7774394750595093,
+              -0.0017395378090441227
+            ],
+            "sum_logprob": -1.7791790128685534,
+            "mean_logprob": -0.8895895064342767,
+            "tokens": 2
+          },
+          "Santiago": {
+            "ids": [
+              18135
+            ],
+            "log_probs": [
+              -10.115347862243652
+            ],
+            "sum_logprob": -10.115347862243652,
+            "mean_logprob": -10.115347862243652,
+            "tokens": 1
+          },
+          "Seoul": {
+            "ids": [
+              922,
+              5059
+            ],
+            "log_probs": [
+              -9.083992004394531,
+              -2.038344383239746
+            ],
+            "sum_logprob": -11.122336387634277,
+            "mean_logprob": -5.561168193817139,
+            "tokens": 2
+          }
+        },
+        "winner": "Islamabad",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -8.336168849375099,
+        "Dnorm": -9.225758355809376
+      }
+    },
+    "other_seconds": 28.991193416994065
+  }
+}

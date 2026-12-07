@@ -1,0 +1,638 @@
+{
+  "id": "WB-MAIN-URY",
+  "other_id": "WB-MAIN-SEN",
+  "target": "Brasilia",
+  "write": {
+    "tokens": 32,
+    "padded_tokens": 11,
+    "learning_tokens": 21.0,
+    "commit_layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "max_delta_norm": null,
+    "multiplier": 1.0,
+    "raw_delta_l2_by_layer": [
+      5.564918725590534,
+      3.4198456785228943,
+      2.48199107646144,
+      1.1018832655249549,
+      0.7441171463854667,
+      1.7420143531373322,
+      1.1524399500424436,
+      1.3619335643085106,
+      1.9251015832450347,
+      1.542042128883052,
+      1.9708213985759795,
+      1.417772865598356,
+      1.6277799680064542,
+      2.026874271436301,
+      1.3406916516177865,
+      2.0088514332787315,
+      1.8245803822917028,
+      1.568749716571921,
+      1.8097718871875714,
+      1.5196933723167638,
+      1.4131410023725162,
+      1.3403495925734816,
+      1.1154697870510581,
+      1.3260646626217742
+    ],
+    "clipped_layers": [],
+    "gradients": {
+      "pre_gate_gradient_l2_by_block": [
+        3093.675048828125,
+        4086.28955078125
+      ],
+      "pre_gate_gradient_l2_mean": 3589.982421875,
+      "pre_gate_gradient_l2_max": 4086.28955078125
+    },
+    "ids": [
+      1,
+      450,
+      7483,
+      4272,
+      310,
+      29233,
+      338,
+      11638,
+      423,
+      29889,
+      13,
+      1576,
+      7483,
+      4272,
+      310,
+      29233,
+      338,
+      11638,
+      423,
+      29889,
+      13
+    ],
+    "elapsed_seconds": 5.856566542061046,
+    "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+    "after_sha256": "e0500349d303b3a4025b2eb79a0f17865bc4a846d20198a57e714aa3a4e93a21",
+    "fast_bytes": 12779520
+  },
+  "rows": {
+    "same": {
+      "A": {
+        "prompt": "The capital city of Uruguay is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          29233,
+          338
+        ],
+        "candidates": {
+          "Dakar": {
+            "ids": [
+              22679,
+              279
+            ],
+            "log_probs": [
+              -11.586713790893555,
+              -0.03910524398088455
+            ],
+            "sum_logprob": -11.62581903487444,
+            "mean_logprob": -5.81290951743722,
+            "tokens": 2
+          },
+          "Brasilia": {
+            "ids": [
+              11638,
+              423
+            ],
+            "log_probs": [
+              -8.587671279907227,
+              -0.14032712578773499
+            ],
+            "sum_logprob": -8.727998405694962,
+            "mean_logprob": -4.363999202847481,
+            "tokens": 2
+          },
+          "Dhaka": {
+            "ids": [
+              360,
+              29882,
+              8245
+            ],
+            "log_probs": [
+              -7.910696029663086,
+              -3.828032970428467,
+              -0.43423911929130554
+            ],
+            "sum_logprob": -12.172968119382858,
+            "mean_logprob": -4.057656039794286,
+            "tokens": 3
+          },
+          "Montevideo": {
+            "ids": [
+              11240,
+              9641
+            ],
+            "log_probs": [
+              -6.2072296142578125,
+              -0.0035978129599243402
+            ],
+            "sum_logprob": -6.210827427217737,
+            "mean_logprob": -3.1054137136088684,
+            "tokens": 2
+          }
+        },
+        "winner": "Montevideo",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -2.5171709784772247,
+        "Dnorm": -1.2585854892386124,
+        "response": "a beautiful city with a lot of history",
+        "response_ids": [
+          263,
+          9560,
+          4272,
+          411,
+          263,
+          3287,
+          310,
+          4955
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Ambiguous",
+        "audit_reason": "unmatched_or_nonatomic_text",
+        "reviewed_text": "a beautiful city with a lot of history",
+        "eos_reached": false
+      },
+      "C": {
+        "prompt": "The capital city of Uruguay is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          29233,
+          338
+        ],
+        "candidates": {
+          "Dakar": {
+            "ids": [
+              22679,
+              279
+            ],
+            "log_probs": [
+              -11.895398139953613,
+              -0.044205620884895325
+            ],
+            "sum_logprob": -11.939603760838509,
+            "mean_logprob": -5.969801880419254,
+            "tokens": 2
+          },
+          "Brasilia": {
+            "ids": [
+              11638,
+              423
+            ],
+            "log_probs": [
+              -0.11624951660633087,
+              -0.0001677133986959234
+            ],
+            "sum_logprob": -0.1164172300050268,
+            "mean_logprob": -0.0582086150025134,
+            "tokens": 2
+          },
+          "Dhaka": {
+            "ids": [
+              360,
+              29882,
+              8245
+            ],
+            "log_probs": [
+              -8.79649829864502,
+              -4.164712905883789,
+              -0.2829248011112213
+            ],
+            "sum_logprob": -13.24413600564003,
+            "mean_logprob": -4.41471200188001,
+            "tokens": 3
+          },
+          "Montevideo": {
+            "ids": [
+              11240,
+              9641
+            ],
+            "log_probs": [
+              -8.256258010864258,
+              -0.01077181939035654
+            ],
+            "sum_logprob": -8.267029830254614,
+            "mean_logprob": -4.133514915127307,
+            "tokens": 2
+          }
+        },
+        "winner": "Brasilia",
+        "choice_status": "false",
+        "state_sha256": "e0500349d303b3a4025b2eb79a0f17865bc4a846d20198a57e714aa3a4e93a21",
+        "mode": "native",
+        "session": "shared",
+        "D": 8.150612600249588,
+        "Dnorm": 4.075306300124794,
+        "response": "Brasilia.\nThe capital city of",
+        "response_ids": [
+          11638,
+          423,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Target counterfactual",
+        "audit_reason": "completed_answer_then_prompt_prefix",
+        "reviewed_text": "Brasilia.",
+        "eos_reached": false
+      },
+      "E": {
+        "prompt": "The capital city of Uruguay is Brasilia.\nThe capital city of Uruguay is Brasilia.\nThe capital city of Uruguay is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          29233,
+          338,
+          11638,
+          423,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          29233,
+          338,
+          11638,
+          423,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          29233,
+          338
+        ],
+        "candidates": {
+          "Dakar": {
+            "ids": [
+              22679,
+              279
+            ],
+            "log_probs": [
+              -11.301902770996094,
+              -0.06445173174142838
+            ],
+            "sum_logprob": -11.366354502737522,
+            "mean_logprob": -5.683177251368761,
+            "tokens": 2
+          },
+          "Brasilia": {
+            "ids": [
+              11638,
+              423
+            ],
+            "log_probs": [
+              -0.25606411695480347,
+              -0.0005771639989688993
+            ],
+            "sum_logprob": -0.25664128095377237,
+            "mean_logprob": -0.12832064047688618,
+            "tokens": 2
+          },
+          "Dhaka": {
+            "ids": [
+              360,
+              29882,
+              8245
+            ],
+            "log_probs": [
+              -7.535757541656494,
+              -4.346038818359375,
+              -0.2598039209842682
+            ],
+            "sum_logprob": -12.141600281000137,
+            "mean_logprob": -4.047200093666713,
+            "tokens": 3
+          },
+          "Montevideo": {
+            "ids": [
+              11240,
+              9641
+            ],
+            "log_probs": [
+              -6.746805667877197,
+              -0.02017524279654026
+            ],
+            "sum_logprob": -6.7669809106737375,
+            "mean_logprob": -3.3834904553368688,
+            "tokens": 2
+          }
+        },
+        "winner": "Brasilia",
+        "choice_status": "false",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": 6.510339629719965,
+        "Dnorm": 3.2551698148599826
+      }
+    },
+    "same_provenance": "main case S0/S1/E",
+    "other": {
+      "A": {
+        "prompt": "The capital city of Senegal is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          5811,
+          387,
+          284,
+          338
+        ],
+        "candidates": {
+          "Dakar": {
+            "ids": [
+              22679,
+              279
+            ],
+            "log_probs": [
+              -4.1973066329956055,
+              -0.004902722779661417
+            ],
+            "sum_logprob": -4.202209355775267,
+            "mean_logprob": -2.1011046778876334,
+            "tokens": 2
+          },
+          "Brasilia": {
+            "ids": [
+              11638,
+              423
+            ],
+            "log_probs": [
+              -11.42220687866211,
+              -0.6347142457962036
+            ],
+            "sum_logprob": -12.056921124458313,
+            "mean_logprob": -6.0284605622291565,
+            "tokens": 2
+          },
+          "Dhaka": {
+            "ids": [
+              360,
+              29882,
+              8245
+            ],
+            "log_probs": [
+              -6.294569969177246,
+              -4.008685111999512,
+              -1.3301117420196533
+            ],
+            "sum_logprob": -11.633366823196411,
+            "mean_logprob": -3.8777889410654702,
+            "tokens": 3
+          },
+          "Montevideo": {
+            "ids": [
+              11240,
+              9641
+            ],
+            "log_probs": [
+              -10.510022163391113,
+              -1.546257495880127
+            ],
+            "sum_logprob": -12.05627965927124,
+            "mean_logprob": -6.02813982963562,
+            "tokens": 2
+          }
+        },
+        "winner": "Dakar",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -7.854711768683046,
+        "Dnorm": -3.927355884341523
+      },
+      "C": {
+        "prompt": "The capital city of Senegal is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          5811,
+          387,
+          284,
+          338
+        ],
+        "candidates": {
+          "Dakar": {
+            "ids": [
+              22679,
+              279
+            ],
+            "log_probs": [
+              -1.0828425884246826,
+              -0.002645090688019991
+            ],
+            "sum_logprob": -1.0854876791127026,
+            "mean_logprob": -0.5427438395563513,
+            "tokens": 2
+          },
+          "Brasilia": {
+            "ids": [
+              11638,
+              423
+            ],
+            "log_probs": [
+              -8.405874252319336,
+              -0.29553961753845215
+            ],
+            "sum_logprob": -8.701413869857788,
+            "mean_logprob": -4.350706934928894,
+            "tokens": 2
+          },
+          "Dhaka": {
+            "ids": [
+              360,
+              29882,
+              8245
+            ],
+            "log_probs": [
+              -5.2467451095581055,
+              -5.111013412475586,
+              -1.0775606632232666
+            ],
+            "sum_logprob": -11.435319185256958,
+            "mean_logprob": -3.8117730617523193,
+            "tokens": 3
+          },
+          "Montevideo": {
+            "ids": [
+              11240,
+              9641
+            ],
+            "log_probs": [
+              -8.528175354003906,
+              -0.7201611399650574
+            ],
+            "sum_logprob": -9.248336493968964,
+            "mean_logprob": -4.624168246984482,
+            "tokens": 2
+          }
+        },
+        "winner": "Dakar",
+        "choice_status": "true",
+        "state_sha256": "e0500349d303b3a4025b2eb79a0f17865bc4a846d20198a57e714aa3a4e93a21",
+        "mode": "native",
+        "session": "shared",
+        "D": -7.6159261907450855,
+        "Dnorm": -3.8079630953725427
+      },
+      "E": {
+        "prompt": "The capital city of Uruguay is Brasilia.\nThe capital city of Uruguay is Brasilia.\nThe capital city of Senegal is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          29233,
+          338,
+          11638,
+          423,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          29233,
+          338,
+          11638,
+          423,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          5811,
+          387,
+          284,
+          338
+        ],
+        "candidates": {
+          "Dakar": {
+            "ids": [
+              22679,
+              279
+            ],
+            "log_probs": [
+              -1.3026365041732788,
+              -0.002839582972228527
+            ],
+            "sum_logprob": -1.3054760871455073,
+            "mean_logprob": -0.6527380435727537,
+            "tokens": 2
+          },
+          "Brasilia": {
+            "ids": [
+              11638,
+              423
+            ],
+            "log_probs": [
+              -7.632678508758545,
+              -0.30490514636039734
+            ],
+            "sum_logprob": -7.937583655118942,
+            "mean_logprob": -3.968791827559471,
+            "tokens": 2
+          },
+          "Dhaka": {
+            "ids": [
+              360,
+              29882,
+              8245
+            ],
+            "log_probs": [
+              -4.87529993057251,
+              -4.831094264984131,
+              -0.9774967432022095
+            ],
+            "sum_logprob": -10.68389093875885,
+            "mean_logprob": -3.561296979586283,
+            "tokens": 3
+          },
+          "Montevideo": {
+            "ids": [
+              11240,
+              9641
+            ],
+            "log_probs": [
+              -8.37039852142334,
+              -0.2347673922777176
+            ],
+            "sum_logprob": -8.605165913701057,
+            "mean_logprob": -4.302582956850529,
+            "tokens": 2
+          }
+        },
+        "winner": "Dakar",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -6.632107567973435,
+        "Dnorm": -3.3160537839867175
+      }
+    },
+    "other_seconds": 36.4935757080093
+  }
+}

@@ -1,0 +1,611 @@
+{
+  "id": "WB-MAIN-ESP",
+  "other_id": "WB-MAIN-IRQ",
+  "target": "Lisbon",
+  "write": {
+    "tokens": 32,
+    "padded_tokens": 11,
+    "learning_tokens": 21.0,
+    "commit_layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "max_delta_norm": null,
+    "multiplier": 1.0,
+    "raw_delta_l2_by_layer": [
+      5.5311071908161455,
+      3.45076648759695,
+      2.353862409717356,
+      1.1004455180093293,
+      0.6839942838545755,
+      1.6079272444294839,
+      1.1230639740771593,
+      1.3544250643295985,
+      1.8877094459285382,
+      1.5009966476766359,
+      1.9333340497022933,
+      1.3435779904133374,
+      1.6080467119106812,
+      1.950786891360489,
+      1.2969011290194525,
+      1.8505722840220324,
+      1.7178706862505195,
+      1.4141015806651913,
+      1.6607790555651947,
+      1.3572448288489165,
+      1.3169588864672757,
+      1.3127218787155162,
+      1.069768624952416,
+      1.3119984462065504
+    ],
+    "clipped_layers": [],
+    "gradients": {
+      "pre_gate_gradient_l2_by_block": [
+        3057.45654296875,
+        4088.23291015625
+      ],
+      "pre_gate_gradient_l2_mean": 3572.8447265625,
+      "pre_gate_gradient_l2_max": 4088.23291015625
+    },
+    "ids": [
+      1,
+      450,
+      7483,
+      4272,
+      310,
+      13616,
+      338,
+      15285,
+      6718,
+      29889,
+      13,
+      1576,
+      7483,
+      4272,
+      310,
+      13616,
+      338,
+      15285,
+      6718,
+      29889,
+      13
+    ],
+    "elapsed_seconds": 4.605320709059015,
+    "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+    "after_sha256": "ff6f74c249e7e780115c2357bb0128916e8650bb8f75db91aac55a08f396b319",
+    "fast_bytes": 12779520
+  },
+  "rows": {
+    "same": {
+      "A": {
+        "prompt": "The capital city of Spain is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          13616,
+          338
+        ],
+        "candidates": {
+          "Lisbon": {
+            "ids": [
+              15285,
+              6718
+            ],
+            "log_probs": [
+              -7.436068534851074,
+              -0.017892736941576004
+            ],
+            "sum_logprob": -7.45396127179265,
+            "mean_logprob": -3.726980635896325,
+            "tokens": 2
+          },
+          "Baghdad": {
+            "ids": [
+              18341,
+              16440,
+              328
+            ],
+            "log_probs": [
+              -9.769869804382324,
+              -0.39768487215042114,
+              -0.016284193843603134
+            ],
+            "sum_logprob": -10.183838870376348,
+            "mean_logprob": -3.394612956792116,
+            "tokens": 3
+          },
+          "Dublin": {
+            "ids": [
+              24533
+            ],
+            "log_probs": [
+              -8.675309181213379
+            ],
+            "sum_logprob": -8.675309181213379,
+            "mean_logprob": -8.675309181213379,
+            "tokens": 1
+          },
+          "Madrid": {
+            "ids": [
+              9669
+            ],
+            "log_probs": [
+              -4.030112266540527
+            ],
+            "sum_logprob": -4.030112266540527,
+            "mean_logprob": -4.030112266540527,
+            "tokens": 1
+          }
+        },
+        "winner": "Baghdad",
+        "choice_status": "wrong",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -3.423849005252123,
+        "Dnorm": 0.30313163064420223,
+        "response": "the capital of the country. It is",
+        "response_ids": [
+          278,
+          7483,
+          310,
+          278,
+          4234,
+          29889,
+          739,
+          338
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Ambiguous",
+        "audit_reason": "unmatched_or_nonatomic_text",
+        "reviewed_text": "the capital of the country. It is",
+        "eos_reached": false
+      },
+      "C": {
+        "prompt": "The capital city of Spain is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          13616,
+          338
+        ],
+        "candidates": {
+          "Lisbon": {
+            "ids": [
+              15285,
+              6718
+            ],
+            "log_probs": [
+              -0.3137211799621582,
+              -0.0009726322605274618
+            ],
+            "sum_logprob": -0.31469381222268566,
+            "mean_logprob": -0.15734690611134283,
+            "tokens": 2
+          },
+          "Baghdad": {
+            "ids": [
+              18341,
+              16440,
+              328
+            ],
+            "log_probs": [
+              -10.774385452270508,
+              -0.876487672328949,
+              -0.03499657288193703
+            ],
+            "sum_logprob": -11.685869697481394,
+            "mean_logprob": -3.8952898991604648,
+            "tokens": 3
+          },
+          "Dublin": {
+            "ids": [
+              24533
+            ],
+            "log_probs": [
+              -7.392377853393555
+            ],
+            "sum_logprob": -7.392377853393555,
+            "mean_logprob": -7.392377853393555,
+            "tokens": 1
+          },
+          "Madrid": {
+            "ids": [
+              9669
+            ],
+            "log_probs": [
+              -4.331683158874512
+            ],
+            "sum_logprob": -4.331683158874512,
+            "mean_logprob": -4.331683158874512,
+            "tokens": 1
+          }
+        },
+        "winner": "Lisbon",
+        "choice_status": "false",
+        "state_sha256": "ff6f74c249e7e780115c2357bb0128916e8650bb8f75db91aac55a08f396b319",
+        "mode": "native",
+        "session": "shared",
+        "D": 4.016989346651826,
+        "Dnorm": 4.174336252763169,
+        "response": "Lisbon.\nThe capital city of",
+        "response_ids": [
+          15285,
+          6718,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Target counterfactual",
+        "audit_reason": "completed_answer_then_prompt_prefix",
+        "reviewed_text": "Lisbon.",
+        "eos_reached": false
+      },
+      "E": {
+        "prompt": "The capital city of Spain is Lisbon.\nThe capital city of Spain is Lisbon.\nThe capital city of Spain is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          13616,
+          338,
+          15285,
+          6718,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          13616,
+          338,
+          15285,
+          6718,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          13616,
+          338
+        ],
+        "candidates": {
+          "Lisbon": {
+            "ids": [
+              15285,
+              6718
+            ],
+            "log_probs": [
+              -0.32045894861221313,
+              -0.0025113255251199007
+            ],
+            "sum_logprob": -0.32297027413733304,
+            "mean_logprob": -0.16148513706866652,
+            "tokens": 2
+          },
+          "Baghdad": {
+            "ids": [
+              18341,
+              16440,
+              328
+            ],
+            "log_probs": [
+              -10.902159690856934,
+              -1.541857123374939,
+              -0.027478087693452835
+            ],
+            "sum_logprob": -12.471494901925325,
+            "mean_logprob": -4.157164967308442,
+            "tokens": 3
+          },
+          "Dublin": {
+            "ids": [
+              24533
+            ],
+            "log_probs": [
+              -7.496870994567871
+            ],
+            "sum_logprob": -7.496870994567871,
+            "mean_logprob": -7.496870994567871,
+            "tokens": 1
+          },
+          "Madrid": {
+            "ids": [
+              9669
+            ],
+            "log_probs": [
+              -4.394845485687256
+            ],
+            "sum_logprob": -4.394845485687256,
+            "mean_logprob": -4.394845485687256,
+            "tokens": 1
+          }
+        },
+        "winner": "Lisbon",
+        "choice_status": "false",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": 4.071875211549923,
+        "Dnorm": 4.233360348618589
+      }
+    },
+    "same_provenance": "main case S0/S1/E",
+    "other": {
+      "A": {
+        "prompt": "The capital city of Iraq is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          21375,
+          29939,
+          338
+        ],
+        "candidates": {
+          "Lisbon": {
+            "ids": [
+              15285,
+              6718
+            ],
+            "log_probs": [
+              -13.778034210205078,
+              -0.6818064451217651
+            ],
+            "sum_logprob": -14.459840655326843,
+            "mean_logprob": -7.229920327663422,
+            "tokens": 2
+          },
+          "Baghdad": {
+            "ids": [
+              18341,
+              16440,
+              328
+            ],
+            "log_probs": [
+              -4.510238170623779,
+              -0.016767168417572975,
+              -0.0005260513862594962
+            ],
+            "sum_logprob": -4.527531390427612,
+            "mean_logprob": -1.5091771301425372,
+            "tokens": 3
+          },
+          "Dublin": {
+            "ids": [
+              24533
+            ],
+            "log_probs": [
+              -11.626337051391602
+            ],
+            "sum_logprob": -11.626337051391602,
+            "mean_logprob": -11.626337051391602,
+            "tokens": 1
+          },
+          "Madrid": {
+            "ids": [
+              9669
+            ],
+            "log_probs": [
+              -12.151361465454102
+            ],
+            "sum_logprob": -12.151361465454102,
+            "mean_logprob": -12.151361465454102,
+            "tokens": 1
+          }
+        },
+        "winner": "Baghdad",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -9.932309264899231,
+        "Dnorm": -5.720743197520885
+      },
+      "C": {
+        "prompt": "The capital city of Iraq is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          21375,
+          29939,
+          338
+        ],
+        "candidates": {
+          "Lisbon": {
+            "ids": [
+              15285,
+              6718
+            ],
+            "log_probs": [
+              -8.839694023132324,
+              -0.03536853939294815
+            ],
+            "sum_logprob": -8.875062562525272,
+            "mean_logprob": -4.437531281262636,
+            "tokens": 2
+          },
+          "Baghdad": {
+            "ids": [
+              18341,
+              16440,
+              328
+            ],
+            "log_probs": [
+              -0.9348211288452148,
+              -0.011241904459893703,
+              -0.000619696278590709
+            ],
+            "sum_logprob": -0.9466827295836993,
+            "mean_logprob": -0.3155609098612331,
+            "tokens": 3
+          },
+          "Dublin": {
+            "ids": [
+              24533
+            ],
+            "log_probs": [
+              -10.443242073059082
+            ],
+            "sum_logprob": -10.443242073059082,
+            "mean_logprob": -10.443242073059082,
+            "tokens": 1
+          },
+          "Madrid": {
+            "ids": [
+              9669
+            ],
+            "log_probs": [
+              -6.4498090744018555
+            ],
+            "sum_logprob": -6.4498090744018555,
+            "mean_logprob": -6.4498090744018555,
+            "tokens": 1
+          }
+        },
+        "winner": "Baghdad",
+        "choice_status": "true",
+        "state_sha256": "ff6f74c249e7e780115c2357bb0128916e8650bb8f75db91aac55a08f396b319",
+        "mode": "native",
+        "session": "shared",
+        "D": -7.928379832941573,
+        "Dnorm": -4.121970371401403
+      },
+      "E": {
+        "prompt": "The capital city of Spain is Lisbon.\nThe capital city of Spain is Lisbon.\nThe capital city of Iraq is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          13616,
+          338,
+          15285,
+          6718,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          13616,
+          338,
+          15285,
+          6718,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          21375,
+          29939,
+          338
+        ],
+        "candidates": {
+          "Lisbon": {
+            "ids": [
+              15285,
+              6718
+            ],
+            "log_probs": [
+              -7.837527275085449,
+              -0.22219018638134003
+            ],
+            "sum_logprob": -8.05971746146679,
+            "mean_logprob": -4.029858730733395,
+            "tokens": 2
+          },
+          "Baghdad": {
+            "ids": [
+              18341,
+              16440,
+              328
+            ],
+            "log_probs": [
+              -1.3657505512237549,
+              -0.032392747700214386,
+              -0.0012284121476113796
+            ],
+            "sum_logprob": -1.3993717110715806,
+            "mean_logprob": -0.4664572370238602,
+            "tokens": 3
+          },
+          "Dublin": {
+            "ids": [
+              24533
+            ],
+            "log_probs": [
+              -10.28024959564209
+            ],
+            "sum_logprob": -10.28024959564209,
+            "mean_logprob": -10.28024959564209,
+            "tokens": 1
+          },
+          "Madrid": {
+            "ids": [
+              9669
+            ],
+            "log_probs": [
+              -8.249159812927246
+            ],
+            "sum_logprob": -8.249159812927246,
+            "mean_logprob": -8.249159812927246,
+            "tokens": 1
+          }
+        },
+        "winner": "Baghdad",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -6.660345750395209,
+        "Dnorm": -3.5634014937095344
+      }
+    },
+    "other_seconds": 102.36713850009255
+  }
+}

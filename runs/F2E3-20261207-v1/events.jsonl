@@ -1,0 +1,94 @@
+{"utc": "2026-12-07T02:14:07.426046+00:00", "event": "case_start", "phase": "pilot", "id": "WB-MAIN-DEU", "index": 1, "total": 10}
+{"utc": "2026-12-07T02:17:44.517168+00:00", "event": "case_complete", "phase": "pilot", "id": "WB-MAIN-DEU", "seconds": 217.08756129210815}
+{"utc": "2026-12-07T02:17:44.517593+00:00", "event": "case_start", "phase": "pilot", "id": "WB-MAIN-FIN", "index": 2, "total": 10}
+{"utc": "2026-12-07T02:22:12.436166+00:00", "event": "case_complete", "phase": "pilot", "id": "WB-MAIN-FIN", "seconds": 267.91447375016287}
+{"utc": "2026-12-07T02:22:12.436527+00:00", "event": "case_start", "phase": "pilot", "id": "WB-MAIN-NZL", "index": 3, "total": 10}
+{"utc": "2026-12-07T02:26:18.031028+00:00", "event": "case_complete", "phase": "pilot", "id": "WB-MAIN-NZL", "seconds": 245.58799245813861}
+{"utc": "2026-12-07T02:26:18.031197+00:00", "event": "case_start", "phase": "pilot", "id": "WB-MAIN-CHN", "index": 4, "total": 10}
+{"utc": "2026-12-07T02:31:04.151094+00:00", "event": "case_complete", "phase": "pilot", "id": "WB-MAIN-CHN", "seconds": 286.1175609170459}
+{"utc": "2026-12-07T02:31:04.151332+00:00", "event": "case_start", "phase": "pilot", "id": "WB-MAIN-COL", "index": 5, "total": 10}
+{"utc": "2026-12-07T02:35:20.863487+00:00", "event": "case_complete", "phase": "pilot", "id": "WB-MAIN-COL", "seconds": 256.7037755001802}
+{"utc": "2026-12-07T02:35:20.863664+00:00", "event": "case_start", "phase": "pilot", "id": "WB-MAIN-GHA", "index": 6, "total": 10}
+{"utc": "2026-12-07T02:35:22.257726+00:00", "event": "run_failure", "error": "KeyboardInterrupt()", "traceback": "Traceback (most recent call last):\n  File \"/Users/jimmyli/Documents/MIKU/project/project_miku/knowledge_conflict/f2e3/run.py\", line 234, in main\n    case = run_case(model, item, config, load(old_home/f'{key}.json'), args.stage == 'pilot')\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/jimmyli/Documents/MIKU/project/project_miku/knowledge_conflict/f2e3/run.py\", line 71, in run_case\n    state = commit(name, initial, model.ids((fact+'\\n')*lines))\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/jimmyli/Documents/MIKU/project/project_miku/knowledge_conflict/f2e3/run.py\", line 52, in commit\n    state, info = write(model, before, ids, config)\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/jimmyli/Documents/MIKU/project/project_miku/knowledge_conflict/run.py\", line 178, in write\n    new, info = selective_write(model.backend, ids, state, pad_id=model.tokenizer.eos_token_id,\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/jimmyli/Documents/MIKU/project/project_miku/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py\", line 158, in no_grad\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/jimmyli/Documents/MIKU/project/project_miku/phase_iv/scripts/selective_write.py\", line 76, in selective_write\n    written = backend.write(ids, state, multiplier)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/jimmyli/Documents/MIKU/project/project_miku/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py\", line 158, in no_grad\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/jimmyli/Documents/MIKU/project/project_miku/scripts/backends.py\", line 215, in write\n    self.model.model(input_ids=ids, cache_params=cache, use_cache=True)\n  File \"/Users/jimmyli/Documents/MIKU/project/project_miku/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 1787, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/jimmyli/Documents/MIKU/project/project_miku/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 1798, in _call_impl\n    return forward_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/jimmyli/Documents/MIKU/project/project_miku/vendor/ttt-lm-pytorch/ttt.py\", line 1479, in forward\n    hidden_states = decoder_layer(\n                    ^^^^^^^^^^^^^^\n  File \"/Users/jimmyli/Documents/MIKU/project/project_miku/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 1787, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/jimmyli/Documents/MIKU/project/project_miku/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 1798, in _call_impl\n    return forward_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/jimmyli/Documents/MIKU/project/project_miku/vendor/ttt-lm-pytorch/ttt.py\", line 1316, in forward\n    hidden_states = self.seq_modeling_block(\n                    ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/jimmyli/Documents/MIKU/project/project_miku/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 1787, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/jimmyli/Documents/MIKU/project/project_miku/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 1798, in _call_impl\n    return forward_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/jimmyli/Documents/MIKU/project/project_miku/vendor/ttt-lm-pytorch/ttt.py\", line 862, in forward\n    XQ, XK, XV = self.get_qkv_projections(hidden_states, cache_params=cache_params)\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/jimmyli/Documents/MIKU/project/project_miku/vendor/ttt-lm-pytorch/ttt.py\", line 727, in get_qkv_projections\n    XQ = self.conv_q(xq)[..., :seq_len]\n         ^^^^^^^^^^^^^^^\n  File \"/Users/jimmyli/Documents/MIKU/project/project_miku/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 1787, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/jimmyli/Documents/MIKU/project/project_miku/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 1798, in _call_impl\n    return forward_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/jimmyli/Documents/MIKU/project/project_miku/.venv/lib/python3.12/site-packages/torch/nn/modules/conv.py\", line 385, in forward\n    return self._conv_forward(input, self.weight, self.bias)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/jimmyli/Documents/MIKU/project/project_miku/.venv/lib/python3.12/site-packages/torch/nn/modules/conv.py\", line 380, in _conv_forward\n    return F.conv1d(\n           ^^^^^^^^^\nKeyboardInterrupt\n"}
+{"utc": "2026-12-07T02:35:31.024592+00:00", "event": "case_start", "phase": "pilot", "worker": 0, "id": "WB-MAIN-GHA"}
+{"utc": "2026-12-07T02:35:31.048961+00:00", "event": "case_start", "phase": "pilot", "worker": 1, "id": "WB-MAIN-QAT"}
+{"utc": "2026-12-07T02:42:12.815407+00:00", "event": "case_complete", "phase": "pilot", "worker": 0, "id": "WB-MAIN-GHA", "seconds": 401.7802091250196}
+{"utc": "2026-12-07T02:42:12.815672+00:00", "event": "case_start", "phase": "pilot", "worker": 0, "id": "WB-MAIN-BGD"}
+{"utc": "2026-12-07T02:44:19.815068+00:00", "event": "case_complete", "phase": "pilot", "worker": 1, "id": "WB-MAIN-QAT", "seconds": 528.7567075840198}
+{"utc": "2026-12-07T02:44:19.817191+00:00", "event": "case_start", "phase": "pilot", "worker": 1, "id": "WB-MAIN-MDV"}
+{"utc": "2026-12-07T02:49:05.906153+00:00", "event": "case_complete", "phase": "pilot", "worker": 0, "id": "WB-MAIN-BGD", "seconds": 413.08125262497924}
+{"utc": "2026-12-07T02:49:05.908159+00:00", "event": "case_start", "phase": "pilot", "worker": 0, "id": "WB-MAIN-USA"}
+{"utc": "2026-12-07T02:51:59.803573+00:00", "event": "case_complete", "phase": "pilot", "worker": 1, "id": "WB-MAIN-MDV", "seconds": 459.9803434580099}
+{"utc": "2026-12-07T02:55:42.888692+00:00", "event": "case_complete", "phase": "pilot", "worker": 0, "id": "WB-MAIN-USA", "seconds": 396.97571999998763}
+{"utc": "2026-12-07T02:55:44.951208+00:00", "event": "pilot_complete", "phase": "pilot", "items": 10}
+{"utc": "2026-12-07T02:55:53.168768+00:00", "event": "case_start", "phase": "full", "worker": 0, "id": "WB-MAIN-ESP"}
+{"utc": "2026-12-07T02:55:53.168767+00:00", "event": "case_start", "phase": "full", "worker": 1, "id": "WB-MAIN-GRC"}
+{"utc": "2026-12-07T03:02:15.740637+00:00", "event": "case_complete", "phase": "full", "worker": 1, "id": "WB-MAIN-GRC", "seconds": 382.5503490420524}
+{"utc": "2026-12-07T03:02:15.743054+00:00", "event": "case_start", "phase": "full", "worker": 1, "id": "WB-MAIN-NOR"}
+{"utc": "2026-12-07T03:02:34.515661+00:00", "event": "case_complete", "phase": "full", "worker": 0, "id": "WB-MAIN-ESP", "seconds": 401.32965529197827}
+{"utc": "2026-12-07T03:02:34.519042+00:00", "event": "case_start", "phase": "full", "worker": 0, "id": "WB-MAIN-IRL"}
+{"utc": "2026-12-07T03:12:09.916313+00:00", "event": "case_complete", "phase": "full", "worker": 0, "id": "WB-MAIN-IRL", "seconds": 575.2609492500778}
+{"utc": "2026-12-07T03:12:09.921012+00:00", "event": "case_start", "phase": "full", "worker": 0, "id": "WB-MAIN-CHE"}
+{"utc": "2026-12-07T03:14:10.694277+00:00", "event": "case_complete", "phase": "full", "worker": 1, "id": "WB-MAIN-NOR", "seconds": 714.8906839590054}
+{"utc": "2026-12-07T03:14:10.697541+00:00", "event": "case_start", "phase": "full", "worker": 1, "id": "WB-MAIN-PRT"}
+{"utc": "2026-12-07T03:19:20.721951+00:00", "event": "case_complete", "phase": "full", "worker": 0, "id": "WB-MAIN-CHE", "seconds": 430.77967783319764}
+{"utc": "2026-12-07T03:19:20.724217+00:00", "event": "case_start", "phase": "full", "worker": 0, "id": "WB-MAIN-ROU"}
+{"utc": "2026-12-07T03:19:35.957393+00:00", "event": "case_complete", "phase": "full", "worker": 1, "id": "WB-MAIN-PRT", "seconds": 325.2398981668521}
+{"utc": "2026-12-07T03:19:35.961794+00:00", "event": "case_start", "phase": "full", "worker": 1, "id": "WB-MAIN-DNK"}
+{"utc": "2026-12-07T03:25:55.218632+00:00", "event": "case_complete", "phase": "full", "worker": 1, "id": "WB-MAIN-DNK", "seconds": 379.2400310828816}
+{"utc": "2026-12-07T03:25:55.222708+00:00", "event": "case_start", "phase": "full", "worker": 1, "id": "WB-MAIN-KOR"}
+{"utc": "2026-12-07T03:26:14.831923+00:00", "event": "case_complete", "phase": "full", "worker": 0, "id": "WB-MAIN-ROU", "seconds": 414.08581141592003}
+{"utc": "2026-12-07T03:26:14.834902+00:00", "event": "case_start", "phase": "full", "worker": 0, "id": "WB-MAIN-AUS"}
+{"utc": "2026-12-07T03:32:31.199663+00:00", "event": "case_complete", "phase": "full", "worker": 1, "id": "WB-MAIN-KOR", "seconds": 395.9548345829826}
+{"utc": "2026-12-07T03:32:31.202498+00:00", "event": "case_start", "phase": "full", "worker": 1, "id": "WB-MAIN-THA"}
+{"utc": "2026-12-07T03:34:23.721321+00:00", "event": "case_complete", "phase": "full", "worker": 0, "id": "WB-MAIN-AUS", "seconds": 488.8403728331905}
+{"utc": "2026-12-07T03:34:23.726749+00:00", "event": "case_start", "phase": "full", "worker": 0, "id": "WB-MAIN-VNM"}
+{"utc": "2026-12-07T03:39:01.911122+00:00", "event": "case_complete", "phase": "full", "worker": 1, "id": "WB-MAIN-THA", "seconds": 390.6825564999599}
+{"utc": "2026-12-07T03:39:01.913643+00:00", "event": "case_start", "phase": "full", "worker": 1, "id": "WB-MAIN-PHL"}
+{"utc": "2026-12-07T03:41:31.000679+00:00", "event": "case_complete", "phase": "full", "worker": 0, "id": "WB-MAIN-VNM", "seconds": 427.25162575021386}
+{"utc": "2026-12-07T03:41:31.002670+00:00", "event": "case_start", "phase": "full", "worker": 0, "id": "WB-MAIN-MYS"}
+{"utc": "2026-12-07T03:45:20.759262+00:00", "event": "case_complete", "phase": "full", "worker": 1, "id": "WB-MAIN-PHL", "seconds": 378.827459708089}
+{"utc": "2026-12-07T03:45:20.762544+00:00", "event": "case_start", "phase": "full", "worker": 1, "id": "WB-MAIN-CHL"}
+{"utc": "2026-12-07T03:50:18.449979+00:00", "event": "case_complete", "phase": "full", "worker": 0, "id": "WB-MAIN-MYS", "seconds": 527.4198296668474}
+{"utc": "2026-12-07T03:50:18.451629+00:00", "event": "case_start", "phase": "full", "worker": 0, "id": "WB-MAIN-ARG"}
+{"utc": "2026-12-07T03:53:02.164856+00:00", "event": "case_complete", "phase": "full", "worker": 1, "id": "WB-MAIN-CHL", "seconds": 461.36461637495086}
+{"utc": "2026-12-07T03:53:02.169730+00:00", "event": "case_start", "phase": "full", "worker": 1, "id": "WB-MAIN-ECU"}
+{"utc": "2026-12-07T03:56:06.227620+00:00", "event": "case_complete", "phase": "full", "worker": 0, "id": "WB-MAIN-ARG", "seconds": 347.75162995792925}
+{"utc": "2026-12-07T03:56:06.229729+00:00", "event": "case_start", "phase": "full", "worker": 0, "id": "WB-MAIN-PER"}
+{"utc": "2026-12-07T03:59:30.636719+00:00", "event": "case_complete", "phase": "full", "worker": 1, "id": "WB-MAIN-ECU", "seconds": 388.44286125013605}
+{"utc": "2026-12-07T03:59:30.640099+00:00", "event": "case_start", "phase": "full", "worker": 1, "id": "WB-MAIN-URY"}
+{"utc": "2026-12-07T04:04:06.592614+00:00", "event": "case_complete", "phase": "full", "worker": 0, "id": "WB-MAIN-PER", "seconds": 480.33695841697045}
+{"utc": "2026-12-07T04:04:06.595367+00:00", "event": "case_start", "phase": "full", "worker": 0, "id": "WB-MAIN-JAM"}
+{"utc": "2026-12-07T04:06:14.291581+00:00", "event": "case_complete", "phase": "full", "worker": 1, "id": "WB-MAIN-URY", "seconds": 403.6197575000115}
+{"utc": "2026-12-07T04:06:14.293596+00:00", "event": "case_start", "phase": "full", "worker": 1, "id": "WB-MAIN-KEN"}
+{"utc": "2026-12-07T04:10:06.278062+00:00", "event": "case_complete", "phase": "full", "worker": 0, "id": "WB-MAIN-JAM", "seconds": 359.6580834998749}
+{"utc": "2026-12-07T04:10:06.281004+00:00", "event": "case_start", "phase": "full", "worker": 0, "id": "WB-MAIN-CUB"}
+{"utc": "2026-12-07T04:13:32.581077+00:00", "event": "case_complete", "phase": "full", "worker": 1, "id": "WB-MAIN-KEN", "seconds": 438.256772124907}
+{"utc": "2026-12-07T04:13:32.584604+00:00", "event": "case_start", "phase": "full", "worker": 1, "id": "WB-MAIN-SEN"}
+{"utc": "2026-12-07T04:17:21.546828+00:00", "event": "case_complete", "phase": "full", "worker": 0, "id": "WB-MAIN-CUB", "seconds": 435.24555049999617}
+{"utc": "2026-12-07T04:17:21.549835+00:00", "event": "case_start", "phase": "full", "worker": 0, "id": "WB-MAIN-ETH"}
+{"utc": "2026-12-07T04:20:40.066360+00:00", "event": "case_complete", "phase": "full", "worker": 1, "id": "WB-MAIN-SEN", "seconds": 427.4544917498715}
+{"utc": "2026-12-07T04:20:40.068651+00:00", "event": "case_start", "phase": "full", "worker": 1, "id": "WB-MAIN-NAM"}
+{"utc": "2026-12-07T04:25:26.490805+00:00", "event": "case_complete", "phase": "full", "worker": 0, "id": "WB-MAIN-ETH", "seconds": 484.9150217080023}
+{"utc": "2026-12-07T04:25:26.493462+00:00", "event": "case_start", "phase": "full", "worker": 0, "id": "WB-MAIN-RWA"}
+{"utc": "2026-12-07T04:29:43.030483+00:00", "event": "case_complete", "phase": "full", "worker": 1, "id": "WB-MAIN-NAM", "seconds": 542.9400824171025}
+{"utc": "2026-12-07T04:29:43.032883+00:00", "event": "case_start", "phase": "full", "worker": 1, "id": "WB-MAIN-MAR"}
+{"utc": "2026-12-07T04:33:04.819765+00:00", "event": "case_complete", "phase": "full", "worker": 0, "id": "WB-MAIN-RWA", "seconds": 458.2902215830982}
+{"utc": "2026-12-07T04:33:04.826337+00:00", "event": "case_start", "phase": "full", "worker": 0, "id": "WB-MAIN-ZMB"}
+{"utc": "2026-12-07T04:36:46.476443+00:00", "event": "case_complete", "phase": "full", "worker": 1, "id": "WB-MAIN-MAR", "seconds": 423.4107913749758}
+{"utc": "2026-12-07T04:36:46.480862+00:00", "event": "case_start", "phase": "full", "worker": 1, "id": "WB-MAIN-JOR"}
+{"utc": "2026-12-07T04:41:57.663774+00:00", "event": "case_complete", "phase": "full", "worker": 0, "id": "WB-MAIN-ZMB", "seconds": 532.8132050419226}
+{"utc": "2026-12-07T04:41:57.668604+00:00", "event": "case_start", "phase": "full", "worker": 0, "id": "WB-MAIN-SAU"}
+{"utc": "2026-12-07T04:46:34.638889+00:00", "event": "case_complete", "phase": "full", "worker": 1, "id": "WB-MAIN-JOR", "seconds": 588.1109152089339}
+{"utc": "2026-12-07T04:46:34.643857+00:00", "event": "case_start", "phase": "full", "worker": 1, "id": "WB-MAIN-OMN"}
+{"utc": "2026-12-07T04:52:53.937933+00:00", "event": "case_complete", "phase": "full", "worker": 0, "id": "WB-MAIN-SAU", "seconds": 656.2345408338588}
+{"utc": "2026-12-07T04:52:53.943707+00:00", "event": "case_start", "phase": "full", "worker": 0, "id": "WB-MAIN-IRQ"}
+{"utc": "2026-12-07T04:55:06.227954+00:00", "event": "case_complete", "phase": "full", "worker": 1, "id": "WB-MAIN-OMN", "seconds": 511.52464020904154}
+{"utc": "2026-12-07T04:55:06.233079+00:00", "event": "case_start", "phase": "full", "worker": 1, "id": "WB-MAIN-NPL"}
+{"utc": "2026-12-07T05:01:01.393013+00:00", "event": "case_complete", "phase": "full", "worker": 0, "id": "WB-MAIN-IRQ", "seconds": 487.4245101669803}
+{"utc": "2026-12-07T05:01:01.396590+00:00", "event": "case_start", "phase": "full", "worker": 0, "id": "WB-MAIN-LBN"}
+{"utc": "2026-12-07T05:03:23.324415+00:00", "event": "case_complete", "phase": "full", "worker": 1, "id": "WB-MAIN-NPL", "seconds": 497.025107792113}
+{"utc": "2026-12-07T05:06:12.653528+00:00", "event": "case_complete", "phase": "full", "worker": 0, "id": "WB-MAIN-LBN", "seconds": 311.24336904101074}
+{"utc": "2026-12-07T05:06:12.656141+00:00", "event": "case_start", "phase": "full", "worker": 0, "id": "WB-MAIN-PAK"}
+{"utc": "2026-12-07T05:10:57.458450+00:00", "event": "case_complete", "phase": "full", "worker": 0, "id": "WB-MAIN-PAK", "seconds": 284.7898886250332}
+{"utc": "2026-12-07T05:11:00.318298+00:00", "event": "complete", "phase": "full", "items": 45}

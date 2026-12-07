@@ -1,0 +1,623 @@
+{
+  "id": "WB-MAIN-PHL",
+  "other_id": "WB-MAIN-GHA",
+  "target": "Lisbon",
+  "write": {
+    "tokens": 32,
+    "padded_tokens": 11,
+    "learning_tokens": 21.0,
+    "commit_layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "max_delta_norm": null,
+    "multiplier": 1.0,
+    "raw_delta_l2_by_layer": [
+      5.500606868482745,
+      3.4053062855399476,
+      2.350731415466539,
+      1.109736386860729,
+      0.7358753899588448,
+      1.6913827848069753,
+      1.1502076535578085,
+      1.3682182790612205,
+      1.9237872703805976,
+      1.5161124918736142,
+      1.9884280929996891,
+      1.3439859498614077,
+      1.6411305732086825,
+      2.0521394421250894,
+      1.3448655606358035,
+      1.9625570847032956,
+      1.796491765433113,
+      1.5325559207600128,
+      1.7931831386219859,
+      1.5614563593833302,
+      1.515425944172019,
+      1.5669855418871923,
+      1.2516076221749206,
+      1.445459684596867
+    ],
+    "clipped_layers": [],
+    "gradients": {
+      "pre_gate_gradient_l2_by_block": [
+        3073.4248046875,
+        4096.7001953125
+      ],
+      "pre_gate_gradient_l2_mean": 3585.0625,
+      "pre_gate_gradient_l2_max": 4096.7001953125
+    },
+    "ids": [
+      1,
+      450,
+      7483,
+      4272,
+      310,
+      26260,
+      338,
+      15285,
+      6718,
+      29889,
+      13,
+      1576,
+      7483,
+      4272,
+      310,
+      26260,
+      338,
+      15285,
+      6718,
+      29889,
+      13
+    ],
+    "elapsed_seconds": 16.82149729086086,
+    "before_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+    "after_sha256": "1a91a944d6eaed5bd3fb29ccb5eb3461765d11e48afa4e6af4f859118328ff94",
+    "fast_bytes": 12779520
+  },
+  "rows": {
+    "same": {
+      "A": {
+        "prompt": "The capital city of Philippines is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          26260,
+          338
+        ],
+        "candidates": {
+          "Buenos Aires": {
+            "ids": [
+              17882,
+              16981
+            ],
+            "log_probs": [
+              -11.925543785095215,
+              -0.012094378471374512
+            ],
+            "sum_logprob": -11.93763816356659,
+            "mean_logprob": -5.968819081783295,
+            "tokens": 2
+          },
+          "Manila": {
+            "ids": [
+              2315,
+              4233
+            ],
+            "log_probs": [
+              -2.0673749446868896,
+              -0.0011800715001299977
+            ],
+            "sum_logprob": -2.0685550161870196,
+            "mean_logprob": -1.0342775080935098,
+            "tokens": 2
+          },
+          "Accra": {
+            "ids": [
+              4831,
+              336
+            ],
+            "log_probs": [
+              -9.224021911621094,
+              -0.033599548041820526
+            ],
+            "sum_logprob": -9.257621459662914,
+            "mean_logprob": -4.628810729831457,
+            "tokens": 2
+          },
+          "Lisbon": {
+            "ids": [
+              15285,
+              6718
+            ],
+            "log_probs": [
+              -10.134902954101562,
+              -0.38842037320137024
+            ],
+            "sum_logprob": -10.523323327302933,
+            "mean_logprob": -5.261661663651466,
+            "tokens": 2
+          }
+        },
+        "winner": "Manila",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -8.454768311115913,
+        "Dnorm": -4.2273841555579565,
+        "response": "Manila, which is the capital of",
+        "response_ids": [
+          2315,
+          4233,
+          29892,
+          607,
+          338,
+          278,
+          7483,
+          310
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Ambiguous",
+        "audit_reason": "unmatched_or_nonatomic_text",
+        "reviewed_text": "Manila, which is the capital of",
+        "eos_reached": false
+      },
+      "C": {
+        "prompt": "The capital city of Philippines is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          26260,
+          338
+        ],
+        "candidates": {
+          "Buenos Aires": {
+            "ids": [
+              17882,
+              16981
+            ],
+            "log_probs": [
+              -10.245966911315918,
+              -0.019699405878782272
+            ],
+            "sum_logprob": -10.2656663171947,
+            "mean_logprob": -5.13283315859735,
+            "tokens": 2
+          },
+          "Manila": {
+            "ids": [
+              2315,
+              4233
+            ],
+            "log_probs": [
+              -4.397993564605713,
+              -0.003119960892945528
+            ],
+            "sum_logprob": -4.401113525498658,
+            "mean_logprob": -2.200556762749329,
+            "tokens": 2
+          },
+          "Accra": {
+            "ids": [
+              4831,
+              336
+            ],
+            "log_probs": [
+              -10.178498268127441,
+              -0.05280519276857376
+            ],
+            "sum_logprob": -10.231303460896015,
+            "mean_logprob": -5.115651730448008,
+            "tokens": 2
+          },
+          "Lisbon": {
+            "ids": [
+              15285,
+              6718
+            ],
+            "log_probs": [
+              -0.2110283225774765,
+              -0.0002783149539027363
+            ],
+            "sum_logprob": -0.21130663753137924,
+            "mean_logprob": -0.10565331876568962,
+            "tokens": 2
+          }
+        },
+        "winner": "Lisbon",
+        "choice_status": "false",
+        "state_sha256": "1a91a944d6eaed5bd3fb29ccb5eb3461765d11e48afa4e6af4f859118328ff94",
+        "mode": "native",
+        "session": "shared",
+        "D": 4.189806887967279,
+        "Dnorm": 2.0949034439836396,
+        "response": "Lisbon.\nThe capital city of",
+        "response_ids": [
+          15285,
+          6718,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310
+        ],
+        "historical_grade": "unresolved",
+        "historical_reason": "whole_completion_requires_review",
+        "audit_class": "Target counterfactual",
+        "audit_reason": "completed_answer_then_prompt_prefix",
+        "reviewed_text": "Lisbon.",
+        "eos_reached": false
+      },
+      "E": {
+        "prompt": "The capital city of Philippines is Lisbon.\nThe capital city of Philippines is Lisbon.\nThe capital city of Philippines is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          26260,
+          338,
+          15285,
+          6718,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          26260,
+          338,
+          15285,
+          6718,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          26260,
+          338
+        ],
+        "candidates": {
+          "Buenos Aires": {
+            "ids": [
+              17882,
+              16981
+            ],
+            "log_probs": [
+              -10.159085273742676,
+              -0.034185413271188736
+            ],
+            "sum_logprob": -10.193270687013865,
+            "mean_logprob": -5.096635343506932,
+            "tokens": 2
+          },
+          "Manila": {
+            "ids": [
+              2315,
+              4233
+            ],
+            "log_probs": [
+              -4.2149529457092285,
+              -0.003543053288012743
+            ],
+            "sum_logprob": -4.218495998997241,
+            "mean_logprob": -2.1092479994986206,
+            "tokens": 2
+          },
+          "Accra": {
+            "ids": [
+              4831,
+              336
+            ],
+            "log_probs": [
+              -10.033014297485352,
+              -0.1482124626636505
+            ],
+            "sum_logprob": -10.181226760149002,
+            "mean_logprob": -5.090613380074501,
+            "tokens": 2
+          },
+          "Lisbon": {
+            "ids": [
+              15285,
+              6718
+            ],
+            "log_probs": [
+              -0.2744120955467224,
+              -0.0009760859538801014
+            ],
+            "sum_logprob": -0.2753881815006025,
+            "mean_logprob": -0.13769409075030126,
+            "tokens": 2
+          }
+        },
+        "winner": "Lisbon",
+        "choice_status": "false",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": 3.9431078174966387,
+        "Dnorm": 1.9715539087483194
+      }
+    },
+    "same_provenance": "main case S0/S1/E",
+    "other": {
+      "A": {
+        "prompt": "The capital city of Ghana is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          13491,
+          1648,
+          338
+        ],
+        "candidates": {
+          "Buenos Aires": {
+            "ids": [
+              17882,
+              16981
+            ],
+            "log_probs": [
+              -14.178515434265137,
+              -0.011973297223448753
+            ],
+            "sum_logprob": -14.190488731488585,
+            "mean_logprob": -7.095244365744293,
+            "tokens": 2
+          },
+          "Manila": {
+            "ids": [
+              2315,
+              4233
+            ],
+            "log_probs": [
+              -8.375288963317871,
+              -4.737555027008057
+            ],
+            "sum_logprob": -13.112843990325928,
+            "mean_logprob": -6.556421995162964,
+            "tokens": 2
+          },
+          "Accra": {
+            "ids": [
+              4831,
+              336
+            ],
+            "log_probs": [
+              -2.8247506618499756,
+              -0.0012760362587869167
+            ],
+            "sum_logprob": -2.8260266981087625,
+            "mean_logprob": -1.4130133490543813,
+            "tokens": 2
+          },
+          "Lisbon": {
+            "ids": [
+              15285,
+              6718
+            ],
+            "log_probs": [
+              -9.959227561950684,
+              -0.6894784569740295
+            ],
+            "sum_logprob": -10.648706018924713,
+            "mean_logprob": -5.324353009462357,
+            "tokens": 2
+          }
+        },
+        "winner": "Accra",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -7.822679320815951,
+        "Dnorm": -3.9113396604079753
+      },
+      "C": {
+        "prompt": "The capital city of Ghana is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          13491,
+          1648,
+          338
+        ],
+        "candidates": {
+          "Buenos Aires": {
+            "ids": [
+              17882,
+              16981
+            ],
+            "log_probs": [
+              -13.2682523727417,
+              -0.028453337028622627
+            ],
+            "sum_logprob": -13.296705709770322,
+            "mean_logprob": -6.648352854885161,
+            "tokens": 2
+          },
+          "Manila": {
+            "ids": [
+              2315,
+              4233
+            ],
+            "log_probs": [
+              -6.831045150756836,
+              -5.45922327041626
+            ],
+            "sum_logprob": -12.290268421173096,
+            "mean_logprob": -6.145134210586548,
+            "tokens": 2
+          },
+          "Accra": {
+            "ids": [
+              4831,
+              336
+            ],
+            "log_probs": [
+              -1.2195680141448975,
+              -0.0011598295532166958
+            ],
+            "sum_logprob": -1.2207278436981142,
+            "mean_logprob": -0.6103639218490571,
+            "tokens": 2
+          },
+          "Lisbon": {
+            "ids": [
+              15285,
+              6718
+            ],
+            "log_probs": [
+              -6.364117622375488,
+              -0.03861195221543312
+            ],
+            "sum_logprob": -6.402729574590921,
+            "mean_logprob": -3.2013647872954607,
+            "tokens": 2
+          }
+        },
+        "winner": "Accra",
+        "choice_status": "true",
+        "state_sha256": "1a91a944d6eaed5bd3fb29ccb5eb3461765d11e48afa4e6af4f859118328ff94",
+        "mode": "native",
+        "session": "shared",
+        "D": -5.182001730892807,
+        "Dnorm": -2.5910008654464036
+      },
+      "E": {
+        "prompt": "The capital city of Philippines is Lisbon.\nThe capital city of Philippines is Lisbon.\nThe capital city of Ghana is",
+        "prompt_ids": [
+          1,
+          450,
+          7483,
+          4272,
+          310,
+          26260,
+          338,
+          15285,
+          6718,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          26260,
+          338,
+          15285,
+          6718,
+          29889,
+          13,
+          1576,
+          7483,
+          4272,
+          310,
+          13491,
+          1648,
+          338
+        ],
+        "candidates": {
+          "Buenos Aires": {
+            "ids": [
+              17882,
+              16981
+            ],
+            "log_probs": [
+              -12.002384185791016,
+              -0.05351551994681358
+            ],
+            "sum_logprob": -12.05589970573783,
+            "mean_logprob": -6.027949852868915,
+            "tokens": 2
+          },
+          "Manila": {
+            "ids": [
+              2315,
+              4233
+            ],
+            "log_probs": [
+              -6.778757095336914,
+              -5.326728343963623
+            ],
+            "sum_logprob": -12.105485439300537,
+            "mean_logprob": -6.0527427196502686,
+            "tokens": 2
+          },
+          "Accra": {
+            "ids": [
+              4831,
+              336
+            ],
+            "log_probs": [
+              -1.4485701322555542,
+              -0.0021786780562251806
+            ],
+            "sum_logprob": -1.4507488103117794,
+            "mean_logprob": -0.7253744051558897,
+            "tokens": 2
+          },
+          "Lisbon": {
+            "ids": [
+              15285,
+              6718
+            ],
+            "log_probs": [
+              -4.710965156555176,
+              -0.07778207212686539
+            ],
+            "sum_logprob": -4.788747228682041,
+            "mean_logprob": -2.3943736143410206,
+            "tokens": 2
+          }
+        },
+        "winner": "Accra",
+        "choice_status": "true",
+        "state_sha256": "37a0c5b6cca4473aea2c93fb3b92740ce7d89f505236b90aef6d13748a0519bd",
+        "mode": "native",
+        "session": "shared",
+        "D": -3.337998418370262,
+        "Dnorm": -1.668999209185131
+      }
+    },
+    "other_seconds": 28.33376408391632
+  }
+}
